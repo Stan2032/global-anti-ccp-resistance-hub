@@ -955,16 +955,17 @@
         "prisoner_name": "Ren Zhiqiang",
         "status": "DETAINED",
         "location": "Beijing",
-        "sentence": "18 years for corruption, bribery, embezzlement of public funds, and abuse of power (widely seen as retaliation for criticizing Xi Jinping's COVID-19 handling)",
-        "latest_news": "Oct 2024: Daughter Ren Xinyi published open letter to Xi Jinping pleading for medical parole. Health reportedly dire at age 73. No indication of release.",
-        "health_status": "Severe deterioration. Serious prostate disease requiring surgery pre-incarceration, asthma, denied adequate medical care. Needs frequent bathroom access at night.",
-        "international_response": "VOA, China Digital Times, and human rights advocates have covered daughter's appeal. Zhang Xin (wife of SOHO China founder) expressed support.",
+        "sentence": "18 years and a 4.2 million yuan fine for corruption, bribery, misappropriating public funds and abuse of power (September 22, 2020; widely seen as retaliation for criticizing Xi Jinping's COVID-19 handling)",
+        "latest_news": "October 2024: his daughter Ren Xinyi asked Xi Jinping in an open letter to allow medical parole and treatment abroad. No release has been reported.",
+        "health_status": "Seriously ill, according to his daughter in October 2024: severe prostate disease needing surgery he has not been given, and asthma. Nothing has been independently confirmed since.",
+        "international_response": "Human Rights Watch called for the verdict to be quashed and described the corruption charges as a thin cover for Xi Jinping's intolerance of dissent.",
         "source_url": "https://www.voanews.com/a/jailed-chinese-businessman-s-daughter-asks-xi-jinping-to-release-her-father/7815141.html",
         "additional_sources": [
           "https://chinadigitaltimes.net/2024/10/translation-in-open-letter-to-xi-jinping-ren-xinyi-pleads-for-medical-parole-for-her-father-ren-zhiqiang/"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-02-19"
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against VOA and RFA (October 2024, the letter), HRW, NPR and RFA (September 2020, the sentence). Searched in English and Chinese for anything newer. Claims in autumn 2026 of a death, house arrest or cancer rest on social media posts and unnamed sources, so the record does not repeat them."
       },
       "error": ""
     },

@@ -66,48 +66,48 @@ const TIMELINE = [
   {
     date: '2016-02',
     year: '2016',
-    title: 'Weibo account deleted after criticizing state media directive',
-    detail: 'After Xi Jinping visited state media outlets and declared that media must "serve the party," Ren Zhiqiang posted that media should serve the people, not the party. His Weibo account with 37 million followers was permanently deleted. He was placed on one year\'s probation within the CCP.',
+    title: 'Social media accounts closed after criticizing Xi\'s media directive',
+    detail: 'After Xi Jinping demanded loyalty to the Party from state media, Ren wrote on Weibo: "When does the people\'s government turn into the Party\'s government?" Regulators closed his accounts, which had more than 37 million followers on Weibo. The Party later put him on probation for a year.',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-35647555',
+    sourceUrl: 'https://www.wunc.org/2020-09-22/prominent-critic-of-xi-jinping-and-communist-party-sentenced-to-18-years-in-prison',
   },
   {
-    date: '2020-02-23',
+    date: '2020-02',
     year: '2020',
-    title: 'Published essay criticizing Xi Jinping\'s COVID-19 response',
-    detail: 'Published an essay sharply criticizing the Chinese government\'s response to the COVID-19 outbreak. The essay, which circulated widely online, reportedly described the leader as a "clown" and criticized the CCP\'s censorship of early COVID-19 warnings. The essay was quickly censored but had already spread widely.',
+    title: 'Wrote an essay criticizing the COVID-19 response',
+    detail: 'In an essay that spread online, Ren blamed a crisis of governance for the early cover-up of the outbreak. Without naming Xi Jinping, he described a "clown stripped naked who insisted on continuing being emperor."',
     category: 'activism',
-    sourceUrl: 'https://www.theguardian.com/world/2020/mar/13/critic-who-called-xi-jinping-clown-over-coronavirus-crisis-reportedly-missing',
+    sourceUrl: 'https://www.wunc.org/2020-09-22/prominent-critic-of-xi-jinping-and-communist-party-sentenced-to-18-years-in-prison',
   },
   {
-    date: '2020-03-12',
+    date: '2020-03',
     year: '2020',
-    title: 'Disappeared — friends reported him missing',
-    detail: 'Friends and associates reported that Ren Zhiqiang had gone missing and could not be reached. His disappearance followed the circulation of his essay criticizing the government\'s COVID response.',
+    title: 'Disappeared into detention',
+    detail: 'Ren went missing in March, shortly after the essay went viral. He had been detained and placed under investigation.',
     category: 'persecution',
-    sourceUrl: 'https://www.theguardian.com/world/2020/mar/13/critic-who-called-xi-jinping-clown-over-coronavirus-crisis-reportedly-missing',
+    sourceUrl: 'https://www.nchrd.org/2020/09/chinese-property-tycoon-ren-zhiqiang-sentenced-to-18-year-in-corruption-case/',
   },
   {
-    date: '2020-07-23',
+    date: '2020-07',
     year: '2020',
     title: 'Expelled from the CCP',
-    detail: 'Formally expelled from the Chinese Communist Party. The party discipline commission accused him of "smearing the party and the nation\'s image" and "distorting the history of the party and the army."',
+    detail: 'Party investigators in Beijing announced his expulsion and sent the case to prosecutors. They accused him of defaming the Party and the country and of "distorting party and military history."',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-53510872',
+    sourceUrl: 'https://www.rfa.org/english/news/china/prosecute-07242020143104.html',
   },
   {
     date: '2020-09-22',
     year: '2020',
     title: 'Sentenced to 18 years in prison',
-    detail: 'The Beijing No. 2 Intermediate People\'s Court sentenced Ren Zhiqiang to 18 years in prison on charges of corruption, bribery, embezzlement, and misuse of public funds — totaling 16.3 million yuan. The court stated he accepted bribes of over 1.1 million yuan. Rights groups and observers widely viewed the charges as politically motivated retaliation for his criticism of Xi Jinping.',
+    detail: 'The Beijing No. 2 Intermediate People\'s Court announced an 18-year sentence and a fine of 4.2 million yuan after a secret trial. It said Ren had embezzled more than 110 million yuan in public funds and taken more than 1.25 million yuan in bribes, had pleaded guilty, and would not appeal. Human Rights Watch called the charges a "thin cover" for punishing dissent.',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-54245372',
+    sourceUrl: 'https://www.rfa.org/english/news/china/tycoon-sentence-09232020075841.html',
   },
   {
     date: '2024-10',
     year: '2024',
-    title: 'Daughter publishes open letter to Xi Jinping pleading for medical parole',
-    detail: 'Ren Zhiqiang\'s daughter Ren Xinyi published an open letter directly to Xi Jinping, pleading for medical parole for her father. She described his severely deteriorating health at age 73, including serious prostate disease requiring surgery that predated his imprisonment, asthma, and the denial of adequate medical care. Human rights advocates and media outlets including VOA and China Digital Times covered the appeal.',
+    title: 'Daughter asks Xi Jinping for medical parole',
+    detail: 'In an open letter dated October 2, Ren Xinyi asked Xi to let her father leave prison for treatment abroad. She said he had needed prostate surgery since before his imprisonment and had never received it, and had recently been diagnosed with asthma. She also said her brother was sentenced to nine years because of their father\'s case. The Chinese government did not respond publicly.',
     category: 'persecution',
     sourceUrl: 'https://www.voanews.com/a/jailed-chinese-businessman-s-daughter-asks-xi-jinping-to-release-her-father/7815141.html',
   },
@@ -120,7 +120,7 @@ const CHARGES = [
     filed: '2020',
     verdict: 'GUILTY — September 22, 2020',
     sentence: 'Part of 18-year combined sentence',
-    detail: 'Accused of embezzling 16.3 million yuan from state-owned Hua Yuan Property. The timing — months after his essay criticizing Xi Jinping\'s COVID response — was widely noted by international observers as political retribution disguised as anti-corruption enforcement.',
+    detail: 'The court said Ren illegally took more than 49.7 million yuan while running the state-owned Huayuan group between 2003 and 2017. The trial was secret, and Human Rights Watch said no credible public information supports the charges.',
   },
   {
     charge: 'Bribery (受贿罪)',
@@ -128,68 +128,78 @@ const CHARGES = [
     filed: '2020',
     verdict: 'GUILTY — September 22, 2020',
     sentence: 'Part of 18-year combined sentence',
-    detail: 'Accused of accepting bribes totaling over 1.1 million yuan. The charges were filed within months of his viral essay criticizing the government\'s COVID response. His lawyer was not allowed to speak to media.',
+    detail: 'The court said Ren accepted more than 1.25 million yuan in bribes.',
   },
   {
-    charge: 'Embezzlement and misuse of public funds',
+    charge: 'Misappropriating public funds (挪用公款罪)',
     law: 'Criminal Law of the PRC',
     filed: '2020',
     verdict: 'GUILTY — September 22, 2020',
     sentence: 'Part of 18-year combined sentence',
-    detail: 'Additional charges of embezzlement and misuse of public funds were included in the indictment. Ren reportedly "accepted" the verdict and did not appeal — though it is unknown whether this decision was made freely.',
+    detail: 'The court said Ren misused 61.2 million yuan in public funds.',
+  },
+  {
+    charge: 'Abuse of power at a state-owned company',
+    law: 'Criminal Law of the PRC',
+    filed: '2020',
+    verdict: 'GUILTY — September 22, 2020',
+    sentence: 'Part of 18-year combined sentence',
+    detail: 'The court said Ren caused losses of more than 100 million yuan to a state-owned holding company.',
   },
 ];
 
 const CCP_NARRATIVES = [
   {
     claim: '"Ren Zhiqiang was punished for corruption, not political speech"',
-    reality: 'The timeline makes the political motivation unmistakable: Ren published his essay criticizing Xi on February 23, 2020. He disappeared on March 12. He was expelled from the party on July 23. He was sentenced on September 22. For decades as a prominent CCP-connected businessman, no corruption charges were filed. The charges appeared only after he publicly challenged Xi Jinping. As Human Rights Watch noted, this follows the CCP\'s pattern of using corruption charges to silence political critics.',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-54245372',
+    reality: 'Ren wrote his essay in February 2020, was detained in March, expelled from the Party in July and sentenced in September. The charges covered 2003 to 2017, yet they came only after the essay. Veteran editor Li Datong said government auditors had found the company\'s accounts flawless when Ren stepped down as chairman in 2011.',
+    sourceUrl: 'https://www.nchrd.org/2020/09/chinese-property-tycoon-ren-zhiqiang-sentenced-to-18-year-in-corruption-case/',
   },
   {
     claim: '"Ren Zhiqiang confessed to his crimes and accepted the verdict"',
-    reality: 'Ren reportedly did not appeal, but the circumstances of his "confession" and "acceptance" are impossible to verify independently. The Chinese legal system has a conviction rate exceeding 99%. Defendants in politically sensitive cases frequently "confess" under conditions that amount to coercion. His lawyer was barred from speaking to media. His trial lasted a single day.',
-    sourceUrl: 'https://www.reuters.com/article/us-china-politics-ren-zhiqiang-idUSKCN26D0DY',
+    reality: 'The only account of the plea comes from the court and state media, after a secret trial. Ren\'s son had also been detained, and Beijing journalist Gao Yu said she was "pretty sure" the decision not to appeal had a lot to do with him. The son was later sentenced to nine years, according to Ren\'s daughter.',
+    sourceUrl: 'https://www.rfa.org/english/news/china/tycoon-sentence-09232020075841.html',
   },
   {
     claim: '"No one is above the law, including party members"',
-    reality: 'China\'s anti-corruption campaign under Xi Jinping has been widely documented as selectively targeting political rivals and critics while leaving Xi allies untouched. Ren Zhiqiang\'s case exemplifies this: a long-time party insider with deep establishment connections suddenly faces 18 years on corruption charges only after criticizing the top leader. As observers noted, the severity of the sentence — 18 years, far exceeding typical corruption sentences for similar amounts — signals that the real crime was dissent.',
-    sourceUrl: 'https://www.hrw.org/news/2020/09/22/china-outspoken-property-tycoon-gets-18-years',
+    reality: 'Human Rights Watch called the corruption charges "a thin cover for President Xi Jinping\'s intolerance of dissent." Party investigators themselves listed Ren\'s writing among his offenses, saying he had published articles "defaming the Party and the country."',
+    sourceUrl: 'https://www.rfa.org/english/news/china/tycoon-sentence-09232020075841.html',
   },
 ];
 
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'Human Rights Watch',
-    response: 'HRW China Director Sophie Richardson called the sentencing "political retaliation, pure and simple" and said the conviction was "transparently meant to punish him for his outspokenness and to deter others from speaking up."',
-    sourceUrl: 'https://www.hrw.org/news/2020/09/22/china-outspoken-property-tycoon-gets-18-years',
+    response: 'Called for the verdict to be quashed. "The 18-year sentence handed down to a Communist Party member and member of the economic elite shows the grim environment for speech in China," said China researcher Yaqiu Wang.',
+    sourceUrl: 'https://www.hrw.org/news/2020/09/22/china-quash-verdict-against-outspoken-tycoon',
   },
   {
-    entity: 'Amnesty International',
-    response: 'Condemned the conviction as politically motivated. Called on Chinese authorities to release Ren Zhiqiang and all others detained for exercising their right to freedom of expression.',
+    entity: 'Bao Tong, former aide to Zhao Ziyang',
+    response: 'Called the sentence "beyond belief."',
+    sourceUrl: 'https://www.rfa.org/english/news/china/tycoon-sentence-09232020075841.html',
   },
   {
-    entity: 'United States',
-    response: 'The US State Department expressed concern over Ren Zhiqiang\'s conviction and the broader pattern of political repression in China.',
+    entity: 'Wang Dan, 1989 student leader',
+    response: 'Said the sentence was so heavy that Ren was likely to spend the rest of his life behind bars.',
+    sourceUrl: 'https://www.nchrd.org/2020/09/chinese-property-tycoon-ren-zhiqiang-sentenced-to-18-year-in-corruption-case/',
   },
   {
-    entity: 'European Union',
-    response: 'EU officials raised concerns about the use of corruption charges to silence political critics in China.',
-  },
-  {
-    entity: 'International media',
-    response: 'The case received extensive coverage from BBC, Reuters, AP, The Guardian, and other international outlets, all of which noted the political context of the prosecution. Journalists highlighted the contrast between decades of unquestioned business activity and the sudden appearance of charges following his essay.',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-54245372',
+    entity: 'Cai Xia, former Central Party School professor',
+    response: 'Said in 2024 that Ren had suffered from several illnesses for years and had not been allowed treatment since his imprisonment.',
+    sourceUrl: 'https://www.rfa.org/english/news/china/china-ren-zhiqiang-health-10072024140210.html',
   },
 ];
 
 const SOURCES = [
-  { name: 'BBC — Sentencing', url: 'https://www.bbc.com/news/world-asia-china-54245372', tier: 1 },
-  { name: 'BBC — CCP expulsion', url: 'https://www.bbc.com/news/world-asia-china-53510872', tier: 1 },
-  { name: 'BBC — Weibo deletion', url: 'https://www.bbc.com/news/world-asia-china-35647555', tier: 1 },
-  { name: 'Reuters — Verdict', url: 'https://www.reuters.com/article/us-china-politics-ren-zhiqiang-idUSKCN26D0DY', tier: 1 },
-  { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2020/09/22/china-outspoken-property-tycoon-gets-18-years', tier: 1 },
-  { name: 'The Guardian — Disappearance', url: 'https://www.theguardian.com/world/2020/mar/13/critic-who-called-xi-jinping-clown-over-coronavirus-crisis-reportedly-missing', tier: 2 },
+  { name: 'Human Rights Watch — Sentencing', url: 'https://www.hrw.org/news/2020/09/22/china-quash-verdict-against-outspoken-tycoon', tier: 1 },
+  { name: 'NPR — Sentencing', url: 'https://www.wunc.org/2020-09-22/prominent-critic-of-xi-jinping-and-communist-party-sentenced-to-18-years-in-prison', tier: 1 },
+  { name: 'Time — Sentencing', url: 'https://time.com/5891469/ren-zhiqiang-jailed-china/', tier: 2 },
+  { name: 'Radio Free Asia — Sentencing', url: 'https://www.rfa.org/english/news/china/tycoon-sentence-09232020075841.html', tier: 2 },
+  { name: 'Radio Free Asia — CCP expulsion', url: 'https://www.rfa.org/english/news/china/prosecute-07242020143104.html', tier: 2 },
+  { name: 'Radio Free Asia — 2016 account closures', url: 'https://www.rfa.org/english/news/china/tweeter-02292016110226.html', tier: 2 },
+  { name: 'Chinese Human Rights Defenders / VOA — Sentencing', url: 'https://www.nchrd.org/2020/09/chinese-property-tycoon-ren-zhiqiang-sentenced-to-18-year-in-corruption-case/', tier: 2 },
+  { name: 'Voice of America — 2024 letter', url: 'https://www.voanews.com/a/jailed-chinese-businessman-s-daughter-asks-xi-jinping-to-release-her-father/7815141.html', tier: 2 },
+  { name: 'China Digital Times — 2024 letter in English', url: 'https://chinadigitaltimes.net/2024/10/translation-in-open-letter-to-xi-jinping-ren-xinyi-pleads-for-medical-parole-for-her-father-ren-zhiqiang/', tier: 2 },
+  { name: 'Radio Free Asia — Calls for medical parole', url: 'https://www.rfa.org/english/news/china/china-ren-zhiqiang-health-10072024140210.html', tier: 2 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────
@@ -261,12 +271,12 @@ export default function RenZhiqiangProfile() {
                 <div className="text-slate-400 text-xs">Followers deleted</div>
               </div>
               <div className="bg-[#111820]/50 p-2 text-center">
-                <div className="text-red-400 font-bold text-lg">1 day</div>
-                <div className="text-slate-400 text-xs">Trial duration</div>
+                <div className="text-red-400 font-bold text-lg">9</div>
+                <div className="text-slate-400 text-xs">Years, son&#39;s sentence</div>
               </div>
               <div className="bg-[#111820]/50 p-2 text-center">
                 <div className="text-red-400 font-bold text-lg">6 mo</div>
-                <div className="text-slate-400 text-xs">Essay to sentence</div>
+                <div className="text-slate-400 text-xs">Detention to sentence</div>
               </div>
             </div>
 
@@ -284,7 +294,7 @@ export default function RenZhiqiangProfile() {
         </h3>
         <p className="text-sm text-slate-300 mb-3">
           Ren Zhiqiang&#39;s case is exceptional because he was not a dissident outsider — he was a CCP member from
-          a revolutionary family, a successful businessman with deep party connections including to Vice President
+          a revolutionary family, a successful businessman with deep party connections including to former Vice President
           Wang Qishan. His case demonstrates that under Xi Jinping, even establishment insiders with decades of
           party loyalty face devastating punishment for a single act of public criticism.
         </p>
@@ -322,8 +332,9 @@ export default function RenZhiqiangProfile() {
               <h3 className="text-sm font-semibold text-red-300 mb-2">Current Legal Situation</h3>
               <p className="text-sm text-slate-300">
                 Ren Zhiqiang is serving an 18-year prison sentence, one of the harshest penalties imposed on a
-                prominent critic of Xi Jinping. He reportedly did not appeal the verdict. His prison conditions
-                and current health status are unknown.
+                prominent critic of Xi Jinping. The court said he would not appeal. In October 2024 his daughter said
+                he was seriously ill and had been refused surgery. Nothing has been independently confirmed about
+                his health since.
               </p>
             </div>
 

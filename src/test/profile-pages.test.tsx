@@ -291,6 +291,14 @@ describe('Profile Pages — agree with the verified prisoner records', () => {
     expect(source).toContain("new Date('2021-02-28')");
   });
 
+  it('Ren Zhiqiang: the sums and the Human Rights Watch quote match the sources', () => {
+    const { container } = renderWithRouter(<RenZhiqiangProfile />);
+    const page = container.textContent ?? '';
+    expect(page).toContain('more than 110 million yuan');
+    expect(page).toContain('Yaqiu Wang');
+    expect(page).not.toMatch(/16\.3 million|Sophie Richardson/);
+  });
+
   it('Gao Zhisheng: China answered UN experts by denying it holds him', () => {
     const page = text(<GaoZhishengProfile />);
     expect(page).toContain('China had denied holding him in replies to UN experts');
