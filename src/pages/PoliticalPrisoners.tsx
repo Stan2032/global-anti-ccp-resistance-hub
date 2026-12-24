@@ -31,7 +31,6 @@ interface PrisonerJsonItem {
     source_url: string;
     confidence: string;
     last_verified: string;
-    verification_note: string;
     additional_sources?: string[];
   };
   error: string;

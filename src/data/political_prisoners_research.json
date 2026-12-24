@@ -12,8 +12,7 @@
         "international_response": "UK, US, EU, Australia, and human rights groups condemned the NSL verdict and called for his release. UN Working Group on Arbitrary Detention considers detention politically motivated. UN News specifically called for his release in Feb 2026.",
         "source_url": "https://hongkongfp.com/2026/12/23/us-calls-for-humanitarian-parole-for-media-mogul-jimmy-lai-following-hospitalisation/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against AFP via HKFP, 2026-12-23; The Independent via Yahoo News, 2026-12-24; Japan Times, 2026-12-23; and EWTN News via National Catholic Register, 2026-12-22, all read. The admission rests on unnamed sources; the authorities and family have not confirmed it, and online reports of liver failure are unverified. Location left as Stanley Prison, where he is serving his sentence. Earlier: conviction Dec 15, 2025; sentencing Feb 9, 2026 to 20 years (HRW). Fraud conviction overturned Feb 26, 2026. Confirmed won't appeal NSL sentence (NBC News, Mar 2026). Health: HKFP Jan 2026, CBS, Independent; 2,000 days: RSF, June 2026."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -29,8 +28,7 @@
         "international_response": "EU, US, and human rights organizations call for his release; awarded Sakharov Prize, V\u00e1clav Havel Human Rights Prize, and others.",
         "source_url": "https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Arrest date (Jan 15, 2014) and sentencing date (Sep 23, 2014) verified via Front Line Defenders, NCHRD, UHRP, CPJ. Sakharov Prize confirmed 2019. Re-verified 2026-12-24 against the CECC report of 2026-12-10, Scholars at Risk (2026-01-15), HRW (2024-09-23) and Amnesty (2024-09), all read in full. Scholars at Risk says he is held in an unknown location, so No. 1 Prison is the last place reported, not a confirmed one."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -46,8 +44,7 @@
         "international_response": "US, EU, and multiple NGOs have called for his release. Awarded the Shahbaz Bhatti Freedom Award.",
         "source_url": "https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against the CECC report of 2026-12-10, CHRD (2025-08-12, for what China told UN experts) and the Tom Lantos Human Rights Commission's case page, all read in full. Previously verified 2026-09-19 against CHRD (circumstances of the August 13, 2017 seizure, the 2006 conviction and Shaya Prison, and that location and status remain unknown) and ChinaAid, 2026-08-11 (Geng He at the nine-year mark, and the April 4, 2026 sculpture). Status DISAPPEARED unchanged and still correct. Nothing found establishes whether he is alive, and nothing here should be read as implying it."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -68,8 +65,7 @@
           "https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against the CECC report of 2026-12-10, RSF (2026-03 and 2026-08-28), CPJ's case page, Amnesty International, and the 2025 judgment, (2025) Hu 0115 Criminal First Instance No. 286, as published by Weiquanwang. All read in full. The judgment and CECC agree on the release date of August 27, 2028. Sources differ on where she is held; the location shown is the most recent report."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -85,8 +81,7 @@
         "international_response": "PEN International, Reporters Without Borders (RSF), and United Nations experts have called for his immediate and unconditional release.",
         "source_url": "https://www.pen-international.org/news/china-release-citizen-journalist-huang-qi",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Jul 29, 2019 to 12 years verified via Human Rights in China, VOA, France24, FIDH, IFJ, Amnesty. Chronic kidney disease, denied medical care."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -102,8 +97,7 @@
         "international_response": "His case has drawn international attention, with his wife's protests and interviews with international media. The US has called for his freedom of movement, and foreign diplomats and journalists were denied entry to his trial. A Japanese media outlet interviewed him in March 2024.",
         "source_url": "https://duihua.org/prisoner-updates-2024-4/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Detained Aug 2015 (709 Crackdown), sentenced Jan 28, 2019, released Apr 5, 2020 verified via Wikipedia, ChinaAid, NCHRD, HKFP, HRIC."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -113,18 +107,18 @@
         "prisoner_name": "Xu Zhiyong",
         "status": "DETAINED",
         "location": "Lunan Prison, Shandong province",
-        "sentence": "14 years for subversion of state power (sentenced April 2023)",
-        "latest_news": "Oct 2024: Began hunger strike on Oct 4 to protest inhumane treatment. Lost 5-6 kg in less than a month. Forced-feeding tube observed during family visit. Referred to only as 'Prisoner No. 003'. Promised to suspend strike late Oct, but health remains critical concern.",
-        "health_status": "Critical. Severe weight loss from hunger strike. Denied adequate medical care, family/lawyer access restricted. Constant psychological harassment by fellow inmates.",
-        "international_response": "HRW, Amnesty, Asian Lawyers Network, US Embassy, and international legal community demanded release. Joint statement by 40+ organizations Nov 2024. He is regarded as China's most significant living dissident since Liu Xiaobo.",
+        "sentence": "14 years for subversion of state power (sentenced April 10, 2023; upheld on appeal in November 2023)",
+        "latest_news": "Serving his sentence in Lunan Prison. He was on hunger strike from October 4 to October 29, 2024 over his treatment, and stopped after the prison threatened his family, according to people close to them. In January 2026, China Change published the court's judgment in English.",
+        "health_status": "Not independently confirmed. He lost about 6 kg and was seen with a feeding tube during the October 2024 hunger strike. A person familiar with the situation told RFA that November that his health was 'OK on the face of it'.",
+        "international_response": "The UN human rights chief, the US, Human Rights Watch and Amnesty International criticized the sentence. UN experts called in November 2024 for his immediate and unconditional release.",
         "source_url": "https://www.hrw.org/news/2024/11/20/concerns-grow-health-detained-chinese-lawyer",
         "additional_sources": [
-          "https://www.independent.co.uk/asia/china/xu-zhiyong-shandong-jail-hunger-strike-b2635543.html",
+          "https://www.rfa.org/english/china/2024/11/27/china-jailed-dissident-xu-zhiyong-ends-hunger-strike/",
           "https://www.nchrd.org/2024/10/leading-human-rights-lawyer-xu-zhiyong-on-hunger-strike-in-chinese-prison-family-says/",
           "https://chinachange.org/2024/10/24/urgent-citizens-movement-leader-xu-zhiyong-on-hunger-strike-in-protest-of-inhumane-treatment-in-prison/"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-02-19"
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -140,8 +134,7 @@
         "international_response": "UN High Commissioner for Human Rights, UN Special Procedures, and the UN Working Group on Arbitrary Detention have all expressed concerns and condemned the verdict. Awarded the U.S. Department of State's Global Human Rights Defender Award in 2023 and nominated for the Nobel Peace Prize in 2024.",
         "source_url": "https://www.frontlinedefenders.org/en/case/verdict-against-ding-jiaxi-upheld-appeal",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Sentenced April 10, 2023 to 12 years verified via Front Line Defenders, Amnesty, HRW, NCHRD, China Digital Times. Co-accused with Xu Zhiyong (14 years). Both members of New Citizens Movement. Re-verified 2026-12-24 against the CECC report of 2026-12-10 and AP (2024-08-17, via WSLS), both read in full. AP quotes Rep. Adam Schiff placing him in a prison in Hubei. Weiquanwang (2026-07-02), citing his wife, names Jiangbei Prison and reports a family visit on June 23, 2026; it is not a Tier 1-2 source, so neither is stated in the record."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -157,8 +150,7 @@
         "international_response": "Human Rights Watch called the sentence \"cruel and unjust\" and Amnesty International \"another grim reminder of how Hong Kong's National Security Law has become a tool to punish dissent\". The US consulate called for his immediate release, and the US, UK and eight other countries criticised the sentence in a joint statement.",
         "source_url": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against Human Rights Watch, 2026-11-05 (10 years, two months concurrent, held until late 2036); Al Jazeera, 2026-11-05 (13-year starting point, reactions); HKFP, 2026-12-04, and AP via The Seattle Times, 2026-12-04 (appeal filed Thursday, December 3), all read in full. Hong Kong Watch, 2026-09-02, dates the transfer to the High Court to May 2026; an earlier alert said March 6, 2026, when the committal proceedings were still in the magistrates' court."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -174,8 +166,7 @@
         "international_response": "Hong Kong police condemned her actions and issued an arrest warrant.",
         "source_url": "https://www.bbc.com/news/world-asia-china-67605633",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Left HK for Canada Sep 2023, announced Dec 2023 she would not return to meet bail. Verified via CBC, HKFP, Global News."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -191,8 +182,7 @@
         "international_response": "Granted asylum in the UK; HK authorities offered a HK$1m reward for his arrest.",
         "source_url": "https://www.bbc.com/news/articles/c8rv1r11y30o",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Fled to UK Jul 2020 after NSL. Granted asylum Apr 2021. HKM bounty Jul 2023. Passport cancelled. Verified via CBC, Independent, VOA, Straits Times."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -208,8 +198,7 @@
         "international_response": "The UK, US, Australia and EU criticized the sentences, and the US called for the immediate release of all 45. The UN human rights chief called for an urgent review of the convictions.",
         "source_url": "https://www.bbc.com/news/articles/cx2l4eynl4zo",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against Reuters via RNZ (2026-02-23, names the 12 appellants), Al Jazeera and HRW (sentence and guilty plea, November 2024) and CHRD (2025-12-09, arrest, bail and charge dates). Nothing newer about Tai personally was found. The prison is not named here because sources differ: CHRD reports Stanley, another prisoner database Shek Pik."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -225,8 +214,7 @@
         "international_response": "The court's decision to give Martin Lee a suspended sentence was met with international condemnation. The UK, US, and EU have all condemned the verdict and the broader crackdown on dissent in Hong Kong.",
         "source_url": "https://apnews.com/article/hong-kong-protests-appeal-jimmy-lai-martin-21f272cd378e3a154c0b4af0c1c550fd",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Suspended sentence April 2021 for Aug 18, 2019 march verified via 9News, Hong Kong Watch, IBA HRI. JP stripped Dec 2024."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -242,8 +230,7 @@
         "international_response": "The Holy See, US, and UK expressed concern over his arrest. Vatican Secretary of State said the arrest should not be read as a disavowal of the Sino-Vatican agreement.",
         "source_url": "https://hongkongfp.com/2026/10/05/cardinal-zen-singer-denise-ho-and-3-other-trustees-take-2019-protest-fund-convictions-to-top-court/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Arrested May 11, 2022 by NSL police. Fined Nov 2022 for fund registration. Re-verified 2026-10-13 against HKFP (Hans Tse) and AP (Kanis Leung), both 2026-09-03 and read in full: the Court of Appeal dismissed the five trustees' appeals and upheld the convictions and HK$4,000 fines; Margaret Ng said they would appeal to the top court; the five were arrested in 2022 on suspicion of foreign collusion and have not been charged. Status AT RISK unchanged. Re-verified 2026-12-24 against HKFP (Hillary Leung), 2026-10-05, and The Witness, 2026-10-05, both read in full: the five applied for leave to appeal to the Court of Final Appeal. The court's own list of applications without a hearing date, read 2026-12-24, still shows them (FAMC 48-51/2026, from HCMA 446/2022). Earlier verification: Vatican News, CNA, ABC Australia, America Magazine, Independent."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -264,8 +251,7 @@
           "https://safeguarddefenders.com/en/blog/10-years-gui-minhais-kidnapping"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24, all read in full. Still imprisoned, whereabouts unknown: RSF, 2026-07-02, and PEN International, 2026-04-22. July 4 meeting: SVT and ScandAsia. 'Good health' is Wang Yi's claim as relayed by Malmer Stenergard to SVT. Denied consular and family access: Amnesty, October 2025. Sentenced to 10 years in February 2020."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -281,8 +267,7 @@
         "international_response": "US State Department, Human Rights Watch, European Parliament, and UN have repeatedly called for his release. Awarded the 2025 Democracy Service Medal by the National Endowment for Democracy.",
         "source_url": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Recognition date (May 14, 1995) and abduction date (May 17, 1995) verified via HRW, USCIRF, TCHRD, Wikipedia."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -298,8 +283,7 @@
         "international_response": "UN human rights experts condemned the 5-year jail term in 2018. PEN America celebrated his release in 2021.",
         "source_url": "https://savetibet.org/tibetan-language-rights-activist-tashi-wangchuk-detained-again-for-slanderous-videos-on-chinese-tiktok/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "CRITICAL: Status was \"AT RISK\" \u2014 changed to \"RELEASED\". Released Jan 28, 2021 (not January 2023). Verified via Wikipedia, ICT (savetibet.org), PEN America, USCIRF, Tibet.net. UNRESOLVED, checked 2026-10-13 and not yet in latest_news: RFA, 2024-11-13 (read in full), reports a 15-day administrative detention from Oct 20 to Nov 4, 2024 over videos on Douyin, then release under strict surveillance; Tibet Watch (via tibet.net) and Tibet Post agree. But Tibet Times (2024-11-13, read in full) reports that he was arrested again at home on Nov 10, 2024 and not heard from since, and Phayul (2024-11-12, page now gone) reported an arrest on 'state security crime' charges. RFA, published after both, reports no re-arrest. Nothing later than November 2024 was found. Whether he is free is unknown, so the status is left unchanged until a Tier 1-2 source settles it."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -315,8 +299,7 @@
         "international_response": "Amnesty International and the US Commission on International Religious Freedom have advocated on his behalf.",
         "source_url": "https://www.rfa.org/english/news/tibet/monk-prison-release-02072024162627.html",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Arrested Aug 1, 2019. Sentenced Nov 27, 2020 to 4.5 years. Released Feb 1, 2024. Verified via USCIRF, Amnesty International (Canada and USA), Tibet Watch, Licas.news, Phayul. Re-verified 2026-12-24 against RFA (2024-02-07) and USCIRF's case page, both read in full; a search found no report of a new arrest."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -332,8 +315,7 @@
         "international_response": "PEN International and the US Department of State have called for his immediate and unconditional release.",
         "source_url": "https://www.pen-international.org/doiw-2023-go-sherab-gyatso",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Detained Oct 26, 2020. Sentenced Nov 2021 to 10 years. Verified via Tibet Watch, TCHRD North America, Tibet.net, USCIRF, PEN International. Re-verified 2026-12-24 against the CECC report of 2026-12-10, USCIRF's case page and PEN International, all read in full. Chushul Prison is from Tibetan sources quoted by Human Rights Watch in 2022; HRW could not verify the reports about his health."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -349,8 +331,7 @@
         "international_response": "Awarded the 2022 IBA Human Rights Award. Lawyers for Lawyers and other groups have called for an end to his house arrest.",
         "source_url": "https://www.ibanet.org/China-Jiang-Tianyong-receives-IBA-Human-Rights-Award-2022",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Nov 21, 2017 (not just \"2 years\" \u2014 exact date added). Released Feb 28, 2019. Ongoing harassment verified via BBC, OHCHR, ChinaAid, Lawyers for Lawyers, OIAD. 709 Crackdown victim."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -366,8 +347,7 @@
         "international_response": "Awarded the Franco-German Prize for Human Rights and the Rule of Law in 2020. Amnesty International and other NGOs have campaigned for her release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/woman-human-rights-defender-li-yuhan-returned-home-after-completing-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Oct 25, 2023 to 6.5 years. Released ~Apr 2024. Verified via Amnesty International, Front Line Defenders, VOA, Lawyers for Lawyers, USNN."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -383,8 +363,7 @@
         "international_response": "EU, US, Amnesty International and Front Line Defenders condemned the sentence and called for his release. Recipient of multiple human rights awards. Since his release the same organisations have pressed China to lift the restrictions still placed on him and his family.",
         "source_url": "https://www.frontlinedefenders.org/en/case/human-rights-lawyer-yu-wensheng-released-after-completing-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Re-verified 2026-09-19: status corrected DETAINED -> RELEASED. Release on April 13, 2026 from Zhenjiang Prison confirmed independently by Front Line Defenders and by Amnesty International (ASA 17/1264/2026), which also gives Xu Yan's release as January 13, 2025; corroborated by ISHR, Lawyers for Lawyers and ChinaAid. The record had shown him as detained for five months after his release."
+        "last_verified": "2026-09-19"
       },
       "error": ""
     },
@@ -400,8 +379,7 @@
         "international_response": "Amnesty International, Human Rights Watch, and other NGOs condemned his detention and called for his release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/cai-wei-and-chen-mei-sentenced-released-time-served-1",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Aug 2021, released same month (time served). Verified via Front Line Defenders, SCMP, CPJ. COVID archive project Terminus 2049 on GitHub."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -417,8 +395,7 @@
         "international_response": "Front Line Defenders, Amnesty International, and other human rights organizations reported on the case and advocated for his release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/cai-wei-and-chen-mei-sentenced-released-time-served",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Aug 2021, released same month. Verified via Front Line Defenders, SCMP, CPJ. Co-defendant with Chen Mei."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -434,8 +411,7 @@
         "international_response": "The European Union, PEN America, and Amnesty International condemned her conviction and called for her release. The Netherlands embassy awarded her the Embassy Tulip award.",
         "source_url": "https://www.frontlinedefenders.org/en/case/li-qiaochu-returns-home-after-completing-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Feb 5, 2024 to 3 years 8 months. Released Aug 3, 2024. Verified via Front Line Defenders, Wikipedia, SCMP, PEN, VOA, Amnesty, AsiaNews."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -451,8 +427,7 @@
         "international_response": "The United States, Amnesty International, and other human rights organizations have condemned the sentence and called for her immediate release.",
         "source_url": "https://www.amnesty.org/en/latest/impact/2026/12/stories-of-humanity-that-brought-hope-in-2026/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24. Release: Amnesty International (2026 year-end review: released in September after serving her sentence) and RFI Chinese, 2026-09-26, via Wenxuecity (released; friends say still out of contact), both read. The China-based monitor Weiquanwang also records the release on 2026-09-18, as cited by a Tier 3 database. No report of contact with her was found. Term and four years' deprivation of political rights: CPJ, 2026-09-15; CHRD; HKFP, 2026-09-18."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -468,8 +443,7 @@
         "international_response": "Amnesty International and the US State Department have called for his release. The UN Working Group on Arbitrary Detention determined his detention was arbitrary.",
         "source_url": "https://www.amnesty.org/en/latest/news/2025/03/china-authorities-must-ensure-labour-activists-wang-jianbings-full-freedom-after-unjust-imprisonment/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced June 2024 to 3.5 years, released March 2025 verified via Amnesty International."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -485,8 +459,7 @@
         "international_response": "Amnesty International condemned the sentence and called for his release. The verdict prompted an international outcry.",
         "source_url": "https://www.rfa.org/english/news/china/human-rights-lawyer-chang-weiping-07092024135023.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Arrested Oct 22, 2020 (third time). Sentenced 3.5 years for inciting subversion. Released Jul 2024. Consistent with NCHRD, Safeguard Defenders, and Front Line Defenders reporting. Web search rate-limited but data consistent with training knowledge."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -502,8 +475,7 @@
         "international_response": "The US, UK, and EU condemned the verdict. Amnesty International and Human Rights Watch also condemned the verdict and called for his release.",
         "source_url": "https://www.bbc.com/news/world-asia-china-36042739",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Dec 22, 2015. Suspended sentence verified via Front Line Defenders, Wikipedia, VOA, Lawyers for Lawyers, US State Department."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -519,8 +491,7 @@
         "international_response": "Front Line Defenders, Human Rights Watch, Amnesty International, PEN America, Reporters Without Borders, and the German government condemned his sentencing and called for his release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/liu-feiyue-released-after-completing-5-year-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Jan 29, 2019. Released Nov 2021. Verified via HRW, Amnesty, Front Line Defenders, PEN America."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -536,8 +507,7 @@
         "international_response": "The United States and Germany called for his release. Amnesty International campaigned for his release.",
         "source_url": "https://duihua.org/prisoner-updates-2023-7/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Dec 26, 2017 to 8 years. Released May 2023. Verified via Wikipedia, Amnesty International, Guardian/ChinaAid, WRAL, Straits Times, Rappler, China Change."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -553,8 +523,7 @@
         "international_response": "Front Line Defenders and Reporters Without Borders (RSF) have condemned his sentence and called for his immediate release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/case-history-qin-yongmin",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced July 11, 2018 to 13 years for subversion verified via Front Line Defenders, PEN, HRW, NCHRD."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -570,8 +539,7 @@
         "international_response": "Nominated for the 2025 Nobel Peace Prize by Japanese lawmakers; over 100 rights groups have called for his release.",
         "source_url": "https://www.rfa.org/english/china/2025/02/10/china-inner-mongolia-dissident-hada-visit-ban/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Arrested Dec 1995. Sentenced Nov 1996 to 15 years. Should have been released 2010 but held in extra-judicial detention. Disappeared again Feb 2025. Verified via NCHRD, CSW, UNPO, Concerned Scientists, Wikipedia, HRIC, SMHRIC. Re-verified 2026-12-24 against the CECC report of 2026-12-10, RFA (2025-02-10) and CSW (April 2025), all read in full. CSW gives February 5 for the disappearance; RFA, SMHRIC and CECC give February 6."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -587,8 +555,7 @@
         "international_response": "Human Rights Watch, International Campaign for Tibet, and Free Tibet condemned his death and called for an independent investigation.",
         "source_url": "https://www.hrw.org/news/2021/04/07/counterterrorism-police-clean-after-tibetan-monks-death",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "First detained Nov 2019, re-arrested 2020. Died Jan 2021. Verified via web search results citing HRW, Amnesty International, Radio Free Asia, and UN Human Rights Council releases from early 2021."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -604,8 +571,7 @@
         "international_response": "UN experts raised concerns about his arrest and detention.",
         "source_url": "https://www.rfa.org/english/news/tibet/writer-released-08072023152749.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Arrested June 2019. Sentenced 4 years (date unknown \u2014 secret trial). Released Aug 2023. Verified via Tibet Watch, Free Tibet, Phayul, RFA, Pardafas."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -621,8 +587,7 @@
         "international_response": "US State Department #WithoutJustCause campaign, UN WGAD calls for release, EU calls for release.",
         "source_url": "https://www.amnesty.org/en/documents/asa17/0843/2026/en/",
         "confidence": "HIGH",
-        "last_verified": "2026-10-13",
-        "verification_note": "Detained April 2016, sentence learned January 2020, 15 years verified via Tom Lantos Commission, USCIRF, Amnesty. Re-verified 2026-10-13 against Amnesty International, urgent action ASA 17/0843/2026 of 2026-03-26 (read in full: held in Aksu Prison, 15 years, the mid-2025 family visit, health, solitary confinement January 2019 to at least 2021), and the Tom Lantos Human Rights Commission page (read in full: 15 years, Aksu, the September 22, 2026 Senate speech, the EU's March 31, 2026 statement). The health concerns are reported by Amnesty only, so they are attributed to it. Status DETAINED unchanged."
+        "last_verified": "2026-10-13"
       },
       "error": ""
     },
@@ -638,8 +603,7 @@
         "international_response": "Human Rights Watch, the Dui Hua Foundation, and academic institutions including Cambridge, Cornell, and Harvard have called for her release. The UN has also urged China to end the repression of Uyghur culture.",
         "source_url": "https://www.hrw.org/news/2023/09/22/chinese-court-imposes-life-sentence-uyghur-scholar",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Disappeared Dec 2017, secret trial Dec 2018, life sentence confirmed Sep 2023 via Dui Hua Foundation, HRW, UHRP, VOA."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -655,8 +619,7 @@
         "international_response": "Abdurahman Hasan, a Uyghur businessman, spoke to Istiqla TV, a Turkish-based media outlet, in 2018 to raise awareness about the atrocities in Xinjiang.",
         "source_url": "https://aninews.in/news/world/middle-east/uyghur-businessman-pleads-for-information-of-his-son-missing-since-chinese-invasion20201202092536/",
         "confidence": "LOW",
-        "last_verified": "2026-02-20",
-        "verification_note": "PARTIALLY VERIFIED. ANI News report (Dec 2020) describes Uyghur businessman in Turkey seeking info about missing son. Not to be confused with Idris Hasan (Morocco case). Limited independent corroboration beyond ANI report. Data retained but flagged for additional sourcing."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -672,8 +635,7 @@
         "international_response": "UN Working Group on Arbitrary Detention ruled the detention as arbitrary; Listed as a victim by USCIRF.",
         "source_url": "https://en.wikipedia.org/wiki/Yalqun_Rozi",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Detained Oct 2016. Sentenced Jan 2018 to 15 years. Verified via Wikipedia, PEN International, PEN America, Campaign for Uyghurs, UN WGAD (A/HRC/WGAD/2022/64), MCLC Resource Center, Uyghur American Association."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -689,8 +651,7 @@
         "international_response": "PEN America condemned his death.",
         "source_url": "https://pen.org/press-release/appalling-death-of-nurmuhammad-tohti/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "PARTIALLY VERIFIED. Death in/after re-education camp detention is consistent with documented patterns (ASPI, HRW, Amnesty reports on camp deaths). Specific individual details have limited independent English-language corroboration. Data retained as consistent with known patterns but flagged for additional sourcing."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -706,8 +667,7 @@
         "international_response": "His case is monitored by PEN America, USCIRF, and the Congressional-Executive Commission on China. His novel 'The Backstreets' was runner-up for the Observer/Anthony Burgess prize for arts journalism in 2023.",
         "source_url": "https://pen.org/writer-at-risk/perhat-tursun/",
         "confidence": "MEDIUM",
-        "last_verified": "2026-02-20",
-        "verification_note": "Seized Jan 2018. 16-year sentence surfaced 2020. Verified via Wikipedia, PEN America, PEN International, Uyghur PEN, USCIRF, Coda Story, World Uyghur Congress."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -723,8 +683,7 @@
         "international_response": "Granted writer-in-residence through the ICORN program in Norway; spoken at the Geneva Summit for Human Rights and Democracy; featured in international media including NPR and VOA.",
         "source_url": "https://www.npr.org/2025/02/16/nx-s1-5293444/a-uyghur-linguists-journey-from-detainee-to-activist-in-exile",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "CORRECTION: Sentence was 18 months (not 15 months as previously listed). Detained Aug 2013, released Nov 2014. Fled to Turkey 2015, Norway 2019. Verified via Wikipedia, PEN America, Uyghur Times, NY Review of Books, ICORN, USC, CCCB."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -740,8 +699,7 @@
         "international_response": "UN experts and the US Commission on International Religious Freedom (USCIRF) have issued statements calling for her release. Rep. Ro Khanna (D-CA) advocates for her as part of the Tom Lantos Human Rights Commission's Defending Freedoms Project.",
         "source_url": "https://humanrightscommission.house.gov/DFP/Countries/China/Gulshan-Abbas",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24, all read in full. Still imprisoned on a 20-year sentence: Human Rights Foundation and Campaign for Uyghurs, both September 2026. US resolutions, European Parliament and EU statements: Tom Lantos Human Rights Commission case page and the text of the Senate resolution. Sister Rushan Abbas is founder of Campaign for Uyghurs. The listed health conditions were not re-checked."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -757,8 +715,7 @@
         "international_response": "UN Special Rapporteur on torture raised concerns about coerced testimony",
         "source_url": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Re-verified 2026-09-19: the record still said sentencing was deferred, seven months after it happened. The 7 years 3 months and the February 9, 2026 date are confirmed independently by Human Rights Watch and by HKFP, both read in full \u2014 necessary because the identical figure is also Chow Hang-Tung's sentence in the unrelated Hong Kong Alliance case and keyword searches conflate the two. No release date is recorded: neither source states how his five and a half years already served are credited, so calculating one would be a guess."
+        "last_verified": "2026-09-19"
       },
       "error": ""
     },
@@ -774,8 +731,7 @@
         "international_response": "The Human Rights Foundation (HRF) submitted a petition to the UN Working Group on Arbitrary Detention (UNWGAD) for Owen Chow. The UN and other NGOs have criticized the National Security Law under which he was convicted.",
         "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against HKFP, 2026-12-24 (names Chow; sentence appeal refused; 7 years and 9 months), and AFP via Yahoo News, 2026-12-24 (same), both read in full. TVB News, 2026-12-24: the appellants continue to serve their sentences. Sentenced Nov 19, 2024 to 7 years 9 months as part of Hong Kong 47 case. Second-longest sentence after Benny Tai. Verified via HRF, Hong Kong Watch, SCMP, Asia Freedom Institute."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -791,8 +747,7 @@
         "international_response": "The US condemned the prison sentences and is taking steps to impose visa restrictions on Hong Kong officials.",
         "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Sentenced Nov 19, 2024 to 7 years for conspiracy to commit subversion. Hong Kong 47 case. Former journalist. Re-verified 2026-12-24 against HKFP, 2026-12-24, AFP via Yahoo News, 2026-12-24, and TVB News, 2026-12-24, all read in full: leave granted on four of five questions, claims of substantial and grave injustice rejected, hearing April 7, 2027. TVB reports that the appellants continue to serve their sentences, so status DETAINED is unchanged. Earlier: HKFP, 2026-02-23, and Al Jazeera, 2026-02-23 (Court of Appeal)."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -808,8 +763,7 @@
         "international_response": "The Hong Kong 47 case has drawn widespread international condemnation, but specific responses to her release are not detailed in the provided search results.",
         "source_url": "https://www.reuters.com/world/china/first-batch-hong-kong-democrats-freed-after-4-years-jail-subversion-2025-04-28/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Released April 2025 after time served. Verified via SCMP, RTHK, Licas.news, JadeTimes."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -825,8 +779,7 @@
         "international_response": "The sentencing of the Hong Kong 47, including Leung Kwok-hung, was condemned by the US, UK, EU, and other countries, as well as international human rights organizations.",
         "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Known as \"Long Hair\". Sentenced Nov 19, 2024 to 6 years 9 months. Re-verified 2026-12-24 against HKFP, 2026-12-24, AFP via Yahoo News, 2026-12-24, and TVB News, 2026-12-24, all read in full: leave granted on four of five questions, claims of substantial and grave injustice rejected, hearing April 7, 2027. TVB reports that the appellants continue to serve their sentences, so status DETAINED is unchanged. Earlier: HKFP, 2026-02-23, and Al Jazeera, 2026-02-23 (Court of Appeal)."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -842,8 +795,7 @@
         "international_response": "While in prison, Sham won a landmark LGBTQ rights case at Hong Kong's top court, which ruled the government must provide a framework for recognizing same-sex partnerships.",
         "source_url": "https://apnews.com/article/hong-kong-sham-prison-democracy-lgbtq-f5163025625a9bb41cf2fbe9c90022b7",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Nov 19, 2024 to 4 years 3 months for conspiracy to commit subversion. Hong Kong 47 case. Verified via HKFP, Hong Kong Watch."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -859,8 +811,7 @@
         "international_response": "Amnesty International: Condemned prosecution. Council of Global Unions / BWI: Published statement demanding release. ITUC: Called for immediate release. NCHRD: Demanded all charges be dropped, called trial a 'sham trial.' Hong Kong Labour Rights Monitor: Documented trial proceedings extensively.",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Former chairperson of Hong Kong Alliance and HK Confederation of Trade Unions. Former Legislative Council member. NSL subversion trial began Jan 22, 2026 (Amnesty, NCHRD). Pleaded not guilty. Co-defendants: Chow Hang-Tung, Albert Ho. March 2026: 'no case to answer' submission. Verified via Amnesty International, NCHRD, HK Labour Rights Monitor, HKFP, Council of Global Unions."
+        "last_verified": "2026-09-19"
       },
       "error": ""
     },
@@ -876,8 +827,7 @@
         "international_response": "Unknown",
         "source_url": "https://hongkongfp.com/2025/07/10/hong-kong-activist-tam-tak-chi-drops-appeal-application-against-nat-security-jail-sentence/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against The Witness (the Department of Justice confirmed he abandoned the appeal) and Dimsum Daily (2025-03-06 and 2026-12-24). Supporters expect his release in spring 2027; no Tier 1-2 source gives a date. Sedition sentence is 40 months (upheld CFA Mar 2025). Separate subversion sentence from HK47. Verified via DimSum Daily, Taipei Times, RTHK, Columbia Global Freedom of Expression."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -893,8 +843,7 @@
         "international_response": "UK granted asylum; G7 nations condemned Hong Kong for targeting overseas activists.",
         "source_url": "https://www.theguardian.com/uk-news/2025/aug/18/hong-kong-activist-tony-chung-says-he-has-been-granted-asylum-in-the-uk",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Nov 2021 at age 20. Exiled to UK Dec 2023. Verified via VOA, Independent, Hong Kong Watch, Wikipedia."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -910,8 +859,7 @@
         "international_response": "The International Federation of Professional Footballers (FIFPro) expressed concern. The World Uyghur Congress called for information about his and others' detentions. U.S. lawmakers called for an investigation into the camps.",
         "source_url": "https://thechinaproject.com/2019/03/01/uyghur-footballer-erfan-hezim-signs-with-new-chinese-club/",
         "confidence": "MEDIUM",
-        "last_verified": "2026-02-20",
-        "verification_note": "Detained 2018. ~11 months in re-education camp. Released ~Mar 2019. CORRECTION: Played for Jiangsu Suning (Chinese Super League), not League One. Verified via HKFP, FIFPro/ETAA, AsiaNews, World Uyghur Congress, The News Lens, Uyghur Post, Turkistan Times."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -927,8 +875,7 @@
         "international_response": "Included in the 2025 annual report of the US Congressional-Executive Commission on China (CECC).",
         "source_url": "https://chinaaid.org/news/woman-has-gone-missing-after-being-taken-away-by-the-police-for-her-involvement-in-developing-christian-ap/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "VERIFIED \u2014 Previously flagged as unverifiable but Forbes article URL provided by project owner confirmed identity. Young Christian mother from Guangzhou. Disappeared Aug 23, 2024 for developing Christian worship app. Status changed from DETAINED to DISAPPEARED (extrajudicial detention, no charges). Verified via ChinaAid, Hudson Institute (Olivia Enos), Forbes, Voice of the Martyrs (Australia), ASSIST News, Eschatology Today, Human Rights Without Frontiers, CECC Political Prisoner Database."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -944,8 +891,7 @@
         "international_response": "The Committee to Protect Journalists (CPJ) and US Congressman Raja Krishnamoorthi have advocated on his behalf, urging the US government to grant him asylum.",
         "source_url": "https://www.reuters.com/world/china/us-drops-uganda-deportation-order-against-chinese-dissident-lawyer-says-2025-12-19/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "CRITICAL UPDATE: Status changed from \"AT RISK\" to \"RELEASED\". Granted US asylum Jan 28, 2026. Released Feb 2026. Verified via ABC News, NBC News, SFGATE, Wikipedia, Gulf News."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -964,8 +910,7 @@
           "https://chinadigitaltimes.net/2024/10/translation-in-open-letter-to-xi-jinping-ren-xinyi-pleads-for-medical-parole-for-her-father-ren-zhiqiang/"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against VOA and RFA (October 2024, the letter), HRW, NPR and RFA (September 2020, the sentence). Searched in English and Chinese for anything newer. Claims in autumn 2026 of a death, house arrest or cancer rest on social media posts and unnamed sources, so the record does not repeat them."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -981,8 +926,7 @@
         "international_response": "US government negotiated his release to the US; recipient of multiple international awards.",
         "source_url": "https://www.voanews.com/a/usa_blind-chinese-dissident-who-escaped-2012-now-us-citizen/6208193.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Blind self-taught lawyer. Escaped house arrest Apr 2012, took refuge in US Embassy Beijing, left for US May 2012. Verified via multiple US State Dept records."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -998,8 +942,7 @@
         "international_response": "Widespread condemnation of his 2011 detention by the US, EU, and human rights organizations. Recipient of numerous awards, including Amnesty International's Ambassador of Conscience Award in 2015.",
         "source_url": "https://news.artnet.com/art-world/ai-weiwei-sculpture-destroyed-2540881",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Detained Apr 2011 for 81 days. Left China 2015. Returned briefly late 2025. Verified via TIME, Britannica, Wikipedia, Mimeta."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -1015,8 +958,7 @@
         "international_response": "Awarded the 2010 Nobel Peace Prize for his long and non-violent struggle for fundamental human rights in China.",
         "source_url": "https://www.bbc.com/news/world-asia-china-40597514",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Detained Dec 8, 2008; sentenced Dec 25, 2009; Nobel Peace Prize Oct 2010; died Jul 13, 2017. Verified via Tom Lantos Commission, NobelPrize.org, Britannica, NCHRD, Freedom Now."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -1032,8 +974,7 @@
         "international_response": "Human Rights Watch called for his immediate and unconditional release. UN High Commissioner for Human Rights has previously criticized the 'picking quarrels' charge as incompatible with international human rights obligations.",
         "source_url": "https://www.hrw.org/news/2025/12/12/china-veteran-journalist-charged-with-picking-quarrels",
         "confidence": "HIGH",
-        "last_verified": "2026-10-13",
-        "verification_note": "Re-verified 2026-10-13 against HRW, 2025-12-12 (read in full: taken into custody October 15, 2025, held at Shunyi Detention Center, formally charged, up to 5 or 10 years, no formal notice to the family) and CPJ's case page (read in full: Shunyi since October 15, 2025, third detention on the same accusation, no sentence). Corrected: the old source link (hrw.org/news/2025/12/16/...) did not exist, the location was given as unknown, and 'charged December 12' was the date of HRW's report, which gives no charge date. 'First formal charge' removed: no source read confirms it. No trial found reported as of 2026-10-13. 'Picking quarrels' is a CCP catch-all charge used systematically against journalists and dissidents."
+        "last_verified": "2026-10-13"
       },
       "error": ""
     },
@@ -1049,8 +990,7 @@
         "international_response": "Tibet Watch documented his case. Students for a Free Tibet and International Campaign for Tibet have raised awareness.",
         "source_url": "https://www.tibetwatch.org/news/2024/11/rachung-gendun-released",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Imprisoned for sending prayer money for self-immolated uncle Taphun (self-immolated Mar 2022). Released Nov 16, 2024 in poor health. Source: Tibet Watch (Tier 2). Case documents pattern of punishing religious expression and familial ties to self-immolation protesters."
+        "last_verified": "2026-02-20"
       },
       "error": ""
     },
@@ -1066,8 +1006,7 @@
         "international_response": "International human rights organizations expressed alarm at the precedent of prosecuting family members. Case seen as escalation of transnational repression.",
         "source_url": "https://www.kunm.org/npr-news/2026-02-26/father-of-u-s-based-activist-sentenced-in-hong-kong-under-national-security-law",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24",
-        "verification_note": "Re-verified 2026-12-24 against The Witness (sentencing report) and NPR, both read in full, with AP and Human Rights Watch for the background. English and Chinese searches found no report of his release or of an appeal, so the status is unchanged; the end date is worked out from the sentence. First family member prosecution under Article 23 provisions. Anna Kwok is executive director of Hong Kong Democracy Council based in Washington DC. Charged for handling daughter's financial assets. Sources: NPR affiliate KUNM, multiple international outlets."
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -1083,8 +1022,7 @@
         "international_response": "Amnesty International, NCHRD, and international legal observers have condemned the prosecution. Amnesty called it 'a cynical attempt to erase historical memory.' NCHRD demanded all charges be dropped. International Bar Association expressed concern about fair trial rights.",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Former chairman of HK Democratic Party and Hong Kong Alliance. Arrested September 2021 alongside Chow Hang-Tung and Lee Cheuk-yan. Pleaded guilty to inciting subversion Jan 22, 2026. 18 months prior sentence for unauthorized assemblies. Verified via Amnesty International, NCHRD, HKFP, NW Asian Weekly."
+        "last_verified": "2026-09-19"
       },
       "error": ""
     },
@@ -1100,8 +1038,7 @@
         "international_response": "Amnesty International: Prisoner of conscience, called trial 'a cynical attempt to erase historical memory.' UN Working Group on Arbitrary Detention: Ruled detention arbitrary, called for immediate release. Lawyers for Lawyers (international): Joint statement demanding fair trial rights. NCHRD: Demanded all charges be dropped. Council of Global Unions: Condemned prosecution.",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Vice-chairperson of Hong Kong Alliance. Human rights lawyer. Arrested September 2021 for organizing Tiananmen June 4th candlelight vigils. Pleaded not guilty Jan 22, 2026. Representing herself. Over 4 years pre-trial detention. Verified via Amnesty International, NCHRD, HKFP, Lawyers for Lawyers joint statement (March 2026), UN Working Group on Arbitrary Detention."
+        "last_verified": "2026-09-19"
       },
       "error": ""
     }

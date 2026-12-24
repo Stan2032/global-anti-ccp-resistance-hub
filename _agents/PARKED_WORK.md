@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**42 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**41 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -156,6 +156,11 @@ discrepancy left unresolved rather than guessed. The third pass (Hong Kong
 appeals, 2026-10-13) found Cardinal Zen's appeal decided five weeks earlier
 while the site said "case ongoing", and the Hong Kong 47 appellants' records
 eight months behind.
+
+**Where the notes go:** what each prisoner record was checked against is in
+`docs/prisoner-verification-notes.json`, keyed by name. It was a
+`verification_note` field in the record until 24 December 2026, when it had
+grown to a fifth of a file that every reader downloads.
 
 **Waiting on a source** (check these first next time):
 - **Gwyneth Ho, Leung Kwok-hung (Hong Kong 47):** the Court of Final Appeal
@@ -177,12 +182,16 @@ eight months behind.
   appears.
 - **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
   3 December, no hearing date.
-- **Xu Zhiyong:** his sister says guards carried him out of a 24 November 2026
-  visit, and his partner Li Qiaochu says blurred vision in his right eye is
-  untreated. Both accounts reached us only through Minsheng Guancha and
-  Weiquanwang, which are not Tier 1-2, so the site does not say this yet. His
-  record also still calls the 2024 hunger strike current; RFA reported on
-  27 November 2024 that it ended on 29 October 2024. Needs a second source.
+- **`ChinaExitBan.tsx` (do this next):** its list is written into the component
+  and has no dates. It shows Cheng Lei as IMPRISONED, though she was reported
+  freed in October 2023, and Haze Fan as DETAINED. Check every entry against
+  sources and the prisoner records.
+- **Xu Zhiyong:** re-verified 24 December 2026. His sister says four guards
+  carried him out of a 24 November 2026 visit, and his partner Li Qiaochu says
+  blurred vision in his right eye was still untreated on 22 December. Both
+  accounts reached us only through activist sites (Minsheng Guancha,
+  Weiquanwang, chinahrc.org), so the site does not say this yet. Look for RFA,
+  HRW, CHRD, Front Line Defenders or Amnesty picking it up.
 - **Cardinal Zen:** leave applications FAMC 48-51/2026, no hearing date on
   24 December 2026. The court's own lists need a browser (Playwright):
   `hkcfa.hk/en/work/forthcoming/leave_applications/index.html`. The same site
@@ -254,7 +263,7 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   `.../hong-kong-publisher-jimmy-lai-sentenced-to-20-years`, and BBC
   article IDs that return "Page cannot be found".
 - **Where they are:** `timeline_events.json` (38), the profile pages
-  (Xu Zhiyong 16, Tashi Wangchuk 15, Nathan Law 15, Ren Zhiqiang 14 (replaced
+  (Xu Zhiyong 16 (replaced 2026-12-24), Tashi Wangchuk 15, Nathan Law 15, Ren Zhiqiang 14 (replaced
   2026-12-24), Benny
   Tai 13 (replaced 2026-12-24), Agnes Chow 12, Cardinal Zen 11, Joshua Wong 10, Gao Zhisheng 10,
   Jimmy Lai 8), then `ForcedLabourList` and about 40 other files. The counts

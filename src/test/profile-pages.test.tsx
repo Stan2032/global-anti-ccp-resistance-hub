@@ -299,6 +299,15 @@ describe('Profile Pages — agree with the verified prisoner records', () => {
     expect(page).not.toMatch(/16\.3 million|Sophie Richardson/);
   });
 
+  it('Xu Zhiyong: born in Henan, detained after Ding Jiaxi, and the hunger strike is over', () => {
+    const { container } = renderWithRouter(<XuZhiyongProfile />);
+    const page = container.textContent ?? '';
+    expect(page).toContain('Born in Henan Province');
+    expect(page).toContain('Ding Jiaxi was taken on December 26');
+    expect(page).toContain('He stopped on October 29');
+    expect(page).not.toMatch(/Minyi|travesty of justice/);
+  });
+
   it('Gao Zhisheng: China answered UN experts by denying it holds him', () => {
     const page = text(<GaoZhishengProfile />);
     expect(page).toContain('China had denied holding him in replies to UN experts');

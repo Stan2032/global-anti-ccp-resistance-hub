@@ -26,7 +26,6 @@ interface PrisonerOutput {
   health_status: string;
   location: string;
   confidence: string;
-  verification_note?: string;
   last_verified?: string;
   international_response?: string;
 }
@@ -40,6 +39,14 @@ interface PrisonerEntry {
 interface PrisonerData {
   results: PrisonerEntry[];
 }
+
+/**
+ * What each prisoner record was last checked against, by name. Kept out of
+ * src/data so that readers do not download it with the records.
+ */
+const verificationNotes = JSON.parse(
+  readFileSync(resolve(__dirname, '../../docs/prisoner-verification-notes.json'), 'utf-8'),
+) as Record<string, string>;
 
 /** Official output from sanctioned_officials_research.json */
 interface OfficialOutput {
@@ -304,15 +311,11 @@ describe('Critical date consistency across data files', () => {
       expect(ea.output.sentence).toMatch(/15 years/);
     });
 
-    it('all prisoners with verification_note also have last_verified dates', () => {
-      for (const r of prisoners.results) {
-        if (r.output.verification_note) {
-          expect(
-            r.output.last_verified,
-            `${r.output.prisoner_name} has verification_note but no last_verified`
-          ).toBeDefined();
-        }
-      }
+    it('every verification note belongs to a record with a last_verified date', () => {
+      const verified = prisoners.results
+        .filter((r: PrisonerEntry) => r.output.last_verified)
+        .map((r: PrisonerEntry) => r.output.prisoner_name);
+      expect(Object.keys(verificationNotes).filter(name => !verified.includes(name))).toEqual([]);
     });
 
     it('at least 24 prisoners have been verified', () => {
@@ -580,12 +583,12 @@ describe('Critical date consistency across data files', () => {
       expect(xr.output.status).toBe('DISAPPEARED');
       expect(xr.output.sentence).toMatch(/August 23, 2024/);
       expect(xr.output.sentence).toMatch(/Song of Songs/);
-      expect(xr.output.verification_note).toMatch(/VERIFIED/);
+      expect(verificationNotes['Xin Ruoyu']).toMatch(/VERIFIED/);
     });
 
-    it('all prisoners with last_verified also have verification_note', () => {
+    it('prisoners with last_verified also have a verification note', () => {
       const withVerified = prisoners.results.filter((r: PrisonerEntry) => r.output.last_verified);
-      const withNote = withVerified.filter((r: PrisonerEntry) => r.output.verification_note);
+      const withNote = withVerified.filter((r: PrisonerEntry) => verificationNotes[r.output.prisoner_name]);
       expect(withNote.length).toBeGreaterThanOrEqual(55);
     });
   });
