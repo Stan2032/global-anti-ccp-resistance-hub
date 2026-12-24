@@ -141,9 +141,17 @@ const TIMELINE = [
     date: '2026-09-03',
     year: '2026',
     title: 'Court of Appeal upholds the conviction',
-    detail: 'The Court of Appeal dismissed the appeals of Cardinal Zen and the four other former trustees and upheld their convictions and fines. The five said they would take the case to the Court of Final Appeal.',
+    detail: 'The Court of Appeal dismissed the appeals of Cardinal Zen and the four other former trustees and upheld their convictions and fines.',
     category: 'persecution',
     sourceUrl: 'https://hongkongfp.com/2026/09/03/hong-kong-court-upholds-convictions-of-cardinal-joseph-zen-trustees-of-2019-protester-relief-fund/',
+  },
+  {
+    date: '2026-10-05',
+    year: '2026',
+    title: 'Trustees apply to the top court',
+    detail: 'The five were reported to have applied to the Court of Final Appeal for permission to appeal. As of December 24, 2026 the court had not set a hearing date.',
+    category: 'persecution',
+    sourceUrl: 'https://hongkongfp.com/2026/10/05/cardinal-zen-singer-denise-ho-and-3-other-trustees-take-2019-protest-fund-convictions-to-top-court/',
   },
 ];
 
@@ -216,6 +224,8 @@ const SOURCES = [
   { name: 'The Independent', url: 'https://www.independent.co.uk/news/world/asia/cardinal-zen-hong-kong-arrested-b2075168.html', tier: 2 },
   { name: 'Pillar Catholic', url: 'https://www.pillarcatholic.com/p/hong-kong-court-hears-cardinal-zen', tier: 2 },
   { name: 'Hong Kong Free Press (appeal ruling)', url: 'https://hongkongfp.com/2026/09/03/hong-kong-court-upholds-convictions-of-cardinal-joseph-zen-trustees-of-2019-protester-relief-fund/', tier: 1 },
+  { name: 'Hong Kong Free Press (top court application)', url: 'https://hongkongfp.com/2026/10/05/cardinal-zen-singer-denise-ho-and-3-other-trustees-take-2019-protest-fund-convictions-to-top-court/', tier: 1 },
+  { name: 'Court of Final Appeal (applications awaiting a hearing date)', url: 'https://www.hkcfa.hk/en/work/forthcoming/leave_applications/index.html', tier: 1 },
   { name: 'Associated Press (appeal ruling)', url: 'https://www.wsls.com/news/world/2026/09/03/hong-kong-court-upholds-convictions-of-cardinal-joseph-zen-and-others-over-protester-relief-fund/', tier: 2 },
   { name: 'America Magazine', url: 'https://www.americamagazine.org/politics-society/2022/05/11/cardinal-zen-arrested-hong-kong-242953', tier: 2 },
   { name: 'Reuters', url: 'https://www.reuters.com/world/china/hong-kong-cardinal-joseph-zen-arrested-2022-05-11/', tier: 1 },
@@ -366,8 +376,8 @@ export default function CardinalZenProfile() {
               <h3 className="text-sm font-semibold text-amber-300 mb-2">Current Legal Situation</h3>
               <p className="text-sm text-slate-300">
                 Cardinal Zen was convicted under the Societies Ordinance in November 2022 and fined HK$4,000.
-                On September 3, 2026 the Court of Appeal upheld that conviction, and the trustees said they would take the
-                case to the Court of Final Appeal. His May 2022 national security arrest, on suspicion of &quot;collusion with
+                On September 3, 2026 the Court of Appeal upheld that conviction. The trustees have applied to
+                the Court of Final Appeal, which had set no hearing date as of December 24, 2026. His May 2022 national security arrest, on suspicion of &quot;collusion with
                 foreign forces&quot;, has led to no charge. At age {calculateAge(PROFILE.birthDate, undefined, now)}, he remains in Hong Kong under ongoing legal jeopardy.
               </p>
             </div>

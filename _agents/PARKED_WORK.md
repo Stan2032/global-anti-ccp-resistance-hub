@@ -175,7 +175,10 @@ eight months behind.
   Weiquanwang, which are not Tier 1-2, so the site does not say this yet. His
   record also still calls the 2024 hunger strike current; RFA reported on
   27 November 2024 that it ended on 29 October 2024. Needs a second source.
-- **Cardinal Zen:** the trustees' bid at the Court of Final Appeal.
+- **Cardinal Zen:** leave applications FAMC 48-51/2026, no hearing date on
+  24 December 2026. The court's own lists need a browser (Playwright):
+  `hkcfa.hk/en/work/forthcoming/leave_applications/index.html`. The same site
+  lists hearings with dates, useful for every Hong Kong appeal here.
 - **Tam Tak-chi:** a release projected for March 2027 by a non-Tier tracker.
 - **Tashi Wangchuk (status in doubt):** the sources conflict on whether he is
   free.
@@ -190,8 +193,10 @@ eight months behind.
 
 Other notes from the third pass:
 - **Hada:** no 2026 report from any source.
-- **The 612 Fund case, WKCC 986/2022:** the case number could not be
-  confirmed.
+- **The 612 Fund case:** settled 24 December 2026. The appeal is HCMA 446/2022
+  (The Witness, hkcourtnews and the court's list). "WKCC 986/2022" had no
+  source and is gone. The Witness gives the original summonses as WKS
+  4829-4834/2022.
 
 Two cautions from that pass. A status must never be advanced on an
 *expected* event: Huang Xueqin's release was reported as due by five

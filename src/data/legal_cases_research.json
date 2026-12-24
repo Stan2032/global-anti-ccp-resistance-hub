@@ -131,7 +131,7 @@
       "input": "Cardinal Joseph Zen — NSL-related fund case, Hong Kong",
       "output": {
         "case_name": "HKSAR v. Cardinal Joseph Zen Ze-kiun & Others",
-        "case_number": "WKCC 986/2022",
+        "case_number": "HCMA 446/2022 (Court of Appeal); FAMC 48-51/2026 (Court of Final Appeal)",
         "jurisdiction": "Hong Kong",
         "court": "West Kowloon Magistrates' Court",
         "defendant": "Cardinal Joseph Zen Ze-kiun, Margaret Ng, Denise Ho, Cyd Ho, Hui Po-keung, Sze Ching-wee",
@@ -143,12 +143,12 @@
           "verdict_date": "2022-11-25",
           "appeal_dismissed": "2026-09-03"
         },
-        "outcome": "All defendants found guilty of failing to register. The five trustees were fined HK$4,000 each and the fund's secretary, Sze Ching-wee, HK$2,500. Widely seen as a warning shot. On September 3, 2026 the Court of Appeal dismissed the five trustees' appeals and upheld their convictions; they said they would take the case to the Court of Final Appeal.",
+        "outcome": "All defendants found guilty of failing to register. The five trustees were fined HK$4,000 each and the fund's secretary, Sze Ching-wee, HK$2,500. Widely seen as a warning shot. On September 3, 2026 the Court of Appeal dismissed the five trustees' appeals and upheld their convictions. The five have applied to the Court of Final Appeal for permission to appeal; on December 24, 2026 no hearing date had been set.",
         "significance": "90-year-old Catholic Cardinal prosecuted. International religious freedom advocates raised alarm.",
         "related_persons": ["Margaret Ng", "Denise Ho"],
         "international_response": "Vatican expressed concern. US Commission on International Religious Freedom condemned prosecution.",
-        "source_url": "https://hongkongfp.com/2026/09/03/hong-kong-court-upholds-convictions-of-cardinal-joseph-zen-trustees-of-2019-protester-relief-fund/",
-        "last_verified": "2026-10-13"
+        "source_url": "https://hongkongfp.com/2026/10/05/cardinal-zen-singer-denise-ho-and-3-other-trustees-take-2019-protest-fund-convictions-to-top-court/",
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },

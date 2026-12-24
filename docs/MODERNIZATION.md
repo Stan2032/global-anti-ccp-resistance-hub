@@ -480,7 +480,8 @@ charges, legal status, sources), his card on `/profiles`, and the case in
 - Not everyone was fined HK$4,000. The fund's secretary, Sze Ching-wee, was
   fined HK$2,500 (Al Jazeera, CNN, 25 November 2022).
 
-The case number, WKCC 986/2022, could not be confirmed by any source.
+The case number, WKCC 986/2022, could not be confirmed by any source. (It was
+replaced on 24 December 2026 with HCMA 446/2022, from the court's own list.)
 
 **Gwyneth Ho and Leung Kwok-hung: the record was eight months behind.** The
 news still read "Filed an appeal" (Nov–Dec 2024). The Court of Appeal
