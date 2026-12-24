@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**48 of 64** prisoner records, 17 of 25 legal cases, sanctions metadata and
+**46 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -194,9 +194,13 @@ eight months behind.
 **Sources worth knowing (December 2026):**
 - The CECC report of 10 December 2026, "The Human Cost of China's Repression"
   (cecc.gov, PDF), is a US government record and covers 12 people. Used for
-  Ilham Tohti, Ding Jiaxi, Go Sherab Gyatso and Hada. Still to use: Gao
-  Zhisheng, and Zhang Zhan (it gives a release date of 27 August 2028). Wang
-  Yi, Peng Lifa and Niu Tengyu are in the report but have no record here.
+  Ilham Tohti, Ding Jiaxi, Go Sherab Gyatso, Hada, Zhang Zhan and Gao
+  Zhisheng. Wang Yi, Peng Lifa and Niu Tengyu are in the report but have no
+  record here.
+- **Zhang Zhan:** sources differ on where she is held. CECC says Shanghai
+  Women's Prison (March 2026), RSF says Pudong Detention Centre (August
+  2026). The site shows the later report. Both judgments are published:
+  (2020) No. 4002 and (2025) No. 286, on Weiquanwang.
 - The CECC Political Prisoner Database (ppdcecc.gov) has a sourced entry per
   prisoner, but its robots.txt disallows all automated reading. Do not fetch
   it. It offers people a spreadsheet download: if the owner adds that file to

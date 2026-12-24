@@ -39,15 +39,15 @@
       "output": {
         "prisoner_name": "Gao Zhisheng",
         "status": "DISAPPEARED",
-        "location": "Shaanxi province, China",
+        "location": "Unknown. Seized in Shaanxi province in 2017.",
         "sentence": "No official sentence for the current disappearance. Previously: convicted 2006 of inciting subversion of state power, 3 years suspended with 5 years' probation; probation revoked in 2011 and the sentence served at Shaya Prison in the Uyghur region, where he was tortured.",
-        "latest_news": "Nine years disappeared as of August 13, 2026, with no change. He was seized on August 13, 2017 while attempting to escape house arrest in Shaanxi, by police believed to be from Beijing and Shaanxi \u2014 he was not simply 'last seen'. Chinese authorities have never confirmed holding him and have answered no international inquiry since. His wife Geng He, in August 2026: \"For nine years, the Chinese authorities have never provided our family with any truthful information about Gao Zhisheng's whereabouts.\" On April 4, 2026 a 13-foot sculpture, 'Gazing at the Starry Sky: Gao Zhisheng', was unveiled at Liberty Sculpture Park in Yermo, California, with Geng He involved in its design.",
-        "health_status": "Unknown \u2014 no information for nine years. He was tortured during his earlier imprisonment at Shaya Prison. Whether he is alive is not publicly established.",
+        "latest_news": "Nine years disappeared as of August 13, 2026. The US Congressional-Executive Commission on China said on December 10, 2026 that his whereabouts remain unknown. He was seized on August 13, 2017 while attempting to escape house arrest in Shaanxi, by police believed to be from Beijing and Shaanxi \u2014 he was not simply 'last seen'. Chinese authorities have never admitted holding him. They denied it to UN experts in 2020 and 2022, and in 2025 replied only that there were no issues of \"so-called 'enforced disappearance'\". On September 16, 2026, 29 human rights organizations asked Xi Jinping to release him. His wife Geng He, in August 2026: \"For nine years, the Chinese authorities have never provided our family with any truthful information about Gao Zhisheng's whereabouts.\" On April 4, 2026 a 13-foot sculpture, 'Gazing at the Starry Sky: Gao Zhisheng', was unveiled at Liberty Sculpture Park in Yermo, California, with Geng He involved in its design.",
+        "health_status": "Unknown \u2014 no confirmed information since 2017. He was tortured during his earlier imprisonment at Shaya Prison. Whether he is alive is not publicly established.",
         "international_response": "US, EU, and multiple NGOs have called for his release. Awarded the Shahbaz Bhatti Freedom Award.",
         "source_url": "https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Re-verified 2026-09-19 against CHRD (circumstances of the August 13, 2017 seizure, the 2006 conviction and Shaya Prison, and that location and status remain unknown) and ChinaAid, 2026-08-11 (Geng He at the nine-year mark, and the April 4, 2026 sculpture). Status DISAPPEARED unchanged and still correct. Nothing found establishes whether he is alive, and nothing here should be read as implying it."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against the CECC report of 2026-12-10, CHRD (2025-08-12, for what China told UN experts) and the Tom Lantos Human Rights Commission's case page, all read in full. Previously verified 2026-09-19 against CHRD (circumstances of the August 13, 2017 seizure, the 2006 conviction and Shaya Prison, and that location and status remain unknown) and ChinaAid, 2026-08-11 (Geng He at the nine-year mark, and the April 4, 2026 sculpture). Status DISAPPEARED unchanged and still correct. Nothing found establishes whether he is alive, and nothing here should be read as implying it."
       },
       "error": ""
     },
@@ -56,9 +56,9 @@
       "output": {
         "prisoner_name": "Zhang Zhan",
         "status": "DETAINED",
-        "location": "Shanghai, China",
-        "sentence": "4 years (first, Dec 2020) + 4 years (second, Sep 2025) for picking quarrels and provoking trouble",
-        "latest_news": "Aug 2026: moved to Zone 5 of Shanghai's Pudong Detention Centre, with no update on her health provided (RSF, August 28, 2026 \u2014 two years to the day after her second arrest). Amnesty International issued an urgent action on May 15, 2026 (ASA 17/1006/2026) describing her condition as life threatening and calling for her immediate release. Authorities have persistently refused her a lawyer of her choice, which Amnesty says has hampered efforts to document her situation and appeal her conviction.",
+        "location": "Pudong Detention Centre, Shanghai (RSF, August 2026)",
+        "sentence": "4 years (first, Dec 2020) + 4 years (second, Sep 2025) for picking quarrels and provoking trouble. The second sentence runs to August 27, 2028.",
+        "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled her among 12 political prisoners. It places her in Shanghai Women's Prison as of March 2026; RSF reported on August 28, 2026 that she had been moved to Zone 5 of Shanghai's Pudong Detention Centre, with no update on her health. Her second conviction was for posts on X and YouTube between June and August 2024, not her Wuhan reporting. Amnesty International issued an urgent action on May 15, 2026 (ASA 17/1006/2026) describing her condition as life threatening. Authorities have persistently refused her a lawyer of her choice.",
         "health_status": "Life threatening, per Amnesty International (May 2026): serious gastric illness, significant weight loss, extremely weak. Reportedly on hunger strike against her arbitrary detention since January 2025, when RSF reports she was force-fed and developed stomach complications. Earlier hunger strikes in August 2021 (11-day hospitalisation) and September 2023. In 2021 she weighed barely 40 kg at 1.77 m and could not move unassisted. Forced-feeding tube observed during a family visit in October 2024. Amnesty says that pending release she must have access to adequate healthcare provided in compliance with medical ethics.",
         "international_response": "OHCHR called second sentencing 'deeply disturbing'. Amnesty International, CPJ, RSF, EU, US all condemned. She is regarded as a prisoner of conscience.",
         "source_url": "https://www.amnesty.org/en/documents/asa17/1006/2026/en/",
@@ -68,7 +68,8 @@
           "https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-09-19"
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against the CECC report of 2026-12-10, RSF (2026-03 and 2026-08-28), CPJ's case page, Amnesty International, and the 2025 judgment, (2025) Hu 0115 Criminal First Instance No. 286, as published by Weiquanwang. All read in full. The judgment and CECC agree on the release date of August 27, 2028. Sources differ on where she is held; the location shown is the most recent report."
       },
       "error": ""
     },

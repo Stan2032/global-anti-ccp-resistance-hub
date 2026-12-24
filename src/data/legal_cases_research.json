@@ -205,24 +205,27 @@
       "input": "Zhang Zhan — Citizen journalism COVID-19 case, Shanghai",
       "output": {
         "case_name": "People's Republic of China v. Zhang Zhan",
-        "case_number": "Shanghai Pudong (2020) Criminal No. 2334",
+        "case_number": "(2020) Hu 0115 Criminal First Instance No. 4002; (2025) Hu 0115 Criminal First Instance No. 286",
         "jurisdiction": "China — Shanghai",
         "court": "Shanghai Pudong New Area People's Court",
         "defendant": "Zhang Zhan",
         "charges": "Picking quarrels and provoking trouble",
-        "status": "RELEASED",
+        "status": "CONVICTED",
         "key_dates": {
           "arrest_date": "2020-05-14",
           "trial_start": "2020-12-28",
           "verdict_date": "2020-12-28",
-          "release_date": "2024-05-13"
+          "release_date": "2024-05-13",
+          "second_arrest_date": "2024-08-28",
+          "second_verdict_date": "2025-09-19",
+          "second_sentence_ends": "2028-08-27"
         },
-        "outcome": "Sentenced to 4 years. Released May 2024 after serving full sentence. Reported ongoing surveillance and restricted movement.",
+        "outcome": "Sentenced to 4 years in December 2020 and released in May 2024 after serving all of it. Detained again in August 2024 and sentenced to another 4 years on September 19, 2025, for posts on X and YouTube. She is in custody; the second sentence runs to August 27, 2028.",
         "significance": "Citizen journalist who documented early COVID-19 outbreak in Wuhan. Went on prolonged hunger strike in prison.",
         "related_persons": [],
-        "international_response": "RSF and CPJ designated her a press freedom case. EU and US called for her release throughout detention.",
-        "source_url": "https://www.bbc.com/news/world-asia-china-55463241",
-        "last_verified": "2026-03-06"
+        "international_response": "The UN human rights office called the second sentence 'deeply disturbing' and demanded her release. The European Commission called for her immediate release, and 20 members of the Media Freedom Coalition expressed strong concern.",
+        "source_url": "https://cpj.org/data/people/zhang-zhan/",
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },

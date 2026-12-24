@@ -670,3 +670,23 @@ describe('Prisoner statuses written in components', () => {
     expect(wrong).toEqual([]);
   });
 });
+
+/**
+ * The legal case tracker showed Zhang Zhan as "Released" for over a year
+ * after she was jailed again, because the case covered only her first
+ * sentence.
+ */
+describe('Legal cases marked as released', () => {
+  it('name nobody whose prisoner record says they are held', () => {
+    const load = (file: string) => JSON.parse(readFileSync(resolve(__dirname, '../data', file), 'utf-8'));
+    const held = (load('political_prisoners_research.json') as { results: PrisonerEntry[] }).results
+      .filter(r => HELD.has(r.output.status) || r.output.status === 'DISAPPEARED')
+      .map(r => r.output.prisoner_name);
+    expect(held).toContain('Zhang Zhan');
+    const cases = (load('legal_cases_research.json') as { results: { output: { defendant: string; status: string } }[] }).results;
+    const wrong = cases
+      .filter(c => c.output.status === 'RELEASED' && held.some(name => c.output.defendant.includes(name)))
+      .map(c => c.output.defendant);
+    expect(wrong).toEqual([]);
+  });
+});

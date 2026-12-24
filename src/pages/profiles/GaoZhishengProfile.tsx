@@ -72,19 +72,28 @@ const TIMELINE = [
     category: 'legal_work',
   },
   {
-    date: '2005-12',
-    year: '2005',
+    date: '2004-12',
+    year: '2004–2005',
     title: 'Published open letters documenting torture',
-    detail: 'Published open letters to the Chinese leadership documenting torture and persecution of Falun Gong practitioners and calling for an end to the crackdown.',
+    detail: 'Published three open letters to the Chinese leadership, the first in December 2004, documenting torture and persecution of Falun Gong practitioners and calling for an end to the crackdown.',
     category: 'legal_work',
-    sourceUrl: 'https://www.chinaaid.org/search/label/Gao%20Zhisheng',
+    sourceUrl: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf',
+  },
+  {
+    date: '2005',
+    year: '2005',
+    title: 'Law firm shut down and disbarred',
+    detail: 'Beijing authorities shut down his law firm and disbarred him.',
+    category: 'persecution',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     date: '2006-08-15',
     year: '2006',
-    title: 'Detained — law license revoked',
-    detail: 'Detained by police. His law license was revoked and his firm was shut down.',
+    title: 'Detained over his writing',
+    detail: 'Detained on the charge of "inciting subversion of state power" over the open letters and six other articles.',
     category: 'persecution',
+    sourceUrl: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf',
   },
   {
     date: '2006-12-22',
@@ -114,7 +123,7 @@ const TIMELINE = [
     title: 'Sent to Shaya Prison in Xinjiang',
     detail: 'Suspended sentence revoked. Sent to Shaya Prison in Xinjiang to serve the original 3-year term.',
     category: 'persecution',
-    sourceUrl: 'https://www.nchrd.org/2017/08/gao-zhisheng/',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     date: '2014-08-07',
@@ -141,10 +150,18 @@ const TIMELINE = [
   {
     date: '2025-08',
     year: '2025',
-    title: '8th anniversary of disappearance — wife appeals on Capitol Hill',
-    detail: 'On the 8th anniversary of his disappearance, Gao\'s wife Geng He testified at a symposium on Capitol Hill, pleading: "Please do not let him disappeared forever." ChinaAid, Lawyers for Lawyers, and NCHRD issued coordinated demands for China to confirm whether he is alive. UN Special Rapporteur also called on the Chinese government to disclose his whereabouts. As of August 2026, nine years on, his location, health and whether he is still alive remain unknown.',
+    title: 'Eight years missing — China deflects UN experts',
+    detail: 'UN Special Rapporteur Mary Lawlor called on China to disclose his whereabouts. China had denied holding him in replies to UN experts in 2020 and 2022. In 2025 it said only that there were "no issues of so-called \'enforced disappearance\'" and gave no information about him. His wife, Geng He, told CHRD: "Our family has exhausted every avenue and resource available, yet we still have no information on his whereabouts."',
     category: 'international',
     sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
+  },
+  {
+    date: '2026-09-16',
+    year: '2026',
+    title: 'Nine years missing — 29 groups write to Xi Jinping',
+    detail: 'Twenty-nine human rights organizations called for his release before Xi Jinping\'s visit to Washington. In December 2026 the US Congressional-Executive Commission on China said his whereabouts remain unknown.',
+    category: 'international',
+    sourceUrl: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng',
   },
 ];
 
@@ -163,11 +180,11 @@ const CCP_NARRATIVES = [
   {
     claim: '"Gao Zhisheng was lawfully convicted and served his sentence"',
     reality: 'Gao was convicted for practicing law — specifically, for defending Falun Gong practitioners and writing open letters. His 3-year suspended sentence was used as a mechanism for years of extrajudicial control: enforced disappearances, torture, and house arrest outside any legal framework. When the suspension was revoked in 2011, he was sent to the most remote prison possible (Shaya, Xinjiang) to isolate him.',
-    sourceUrl: 'https://www.nchrd.org/2017/08/gao-zhisheng/',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     claim: '"His whereabouts are a private family matter"',
-    reality: 'Gao Zhisheng has been missing since August 13, 2017. His wife Geng He, who fled to the United States with their children in 2009, has had no contact with him. Chinese authorities have refused all requests for information from his family, the UN, and foreign governments. The UN Working Group on Enforced or Involuntary Disappearances has taken up his case. This is a textbook enforced disappearance.',
+    reality: 'Gao Zhisheng has been missing since August 13, 2017. His wife Geng He, who fled to the United States with their children in 2009, has had no contact with him. Chinese authorities have denied holding him, and have given his family, the UN and foreign governments no information about where he is. The UN Working Group on Enforced or Involuntary Disappearances has taken up his case. This is a textbook enforced disappearance.',
     sourceUrl: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng',
   },
   {
@@ -210,11 +227,11 @@ const INTERNATIONAL_RESPONSES = [
 const SOURCES = [
   { name: 'Tom Lantos Human Rights Commission', url: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng', tier: 1 },
   { name: 'Amnesty International', url: 'https://www.amnesty.org/en/documents/asa17/9497/2019/en/', tier: 1 },
-  { name: 'NCHRD (Network of Chinese Human Rights Defenders)', url: 'https://www.nchrd.org/2017/08/gao-zhisheng/', tier: 2 },
-  { name: 'Front Line Defenders', url: 'https://www.frontlinedefenders.org/en/case/gao-zhisheng', tier: 2 },
+  { name: 'NCHRD (Network of Chinese Human Rights Defenders)', url: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/', tier: 2 },
+  { name: 'Front Line Defenders', url: 'https://www.frontlinedefenders.org/en/profile/gao-zhisheng', tier: 2 },
   { name: 'ChinaAid', url: 'https://www.chinaaid.org/search/label/Gao%20Zhisheng', tier: 2 },
-  { name: 'BBC', url: 'https://www.bbc.com/news/world-asia-china-41504057', tier: 1 },
-  { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2017/09/14/china-free-missing-rights-lawyer', tier: 1 },
+  { name: 'Radio Free Asia', url: 'https://www.rfa.org/english/news/china/china-missing-lawyer-08152023131015.html', tier: 1 },
+  { name: 'US Congressional-Executive Commission on China (December 2026)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────

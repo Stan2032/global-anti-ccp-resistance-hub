@@ -273,6 +273,18 @@ describe('Profile Pages — agree with the verified prisoner records', () => {
   it('Zhang Zhan: Amnesty says her condition is life threatening', () => {
     expect(text(<ZhangZhanProfile />)).toContain('describing her condition as life threatening');
   });
+
+  it('Zhang Zhan: the second conviction was for 2024 posts, not the Wuhan reporting', () => {
+    const page = text(<ZhangZhanProfile />);
+    expect(page).toContain('posts on X and YouTube between June and August 2024');
+    expect(page).not.toMatch(/for the same (journalism|reporting)/);
+  });
+
+  it('Gao Zhisheng: China answered UN experts by denying it holds him', () => {
+    const page = text(<GaoZhishengProfile />);
+    expect(page).toContain('China had denied holding him in replies to UN experts');
+    expect(page).not.toContain('refused all requests for information');
+  });
 });
 
 /**

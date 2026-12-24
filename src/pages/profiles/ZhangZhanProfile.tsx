@@ -34,20 +34,20 @@ import {
 const PROFILE = {
   name: 'Zhang Zhan',
   chineseName: '张展',
-  birthDate: 'September 1, 1983',
+  birthDate: 'September 2, 1983',
   nationality: 'Chinese',
   status: 'IMPRISONED',
-  currentLocation: 'Prison, Shanghai, China',
-  sentence: '4 years (first, Dec 2020) + 4 years (second, Sep 2025) for "picking quarrels and provoking trouble"',
+  currentLocation: 'Pudong Detention Centre, Shanghai (RSF, August 2026)',
+  sentence: '4 years (first, Dec 2020) + 4 years (second, Sep 2025) for "picking quarrels and provoking trouble". Due for release August 27, 2028',
   occupation: 'Citizen Journalist, Former Lawyer',
 };
 
 const TIMELINE = [
   {
-    date: '1983-09-01',
+    date: '1983-09-02',
     year: '1983',
     title: 'Born in Shaanxi Province',
-    detail: 'Born in Shaanxi Province, China.',
+    detail: 'Born in Sanyuan County, Shaanxi Province, China.',
     category: 'life',
   },
   {
@@ -67,8 +67,8 @@ const TIMELINE = [
   {
     date: '2020-05-14',
     year: '2020',
-    title: 'Detained by Shanghai police',
-    detail: 'Detained by Shanghai police after returning from Wuhan. Charged with "picking quarrels and provoking trouble" (寻衅滋事罪) — one of the most widely abused charges in the Chinese criminal justice system.',
+    title: 'Went missing in Wuhan, held by Shanghai police',
+    detail: 'Went missing in Wuhan. It later emerged that she had been detained and taken to Shanghai. Charged with "picking quarrels and provoking trouble" (寻衅滋事罪) — one of the most widely abused charges in the Chinese criminal justice system.',
     category: 'persecution',
   },
   {
@@ -105,17 +105,17 @@ const TIMELINE = [
     date: '2024-05-13',
     year: '2024',
     title: 'Released after completing 4-year sentence',
-    detail: 'Released from prison after completing her 4-year sentence. Her release was confirmed by Amnesty International and NCHRD.',
+    detail: 'Due for release from Shanghai Women\'s Prison after completing her 4-year sentence, but unaccounted for until May 21, when she confirmed her release in a short video. She remained under close surveillance.',
     category: 'life',
-    sourceUrl: 'https://www.nchrd.org/2024/05/zhang-zhan-released-after-four-years-in-prison/',
+    sourceUrl: 'https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang',
   },
   {
-    date: '2024-08',
+    date: '2024-08-28',
     year: '2024',
-    title: 'Re-arrested shortly after release',
-    detail: 'Re-arrested shortly after release. Specific charges were initially unclear, but the timing — just months after completing her first sentence for the same journalism — made clear this was a continuation of persecution.',
+    title: 'Detained again, three months after release',
+    detail: 'Detained by Shanghai police. She had started a new YouTube channel, interviewing petitioners and activists, and had taken up the case of a young activist arrested in Gansu province.',
     category: 'persecution',
-    sourceUrl: 'https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/',
+    sourceUrl: 'https://cpj.org/data/people/zhang-zhan/',
   },
   {
     date: '2024-10',
@@ -128,16 +128,17 @@ const TIMELINE = [
     date: '2025-09',
     year: '2025',
     title: 'Sentenced to a second 4-year term',
-    detail: 'Sentenced to a second 4-year term by Shanghai Pudong New Area People\'s Court for "picking quarrels and provoking trouble." The OHCHR called the second sentencing "deeply disturbing." The repeated use of the same vague charge demonstrates the CCP\'s pattern of using broad criminal statutes to silence persistent critics.',
+    detail: 'Sentenced to a second 4-year term by Shanghai Pudong New Area People\'s Court for "picking quarrels and provoking trouble." The OHCHR called the second sentencing "deeply disturbing." The judgment concerns posts on X and YouTube between June and August 2024, and counts her first conviction against her as a repeat offence.',
     category: 'persecution',
     sourceUrl: 'https://www.ohchr.org/en/press-releases/2025/09/china-second-sentencing-zhang-zhan-deeply-disturbing',
   },
   {
-    date: '2025',
-    year: '2025',
-    title: 'Remains imprisoned — health critically deteriorating',
-    detail: 'Remains imprisoned. Health status critically deteriorating. International organizations continue to demand her immediate and unconditional release.',
+    date: '2026-03',
+    year: '2026',
+    title: 'Refused a lawyer of her choosing',
+    detail: 'RSF reported that she was still on a partial hunger strike, and that every request by lawyers to meet her since the second sentence had been refused, obstructing her ability to appeal.',
     category: 'persecution',
+    sourceUrl: 'https://rsf.org/en/china-zhang-zhan-denied-her-own-lawyer-repression-intensifies',
   },
   {
     date: '2026-05-15',
@@ -146,6 +147,14 @@ const TIMELINE = [
     detail: 'Amnesty International issued an urgent action describing her condition as life threatening — serious gastric illness, significant weight loss, extremely weak — and calling for her immediate release. Authorities have persistently refused her a lawyer of her choice, which Amnesty says has hampered efforts to document her situation and appeal her conviction.',
     category: 'persecution',
     sourceUrl: 'https://www.amnesty.org/en/documents/asa17/1006/2026/en/',
+  },
+  {
+    date: '2026-08',
+    year: '2026',
+    title: 'Reported moved to Pudong Detention Centre',
+    detail: 'RSF reported that she had been moved to Zone 5 of Shanghai\'s Pudong Detention Centre, with no update on her health. She had been in Shanghai Women\'s Prison as of March, according to the US Congressional-Executive Commission on China.',
+    category: 'persecution',
+    sourceUrl: 'https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang',
   },
 ];
 
@@ -164,7 +173,7 @@ const CHARGES = [
     filed: 'August 2024',
     verdict: 'GUILTY — September 2025',
     sentence: '4 years imprisonment',
-    detail: 'Re-arrested shortly after completing her first sentence. The OHCHR called the second sentencing "deeply disturbing." The repeated use of the same vague charge demonstrates the CCP\'s pattern of using broad criminal statutes to silence persistent critics.',
+    detail: 'Detained again three months after completing her first sentence, over posts on X and YouTube between June and August 2024 that prosecutors called "false information that seriously damaged the national image." The judgment does not say which posts. The sentence runs to August 27, 2028. The OHCHR called the second sentencing "deeply disturbing." The repeated use of the same vague charge demonstrates the CCP\'s pattern of using broad criminal statutes to silence persistent critics.',
   },
 ];
 
@@ -186,7 +195,7 @@ const CCP_NARRATIVES = [
   },
   {
     claim: '"Her second arrest was unrelated to her journalism"',
-    reality: 'She was re-arrested just months after completing her first sentence for the same journalism. The timing and identical charge make clear this is a continuation of persecution for her COVID-19 reporting. The pattern of sequential sentences for the same vague charge is a documented CCP tactic to keep persistent critics permanently imprisoned.',
+    reality: 'Her second conviction was for journalism too. After her release in May 2024 she started a new YouTube channel, interviewing petitioners and activists and documenting living conditions. She was detained that August, after taking up the case of an activist arrested in Gansu. Prosecutors cited posts on X and YouTube. CPJ called the case "a blatant act of persecution for her journalism work."',
     sourceUrl: 'https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/',
   },
 ];
@@ -209,8 +218,8 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'RSF (Reporters Without Borders)',
-    response: 'Tracked her case since 2020. Named her in annual press freedom reports.',
-    sourceUrl: 'https://rsf.org/en/zhang-zhan',
+    response: 'Tracked her case since 2020. Gave her its Press Freedom Award in 2021.',
+    sourceUrl: 'https://rsf.org/en/china-zhang-zhan-denied-her-own-lawyer-repression-intensifies',
   },
   {
     entity: 'European Union',
@@ -229,8 +238,9 @@ const SOURCES = [
   { name: 'CPJ', url: 'https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/', tier: 1 },
   { name: 'CPJ Profile', url: 'https://cpj.org/data/people/zhang-zhan/', tier: 1 },
   { name: 'BBC', url: 'https://www.bbc.com/news/world-asia-china-55463241', tier: 1 },
-  { name: 'RSF (Reporters Without Borders)', url: 'https://rsf.org/en/zhang-zhan', tier: 1 },
-  { name: 'NCHRD (Network of Chinese Human Rights Defenders)', url: 'https://www.nchrd.org/2024/05/zhang-zhan-released-after-four-years-in-prison/', tier: 2 },
+  { name: 'RSF (Reporters Without Borders)', url: 'https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang', tier: 1 },
+  { name: 'US Congressional-Executive Commission on China (December 2026)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
+  { name: 'Court judgment, September 2025 (Chinese, published by Weiquanwang)', url: 'https://wqw2010.blogspot.com/2025/12/blog-post_3.html', tier: 2 },
   { name: 'Hong Kong Free Press (HKFP)', url: 'https://hongkongfp.com/2024/05/13/chinese-citizen-journalist-zhang-zhan-released-after-4-years-in-jail-for-covid-reporting/', tier: 2 },
 ];
 
@@ -382,8 +392,9 @@ export default function ZhangZhanProfile() {
             <div className="bg-red-900/20 border border-red-700/50 p-4">
               <h3 className="text-sm font-semibold text-red-300 mb-2">Current Legal Situation</h3>
               <p className="text-sm text-slate-300">
-                Zhang Zhan is serving a second 4-year sentence imposed in September 2025 for the same charge 
-                as her first conviction. The pattern of sequential sentences for the same vague charge — &quot;picking 
+                Zhang Zhan is serving a second 4-year sentence, imposed in September 2025 on the same charge 
+                as her first conviction and running to August 27, 2028. This one concerns social media posts from the 
+                summer of 2024. The pattern of sequential sentences for the same vague charge — &quot;picking 
                 quarrels and provoking trouble&quot; — is a documented CCP tactic to keep persistent critics 
                 permanently imprisoned. Her health remains critically deteriorated from prolonged hunger strikes.
               </p>
@@ -412,7 +423,7 @@ export default function ZhangZhanProfile() {
                 frequently abused provisions in the Chinese criminal code. It carries a maximum sentence of 5 years 
                 and is routinely used to criminalize journalism, activism, and peaceful dissent. The vagueness of the 
                 charge gives prosecutors virtually unlimited discretion. Zhang Zhan&#39;s case — sentenced twice under 
-                the same charge for the same reporting — exemplifies how this law is weaponized against those who 
+                the same charge, first for her Wuhan reporting and then for posts made after her release — exemplifies how this law is weaponized against those who 
                 challenge CCP narratives.
               </p>
             </div>
