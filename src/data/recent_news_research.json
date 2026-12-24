@@ -17,18 +17,18 @@
       "error": ""
     },
     {
-      "input": "Joshua Wong foreign collusion hearing March 6 2026 High Court transfer outcome",
+      "input": "Joshua Wong foreign collusion sentence November 5 2026",
       "output": {
-        "topic": "Joshua Wong collusion case transferred to High Court \u2014 next hearing September 5",
-        "headline": "Joshua Wong Foreign Collusion Case Transferred to High Court, Next Hearing September 5, 2026",
-        "summary": "Joshua Wong's foreign collusion hearing on March 6, 2026 resulted in the case being formally transferred to the High Court for trial. No verdict or plea was entered. Wong remains in custody without bail. The next hearing is scheduled for September 5, 2026. The charge \u2014 conspiring with Nathan Law and others to encourage foreign sanctions \u2014 carries a maximum sentence of life imprisonment, separate from his existing 4yr 8mo HK47 subversion sentence.",
-        "date": "2026-03-06",
-        "source": "VOA Chinese / Amnesty International",
-        "source_url": "https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/",
+        "topic": "Joshua Wong sentenced to 10 years for foreign collusion",
+        "headline": "Hong Kong: Joshua Wong Gets Nearly 10 More Years in Prison",
+        "summary": "Hong Kong's High Court sentenced Joshua Wong to 10 years on November 5, 2026 for conspiracy to collude with foreign forces, two months before he was due for release. About two months run concurrently with his Hong Kong 47 sentence, and Human Rights Watch says he faces imprisonment until late 2036. He filed an appeal on December 3, 2026.",
+        "date": "2026-11-05",
+        "source": "Human Rights Watch",
+        "source_url": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
         "significance": "CRITICAL",
         "related_prisoners": "Joshua Wong, Nathan Law (in exile)",
-        "international_response": "Amnesty International called the charges 'designed to prolong his stay behind bars' and prevent his January 2027 release. The transfer to High Court signals the prosecution expects a lengthy trial with severe sentencing.",
-        "action_needed": "Monitor next hearing date (September 5, 2026); contact representatives; support Hong Kong Watch and Amnesty International campaigns."
+        "international_response": "Human Rights Watch called the sentence 'cruel and unjust'. The US, UK and eight other countries criticised it in a joint statement.",
+        "action_needed": "Contact representatives to call for his release ahead of the appeal; support Hong Kong Watch and Amnesty International campaigns."
       },
       "error": ""
     },
@@ -455,18 +455,18 @@
       "error": null
     },
     {
-      "input": "Joshua Wong foreign collusion case transferred to High Court March 2026",
+      "input": "Hong Kong 47 Court of Final Appeal leave to appeal December 24 2026",
       "output": {
-        "topic": "Joshua Wong foreign collusion case transferred to High Court March 2026",
-        "headline": "Joshua Wong foreign collusion case heading to High Court \u2014 next hearing March 6, 2026",
-        "summary": "Joshua Wong's foreign collusion case under Hong Kong's National Security Law has been transferred to the High Court, where life imprisonment can be imposed. The case, adjourned from earlier proceedings, is scheduled for its next hearing on March 6, 2026. Wong has not entered a plea. He was charged in June 2025 with conspiring with exiled activist Nathan Law to encourage foreign sanctions against Hong Kong/China.",
-        "date": "2026-03-02",
-        "source": "The Standard (Hong Kong)",
-        "source_url": "https://www.thestandard.com.hk/hong-kong-news/article/317446/Joshua-Wongs-foreign-collusion-case-adjourned-to-March-next-year",
+        "topic": "Hong Kong 47: top court allows final appeal",
+        "headline": "Top Court Grants Permission for 11 Jailed Democrats in Hong Kong 47 Case to Appeal Conviction",
+        "summary": "On December 24, 2026 the Court of Final Appeal gave 11 of the Hong Kong 47 permission to appeal against their subversion convictions, on four of five legal questions including the meaning of \"unlawful means\" under the National Security Law. The hearing is set for April 7, 2027. The 11, among them Gwyneth Ho and Leung Kwok-hung, remain in prison.",
+        "date": "2026-12-24",
+        "source": "Hong Kong Free Press",
+        "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "significance": "HIGH",
-        "related_prisoners": "Joshua Wong, Nathan Law (in exile)",
-        "international_response": "Amnesty International condemned the charges as designed to prolong imprisonment. The UK, US, and Australia have called for his release.",
-        "action_needed": "Monitor the March 6, 2026 High Court hearing for developments. Support international campaigns calling for Wong's release and the repeal of Hong Kong's National Security Law."
+        "related_prisoners": "Gwyneth Ho, Leung Kwok-hung",
+        "international_response": "Consuls general from several countries went to the court to learn more about the ruling (TVB News).",
+        "action_needed": "Follow the Court of Final Appeal hearing on April 7, 2027 and keep the 11 appellants in public view."
       },
       "error": ""
     },

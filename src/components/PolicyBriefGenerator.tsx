@@ -207,7 +207,7 @@ function generateBrief(audience: string, topic: string, data: BriefDatasets): Po
     brief.key_findings = [
       `${hkPrisoners.length > 0 ? hkPrisoners.length : 'Multiple'} political prisoners detained under NSL or related charges`,
       'Jimmy Lai sentenced to 20 years — harshest NSL sentence to date (Feb 2026)',
-      'HK47 defendants: 45 convicted, appeals dismissed, sentences of 4-10 years',
+      'HK47 defendants: 45 convicted, sentences of 4-10 years; 11 have a final appeal hearing on April 7, 2027',
       'Press freedom index collapsed; Apple Daily, Stand News forcibly closed',
     ];
 

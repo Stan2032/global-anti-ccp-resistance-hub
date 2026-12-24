@@ -7,13 +7,13 @@
         "status": "DETAINED",
         "location": "Stanley Prison, Hong Kong",
         "sentence": "Sentenced to 20 years for foreign collusion (Feb 9, 2026); fraud conviction overturned on appeal (Feb 26, 2026).",
-        "latest_news": "Jun 22, 2026: passed 2,000 days in detention \u2014 five and a half years. Reporters Without Borders marked the milestone by calling on democratic leaders to press for his release on medical grounds, warning that \"each passing day heightens the risk that Jimmy Lai could die in prison.\" RSF reports he is allowed 50 minutes of daily exercise in a metal cage. Earlier: sentenced to 20 years on February 9, 2026; confirmed in March 2026 that he will not appeal; separate fraud conviction overturned February 26, 2026.",
-        "health_status": "Deteriorating: hypertension, diabetes, cataracts, blocked vein in one eye. Family reports teeth rotting, nails falling out, significant weight loss. Prolonged solitary confinement. Family warns imprisonment could be \"life-threatening.\" Hong Kong prison authorities claim condition is \"stable\" (Jan 2026 medical report). Age 78.",
+        "latest_news": "Dec 22, 2026: reported to have been taken from prison to Queen Mary Hospital. A source confirmed the admission to AFP, and Ming Pao and the Financial Times reported it. Hong Kong's Correctional Services Department declined to comment, citing privacy, and his family had not commented by Dec 23. The US called for humanitarian parole on Dec 23, and the UK repeated its call for his immediate release. Earlier: sentenced to 20 years on February 9, 2026; confirmed in March 2026 that he will not appeal; separate fraud conviction overturned February 26, 2026; passed 2,000 days in detention on June 22, 2026.",
+        "health_status": "Reported in hospital since late December 2026. His condition is unconfirmed: Sing Tao Daily reported that an unnamed inmate was in hospital with \"liver inflammation\" and stable. Known conditions: hypertension, diabetes, cataracts, blocked vein in one eye. Family reports teeth rotting, nails falling out, significant weight loss, and prolonged solitary confinement. Age 79.",
         "international_response": "UK, US, EU, Australia, and human rights groups condemned the NSL verdict and called for his release. UN Working Group on Arbitrary Detention considers detention politically motivated. UN News specifically called for his release in Feb 2026.",
-        "source_url": "https://rsf.org/en/2000-days-behind-bars-time-running-out-jimmy-lai",
+        "source_url": "https://hongkongfp.com/2026/12/23/us-calls-for-humanitarian-parole-for-media-mogul-jimmy-lai-following-hospitalisation/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Conviction Dec 15, 2025; sentencing Feb 9, 2026 to 20 years (HRW). Fraud conviction overturned Feb 26, 2026. Confirmed won't appeal NSL sentence (NBC News, Mar 2026). Health: hypertension, diabetes, cataracts (HKFP Jan 2026), teeth/nails deterioration (CBS, Independent). EU statement (EEAS), US State Dept statement on sentencing. UN calls for release."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against AFP via HKFP, 2026-12-23; The Independent via Yahoo News, 2026-12-24; Japan Times, 2026-12-23; and EWTN News via National Catholic Register, 2026-12-22, all read. The admission rests on unnamed sources; the authorities and family have not confirmed it, and online reports of liver failure are unverified. Location left as Stanley Prison, where he is serving his sentence. Earlier: conviction Dec 15, 2025; sentencing Feb 9, 2026 to 20 years (HRW). Fraud conviction overturned Feb 26, 2026. Confirmed won't appeal NSL sentence (NBC News, Mar 2026). Health: HKFP Jan 2026, CBS, Independent; 2,000 days: RSF, June 2026."
       },
       "error": ""
     },
@@ -150,14 +150,14 @@
         "prisoner_name": "Joshua Wong",
         "status": "DETAINED",
         "location": "Stanley Prison, Hong Kong",
-        "sentence": "4 years and 8 months for subversion (Hong Kong 47). Pleaded guilty September 2, 2026 to conspiracy to collude with foreign forces; sentencing pending, maximum life imprisonment.",
-        "latest_news": "Pleaded guilty at the High Court on September 2, 2026 to conspiracy to collude with foreign forces — his second National Security Law conviction. Judge William Tam adjourned sentencing with no date set. Wong was originally due for release in January 2027 before this case was brought, and will not receive remission on his earlier sentence.",
+        "sentence": "4 years and 8 months for subversion (Hong Kong 47); 10 years for conspiracy to collude with foreign forces (November 5, 2026), of which about two months run concurrently. Expected to be held until late 2036.",
+        "latest_news": "Sentenced on November 5, 2026 to 10 years for conspiracy to collude with foreign forces, his second National Security Law sentence. Judge William Tam found the offence to be of a \"grave nature\", which carries a 10-year minimum, and reduced a 13-year starting point for the guilty plea. Wong had been due for release in January 2027. He filed an appeal on December 3, 2026; no hearing date has been reported.",
         "health_status": "Unknown",
-        "international_response": "The UK, US, and Australia condemned the verdict and sentencing. Amnesty International called new charges 'designed to prolong his stay behind bars.'",
-        "source_url": "https://hongkongfp.com/2026/09/02/breaking-jailed-hong-kong-pro-democracy-campaigner-joshua-wong-pleads-guilty-to-foreign-collusion-charge/",
+        "international_response": "Human Rights Watch called the sentence \"cruel and unjust\" and Amnesty International \"another grim reminder of how Hong Kong's National Security Law has become a tool to punish dissent\". The US consulate called for his immediate release, and the US, UK and eight other countries criticised the sentence in a joint statement.",
+        "source_url": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Re-verified 2026-09-19 against HKFP, 2026-09-02 and Hong Kong Watch, 2026-09-02, corroborated by Al Jazeera, 2026-09-02. Checked again 2026-10-13: no sentence reported yet. HKFP, 2026-09-02 (re-read in full) says Judge William Tam would decide the sentence 'as soon as possible' and set no date. The High Court transfer date is left out: the earlier alert said March 6, 2026 and Hong Kong Watch says May 2026."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against Human Rights Watch, 2026-11-05 (10 years, two months concurrent, held until late 2036); Al Jazeera, 2026-11-05 (13-year starting point, reactions); HKFP, 2026-12-04, and AP via The Seattle Times, 2026-12-04 (appeal filed Thursday, December 3), all read in full. Hong Kong Watch, 2026-09-02, dates the transfer to the High Court to May 2026; an earlier alert said March 6, 2026, when the committal proceedings were still in the magistrates' court."
       },
       "error": ""
     },
@@ -441,16 +441,16 @@
       "input": "Sophia Huang Xueqin - MeToo journalist, 5 years",
       "output": {
         "prisoner_name": "Sophia Huang Xueqin",
-        "status": "DETAINED",
-        "location": "Guangzhou, China",
+        "status": "RELEASED",
+        "location": "China; whereabouts not known publicly",
         "sentence": "5 years for inciting subversion of state power, convicted June 2024. Detained since September 19, 2021. Carries a supplementary sentence of 4 years' deprivation of political rights, running past the prison term to 2030.",
-        "latest_news": "Her five-year term ended September 18, 2026. Release was due that day but is NOT independently confirmed as of September 19, 2026 \u2014 CPJ, Amnesty International, RSF and 57 other organisations publicly urged China to release her immediately and without conditions. Even on release she remains deprived of her political rights for four years, which bars her from practising journalism and is used to restrict speech, publication and organising long after a prison term ends.",
-        "health_status": "Deteriorating, subjected to ill-treatment in detention.",
+        "latest_news": "Released on September 18, 2026 at the end of her five-year term, according to Amnesty International and RFI. Friends and supporters told RFI a week later that they still could not reach her or find out where she was. She remains deprived of her political rights for four years, which bars her from journalism, and faces surveillance and a bar on foreign travel.",
+        "health_status": "Ill-treated in detention. Current condition not known.",
         "international_response": "The United States, Amnesty International, and other human rights organizations have condemned the sentence and called for her immediate release.",
-        "source_url": "https://cpj.org/2026/09/cpj-partners-urge-china-to-ensure-metoo-journalist-sophia-huangs-freedom-as-jail-term-nears-end/",
+        "source_url": "https://www.amnesty.org/en/latest/impact/2026/12/stories-of-humanity-that-brought-hope-in-2026/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19",
-        "verification_note": "Re-verified 2026-09-19. Detention date, five-year term and September 18, 2026 release date via CPJ (2026-09-15); four years' deprivation of political rights via the 60-NGO statement led by RSF and Amnesty International (CHRD) and via HKFP (2026-09-18) citing Amnesty. Release NOT confirmed by any source \u2014 all describe it as due or expected, so status is left at DETAINED rather than guessed."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24. Release: Amnesty International (2026 year-end review: released in September after serving her sentence) and RFI Chinese, 2026-09-26, via Wenxuecity (released; friends say still out of contact), both read. The China-based monitor Weiquanwang also records the release on 2026-09-18, as cited by a Tier 3 database. No report of contact with her was found. Term and four years' deprivation of political rights: CPJ, 2026-09-15; CHRD; HKFP, 2026-09-18."
       },
       "error": ""
     },
@@ -784,13 +784,13 @@
         "status": "DETAINED",
         "location": "Hong Kong",
         "sentence": "7 years for conspiracy to commit subversion",
-        "latest_news": "Feb 23, 2026: the Court of Appeal dismissed her appeal against conviction, along with the appeals of the 11 other Hong Kong 47 defendants who had appealed. She had sought only to overturn her conviction, not her 7-year sentence.",
+        "latest_news": "Dec 24, 2026: the Court of Final Appeal gave her and 10 other Hong Kong 47 defendants permission to appeal against their convictions, on four of the five legal questions raised. The hearing is set for April 7, 2027. The Court of Appeal had dismissed all 12 appeals in the case on Feb 23, 2026.",
         "health_status": "Unknown",
         "international_response": "The US condemned the prison sentences and is taking steps to impose visa restrictions on Hong Kong officials.",
-        "source_url": "https://hongkongfp.com/2026/02/23/breaking-court-rejects-appeals-of-all-12-activists-in-landmark-hong-kong-47-national-security-case/",
+        "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "confidence": "HIGH",
-        "last_verified": "2026-10-13",
-        "verification_note": "Sentenced Nov 19, 2024 to 7 years for conspiracy to commit subversion. Hong Kong 47 case. Former journalist. Re-verified 2026-10-13 against HKFP, 2026-02-23 (all 12 appeals dismissed; Ho sought only to overturn her conviction) and Al Jazeera, 2026-02-23 (appeals dismissed, Ho named), both read in full; Amnesty International, 2026-02-23, confirms the 12 appeals were dismissed. Status DETAINED unchanged. Not yet in latest_news: HKFP, 2026-08-10, reports that the Court of Appeal granted her and 10 co-defendants a certificate to seek leave to appeal to the Court of Final Appeal. The only other report found is Dim Sum Daily (Tier 3), so this waits for a second Tier 1–2 source. Earlier verification: Hong Kong Watch, HKFP, SCMP."
+        "last_verified": "2026-12-24",
+        "verification_note": "Sentenced Nov 19, 2024 to 7 years for conspiracy to commit subversion. Hong Kong 47 case. Former journalist. Re-verified 2026-12-24 against HKFP, 2026-12-24, AFP via Yahoo News, 2026-12-24, and TVB News, 2026-12-24, all read in full: leave granted on four of five questions, claims of substantial and grave injustice rejected, hearing April 7, 2027. TVB reports that the appellants continue to serve their sentences, so status DETAINED is unchanged. Earlier: HKFP, 2026-02-23, and Al Jazeera, 2026-02-23 (Court of Appeal)."
       },
       "error": ""
     },
@@ -818,13 +818,13 @@
         "status": "DETAINED",
         "location": "Hong Kong",
         "sentence": "6 years 9 months for conspiracy to commit subversion",
-        "latest_news": "Feb 23, 2026: the Court of Appeal dismissed his appeals against both conviction and sentence, along with the appeals of the 11 other Hong Kong 47 defendants who had appealed.",
+        "latest_news": "Dec 24, 2026: the Court of Final Appeal gave him and 10 other Hong Kong 47 defendants permission to appeal against their convictions, on four of the five legal questions raised. The hearing is set for April 7, 2027. The Court of Appeal had dismissed all 12 appeals in the case on Feb 23, 2026.",
         "health_status": "Wife reported his health as 'stable' in May 2022; no recent updates.",
         "international_response": "The sentencing of the Hong Kong 47, including Leung Kwok-hung, was condemned by the US, UK, EU, and other countries, as well as international human rights organizations.",
-        "source_url": "https://hongkongfp.com/2026/02/23/breaking-court-rejects-appeals-of-all-12-activists-in-landmark-hong-kong-47-national-security-case/",
+        "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "confidence": "HIGH",
-        "last_verified": "2026-10-13",
-        "verification_note": "Known as \"Long Hair\". Sentenced Nov 19, 2024 to 6 years 9 months. Filed appeal Dec 2024. Re-verified 2026-10-13 against HKFP, 2026-02-23 (all 12 appeals dismissed; Leung appealed both conviction and sentence) and Al Jazeera, 2026-02-23 (appeals dismissed, Leung named), both read in full; Amnesty International, 2026-02-23, confirms the 12 appeals were dismissed. Status DETAINED unchanged. Not yet in latest_news: HKFP, 2026-08-10, reports that the Court of Appeal granted him and 10 co-defendants a certificate to seek leave to appeal to the Court of Final Appeal. The only other report found is Dim Sum Daily (Tier 3), so this waits for a second Tier 1–2 source. Earlier verification: DimSum Daily, Asahi, LitCI, The Standard."
+        "last_verified": "2026-12-24",
+        "verification_note": "Known as \"Long Hair\". Sentenced Nov 19, 2024 to 6 years 9 months. Re-verified 2026-12-24 against HKFP, 2026-12-24, AFP via Yahoo News, 2026-12-24, and TVB News, 2026-12-24, all read in full: leave granted on four of five questions, claims of substantial and grave injustice rejected, hearing April 7, 2027. TVB reports that the appellants continue to serve their sentences, so status DETAINED is unchanged. Earlier: HKFP, 2026-02-23, and Al Jazeera, 2026-02-23 (Court of Appeal)."
       },
       "error": ""
     },

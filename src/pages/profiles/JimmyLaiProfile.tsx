@@ -108,7 +108,7 @@ const TIMELINE = [
     title: 'Arrested under National Security Law',
     detail: 'Approximately 200 police officers raided Apple Daily\'s newsroom. Lai was arrested along with his two sons and other executives. Images of police rifling through newsroom computers became a global symbol of press freedom under attack.',
     category: 'legal',
-    source: 'https://www.bbc.com/news/world-asia-china-53742956',
+    source: 'https://fortune.com/2020/08/10/jimmy-lai-arrest-apple-daily-office-raid/',
   },
   {
     date: '2020-12-03',
@@ -123,7 +123,7 @@ const TIMELINE = [
     title: 'Apple Daily assets frozen',
     detail: 'Hong Kong\'s Security Bureau froze HK$18 million (~US$2.3 million) of assets belonging to three companies linked to Apple Daily, making it impossible to operate.',
     category: 'legal',
-    source: 'https://hongkongfp.com/2021/06/17/breaking-hong-kong-freezes-apple-daily-assets-citing-national-security-law/',
+    source: 'https://hongkongfp.com/2021/06/17/breaking-hong-kong-police-raid-apple-daily-office-editor-in-chief-among-5-arrested-under-national-security-law/',
   },
   {
     date: '2021-06-24',
@@ -161,7 +161,7 @@ const TIMELINE = [
     title: 'Sentenced to 20 years in prison',
     detail: 'Sentenced to 20 years — the harshest sentence yet under the NSL. At 78 years old, it is effectively a life sentence. Lai showed no visible reaction as the sentence was read.',
     category: 'legal',
-    source: 'https://www.hrw.org/news/2026/02/09/hong-kong-jimmy-lai-sentenced-20-years',
+    source: 'https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years',
   },
   {
     date: '2026-02-26',
@@ -170,6 +170,14 @@ const TIMELINE = [
     detail: 'Hong Kong\'s Court of Appeal quashed Lai\'s separate fraud conviction related to improperly subletting Apple Daily office space. The court ruled the prosecution failed to prove false representations or liability for concealment. While legally significant, this does not affect his 20-year NSL sentence.',
     category: 'legal',
     source: 'https://www.abc.net.au/news/2026-02-26/jimmy-lai-fraud-sentence-overturned/106391580',
+  },
+  {
+    date: '2026-12-22',
+    year: '2026',
+    title: 'Reported in hospital',
+    detail: 'Reported to have been taken from prison to Queen Mary Hospital. A source confirmed the admission to AFP; the Correctional Services Department declined to comment, citing privacy, and his condition is not confirmed. The US called for humanitarian parole the next day, and the UK repeated its call for his immediate release.',
+    category: 'legal',
+    source: 'https://hongkongfp.com/2026/12/23/us-calls-for-humanitarian-parole-for-media-mogul-jimmy-lai-following-hospitalisation/',
   },
 ];
 
@@ -223,8 +231,8 @@ const CCP_NARRATIVES = [
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'United Kingdom',
-    response: 'Foreign Secretary David Lammy condemned the verdict, calling it "politically motivated." Summoned Chinese ambassador. UK government has repeatedly called for Lai\'s release, noting his British citizenship.',
-    source: 'https://www.gov.uk/government/news/hong-kong-foreign-secretary-statement-on-jimmy-lai-verdict',
+    response: 'Foreign Secretary Yvette Cooper called for Lai\'s immediate release after the verdict, and the Foreign Office summoned the Chinese ambassador over the "politically motivated prosecution". UK government has repeatedly called for Lai\'s release, noting his British citizenship.',
+    source: 'https://www.gov.uk/government/news/statement-fcdo-summons-chinese-ambassador-15-december-2025',
   },
   {
     entity: 'United States',
@@ -249,17 +257,17 @@ const INTERNATIONAL_RESPONSES = [
   {
     entity: 'Reporters Without Borders',
     response: 'Condemned the sentencing and called on all democratic governments to exert pressure for Lai\'s release.',
-    source: 'https://rsf.org/en/jimmy-lai',
+    source: 'https://rsf.org/en/2000-days-behind-bars-time-running-out-jimmy-lai',
   },
 ];
 
 const SOURCES = [
-  { name: 'BBC News', url: 'https://www.bbc.com/news/world-asia-china-53742956', tier: 1 },
+  { name: 'BBC News', url: 'https://www.bbc.com/news/articles/cp844kjj37vo', tier: 1 },
   { name: 'Hong Kong Free Press', url: 'https://hongkongfp.com/tag/jimmy-lai/', tier: 1 },
   { name: 'Committee to Protect Journalists', url: 'https://cpj.org/data/people/jimmy-lai/', tier: 1 },
-  { name: 'Human Rights Watch', url: 'https://www.hrw.org/tag/jimmy-lai', tier: 1 },
+  { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years', tier: 1 },
   { name: 'Amnesty International', url: 'https://www.amnesty.org/en/latest/news/?topic=jimmy-lai', tier: 1 },
-  { name: 'Reporters Without Borders', url: 'https://rsf.org/en/jimmy-lai', tier: 1 },
+  { name: 'Reporters Without Borders', url: 'https://rsf.org/en/2000-days-behind-bars-time-running-out-jimmy-lai', tier: 1 },
   { name: 'US State Department', url: 'https://www.state.gov/', tier: 1 },
   { name: 'Tom Lantos Human Rights Commission', url: 'https://humanrightscommission.house.gov/', tier: 1 },
 ];
@@ -372,7 +380,7 @@ export default function JimmyLaiProfile() {
               <p className="text-sm text-slate-300">
                 On <strong>December 15, 2025</strong>, three designated NSL judges (without jury) found Lai guilty on all charges.
                 On <strong>February 9, 2026</strong>, he was sentenced to <strong>20 years in prison</strong> — the harshest NSL sentence to date.
-                At 78, this is effectively a life sentence.
+                At 78, this is effectively a life sentence. In December 2026 he was reported to be in hospital; his condition is not confirmed.
               </p>
             </div>
 

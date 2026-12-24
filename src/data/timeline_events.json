@@ -611,22 +611,20 @@
   },
   {
     "id": 33,
-    "date": "2026-02-14",
-    "title": "Joshua Wong HK47 Appeal Dismissed",
+    "date": "2026-02-23",
+    "title": "Hong Kong 47: Court of Appeal Dismisses All 12 Appeals",
     "category": "hongkong",
     "significance": "high",
-    "description": "Hong Kong Court of Appeal upholds Joshua Wong's 4-year 8-month sentence in the HK47 mass subversion case.",
-    "details": "Wong's appeal against his conviction and sentence was dismissed alongside several co-defendants. The court ruled the original sentences were appropriate. Wong still faces a separate foreign collusion charge filed in June 2025 carrying a maximum penalty of life imprisonment, with the next hearing scheduled for March 6, 2026.",
-    "sentence": "4 years 8 months (upheld)",
-    "impact": "Appeals process exhausted for several HK47 defendants",
+    "description": "Hong Kong's Court of Appeal rejects the appeals of all 12 defendants who challenged their convictions or sentences in the Hong Kong 47 case.",
+    "details": "Former journalist Gwyneth Ho had sought only to overturn her conviction, and ten others, including Leung Kwok-hung and Owen Chow, appealed against both conviction and sentence. Wong Ji-yuet, who had pleaded guilty, appealed her sentence. The judges also upheld the acquittal of Lawrence Lau, which the government had challenged.",
+    "impact": "Eleven of the twelve went on to seek a final appeal, which the Court of Final Appeal allowed in December 2026",
     "sources": [
       "Hong Kong Free Press",
-      "Reuters",
-      "Amnesty International",
-      "BBC"
+      "The Independent"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2024/11/19/hong-kong-47-sentenced-crushing-blow-human-rights"
+      "Hong Kong Free Press": "https://hongkongfp.com/2026/02/23/breaking-court-rejects-appeals-of-all-12-activists-in-landmark-hong-kong-47-national-security-case/",
+      "The Independent": "https://www.independent.co.uk/news/hong-kong-beijing-joshua-wong-court-of-appeal-b2925457.html"
     }
   },
   {
@@ -689,25 +687,6 @@
     }
   },
   {
-    "id": 37,
-    "date": "2026-03-06",
-    "title": "Joshua Wong Foreign Collusion Case Transferred to High Court",
-    "category": "hongkong",
-    "significance": "high",
-    "description": "Joshua Wong's foreign collusion hearing held at High Court. Case formally transferred; next hearing September 5, 2026. Wong faces life imprisonment.",
-    "details": "Joshua Wong appeared in Hong Kong's High Court on March 6, 2026 for his foreign collusion charge under the National Security Law. The hearing was procedural — no verdict or plea was entered. The case was formally transferred from West Kowloon Magistrates' Courts to the High Court, indicating the prosecution is seeking a severe sentence. Wong remains in custody and did not apply for bail. The next hearing is scheduled for September 5, 2026. This case is separate from Wong's HK47 subversion conviction (4yr 8mo, appeal dismissed Feb 2026). If convicted, he faces a maximum sentence of life imprisonment.",
-    "impact": "High Court transfer signals severe prosecution; next hearing Sept 5, 2026",
-    "sources": [
-      "VOA Chinese",
-      "Amnesty International",
-      "Hong Kong Free Press"
-    ],
-    "source_urls": [
-      "https://www.voachinese.com/a/hong-kong-pro-democracy-activist-joshua-wong-accused-of-collusion-with-foreign-forces-appeared-in-court-again-20250808/8054907.html",
-      "https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/"
-    ]
-  },
-  {
     "id": 38,
     "date": "2026-03-07",
     "title": "Jimmy Lai Confirms He Will Not Appeal NSL Sentence",
@@ -766,6 +745,24 @@
     }
   },
   {
+    "id": 42,
+    "date": "2026-09-02",
+    "title": "Joshua Wong Pleads Guilty to Foreign Collusion",
+    "category": "hongkong",
+    "significance": "high",
+    "description": "Joshua Wong pleads guilty at Hong Kong's High Court to conspiracy to collude with foreign forces, his second National Security Law conviction.",
+    "details": "Wong was charged in June 2025, while serving 4 years and 8 months in the Hong Kong 47 case, with conspiring with exiled activist Nathan Law and others to ask foreign countries to impose sanctions. The case moved from the magistrates' court to the High Court in May 2026, under reporting restrictions. He had been due for release in January 2027.",
+    "impact": "Exposed him to a sentence of up to life imprisonment, months before he was due to be freed",
+    "sources": [
+      "Hong Kong Free Press",
+      "Hong Kong Watch"
+    ],
+    "source_urls": {
+      "Hong Kong Free Press": "https://hongkongfp.com/2026/09/02/breaking-jailed-hong-kong-pro-democracy-campaigner-joshua-wong-pleads-guilty-to-foreign-collusion-charge/",
+      "Hong Kong Watch": "https://www.hongkongwatch.org/all-posts/2026/9/2/joshua-wong-joshua-wong-pleads-guilty-in-second-hong-kong-national-security-law-trial"
+    }
+  },
+  {
     "id": 41,
     "date": "2026-09-11",
     "title": "Tiananmen Vigil Organisers Jailed for Subversion",
@@ -784,5 +781,44 @@
       "https://hongkongfp.com/2026/09/11/hong-kong-tiananmen-vigil-activists-sentenced-up-to-7-years-3-months-for-inciting-subversion/",
       "https://www.france24.com/en/asia-pacific/20260911-hong-kong-court-sentences-tiananmen-vigil-activists-to-between-5-and-7-years-in-jail"
     ]
+  },
+  {
+    "id": 43,
+    "date": "2026-11-05",
+    "title": "Joshua Wong Sentenced to 10 More Years",
+    "category": "hongkong",
+    "significance": "critical",
+    "description": "Hong Kong's High Court sentences Joshua Wong to 10 years for conspiracy to collude with foreign forces, two months before he was due for release.",
+    "details": "Judge William Tam found the offence to be of a \"grave nature\", which carries a minimum of 10 years under the National Security Law. He started from 13 years and reduced it for the guilty plea and mitigation. About two months run concurrently with Wong's Hong Kong 47 sentence. Human Rights Watch says he faces imprisonment until late 2036, when he will be 40; he has been in custody since he was 24. He filed an appeal on December 3, 2026.",
+    "sentence": "10 years",
+    "impact": "Human Rights Watch describes a tactic of stacking charges against influential pro-democracy leaders to prolong their detention",
+    "sources": [
+      "Human Rights Watch",
+      "Al Jazeera",
+      "Hong Kong Free Press"
+    ],
+    "source_urls": {
+      "Human Rights Watch": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
+      "Al Jazeera": "https://www.aljazeera.com/news/2026/11/5/hong-kong-democracy-activist-joshua-wong-sentenced-to-10-years-in-jail",
+      "Hong Kong Free Press": "https://hongkongfp.com/2026/12/04/jailed-hong-kong-activist-joshua-wong-files-appeal-against-10-year-national-security-sentence-for-foreign-collusion/"
+    }
+  },
+  {
+    "id": 44,
+    "date": "2026-12-24",
+    "title": "Hong Kong 47: Top Court Agrees to Hear Final Appeal",
+    "category": "hongkong",
+    "significance": "high",
+    "description": "The Court of Final Appeal gives 11 jailed democrats permission to appeal against their subversion convictions. The hearing is set for April 7, 2027.",
+    "details": "The Appeal Committee allowed four of the five legal questions raised, including what \"unlawful means\" covers under the National Security Law. It refused the question on non-intervention in the legislature, rejected claims of \"substantial and grave injustice\", and refused Owen Chow and Raymond Chan permission to appeal against their sentences. The 11 are Clarisse Yeung, Helena Wong, Owen Chow, Winnie Yu, Gwyneth Ho, Lam Cheuk-ting, Gordon Ng, Cheng Tat-hung, Kalvin Ho, Raymond Chan and Leung Kwok-hung. They remain in prison.",
+    "impact": "The first time Hong Kong's top court will rule on the subversion offence that jailed the city's democratic opposition",
+    "sources": [
+      "Hong Kong Free Press",
+      "AFP"
+    ],
+    "source_urls": {
+      "Hong Kong Free Press": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
+      "AFP": "https://www.yahoo.com/news/world/articles/11-hong-kong-democracy-activists-025424982.html"
+    }
   }
 ]

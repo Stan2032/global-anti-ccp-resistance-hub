@@ -40,14 +40,16 @@
           "trial_start": "2023-02-06",
           "verdict_date": "2024-05-30",
           "sentencing_date": "2024-11-19",
-          "appeal_dismissed": "2026-02-23"
+          "appeal_dismissed": "2026-02-23",
+          "final_appeal_leave": "2026-12-24",
+          "final_appeal_hearing": "2027-04-07"
         },
-        "outcome": "Of the 47 charged, 45 were convicted and two acquitted. Wong sentenced to 4 years 8 months. On February 23, 2026 the Court of Appeal dismissed the appeals of all 12 defendants who had appealed.",
+        "outcome": "Of the 47 charged, 45 were convicted and two acquitted. Wong sentenced to 4 years 8 months. On February 23, 2026 the Court of Appeal dismissed the appeals of all 12 defendants who had appealed. On December 24, 2026 the Court of Final Appeal gave 11 of them permission to appeal against their convictions, with a hearing set for April 7, 2027.",
         "significance": "Largest NSL prosecution. Effectively criminalized the democratic primary election process.",
         "related_persons": ["Benny Tai", "Claudia Mo", "Au Nok-hin"],
         "international_response": "Widespread international condemnation. US, UK, EU, Australia issued joint statements. Multiple defendants designated political prisoners by international organizations.",
-        "source_url": "https://hongkongfp.com/2026/02/23/breaking-court-rejects-appeals-of-all-12-activists-in-landmark-hong-kong-47-national-security-case/",
-        "last_verified": "2026-10-13"
+        "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },
@@ -63,14 +65,16 @@
         "status": "CONVICTED",
         "key_dates": {
           "charge_date": "2025-06-06",
-          "guilty_plea": "2026-09-02"
+          "guilty_plea": "2026-09-02",
+          "sentencing_date": "2026-11-05",
+          "appeal_filed": "2026-12-03"
         },
-        "outcome": "Pleaded guilty on September 2, 2026 at the High Court, his second National Security Law conviction. Sentencing pending with no date set; the offence carries a maximum of life imprisonment.",
-        "significance": "Second NSL prosecution of Wong while still serving HK47 sentence. Maximum penalty: life imprisonment.",
+        "outcome": "Pleaded guilty on September 2, 2026 at the High Court and was sentenced on November 5, 2026 to 10 years, of which about two months run concurrently with his Hong Kong 47 sentence. The judge found the offence to be of a \"grave nature\", which carries a 10-year minimum. Wong filed an appeal on December 3, 2026.",
+        "significance": "Second NSL conviction of Wong while still serving his HK47 sentence, two months before he was due for release. He is expected to be held until late 2036.",
         "related_persons": [],
         "international_response": "UK Foreign Secretary condemned the charge. US State Department called for all political prisoners to be released.",
-        "source_url": "https://hongkongfp.com/2026/09/02/breaking-jailed-hong-kong-pro-democracy-campaigner-joshua-wong-pleads-guilty-to-foreign-collusion-charge/",
-        "last_verified": "2026-10-13"
+        "source_url": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
+        "last_verified": "2026-12-24"
       },
       "error": ""
     },

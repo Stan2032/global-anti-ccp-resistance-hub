@@ -74,7 +74,7 @@ const TESTIMONIALS = [
     duration: '8:15',
     source: 'PBS Frontline',
     sourceUrl: 'https://www.pbs.org/wgbh/frontline/documentary/hong-kongs-fight-for-freedom/',
-    description: 'Pro-democracy activist speaks about the erosion of Hong Kong freedoms before his imprisonment. Currently serving 4 years 8 months for subversion, facing separate foreign collusion charge carrying life imprisonment.',
+    description: 'Pro-democracy activist speaks about the erosion of Hong Kong freedoms before his imprisonment. He has been jailed for 4 years 8 months for subversion and, in November 2026, for a further 10 years for foreign collusion.',
     consentVerified: true,
     consentNote: 'Interview conducted before imprisonment; part of PBS Frontline documentary',
     contentWarning: 'Political persecution, imprisonment of activists',

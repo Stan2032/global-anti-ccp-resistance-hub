@@ -38,7 +38,7 @@ const PROFILE = {
   nationality: 'Chinese (Hong Kong permanent resident)',
   status: 'IMPRISONED',
   currentLocation: 'Stanley Prison, Hong Kong',
-  sentence: '4 years and 8 months for subversion (Hong Kong 47). Pleaded guilty September 2, 2026 to conspiracy to collude with foreign forces; sentencing pending, maximum life imprisonment.',
+  sentence: '4 years and 8 months for subversion (Hong Kong 47); 10 years for conspiracy to collude with foreign forces (November 5, 2026), of which about two months run concurrently. Expected to be held until late 2036.',
   occupation: 'Pro-Democracy Activist, Student Leader, Former Secretary-General of Demosistō',
 };
 
@@ -166,6 +166,14 @@ const TIMELINE = [
     category: 'political',
   },
   {
+    date: '2020-11-23',
+    year: '2020',
+    title: 'Remanded in custody',
+    detail: 'Pleaded guilty to charges over the June 21, 2019 protest outside police headquarters and was remanded in custody with Agnes Chow and Ivan Lam. He has not been free since.',
+    category: 'persecution',
+    sourceUrl: 'https://hongkongfp.com/2020/11/23/breaking-3-hong-kong-activists-incl-joshua-wong-remanded-in-custody-over-2019-demo-sentencing-next-wed/',
+  },
+  {
     date: '2020-12-02',
     year: '2020',
     title: 'Sentenced to 13.5 months for unauthorized assembly',
@@ -177,7 +185,7 @@ const TIMELINE = [
     date: '2021-02-28',
     year: '2021',
     title: 'Arrested in mass "Hong Kong 47" sweep',
-    detail: 'Along with 46 other pro-democracy activists, politicians, and organizers, arrested and charged with "conspiracy to commit subversion" under the National Security Law for participating in the July 2020 democratic primary. Most were denied bail. Wong has been in continuous detention since this date.',
+    detail: 'Along with 46 other pro-democracy activists, politicians, and organizers, arrested and charged with "conspiracy to commit subversion" under the National Security Law for participating in the July 2020 democratic primary. Most were denied bail. Wong was already in prison: he has been in custody since November 23, 2020.',
     category: 'persecution',
     sourceUrl: 'https://www.amnesty.org/en/latest/news/2021/03/hong-kong-47-activists-charged-under-security-law-must-be-released/',
   },
@@ -206,28 +214,36 @@ const TIMELINE = [
     sourceUrl: 'https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/',
   },
   {
-    date: '2026-02-14',
+    date: '2026-05',
     year: '2026',
-    title: 'Appeal dismissed — HK47 convictions upheld',
-    detail: 'The Hong Kong Court of Appeal dismissed all appeals from the Hong Kong 47 mass NSL prosecution, upholding the convictions and sentences of all defendants including Wong\'s 4 years 8 months. This closes the last avenue for reducing his subversion sentence. Combined with the pending foreign collusion charge (which carries life imprisonment), his imprisonment could extend indefinitely.',
+    title: 'Foreign collusion case moved to the High Court',
+    detail: 'The case moved from the magistrates\' court to the High Court, where life imprisonment can be imposed. Reporting on the committal and transfer proceedings was heavily restricted.',
     category: 'persecution',
-    sourceUrl: 'https://www.independent.co.uk/news/hong-kong-beijing-joshua-wong-court-of-appeal-b2925457.html',
-  },
-  {
-    date: '2026-03-06',
-    year: '2026',
-    title: 'Foreign collusion case hearing — High Court',
-    detail: 'Wong\'s foreign collusion case, transferred to the High Court where life imprisonment can be imposed, was scheduled for hearing, having been adjourned from earlier proceedings. He had not yet entered a plea. Amnesty International and international observers condemned the charge as designed to prolong his imprisonment indefinitely.',
-    category: 'persecution',
-    sourceUrl: 'https://www.thestandard.com.hk/hong-kong-news/article/317446/Joshua-Wongs-foreign-collusion-case-adjourned-to-March-next-year',
+    sourceUrl: 'https://www.hongkongwatch.org/all-posts/2026/9/2/joshua-wong-joshua-wong-pleads-guilty-in-second-hong-kong-national-security-law-trial',
   },
   {
     date: '2026-09-02',
     year: '2026',
     title: 'Pleaded guilty to foreign collusion',
-    detail: 'Pleaded guilty at the High Court to conspiracy to collude with foreign forces — his second National Security Law conviction. Judge William Tam adjourned sentencing with no date set; the maximum is life imprisonment. Wong was originally due for release in January 2027, before this case was brought, and will not receive remission on his earlier sentence.',
+    detail: 'Pleaded guilty at the High Court to conspiracy to collude with foreign forces — his second National Security Law conviction. The maximum is life imprisonment. Wong was originally due for release in January 2027, before this case was brought.',
     category: 'persecution',
     sourceUrl: 'https://hongkongfp.com/2026/09/02/breaking-jailed-hong-kong-pro-democracy-campaigner-joshua-wong-pleads-guilty-to-foreign-collusion-charge/',
+  },
+  {
+    date: '2026-11-05',
+    year: '2026',
+    title: 'Sentenced to 10 more years',
+    detail: 'Sentenced to 10 years for conspiracy to collude with foreign forces, two months before he was due for release. Judge William Tam found the offence to be of a "grave nature", which carries a minimum of 10 years, and reduced a 13-year starting point for the guilty plea and mitigation. About two months run concurrently with the Hong Kong 47 sentence. Human Rights Watch says he faces imprisonment until late 2036, when he will be 40.',
+    category: 'persecution',
+    sourceUrl: 'https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison',
+  },
+  {
+    date: '2026-12-03',
+    year: '2026',
+    title: 'Appealed the 10-year sentence',
+    detail: 'Filed an appeal against the 10-year term. The court document does not say which part of the sentence he wants reviewed, and no hearing date has been reported.',
+    category: 'persecution',
+    sourceUrl: 'https://hongkongfp.com/2026/12/04/jailed-hong-kong-activist-joshua-wong-files-appeal-against-10-year-national-security-sentence-for-foreign-collusion/',
   },
 ];
 
@@ -245,8 +261,8 @@ const CHARGES = [
     law: 'National Security Law, Article 29',
     filed: 'June 6, 2025',
     verdict: 'GUILTY PLEA — September 2, 2026 (High Court)',
-    sentence: 'Sentencing adjourned, no date set — maximum LIFE IMPRISONMENT',
-    detail: 'Accused of conspiring with Nathan Law (now in exile in the UK) and "other persons unknown" to encourage foreign countries or organizations to impose sanctions on Hong Kong or China between July and November 2020. Case transferred to the High Court where life imprisonment can be imposed. Amnesty International called these charges "designed to prolong his stay behind bars" and prevent his scheduled January 2027 release.',
+    sentence: '10 years (November 5, 2026) — appeal filed December 3, 2026',
+    detail: 'Accused of conspiring with Nathan Law (now in exile in the UK) and "other persons unknown" to encourage foreign countries or organizations to impose sanctions on Hong Kong or China. Human Rights Watch says the prosecution relied heavily on lobbying and media work from before the National Security Law took effect. The judge found the offence to be of a "grave nature", which carries a minimum of 10 years. In June 2025 Amnesty International called the charge "designed to prolong his stay behind bars".',
   },
 ];
 
@@ -289,6 +305,11 @@ const INTERNATIONAL_RESPONSES = [
     response: 'European Parliament passed multiple resolutions condemning the erosion of Hong Kong\'s autonomy and calling for sanctions on officials responsible for the crackdown.',
   },
   {
+    entity: 'Human Rights Watch',
+    response: 'Called the November 2026 sentence "cruel and unjust" and said governments should impose targeted sanctions on the officials responsible.',
+    sourceUrl: 'https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison',
+  },
+  {
     entity: 'Amnesty International',
     response: 'Called June 2025 collusion charges against Wong "designed to prolong his stay behind bars" and demanded his immediate release as a prisoner of conscience.',
     sourceUrl: 'https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/',
@@ -313,6 +334,9 @@ const AWARDS = [
 ];
 
 const SOURCES = [
+  { name: 'Human Rights Watch — sentence (November 2026)', url: 'https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison', tier: 1 },
+  { name: 'Al Jazeera — sentence (November 2026)', url: 'https://www.aljazeera.com/news/2026/11/5/hong-kong-democracy-activist-joshua-wong-sentenced-to-10-years-in-jail', tier: 1 },
+  { name: 'Hong Kong Free Press — appeal (December 2026)', url: 'https://hongkongfp.com/2026/12/04/jailed-hong-kong-activist-joshua-wong-files-appeal-against-10-year-national-security-sentence-for-foreign-collusion/', tier: 2 },
   { name: 'Hong Kong Free Press — guilty plea (September 2026)', url: 'https://hongkongfp.com/2026/09/02/breaking-jailed-hong-kong-pro-democracy-campaigner-joshua-wong-pleads-guilty-to-foreign-collusion-charge/', tier: 2 },
   { name: 'Amnesty International', url: 'https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/', tier: 1 },
   { name: 'BBC News', url: 'https://www.bbc.com/news/articles/cx2l4eynl4zo', tier: 1 },
@@ -343,7 +367,7 @@ const CATEGORY_COLORS: Record<string, { bg: string; text: string; label: string 
 export default function JoshuaWongProfile() {
   const { now } = useClock();
 
-  const daysDetained = Math.floor((now.getTime() - new Date('2021-02-28').getTime()) / (1000 * 60 * 60 * 24));
+  const daysDetained = Math.floor((now.getTime() - new Date('2020-11-23').getTime()) / (1000 * 60 * 60 * 24));
 
   return (
     <div className="max-w-5xl mx-auto space-y-8">
@@ -371,7 +395,7 @@ export default function JoshuaWongProfile() {
             <div className="flex flex-wrap gap-2 mb-4">
               <span className="px-3 py-1 rounded-full text-xs font-bold bg-red-600 text-white animate-pulse">{PROFILE.status}</span>
               <span className="px-3 py-1 rounded-full text-xs font-semibold bg-orange-900/60 text-orange-300 border border-orange-700">
-                SECOND NSL CONVICTION — FACES LIFE
+                SECOND NSL SENTENCE — 10 MORE YEARS
               </span>
               <span className="px-3 py-1 rounded-full text-xs bg-[#111820] text-slate-300">
                 Age {calculateAge(PROFILE.birthDate, undefined, now)}
@@ -443,10 +467,10 @@ export default function JoshuaWongProfile() {
             <div className="bg-red-900/20 border border-red-700/50 p-4">
               <h3 className="text-sm font-semibold text-red-300 mb-2">⚠️ Current Legal Situation</h3>
               <p className="text-sm text-slate-300">
-                Wong is serving a 4 year 8 month sentence for subversion. On September 2, 2026 he pleaded guilty to conspiracy to collude with
-                foreign forces, which carries a maximum penalty of <strong className="text-red-400">life imprisonment</strong>; sentencing has been
-                adjourned with no date set. He was due for release in January 2027, and will not receive remission on his earlier sentence.
-                Amnesty International called the charge "designed to prolong his stay behind bars".
+                On November 5, 2026 Wong was sentenced to <strong className="text-red-400">10 years</strong> for conspiracy to collude with
+                foreign forces, on top of 4 years and 8 months for subversion. About two months of the two sentences overlap. He had been due
+                for release in January 2027; Human Rights Watch says he now faces imprisonment until late 2036. He filed an appeal on
+                December 3, 2026.
               </p>
             </div>
 

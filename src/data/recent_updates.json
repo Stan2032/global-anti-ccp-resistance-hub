@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-24-jimmy-lai-hospital",
+    "date": "2026-12-24",
+    "category": "data",
+    "title": "Jimmy Lai reported in hospital",
+    "description": "His record, profile and alert now cover the December 22 reports that he was moved from prison to Queen Mary Hospital. The authorities have not confirmed his condition.",
+    "relatedPage": "/profiles/jimmy-lai"
+  },
+  {
+    "id": "2026-12-24-huang-xueqin-released",
+    "date": "2026-12-24",
+    "category": "data",
+    "title": "Sophia Huang Xueqin released, whereabouts unknown",
+    "description": "The journalist left prison on September 18, 2026 after five years. Friends said a week later that they still could not reach her.",
+    "relatedPage": "/prisoners"
+  },
+  {
+    "id": "2026-12-24-joshua-wong-sentenced",
+    "date": "2026-12-24",
+    "category": "data",
+    "title": "Joshua Wong: sentenced to 10 more years",
+    "description": "His record, profile and alert now show the 10-year sentence of November 5, 2026 and the appeal he filed on December 3. We also corrected an entry saying he had appealed in the Hong Kong 47 case (he did not), and the date his case moved to the High Court (May 2026, not March 6).",
+    "relatedPage": "/profiles/joshua-wong"
+  },
+  {
+    "id": "2026-12-24-hk47-final-appeal",
+    "date": "2026-12-24",
+    "category": "data",
+    "title": "Hong Kong 47: top court to hear a final appeal",
+    "description": "The Court of Final Appeal gave 11 jailed democrats, including Gwyneth Ho and Leung Kwok-hung, permission to appeal against their convictions. The hearing is set for April 7, 2027.",
+    "relatedPage": "/prisoners"
+  },
+  {
     "id": "session-264-data-refresh",
     "date": "2026-03-10",
     "category": "data",

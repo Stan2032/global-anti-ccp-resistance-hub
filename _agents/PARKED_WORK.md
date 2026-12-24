@@ -184,14 +184,17 @@ while the site said "case ongoing", and the Hong Kong 47 appellants' records
 eight months behind.
 
 **Waiting on a source** (check these first next time):
-- **Gwyneth Ho, Leung Kwok-hung:** the 10 August 2026 Court of Appeal
-  certificates for a Court of Final Appeal bid. HKFP reports them; a second
-  Tier 1–2 source, or the judgment itself, is still needed.
-- **Sophia Huang Xueqin:** release unconfirmed since her term ended on
-  18 September 2026.
+- **Gwyneth Ho, Leung Kwok-hung (Hong Kong 47):** the Court of Final Appeal
+  hears their appeal on 7 April 2027. Leave was granted on 24 December 2026.
+- **Jimmy Lai:** reported in hospital on 22 December 2026, on unnamed
+  sources. Neither the authorities nor his family had confirmed it by
+  24 December. Check this one first.
+- **Sophia Huang Xueqin:** released on 18 September 2026 (Amnesty, RFI). No
+  report yet of anyone reaching her.
 - **Kwok Yin-sang:** his 8-month term ends by late October 2026 at the latest.
   Release unconfirmed.
-- **Joshua Wong:** sentencing for foreign collusion pending, no date set.
+- **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
+  3 December, no hearing date.
 - **Cardinal Zen:** the trustees' bid at the Court of Final Appeal.
 - **Tam Tak-chi:** a release projected for March 2027 by a non-Tier tracker.
 - **Tashi Wangchuk (status in doubt):** the sources conflict on whether he is

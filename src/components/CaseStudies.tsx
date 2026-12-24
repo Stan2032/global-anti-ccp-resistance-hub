@@ -68,7 +68,7 @@ const caseStudies = [
       { action: 'Support HKDC', link: 'https://hongkongdc.org', description: 'Hong Kong Democracy Council advocacy' },
     ],
     sources: [
-      { name: 'BBC', url: 'https://www.bbc.com/news/world-asia-china-53742956' },
+      { name: 'CBC / AP', url: 'https://www.cbc.ca/lite/story/1.5680301' },
       { name: 'Hong Kong Free Press', url: 'https://hongkongfp.com/tag/jimmy-lai/' },
       { name: 'Committee to Protect Journalists', url: 'https://cpj.org/data/people/jimmy-lai/' },
     ],

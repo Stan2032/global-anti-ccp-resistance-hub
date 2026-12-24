@@ -244,11 +244,18 @@ describe('Profile Pages — agree with the verified prisoner records', () => {
     expect(page).not.toMatch(/On trial|ON TRIAL|If Chow is convicted|The court is considering/);
   });
 
-  it('Joshua Wong: pleaded guilty to collusion, sentencing pending', () => {
+  it('Joshua Wong: sentenced to 10 more years for collusion, appeal filed', () => {
     const page = text(<JoshuaWongProfile />);
-    expect(page).toContain('On September 2, 2026 he pleaded guilty to conspiracy to collude with foreign forces');
-    expect(page).toContain('Pleaded guilty to foreign collusion');
-    expect(page).not.toMatch(/He has not entered a plea|PENDING|simultaneously facing new/);
+    expect(page).toContain('On November 5, 2026 Wong was sentenced to 10 years for conspiracy to collude with foreign forces');
+    expect(page).toContain('He filed an appeal on December 3, 2026.');
+    expect(page).not.toMatch(/He has not entered a plea|PENDING|simultaneously facing new|no date set|FACES LIFE/);
+    // He was not among the Hong Kong 47 defendants who appealed.
+    expect(page).not.toMatch(/Appeal dismissed/i);
+  });
+
+  it('Jimmy Lai: the hospital report is not stated as confirmed', () => {
+    const page = text(<JimmyLaiProfile />);
+    expect(page).toContain('In December 2026 he was reported to be in hospital; his condition is not confirmed.');
   });
 
   it('Gao Zhisheng: seized by police, not "last seen"', () => {
