@@ -1,14 +1,14 @@
 {
   "handoff": {
-    "version": "41.0",
-    "date": "2026-10-13T19:30:00Z",
+    "version": "42.0",
+    "date": "2026-12-24T16:00:00Z",
     "repository": "Stan2032/global-anti-ccp-resistance-hub",
     "repository_path": "(varies by environment — do not hardcode)",
     "sessions_completed": 281,
     "state": "MERGE_READY",
     "trust_level": "HIGH",
     "verification_rate": 0.99,
-    "supersedes": "AGENT_HANDOFF.json (v40.0)",
+    "supersedes": "AGENT_HANDOFF.json (v41.0)",
     "next_agent_prompt": "_agents/NEXT_AGENT_PROMPT.md"
   },
   "critical_reads": [
@@ -921,6 +921,34 @@
       "P11: 169 cited links return 404 (npm run check:links); re-source each from a page actually opened, never a guessed slug",
       "P4 stays parked (a build-time feed snapshot means serialising it for hydration and fetching at build time)",
       "P6 length, the /prisoners double listing, the recent_updates feed and the snake_case headings are owner calls"
+    ]
+  },
+  "owner_decisions_2026_10_22": {
+    "date": "2026-10-22",
+    "summary": "The owner took the agent's recommendation on every open question (QUESTIONS_FOR_HUMANS.md, Answered). Six decisions shipped, one commit each; see docs/MODERNIZATION.md section 20.",
+    "shipped": [
+      "Q23: the Uyghur detention figure reads 'more than a million detained since 2017, estimates up to 1.8 million', in all ten places (5096587)",
+      "Q21: the unwritten course outlines and educational_modules.json removed (6c7fb71)",
+      "Q20: the toolkit offers the seven letter templates as plain-text downloads (src/data/letterTemplates.ts) and nothing that does not exist (9377cb3)",
+      "Q16: backend/ archived to the archive/backend branch and removed (0b98814)",
+      "Q26: recent_updates holds reader-facing changes only; two wrong entries removed; a test keeps developer wording out (44ab73f)",
+      "Q27: the Dashboard leads with alerts, figures and one call to action; the rest folded, 9,506 -> 3,249 px (edbcd66)"
+    ],
+    "owner_actions": [
+      "Q12 register a domain",
+      "Q14 disable GitHub Pages",
+      "Q15 say whether the forms are wanted",
+      "Q17 close the 15 Dependabot PRs after PR #74 merges",
+      "Q19 paste the BBC passages",
+      "Q24, Q25, Q28 new questions"
+    ],
+    "blocked": [
+      "TypeScript 7: typescript-eslint supports TypeScript <6.1.0"
+    ],
+    "next": [
+      "P7 'Waiting on a source' list, then the 53 overdue prisoner records and 17 legal cases",
+      "P11: re-source dead links only from pages actually opened",
+      "Push every step as soon as it passes: Q16, Q26 and Q27 were lost once with an old container and redone on 2026-12-24"
     ]
   }
 }

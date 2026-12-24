@@ -57,7 +57,7 @@ Biggest holders: `WorldThreatMap` (59 records), `SafetyChecklist` (47),
 `ConfuciusInstitutes` (40), `LegalResourcesHub` (33), `IPACMembers` (31),
 `ContactRepresentatives` (30), `ReadingList` (30), `DonationGuide` (29).
 
-Deferred by the owner on 2026-09-19 — confirm before starting.
+Deferred by the owner on 2026-09-19. Asked again on 2026-10-22 as Q24 (start with the audit?); wait for the answer.
 
 Two routes were offered: migrate into `src/data` with `source` and
 `last_verified` fields, or add provenance in place and extend the guards to
@@ -87,7 +87,7 @@ one found is in `docs/MODERNIZATION.md` §18.
 | **@vitejs/plugin-react** | 5.2 → 6.1 | **Done** (`c0cafdc`). |
 | **lucide-react** | 0.555 → 1.56 | **Done** (`51c11f9`). Brand icons are gone in 1.x: `Twitter` became `AtSign`. |
 | **TypeScript** | 5.9.3 → 7.x | **Blocked.** typescript-eslint supports TypeScript `>=4.8.4 <6.1.0` (checked 2026-10-13, TypeScript 7.0.2 is `latest`). Wait for typescript-eslint to widen its range, then check `tsgo` against it. |
-| **Tailwind** | 3.4.19 → 4.x | **Waiting on Q22.** Largest. v4 moves theme config into CSS, and **10 design-system tests assert on class names**. v4 also needs Safari 16.4, Chrome 111 or Firefox 128 and newer: decide which browsers readers in China need first. It is the only fix for the `braces` advisory that turns CI's audit red. |
+| **Tailwind** | 3.4.19 → 4.x | **Optional.** The audit job is green without it since 2026-12-24 (Q22). Largest. v4 moves theme config into CSS, and **10 design-system tests assert on class names**. v4 also needs Safari 16.4, Chrome 111 or Firefox 128 and newer: decide which browsers readers in China need first. |
 
 Tailwind 4 is the one worth pairing with a visible improvement rather than
 shipping as bare maintenance — the dashboard work in P6, say.
@@ -132,37 +132,11 @@ with the browser check, not by reasoning.
 
 ---
 
-## P6 — Dashboard length
-
-**Size:** medium · **Value:** medium (UX) · **Risk:** low, but it is a design call
-
-The Dashboard renders **9,151 px tall** on desktop — roughly twelve stacked
-sections. `TODO.md` sets the target at "3–5 key sections per page, not 10–15",
-and every other page was simplified to meet it. The Dashboard was cut from 8
-lazy components to 5, but the page kept growing around them.
-
-It is the first thing every visitor sees, and it currently asks them to
-scroll past nine screens to reach the footer.
-
-Suggestion, not a decision: promote the three or four things a first-time
-visitor needs — urgent alerts, the human-cost figures, one clear call to
-action — and move the rest behind the tab and expander patterns already used
-elsewhere in the app.
-
-The two smaller Dashboard faults that used to be listed here are fixed
-(`3421899`). The same alert no longer appears three times:
-`NotificationCenter` points to the alerts at the top of the page instead of
-listing them again. The quick-start tour no longer opens over the statistics:
-it opens by itself only at 1024 px and wider, and a launcher brings it back.
-The length is what remains, and it is the owner's design call.
-
----
-
 ## P7 — Content re-verification at scale
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**48 of 64** prisoner records, 18 of 25 legal cases, sanctions metadata and
+**53 of 64** prisoner records, 17 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -280,24 +254,9 @@ Related: the legal cases' case numbers.
 
 ## Small items
 
-- **`/prisoners` lists the same prisoners twice.** The card grid (every case,
-  15 open and the rest folded) and the status dashboard below it both list
-  the 64 records. Which to keep, or how to divide them, is an editorial call
-  for the owner.
 - **The threat map's region totals and its country lists disagree.** Europe
   states 54 stations, but its countries add up to 52; Asia Pacific states 28
   against 26. Checking which is right is content work (P7).
-- **The home page's `recent_updates` feed is six months stale and partly
-  internal.** Its newest entry is 10 March 2026, and it lists code changes
-  readers cannot use ("Centralized Logging Utility — structured,
-  environment-aware logging", "Timeline year overlap fix"). September's
-  verified corrections (Yu Wensheng released, Andy Li sentenced, Joshua Wong's
-  plea) are not in it. What the public changelog is for is the owner's call;
-  the recommendation is reader-facing changes only.
-- **Five panel headings are snake_case** (`recent_updates`,
-  `intelligence_overview`, `compare_regions`, `influence_network`,
-  `essential_tools`). It is the terminal look, but screen readers may read
-  the underscores aloud. A design decision, not a bug.
 - **Ren Zhiqiang's charges list leaves out abuse of power.** His verified
   record gives the sentence as "18 years for corruption, bribery,
   embezzlement of public funds, and abuse of power", and his page's header
@@ -316,6 +275,9 @@ Related: the legal cases' case numbers.
 
 | Item | Outcome |
 |---|---|
+| **P6 — Dashboard length** | **Done** (Q27, `edbcd66`). Alerts, the three figures, the urgent-case timer and one call to action are in view; the other seven sections are closed `<details>` under "More on this page". 9,506 → 3,249 px on desktop, 19,139 → 5,769 px at 390 px. |
+| Small item: `recent_updates` feed stale and partly internal | **Done** (Q26, `44ab73f`). Reader-facing changes only; 24 entries removed, 8 verified ones added, the rest rewritten for readers. |
+| Small items: `/prisoners` lists prisoners twice; snake_case panel headings | Moved to `QUESTIONS_FOR_HUMANS.md` as Q25 and Q28: both are the owner's call. |
 | Snapshot pre-rendering via headless Chromium | Rejected — Cloudflare Workers Builds has no browser. Findings in §12; `scripts/prerender-spike.mjs` deleted once the no-JS work finished. |
 | Move deployment to Cloudflare Pages | Rejected — Workers with static assets is Cloudflare's recommendation; the official migration runs Pages → Workers. See §15. |
 | **P5 — Bundle budget** | **Closed by the Vite 8 upgrade** (`c0cafdc`). The main chunk had been 339–341 KB against a 350 KB budget because the object-form `manualChunks` had never split React out: under Vite 7 the `vendor-react` chunk was empty and React sat in the main chunk. With the function form Vite 8 requires, React and the router get their own cacheable chunks: the main chunk is now **147 KB** and `vendor-react` 219 KB. First-load JavaScript is about the same gzipped (127.5 KB, from 125.7 KB), so this restored headroom under the budget; it did not make the site lighter. |

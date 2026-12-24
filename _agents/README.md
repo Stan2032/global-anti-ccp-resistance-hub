@@ -52,7 +52,7 @@ _agents/
 
 Site-running files remain in the project root:
 - `src/` — Frontend source code (React/Vite)
-- `backend/` — Backend server
+- `api/` — Cloudflare Workers API
 - `public/` — Static assets
 - `package.json`, `vite.config.js`, etc. — Build configuration
 - `README.md` — Project README

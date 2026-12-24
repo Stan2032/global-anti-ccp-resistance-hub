@@ -8,15 +8,15 @@
 >
 > | File | What it holds |
 > |---|---|
-> | `docs/MODERNIZATION.md` | The audit. 18 sections, including dead ends. §17 corrects §15 and §16; §18 is the site-quality sweep. |
+> | `docs/MODERNIZATION.md` | The audit. 20 sections, including dead ends. §17 corrects §15 and §16; §18 is the site-quality sweep; §20 the owner's decisions of 2026-10-22. |
 > | `_agents/PARKED_WORK.md` | P1-P10 and small items: scoped work not yet done (P1, P8, P9 and P10 are closed). **Pick from here.** |
-> | `_agents/QUESTIONS_FOR_HUMANS.md` | Q12 and Q14-Q21, open and awaiting the owner. |
+> | `_agents/QUESTIONS_FOR_HUMANS.md` | Answered 2026-10-22 (the owner took every recommendation). Open: Q15, Q19, Q24, Q25, Q28; Q12, Q14 and Q17 wait on owner actions. |
 > | `_agents/TODO.md` | Older task list; still useful, partly superseded. |
 >
 > **Corrections to claims below this banner:**
 > - "0 npm audit vulnerabilities" was true in March, decayed to 18 (1 critical,
 >   12 high), and is 0 again as of Session 281.
-> - "3714 tests across 201 files" is now **3,931 across 206** for `npm test`,
+> - "3714 tests across 201 files" is now **3,911 across 205** for `npm test`,
 >   plus the content-freshness tests run separately.
 > - "17 profile pages" — there are **16**.
 > - The quick-start path (`/home/runner/work/...`) is environment-specific.
@@ -71,7 +71,7 @@
 > fails until the person's profile page has been read against it.
 > Five of P3's seven major upgrades are done (ESLint 10, Vite 8, Vitest 5,
 > jsdom 30, lucide-react 1); TypeScript 7 waits on typescript-eslint and
-> Tailwind 4 on Q22 (`docs/MODERNIZATION.md` §19). Never read the clock while
+> Tailwind 4 is optional: Q22 is settled (`docs/MODERNIZATION.md` §19). Never read the clock while
 > rendering: take `now` from `useClock()` in `src/utils/ssr.ts`, because a
 > pre-rendered page is read long after it is built. **Never cite a URL you
 > have not opened**: 161 of 919 cited links led nowhere, most of them
@@ -121,7 +121,7 @@ The following has been accomplished:
 13. **Proper flags**: SVG flag components for East Turkestan and Tibet (replaced generic Lucide icons)
 14. **Agent documentation**: Organized `_agents/` folder with research/, planning/, archive/, thoughts/ subdirectories
 15. **CCP influence detection**: Centralized system in sourceLinks.js — 21 state media names + 13 domains in never-cite, 15 elevated-risk entries, 4 utility functions, 37 dedicated tests
-16. **Timeline**: 69 events from 1989-2026, all chronological gaps filled with Tier 1-2 sourced entries (includes Joshua Wong HK47 appeal dismissed, Jimmy Lai fraud conviction overturned, and first Article 23 family prosecution)
+16. **Timeline**: 69 events from 1989-2026, all chronological gaps filled with Tier 1-2 sourced entries (includes the Hong Kong 47 appeals, Jimmy Lai fraud conviction overturned, and first Article 23 family prosecution)
 17. **Simulated data cleanup**: fetchStatistics and fetchPoliticalPrisoners now derive from real JSON data. Dead feedValidator code removed. Dashboard uses honest labels. ALL 5/5 data migrations complete: PoliticalPrisoners, ForcedLaborTracker, DetentionFacilities, CCPOfficials, Timeline all read entirely from JSON.
 18. **Supabase integration**: @supabase/supabase-js client + service layer with graceful fallback. All 4 forms wired: IncidentReportForm, VolunteerSignup, NewsDigest, ContactForm. 4 tables (incident_reports, volunteer_signups, newsletter_subscribers, contact_messages) + RLS policies documented in SUPABASE_SETUP.md.
 19. **Deployment**: CLOUDFLARE_DEPLOY.md step-by-step guide. Stale pnpm-lock.yaml removed (was breaking Cloudflare Pages builds). CSP updated for *.supabase.co.
@@ -221,7 +221,6 @@ These are directives from the human owner. Follow them:
 │   ├── contexts/               # ThemeContext, LanguageContext (8 languages)
 │   ├── locales/                # i18n: en, zh-CN, zh-TW, vi, ko, ja, ug, bo
 │   └── test/                   # 201 Vitest test files (.test.ts/.test.tsx), 3714 tests
-├── backend/                    # Node.js/Express backend (NOT deployed yet)
 ├── tailwind.config.js          # Terminal color palette, animations
 ├── vite.config.js              # Build config with lazy loading
 └── public/                     # Static assets, _redirects, _headers

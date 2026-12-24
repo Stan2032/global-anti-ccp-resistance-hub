@@ -13,13 +13,13 @@
 | **0** | **Site served 217 chars without JS — and told at-risk readers to enable JS in Tor**, contradicting its own security guidance | **Critical (mission)** | ⚠️ Message fixed; pre-render is the real fix (§12) |
 | 1 | 18 npm vulnerabilities (1 critical, 12 high), incl. `react-router-dom`, which ships to users | **Critical** | ✅ Fixed — 0 remaining |
 | 2 | "Last updated" on the statistics dashboard rendered *today's date* regardless of data age | **High (integrity)** | ✅ Fixed |
-| 3 | A live, unhardened duplicate of the site at `stan2032.github.io` with 1 of 9 security headers | **High** | ⚠️ Needs owner decision |
+| 3 | A live, unhardened duplicate of the site at `stan2032.github.io` with 1 of 9 security headers | **High** | ⚠️ Owner chose to retire it (Q14); disabling Pages is a repository setting only the owner can change |
 | 4 | No CI ran tests, lint, typecheck or audit on any push or PR | **High** | ✅ Fixed |
 | 5 | All site content unverified for ~195 days; 9 freshness guards firing | **High (content)** | ⚠️ Needs re-verification |
-| 6 | `backend/` is undeployed, unreferenced dead code carrying 26 more vulnerabilities | Medium | ⚠️ Needs owner decision |
+| 6 | `backend/` is undeployed, unreferenced dead code carrying 26 more vulnerabilities | Medium | ✅ Archived to the `archive/backend` branch and removed (Q16, §20) |
 | 7 | Supabase is integrated in code but **no Supabase project exists** — all 4 forms are inert | Medium | ⚠️ Needs owner action |
 | 8 | Chow Hang-Tung's profile was missing from `sitemap.xml` — unindexed by search engines | Medium | ✅ Fixed |
-| 9 | 15 stale Dependabot PRs open since April–July | Low | ✅ 9 superseded; 6 are `backend/` |
+| 9 | 15 stale Dependabot PRs open since April–July | Low | ✅ 9 superseded; 6 are `backend/`, now archived. All 15 to close once this lands (Q17) |
 | 10 | 14,081 lines of content in 38 components, outside every freshness guard, the API and exports | Medium | 📋 Documented as deferred debt (§13) |
 
 ---
@@ -237,6 +237,9 @@ endpoints, live) and Supabase.
 history is preserved without the maintenance and audit burden. This deletes real
 work, so it is the owner's call, not mine.
 
+**Done (October 2026, Q16):** the owner chose to archive it. It is on the
+`archive/backend` branch and gone from `master` (`0b98814`); see §20.
+
 ### Supabase is wired to nothing
 
 The code is complete: `supabaseClient.ts`, `supabaseService.ts`, `AuthContext`,
@@ -316,9 +319,9 @@ Ranked by impact:
 2. **Decide on the github.io mirror** — retire, or re-host somewhere it can be
    hardened (§4).
 3. **Create the Supabase project** to make the four forms live (§7).
-4. **Decide on `backend/`** — delete or archive (§7).
-5. **Close the 6 `backend/` Dependabot PRs** if `backend/` goes. The other 9 are
-   superseded by §5 and can be closed once this lands.
+4. ~~**Decide on `backend/`**~~ — archived (§20).
+5. **Close the 15 Dependabot PRs** once this lands: 6 targeted `backend/`, now
+   archived, and the other 9 are superseded by §5.
 6. **Add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`** as Actions secrets
    if automatic deploys are wanted; the workflow skips cleanly without them.
 
@@ -1502,8 +1505,9 @@ with npm 12: npm 10 strips the `libc` fields from the native packages.
 | lucide-react 0.555 → 1.56 | `51c11f9` | 1.x dropped brand logos (`Twitter` became `AtSign`). One removed icon, `Chrome`, was imported but never drawn, and lint had not noticed: the TypeScript unused-vars rule ignored every capitalised name, a pattern meant for plain JavaScript, where core ESLint cannot see a component used in JSX. typescript-eslint can, so in `.ts` and `.tsx` the pattern only hid dead code. With it reduced to a leading underscore, lint found **79 unused names in 47 files**: icon imports, three components never rendered, an unused local interface in each of nine profile pages, and a `declare module 'react'` that typed `<style jsx>`, a Next.js idiom. All removed. |
 
 Two remain. **TypeScript 7** is blocked: typescript-eslint supports TypeScript
-below 6.1. **Tailwind 4** waits on Q22. It is the only fix for the dev-only
-`braces` advisory that keeps CI's audit job red, and it needs a decision on
+below 6.1. **Tailwind 4** is optional since December 2026, when the `braces` advisory
+stopped appearing (Q22). In October it was the only fix for the dev-only
+`braces` advisory that kept CI's audit job red. Moving to it still needs a decision on
 which browsers readers in China use.
 
 The lesson: **an upgrade is an audit.** Two of the
@@ -1511,3 +1515,30 @@ three upgrades exposed a configuration that had been silently doing nothing
 for months: a chunk split that split nothing, and a lint rule that ignored
 the names it was meant to check. Neither failed anything until a major
 version refused the old form.
+
+---
+
+## 20. The owner's decisions (22 October 2026)
+
+The owner took the agent's recommendation on every open question. One commit
+per decision, each with lint, typecheck, the full suite and the build; the two
+that change pages were also checked in Chromium with JavaScript on and off.
+
+| Q | Decision | Commit | What changed |
+|---|---|---|---|
+| Q23 | The Uyghur detention figure should say what its sources support | `5096587` | "1–1.8 million currently detained" became "more than a million detained since 2017, estimates up to 1.8 million". Zenz (2019), whose study the range comes from, gives 900,000 as a minimum and 1.8 million as a "speculative upper limit", and nobody has a current count. Ten places repeated the old wording; all now match. |
+| Q21 | Drop the course outlines nobody wrote | `6c7fb71` | The `/education` outlines and `educational_modules.json` are gone. |
+| Q20 | List a toolkit resource only once its file exists | `9377cb3` | The toolkit listed twenty files with sizes and Download buttons, and none existed. It now offers the seven letter templates, moved to `src/data/letterTemplates.ts`, as plain-text downloads that work without JavaScript. |
+| Q16 | Archive `backend/` | `0b98814` | 36 files moved to the `archive/backend` branch; README, setup guides, ESLint and `.gitignore` no longer refer to them. |
+| Q26 | The recent-updates feed shows reader-facing changes only | `44ab73f` | Internal audits, test counts and superseded notes removed (24 entries). One entry cited a UN report that could not be found, and one said Joshua Wong's appeal was dismissed when he never appealed: removed, and replaced with the HK 47 appeals judgment. Eight verified updates added, tool entries rewritten for readers, and a test keeps developer wording out. |
+| Q27 | The Dashboard leads with alerts, figures and one call to action | `edbcd66` | 9,506 → 3,249 px on desktop and 19,139 → 5,769 px at 390 px. The other seven sections are closed `<details>`, so they open without JavaScript. The figures and detention dates, which were blank without JavaScript, now show. |
+
+**Redone in December.** Q16, Q26, Q27 and these notes were finished in October
+but not pushed, and were lost when the session moved to a new container. They
+were redone on 24 December from the session log, so their commits date from
+then. Push each step as soon as it passes.
+
+Still with the owner: a domain (Q12), disabling GitHub Pages (Q14), whether
+the forms are wanted (Q15), closing the Dependabot PRs after the merge (Q17),
+the BBC text for Ziawudun's quotes (Q19), and three new questions (Q24, Q25,
+Q28). Q18 is agents re-verifying content, which continues.
