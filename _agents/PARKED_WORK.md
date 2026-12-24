@@ -182,10 +182,11 @@ grown to a fifth of a file that every reader downloads.
   appears.
 - **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
   3 December, no hearing date.
-- **`ChinaExitBan.tsx` (do this next):** its list is written into the component
-  and has no dates. It shows Cheng Lei as IMPRISONED, though she was reported
-  freed in October 2023, and Haze Fan as DETAINED. Check every entry against
-  sources and the prisoner records.
+- **`ChinaExitBan.tsx`:** every entry checked 24 December 2026; the date is on
+  the page. Removed "Liu Kai" and "Dominic Barton (family)": no source found.
+  Not found: whether Ian Stones has been freed. Yu Wensheng's family was stopped
+  from leaving in June 2026 according to Amnesty; add it once a second Tier 1-2
+  source is found.
 - **Xu Zhiyong:** re-verified 24 December 2026. His sister says four guards
   carried him out of a 24 November 2026 visit, and his partner Li Qiaochu says
   blurred vision in his right eye was still untreated on 22 December. Both

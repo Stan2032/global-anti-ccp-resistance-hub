@@ -15,13 +15,25 @@ const ChinaExitBan = () => {
   const exitBanCases = [
     {
       category: 'foreign_nationals',
-      name: 'Liu Kai',
-      nationality: '🇺🇸 American',
-      occupation: 'Businessman',
-      detained_since: '2018',
+      name: 'Gao Zhen\'s wife and son',
+      nationality: '🇨🇳 Chinese (wife), foreign national (son)',
+      occupation: 'Family of a jailed artist',
+      detained_since: '2024',
       status: 'EXIT BAN',
-      description: 'American businessman prevented from leaving China over business dispute. Held for over 5 years.',
-      source: 'Safeguard Defenders'
+      description: 'Artist Gao Zhen, a US permanent resident, was detained in August 2024 and sentenced to three years in August 2026 over sculptures of Mao. His wife has been barred from leaving on "national security" grounds, so their young son cannot leave either.',
+      source: 'Amnesty International',
+      sourceUrl: 'https://www.amnesty.org.uk/latest/china-maximum-sentence-for-artist-gao-zhen-is-an-assault-on-artistic-freedom/'
+    },
+    {
+      category: 'foreign_nationals',
+      name: 'Michael Kovrig',
+      nationality: '🇨🇦 Canadian',
+      occupation: 'Former diplomat',
+      detained_since: '2018',
+      status: 'RELEASED 2021',
+      description: 'Detained days after Canada arrested Huawei executive Meng Wanzhou, in what was widely seen as retaliation. Flown home hours after her case was dropped.',
+      source: 'CBC News',
+      sourceUrl: 'https://www.cbc.ca/lite/story/1.6189640'
     },
     {
       category: 'foreign_nationals',
@@ -30,78 +42,86 @@ const ChinaExitBan = () => {
       occupation: 'Student',
       detained_since: '2018',
       status: 'RELEASED 2021',
-      description: 'American student held with his mother to pressure his father to return to China. Released after 3 years.',
-      source: 'New York Times'
+      description: 'Barred from leaving for more than three years with his sister Cynthia. Neither was accused of a crime. China wanted their father, a former bank official, to return and face fraud charges.',
+      source: 'Reuters via Inquirer',
+      sourceUrl: 'https://newsinfo.inquirer.net/1493997/us-citizens-blocked-from-leaving-china-return-home-after-three-years'
     },
     {
       category: 'foreign_nationals',
       name: 'Cynthia Liu',
       nationality: '🇺🇸 American',
-      occupation: 'Consultant',
+      occupation: 'Relative of a wanted man',
       detained_since: '2018',
       status: 'RELEASED 2021',
-      description: 'American held with her son to pressure her ex-husband. Classic hostage diplomacy case.',
-      source: 'New York Times'
-    },
-    {
-      category: 'foreign_nationals',
-      name: 'Dominic Barton (family)',
-      nationality: '🇨🇦 Canadian',
-      occupation: 'Ambassador\'s family',
-      detained_since: '2019',
-      status: 'THREATENED',
-      description: 'Canadian Ambassador\'s family members in China faced implicit threats during Meng Wanzhou case.',
-      source: 'Globe and Mail'
+      description: 'Victor Liu\'s sister, held under the same exit ban to put pressure on their father. Both flew home in September 2021.',
+      source: 'Reuters via Inquirer',
+      sourceUrl: 'https://newsinfo.inquirer.net/1493997/us-citizens-blocked-from-leaving-china-return-home-after-three-years'
     },
     {
       category: 'activists',
-      name: 'Yang Maodong (Guo Feixiong)',
-      nationality: '🇨🇳 Chinese',
-      occupation: 'Human Rights Lawyer',
-      detained_since: '2021',
+      name: 'John Cao (Cao Sanqiang)',
+      nationality: '🇨🇳 Chinese, US permanent resident',
+      occupation: 'Pastor',
+      detained_since: '2017',
       status: 'EXIT BAN',
-      description: 'Prominent human rights lawyer prevented from leaving to see dying wife in US. Wife died before he could leave.',
-      source: 'Amnesty International'
+      description: 'Finished a seven-year prison sentence in March 2024, but officials will not give him a passport or say why. He was diagnosed with late-stage prostate cancer in April 2026. He hopes to rejoin his family in the US and be treated there.',
+      source: 'US Congressional-Executive Commission on China',
+      sourceUrl: 'https://www.cecc.gov/publications/china-monitor/china-monitor-8'
+    },
+    {
+      category: 'activists',
+      name: 'Guo Feixiong (Yang Maodong)',
+      nationality: '🇨🇳 Chinese',
+      occupation: 'Writer and activist',
+      detained_since: '2021',
+      status: 'IMPRISONED',
+      description: 'Stopped at Shanghai airport in 2021 on his way to see his critically ill wife in the US. She died in January 2022 without seeing him again. He was sentenced to eight years in 2023 for "inciting subversion."',
+      source: 'Radio Free Asia',
+      sourceUrl: 'https://www.rfa.org/english/news/china/activist-sentenced-05112023150502.html'
     },
     {
       category: 'activists',
       name: 'Xu Zhiyong',
       nationality: '🇨🇳 Chinese',
-      occupation: 'Legal Scholar',
+      occupation: 'Legal scholar',
       detained_since: '2020',
       status: 'IMPRISONED',
-      description: 'Founder of New Citizens Movement. Sentenced to 14 years in 2023 for "subversion."',
-      source: 'Human Rights Watch'
+      description: 'Founder of the New Citizens\' Movement. Sentenced to 14 years in 2023 for "subversion."',
+      source: 'Human Rights Watch',
+      sourceUrl: 'https://www.hrw.org/news/2023/04/10/china-quash-convictions-prominent-rights-lawyers'
     },
     {
       category: 'activists',
       name: 'Ding Jiaxi',
       nationality: '🇨🇳 Chinese',
-      occupation: 'Human Rights Lawyer',
+      occupation: 'Human rights lawyer',
       detained_since: '2019',
       status: 'IMPRISONED',
-      description: 'Civil rights lawyer sentenced to 12 years for "subversion" in 2023.',
-      source: 'Amnesty International'
+      description: 'Sentenced to 12 years in 2023 for "subversion," in the same case as Xu Zhiyong.',
+      source: 'Amnesty International',
+      sourceUrl: 'https://www.amnesty.org/en/latest/news/2023/04/china-heavy-prison-sentences-for-human-rights-activists-disgraceful/'
     },
     {
       category: 'journalists',
       name: 'Haze Fan',
       nationality: '🇨🇳 Chinese',
-      occupation: 'Bloomberg Journalist',
+      occupation: 'Bloomberg journalist',
       detained_since: '2020',
-      status: 'DETAINED',
-      description: 'Bloomberg News assistant detained on suspicion of endangering national security.',
-      source: 'Committee to Protect Journalists'
+      status: 'RELEASED 2022',
+      description: 'Held for at least 13 months on suspicion of endangering national security, then freed on bail in January 2022. Hong Kong refused her a work visa in 2024, and Bloomberg moved her to London.',
+      source: 'Committee to Protect Journalists',
+      sourceUrl: 'https://cpj.org/2024/08/hong-kong-denies-work-visa-to-bloomberg-reporter-haze-fan/'
     },
     {
       category: 'journalists',
       name: 'Cheng Lei',
       nationality: '🇦🇺 Australian',
-      occupation: 'CGTN Anchor',
+      occupation: 'CGTN anchor',
       detained_since: '2020',
-      status: 'IMPRISONED',
-      description: 'Australian journalist sentenced to 2 years 11 months for "supplying state secrets."',
-      source: 'ABC Australia'
+      status: 'RELEASED 2023',
+      description: 'Held for three years and convicted of "supplying state secrets overseas." She was reunited with her family in Melbourne in October 2023.',
+      source: 'Al Jazeera',
+      sourceUrl: 'https://www.aljazeera.com/news/2023/10/11/australian-journalist-cheng-lei-back-home-after-3-years-detained-in-china'
     },
     {
       category: 'business',
@@ -110,48 +130,31 @@ const ChinaExitBan = () => {
       occupation: 'Businessman',
       detained_since: '2018',
       status: 'RELEASED 2021',
-      description: 'Detained as retaliation for Meng Wanzhou arrest. Held for over 1,000 days.',
-      source: 'Globe and Mail'
-    },
-    {
-      category: 'business',
-      name: 'Michael Kovrig',
-      nationality: '🇨🇦 Canadian',
-      occupation: 'Diplomat',
-      detained_since: '2018',
-      status: 'RELEASED 2021',
-      description: 'Former diplomat detained as retaliation. Classic hostage diplomacy case.',
-      source: 'Globe and Mail'
+      description: 'Detained in the same month as Michael Kovrig and sentenced to 11 years for spying. Both were flown home in September 2021.',
+      source: 'CBC News',
+      sourceUrl: 'https://www.cbc.ca/lite/story/1.6189640'
     },
     {
       category: 'business',
       name: 'Ian Stones',
       nationality: '🇬🇧 British',
-      occupation: 'Geologist',
-      detained_since: '2019',
-      status: 'EXIT BAN',
-      description: 'British geologist under exit ban for years over business dispute.',
-      source: 'BBC'
+      occupation: 'Business consultant',
+      detained_since: '2018',
+      status: 'SENTENCED 2022',
+      description: 'Disappeared in 2018 and was sentenced to five years for "buying and unlawfully providing intelligence." China confirmed the case only in January 2024, after a newspaper report. We have found no public word on whether he has been freed.',
+      source: 'Voice of America',
+      sourceUrl: 'https://www.voanews.com/a/china-s-jailing-of-brit-for-espionage-will-further-discourage-business-analysts-say/7463903.html'
     },
     {
       category: 'uyghur',
-      name: 'Idris Hasan',
-      nationality: '🇨🇳 Uyghur',
-      occupation: 'IT Worker',
+      name: 'Idris Hasan (Yidiresi Aishan)',
+      nationality: 'Uyghur',
+      occupation: 'Translator and activist',
       detained_since: '2021',
-      status: 'DETAINED (Morocco)',
-      description: 'Uyghur detained in Morocco on Chinese Interpol notice. Facing extradition.',
-      source: 'Amnesty International'
-    },
-    {
-      category: 'uyghur',
-      name: 'Yidiresi Aishan',
-      nationality: '🇨🇳 Uyghur',
-      occupation: 'Student',
-      detained_since: '2021',
-      status: 'DEPORTED',
-      description: 'Uyghur student deported from Saudi Arabia to China despite asylum claim.',
-      source: 'Human Rights Watch'
+      status: 'RELEASED 2025',
+      description: 'Arrested in Morocco on an Interpol notice requested by China, which Interpol then suspended. Held for 43 months facing extradition, then freed and resettled in the US in February 2025.',
+      source: 'Radio Free Asia',
+      sourceUrl: 'https://rfa.org/english/uyghur/2025/02/20/uyghur-rights-activist-idris-hasan-arrives-us/'
     }
   ];
 
@@ -175,8 +178,6 @@ const ChinaExitBan = () => {
     if (status.includes('EXIT BAN')) return 'bg-red-600';
     if (status.includes('IMPRISONED') || status.includes('DETAINED')) return 'bg-red-700';
     if (status.includes('RELEASED')) return 'bg-green-600';
-    if (status.includes('THREATENED')) return 'bg-yellow-600';
-    if (status.includes('DEPORTED')) return 'bg-[#22d3ee]';
     return 'bg-[#1c2a35]';
   };
 
@@ -186,24 +187,20 @@ const ChinaExitBan = () => {
       <div className="bg-[#0a0e14] border border-[#1c2a35] border-l-2 border-l-red-500 p-6">
         <h2 className="text-2xl font-bold text-white mb-2"><Ban className="w-6 h-6 inline mr-1" /> Exit Bans & Hostage Diplomacy</h2>
         <p className="text-slate-300">
-          Tracking foreign nationals and Chinese citizens prevented from leaving China or detained abroad at China's request.
+          People barred from leaving China, jailed there, or detained abroad at China's request. Cases last checked on December 24, 2026.
         </p>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
           <div className="text-center">
             <div className="text-3xl font-bold text-red-400">{exitBanCases.filter(c => c.status.includes('EXIT BAN') || c.status.includes('DETAINED') || c.status.includes('IMPRISONED')).length}</div>
-            <div className="text-xs text-slate-400">Currently Held</div>
+            <div className="text-xs text-slate-400">Held or Barred From Leaving</div>
           </div>
           <div className="text-center">
             <div className="text-3xl font-bold text-green-400">{exitBanCases.filter(c => c.status.includes('RELEASED')).length}</div>
             <div className="text-xs text-slate-400">Released</div>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-[#22d3ee]">{new Set(exitBanCases.map(c => c.nationality.split(' ')[0])).size}</div>
-            <div className="text-xs text-slate-400">Nationalities</div>
-          </div>
-          <div className="text-center">
-            <div className="text-3xl font-bold text-yellow-400">200+</div>
-            <div className="text-xs text-slate-400">Estimated Total</div>
+            <div className="text-3xl font-bold text-yellow-400">Tens of thousands</div>
+            <a href="https://safeguarddefenders.com/en/blog/trapped-chinas-expanding-use-exit-bans" target="_blank" rel="noopener noreferrer" className="text-xs text-[#22d3ee] hover:underline">Under exit bans at any one time (Safeguard Defenders, 2023)</a>
           </div>
         </div>
       </div>
@@ -212,9 +209,14 @@ const ChinaExitBan = () => {
       <div className="bg-yellow-900/30 border border-yellow-700 p-4">
         <h3 className="font-bold text-white mb-2"><AlertTriangle className="w-4 h-4 inline mr-1 text-yellow-400" /> Travel Warning</h3>
         <p className="text-slate-300 text-sm">
-          China uses exit bans as a tool of coercion. Foreign nationals, especially those with Chinese heritage, 
-          business disputes, or connections to activists, face heightened risk. The US, UK, Canada, and Australia 
-          have all issued travel advisories warning of arbitrary detention in China.
+          China uses exit bans to put pressure on people. You can be stopped because of a business dispute, an
+          investigation, or something a relative or employer is accused of. Many people find out only at the airport.
+        </p>
+        <p className="text-slate-300 text-sm mt-2">
+          New rules took effect on September 15, 2026. They require written notice of a ban, but officials can withhold it
+          when they say national security or a criminal case is involved.{' '}
+          <a href="https://www.cecc.gov/publications/china-monitor/china-monitor-8" target="_blank" rel="noopener noreferrer"
+             className="text-[#22d3ee] hover:underline">Read more about the rules</a>
         </p>
         <div className="flex flex-wrap gap-2 mt-3">
           <a href="https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/china-travel-advisory.html" 
@@ -284,8 +286,8 @@ const ChinaExitBan = () => {
             <p className="text-slate-300 text-sm mb-3">{case_.description}</p>
             
             <div className="flex items-center justify-between text-xs text-slate-400">
-              <span>Since: {case_.detained_since}</span>
-              <span>Source: {case_.source}</span>
+              <span>Began: {case_.detained_since}</span>
+              <span>Source: <a href={case_.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">{case_.source}</a></span>
             </div>
           </div>
         ))}
