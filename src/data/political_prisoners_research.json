@@ -869,14 +869,14 @@
         "prisoner_name": "Tam Tak-chi",
         "status": "DETAINED",
         "location": "Hong Kong",
-        "sentence": "40 months for sedition (upheld by Court of Final Appeal March 2025); also charged in separate HK47 subversion case (sentencing Nov 19, 2024 to 4 years 5 months).",
-        "latest_news": "July 2025: Dropped his appeal against the sentence in the national security trial.",
+        "sentence": "4 years 5 months for conspiracy to commit subversion in the Hong Kong 47 case (sentenced November 19, 2024), now being served. Earlier: 40 months on 11 charges including uttering seditious words (upheld by the Court of Final Appeal in March 2025), already served.",
+        "latest_news": "Still serving his Hong Kong 47 sentence. He dropped his appeal against it in July 2025, so he is not among the 11 defendants whose appeals the Court of Final Appeal agreed on December 24, 2026 to hear. He has been in custody since September 6, 2020.",
         "health_status": "Unknown",
         "international_response": "Unknown",
         "source_url": "https://hongkongfp.com/2025/07/10/hong-kong-activist-tam-tak-chi-drops-appeal-application-against-nat-security-jail-sentence/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sedition sentence is 40 months (upheld CFA Mar 2025). Separate subversion sentence from HK47. Verified via DimSum Daily, Taipei Times, RTHK, Columbia Global Freedom of Expression."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against The Witness (the Department of Justice confirmed he abandoned the appeal) and Dimsum Daily (2025-03-06 and 2026-12-24). Supporters expect his release in spring 2027; no Tier 1-2 source gives a date. Sedition sentence is 40 months (upheld CFA Mar 2025). Separate subversion sentence from HK47. Verified via DimSum Daily, Taipei Times, RTHK, Columbia Global Freedom of Expression."
       },
       "error": ""
     },
@@ -1058,14 +1058,14 @@
         "prisoner_name": "Kwok Yin-sang",
         "status": "DETAINED",
         "location": "Hong Kong",
-        "sentence": "8 months imprisonment",
-        "latest_news": "Feb 26, 2026: Sentenced to 8 months for handling financial assets of his daughter Anna Kwok, a US-based pro-democracy activist. First known case of a family member being prosecuted under Article 23 national security provisions for providing financial support to a designated 'absconder.'",
+        "sentence": "8 months for attempting to deal with an absconder's financial assets, under Article 23 (sentenced February 26, 2026).",
+        "latest_news": "His 8-month sentence was due to end by late October 2026, but no report confirming his release has been found as of December 24, 2026. He was jailed on February 26, 2026 for trying to withdraw about HK$88,000 from an insurance policy he had bought for his daughter Anna Kwok, a US-based pro-democracy activist, when she was a toddler. First known case of a family member being prosecuted under Article 23 national security provisions for providing financial support to a designated 'absconder.'",
         "health_status": "Unknown",
         "international_response": "International human rights organizations expressed alarm at the precedent of prosecuting family members. Case seen as escalation of transnational repression.",
         "source_url": "https://www.kunm.org/npr-news/2026-02-26/father-of-u-s-based-activist-sentenced-in-hong-kong-under-national-security-law",
         "confidence": "HIGH",
-        "last_verified": "2026-03-02",
-        "verification_note": "First family member prosecution under Article 23 provisions. Anna Kwok is executive director of Hong Kong Democracy Council based in Washington DC. Charged for handling daughter's financial assets. Sources: NPR affiliate KUNM, multiple international outlets."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against The Witness (sentencing report) and NPR, both read in full, with AP and Human Rights Watch for the background. English and Chinese searches found no report of his release or of an appeal, so the status is unchanged; the end date is worked out from the sentence. First family member prosecution under Article 23 provisions. Anna Kwok is executive director of Hong Kong Democracy Council based in Washington DC. Charged for handling daughter's financial assets. Sources: NPR affiliate KUNM, multiple international outlets."
       },
       "error": ""
     },

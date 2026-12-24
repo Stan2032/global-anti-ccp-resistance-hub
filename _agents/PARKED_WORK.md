@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**46 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**44 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -165,8 +165,10 @@ eight months behind.
   24 December. Check this one first.
 - **Sophia Huang Xueqin:** released on 18 September 2026 (Amnesty, RFI). No
   report yet of anyone reaching her.
-- **Kwok Yin-sang:** his 8-month term ends by late October 2026 at the latest.
-  Release unconfirmed.
+- **Kwok Yin-sang:** his 8-month term ended by late October 2026 at the latest.
+  Searched in English and Chinese on 24 December 2026: no report of a release
+  or an appeal. The record says so and the status stays DETAINED until one
+  appears.
 - **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
   3 December, no hearing date.
 - **Xu Zhiyong:** his sister says guards carried him out of a 24 November 2026
@@ -179,7 +181,8 @@ eight months behind.
   24 December 2026. The court's own lists need a browser (Playwright):
   `hkcfa.hk/en/work/forthcoming/leave_applications/index.html`. The same site
   lists hearings with dates, useful for every Hong Kong appeal here.
-- **Tam Tak-chi:** a release projected for March 2027 by a non-Tier tracker.
+- **Tam Tak-chi:** supporters' accounts point to a release between March and
+  May 2027. No Tier 1-2 source gives a date.
 - **Tashi Wangchuk (status in doubt):** the sources conflict on whether he is
   free.
   - RFA (2024-11-13) reports a 15-day detention, 20 October to 4 November
