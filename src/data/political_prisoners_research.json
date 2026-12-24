@@ -77,7 +77,7 @@
       "output": {
         "prisoner_name": "Huang Qi",
         "status": "DETAINED",
-        "location": "Unknown",
+        "location": "Bazhong Prison, Sichuan province",
         "sentence": "12 years for leaking state secrets and illegally providing state secrets to foreign entities (sentenced July 29, 2019, Mianyang Intermediate People's Court, Sichuan)",
         "latest_news": "August 2023: Marked four years since sentencing, family and lawyers repeatedly denied in-person meetings.",
         "health_status": "Suffers from heart disease, a potentially fatal kidney condition, and hydrocephalus; denied adequate medical care.",
@@ -252,18 +252,18 @@
         "status": "DETAINED",
         "location": "Unknown \u2014 Chinese authorities refuse to disclose",
         "sentence": "10 years for 'illegally providing intelligence to foreign countries' (sentenced Feb 2020 by Ningbo Intermediate People's Court). Sentence due to end February 2030.",
-        "latest_news": "Oct 2025: 10th anniversary of kidnapping marked by Safeguard Defenders. Dec 2025: UN Working Group on Arbitrary Detention calls for immediate release, declaring detention 'arbitrary'. China rejects the call.",
-        "health_status": "Unknown. No consular access granted to Sweden. No family contact since sentencing. Daughter Angela Gui has had no communication with him.",
+        "latest_news": "July 4, 2026: Swedish Foreign Minister Maria Malmer Stenergard again demanded his release when she met China's foreign minister, Wang Yi, in Stockholm. She said Wang told her Gui is in good health. China has not let Swedish officials or his family see him to check. The UN Working Group on Arbitrary Detention found his detention arbitrary in August 2025.",
+        "health_status": "Unknown. The only information is Wang Yi's statement to Sweden in July 2026 that he is in good health. Swedish consular officials and his family are denied access, and his daughter Angela Gui has had no news of him since his 2020 sentencing.",
         "international_response": "UN Working Group on Arbitrary Detention, Sweden, EU, Amnesty International, NCHRD, Fortify Rights, Safeguard Defenders all demand release. China claims he 'voluntarily' renounced Swedish citizenship \u2014 disputed by Sweden as coerced.",
-        "source_url": "https://hongkongfp.com/2025/12/14/china-defends-jailing-chinese-swedish-bookseller-gui-minhai-after-un-group-urges-release/",
+        "source_url": "https://rsf.org/en/sweden-given-extraordinary-opportunity-secure-release-publisher-gui-minhai-chinese-foreign-minister",
         "additional_sources": [
           "https://www.amnesty.org/en/latest/news/2025/10/china-hong-kong-bookseller-gui-minhai-must-be-released-after-decade-of-cruel-secrecy/",
           "https://www.nchrd.org/2025/10/china-end-decade-long-disappearance-of-swedish-publisher-gui-minhai/",
           "https://safeguarddefenders.com/en/blog/10-years-gui-minhais-kidnapping"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced Feb 2020, 10 years at Ningbo court verified via Amnesty, Politico, NCHRD, Safeguard Defenders."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24, all read in full. Still imprisoned, whereabouts unknown: RSF, 2026-07-02, and PEN International, 2026-04-22. July 4 meeting: SVT and ScandAsia. 'Good health' is Wang Yi's claim as relayed by Malmer Stenergard to SVT. Denied consular and family access: Amnesty, October 2025. Sentenced to 10 years in February 2020."
       },
       "error": ""
     },
@@ -733,13 +733,13 @@
         "status": "DETAINED",
         "location": "Unknown",
         "sentence": "20 years for participating in a terrorist organization, aiding terrorist activities and assembling crowds to disrupt social order",
-        "latest_news": "June 2024: UN experts call on Chinese authorities to provide information on her whereabouts and health.",
+        "latest_news": "2026: the US Senate and House each passed a resolution in May naming her among prisoners China should free. The European Parliament (October 7) and the EU (December 10) also called for her release. September 2026 marked eight years since she was taken.",
         "health_status": "High blood pressure, migraines, back problems, osteoporosis",
         "international_response": "UN experts and the US Commission on International Religious Freedom (USCIRF) have issued statements calling for her release. Rep. Ro Khanna (D-CA) advocates for her as part of the Tom Lantos Human Rights Commission's Defending Freedoms Project.",
-        "source_url": "https://www.ohchr.org/en/press-releases/2024/06/china-authorities-must-provide-information-imprisoned-uyghur-doctor",
+        "source_url": "https://humanrightscommission.house.gov/DFP/Countries/China/Gulshan-Abbas",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "20-year sentence verified via OHCHR, USCIRF. Health concerns documented. Sister Rushan Abbas is founder of Campaign for Uyghurs."
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24, all read in full. Still imprisoned on a 20-year sentence: Human Rights Foundation and Campaign for Uyghurs, both September 2026. US resolutions, European Parliament and EU statements: Tom Lantos Human Rights Commission case page and the text of the Senate resolution. Sister Rushan Abbas is founder of Campaign for Uyghurs. The listed health conditions were not re-checked."
       },
       "error": ""
     },

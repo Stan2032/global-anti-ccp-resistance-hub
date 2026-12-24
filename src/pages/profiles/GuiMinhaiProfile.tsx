@@ -151,6 +151,14 @@ const TIMELINE = [
     category: 'persecution',
     sourceUrl: 'https://hongkongfp.com/2025/12/14/china-defends-jailing-chinese-swedish-bookseller-gui-minhai-after-un-group-urges-release/',
   },
+  {
+    date: '2026-07-04',
+    year: '2026',
+    title: 'Sweden raises his case with China\'s foreign minister',
+    detail: 'Swedish Foreign Minister Maria Malmer Stenergard again demanded Gui\'s release when Wang Yi visited Stockholm. She said Wang told her Gui is in good health. Neither Swedish officials nor his family have been allowed to see him to confirm it.',
+    category: 'international',
+    sourceUrl: 'https://scandasia.com/sweden-raises-espionage-case-and-gui-minhai-with-chinas-foreign-minister/',
+  },
 ];
 
 const CHARGES = [
@@ -198,8 +206,8 @@ const CCP_NARRATIVES = [
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'Sweden',
-    response: 'Has consistently demanded Gui Minhai\'s release and consular access. Sweden does not recognize his forced renunciation of citizenship. Expelled the Chinese ambassador in 2019 after she threatened a Swedish journalist. Sweden\'s Culture Minister awarded Gui the Tucholsky Prize for persecuted writers in 2019.',
-    sourceUrl: 'https://www.nchrd.org/2025/10/china-end-decade-long-disappearance-of-swedish-publisher-gui-minhai/',
+    response: 'Has repeatedly demanded Gui Minhai\'s release and consular access, most recently when Foreign Minister Maria Malmer Stenergard met Wang Yi in Stockholm in July 2026. Sweden does not recognize his forced renunciation of citizenship. In November 2019, Culture Minister Amanda Lind presented him with Swedish PEN\'s Tucholsky Prize despite Chinese threats of "countermeasures."',
+    sourceUrl: 'https://www.aljazeera.com/news/2019/12/20/china-cancels-sweden-business-trips-after-prize-for-dissident',
   },
   {
     entity: 'United Nations',
@@ -232,7 +240,13 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'PEN International',
-    response: 'Awarded Gui Minhai the PEN/Barbara Goldsmith Freedom to Write Award in 2018, recognizing his courage as a persecuted publisher.',
+    response: 'Lists Gui Minhai as imprisoned and has called for his release, including at China\'s UN human rights review in July 2024.',
+    sourceUrl: 'https://www.pen-international.org/cases/gui-minhai',
+  },
+  {
+    entity: 'International Publishers Association',
+    response: 'Awarded Gui Minhai its 2018 Prix Voltaire, which honors publishers who face adversity for the freedom to publish.',
+    sourceUrl: 'https://publishingperspectives.com/2018/02/gui-minhai-publisher-awarded-2018-prix-voltaire-ipa/',
   },
 ];
 
@@ -245,6 +259,8 @@ const SOURCES = [
   { name: 'RSF — UN WGAD ruling coverage', url: 'https://rsf.org/en/china-united-nations-experts-recognise-detention-swedish-publisher-gui-minhai-arbitrary-and', tier: 1 },
   { name: 'Fortify Rights', url: 'https://www.fortifyrights.org/eas-inv-2025-10-17/', tier: 1 },
   { name: 'Hong Kong Free Press (HKFP)', url: 'https://hongkongfp.com/2025/12/14/china-defends-jailing-chinese-swedish-bookseller-gui-minhai-after-un-group-urges-release/', tier: 2 },
+  { name: 'RSF — July 2026 appeal', url: 'https://rsf.org/en/sweden-given-extraordinary-opportunity-secure-release-publisher-gui-minhai-chinese-foreign-minister', tier: 1 },
+  { name: 'PEN International', url: 'https://www.pen-international.org/cases/gui-minhai', tier: 1 },
   { name: 'Free Gui Minhai Campaign', url: 'https://www.freeguiminhai.com/timeline', tier: 2 },
   { name: 'OMCT (World Organisation Against Torture)', url: 'https://www.omct.org/en/resources/statements/china-arbitrary-detention-of-swedish-publisher-gui-minhai', tier: 1 },
 ];
@@ -398,7 +414,8 @@ export default function GuiMinhaiProfile() {
                 Gui Minhai is serving a 10-year sentence imposed in a secret trial. His sentence is due to end 
                 in <strong className="text-[#22d3ee]">February 2030</strong>, but given the CCP&#39;s pattern of extending 
                 sentences or filing new charges (as seen with Joshua Wong), there is no guarantee of release. 
-                His location, health status, and access to legal counsel remain unknown.
+                His location and access to legal counsel remain unknown. In July 2026 China told Sweden he is in 
+                good health, but has let no one see him to confirm it.
               </p>
             </div>
 
@@ -473,7 +490,7 @@ export default function GuiMinhaiProfile() {
               <h3 className="text-sm font-semibold text-[#22d3ee] mb-3">Awards & Recognition</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {[
-                  { year: '2018', award: 'PEN/Barbara Goldsmith Freedom to Write Award', org: 'PEN America' },
+                  { year: '2018', award: 'Prix Voltaire', org: 'International Publishers Association' },
                   { year: '2019', award: 'Tucholsky Prize for persecuted writers', org: 'Swedish PEN' },
                 ].map((a, i) => (
                   <div key={i} className="bg-[#111820]/50 p-3 flex items-start gap-3">

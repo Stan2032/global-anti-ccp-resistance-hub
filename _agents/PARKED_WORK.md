@@ -195,6 +195,12 @@ eight months behind.
   Release unconfirmed.
 - **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
   3 December, no hearing date.
+- **Xu Zhiyong:** his sister says guards carried him out of a 24 November 2026
+  visit, and his partner Li Qiaochu says blurred vision in his right eye is
+  untreated. Both accounts reached us only through Minsheng Guancha and
+  Weiquanwang, which are not Tier 1-2, so the site does not say this yet. His
+  record also still calls the 2024 hunger strike current; RFA reported on
+  27 November 2024 that it ended on 29 October 2024. Needs a second source.
 - **Cardinal Zen:** the trustees' bid at the Court of Final Appeal.
 - **Tam Tak-chi:** a release projected for March 2027 by a non-Tier tracker.
 - **Tashi Wangchuk (status in doubt):** the sources conflict on whether he is

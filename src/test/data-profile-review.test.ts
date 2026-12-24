@@ -28,7 +28,7 @@ const REVIEWED: Record<string, { page: string; recordVerified: string }> = {
   'Chow Hang-Tung': { page: 'ChowHangTungProfile.tsx', recordVerified: '2026-09-19' },
   'Gao Zhisheng': { page: 'GaoZhishengProfile.tsx', recordVerified: '2026-09-19' },
   'Gedhun Choekyi Nyima': { page: 'PanchenLamaProfile.tsx', recordVerified: '2026-02-20' },
-  'Gui Minhai': { page: 'GuiMinhaiProfile.tsx', recordVerified: '2026-02-20' },
+  'Gui Minhai': { page: 'GuiMinhaiProfile.tsx', recordVerified: '2026-12-24' },
   'Ilham Tohti': { page: 'IlhamTohtiProfile.tsx', recordVerified: '2026-02-20' },
   'Jimmy Lai': { page: 'JimmyLaiProfile.tsx', recordVerified: '2026-12-24' },
   'Joshua Wong': { page: 'JoshuaWongProfile.tsx', recordVerified: '2026-12-24' },
