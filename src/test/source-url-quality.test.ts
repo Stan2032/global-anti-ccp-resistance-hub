@@ -126,8 +126,8 @@ describe('Political Prisoners source URL quality', () => {
       // 2026-02-23, and this report gives each one's appeal (conviction only,
       // or conviction and sentence).
       'https://hongkongfp.com/2026/02/23/breaking-court-rejects-appeals-of-all-12-activists-in-landmark-hong-kong-47-national-security-case/',
-      // The same two are among the 11 given leave on 2026-12-24 to take their
-      // convictions to the Court of Final Appeal.
+      // Those two and Owen Chow are among the 11 given leave on 2026-12-24 to
+      // take their convictions to the Court of Final Appeal.
       'https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/',
     ]);
     const urlMap = new Map<string, string[]>();
