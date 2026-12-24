@@ -202,13 +202,14 @@
         "prisoner_name": "Benny Tai",
         "status": "DETAINED",
         "location": "Hong Kong",
-        "sentence": "10 years for conspiracy to commit subversion",
-        "latest_news": "Nov 2024: Sentenced to 10 years in prison for subversion in the Hong Kong 47 case.",
+        "sentence": "10 years for conspiracy to commit subversion in the Hong Kong 47 case (sentenced November 19, 2024, after pleading guilty)",
+        "latest_news": "Still serving the longest sentence in the Hong Kong 47 case. Not among the 12 defendants whose appeals were rejected on February 23, 2026, or the 11 whose appeals the Court of Final Appeal agreed on December 24, 2026 to hear. In custody since February 28, 2021.",
         "health_status": "Unknown",
-        "international_response": "The UK, US, and Australia condemned the verdict. The UK called it a criminalization of political dissent, the US called the trial 'politically motivated', and Australia expressed grave concern.",
+        "international_response": "The UK, US, Australia and EU criticized the sentences, and the US called for the immediate release of all 45. The UN human rights chief called for an urgent review of the convictions.",
         "source_url": "https://www.bbc.com/news/articles/cx2l4eynl4zo",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-24",
+        "verification_note": "Re-verified 2026-12-24 against Reuters via RNZ (2026-02-23, names the 12 appellants), Al Jazeera and HRW (sentence and guilty plea, November 2024) and CHRD (2025-12-09, arrest, bail and charge dates). Nothing newer about Tai personally was found. The prison is not named here because sources differ: CHRD reports Stanley, another prisoner database Shek Pik."
       },
       "error": ""
     },

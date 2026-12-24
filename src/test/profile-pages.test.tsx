@@ -280,6 +280,17 @@ describe('Profile Pages — agree with the verified prisoner records', () => {
     expect(page).not.toMatch(/for the same (journalism|reporting)/);
   });
 
+  it('Benny Tai: pleaded guilty, dismissed in 2020, in custody since February 28, 2021', () => {
+    const { container } = renderWithRouter(<BennyTaiProfile />);
+    const text = container.textContent ?? '';
+    expect(text).toContain('pleaded guilty in 2022');
+    expect(text).not.toMatch(/Found guilty of conspiracy/);
+    expect(text).toContain('Jailed for 10 months over 2016 election advertisements');
+    const source = readFileSync(resolve(__dirname, '../pages/profiles/BennyTaiProfile.tsx'), 'utf-8');
+    expect(source).toContain("date: '2020-07-28'");
+    expect(source).toContain("new Date('2021-02-28')");
+  });
+
   it('Gao Zhisheng: China answered UN experts by denying it holds him', () => {
     const page = text(<GaoZhishengProfile />);
     expect(page).toContain('China had denied holding him in replies to UN experts');

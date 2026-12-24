@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**44 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**43 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -165,6 +165,11 @@ eight months behind.
   24 December. Check this one first.
 - **Sophia Huang Xueqin:** released on 18 September 2026 (Amnesty, RFI). No
   report yet of anyone reaching her.
+- **Ren Zhiqiang:** his profile's BBC and HRW links are dead. In October 2026
+  unverified posts claimed he had died, was under house arrest, or was alive
+  but in poor health (Vision Times). None is Tier 1-2. Do not repeat them
+  without a real source; the last solid report is his daughter's October 2024
+  letter (VOA, RFA).
 - **Kwok Yin-sang:** his 8-month term ended by late October 2026 at the latest.
   Searched in English and Chinese on 24 December 2026: no report of a release
   or an appeal. The record says so and the status stays DETAINED until one
@@ -249,7 +254,7 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   article IDs that return "Page cannot be found".
 - **Where they are:** `timeline_events.json` (38), the profile pages
   (Xu Zhiyong 16, Tashi Wangchuk 15, Nathan Law 15, Ren Zhiqiang 14, Benny
-  Tai 13, Agnes Chow 12, Cardinal Zen 11, Joshua Wong 10, Gao Zhisheng 10,
+  Tai 13 (replaced 2026-12-24), Agnes Chow 12, Cardinal Zen 11, Joshua Wong 10, Gao Zhisheng 10,
   Jimmy Lai 8), then `ForcedLabourList` and about 40 other files. The counts
   are occurrences: a page often cites one link several times.
 

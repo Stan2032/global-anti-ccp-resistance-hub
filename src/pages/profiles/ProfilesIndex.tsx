@@ -206,7 +206,7 @@ const PROFILES = [
     sentence: '10 years (HK47 — longest)',
     birthDate: '1964',
     role: 'Law Professor & Democracy Advocate',
-    summary: 'Associate Professor at HKU for 30 years. Organized pro-democracy primary elections. Received the longest sentence in the Hong Kong 47 case.',
+    summary: 'Taught law at HKU from 1991 until being dismissed in 2020. Organized pro-democracy primary elections. Received the longest sentence in the Hong Kong 47 case.',
     location: 'Prison, Hong Kong',
     region: 'hong-kong',
     themeGradient: '',
