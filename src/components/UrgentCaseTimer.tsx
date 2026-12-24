@@ -54,7 +54,7 @@ const UrgentCaseTimer = ({ compact = false }) => {
       status: 'IMPRISONED',
       statusColor: 'red',
       detentionDate: '2021-09-08', // bailed on 2021-08-05; held continuously since this arrest
-      birthDate: 'January 24, 1985',
+      birthDate: '1985',
       location: 'Hong Kong',
       description: 'Human rights lawyer and Tiananmen vigil organizer. Sentenced to 7 years 3 months on Sep 11, 2026.',
       image: 'user',
