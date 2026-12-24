@@ -22,15 +22,15 @@
       "output": {
         "prisoner_name": "Ilham Tohti",
         "status": "DETAINED",
-        "location": "No. 1 Prison, Urumqi",
+        "location": "No. 1 Prison, Urumqi (last reported)",
         "sentence": "Life imprisonment for separatism (sentenced September 23, 2014)",
-        "latest_news": "Sep 2024: Prison guard sentenced for disclosing information about Tohti's health.",
-        "health_status": "Unknown",
+        "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled him among 12 political prisoners. He is still serving life, and family visits have been denied since 2017. In September 2024 RFA reported that a prison guard had been jailed for seven years for disclosing information about his health.",
+        "health_status": "Unknown. In September 2024 Amnesty International said he had reportedly been subjected to torture, prolonged solitary confinement and denial of adequate medical care.",
         "international_response": "EU, US, and human rights organizations call for his release; awarded Sakharov Prize, V\u00e1clav Havel Human Rights Prize, and others.",
-        "source_url": "https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence",
+        "source_url": "https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Arrest date (Jan 15, 2014) and sentencing date (Sep 23, 2014) verified via Front Line Defenders, NCHRD, UHRP, CPJ. Sakharov Prize confirmed 2019."
+        "last_verified": "2026-12-24",
+        "verification_note": "Arrest date (Jan 15, 2014) and sentencing date (Sep 23, 2014) verified via Front Line Defenders, NCHRD, UHRP, CPJ. Sakharov Prize confirmed 2019. Re-verified 2026-12-24 against the CECC report of 2026-12-10, Scholars at Risk (2026-01-15), HRW (2024-09-23) and Amnesty (2024-09), all read in full. Scholars at Risk says he is held in an unknown location, so No. 1 Prison is the last place reported, not a confirmed one."
       },
       "error": ""
     },
@@ -132,15 +132,15 @@
       "output": {
         "prisoner_name": "Ding Jiaxi",
         "status": "DETAINED",
-        "location": "Linshu Detention Centre, Shandong province",
+        "location": "Prison in Hubei province",
         "sentence": "12 years for subversion of State power (sentenced April 10, 2023, Linshu County Court, Shandong). Appeal upheld November 2023 by Shandong Provincial High Court. Also 3 years deprivation of political rights.",
-        "latest_news": "Nov 2023: The Shandong Provincial High Court upheld the 12-year sentence for 'subversion of State power.'",
+        "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled him among 12 political prisoners. He is serving 12 years, upheld on appeal in November 2023, and has been moved from Shandong to a prison in Hubei. In August 2024 his wife, Sophie Luo, told AP she had not been allowed to speak to him by phone since 2019 and that he was barred from going outside to exercise.",
         "health_status": "Subjected to torture and ill-treatment during detention. Current health status is unknown.",
         "international_response": "UN High Commissioner for Human Rights, UN Special Procedures, and the UN Working Group on Arbitrary Detention have all expressed concerns and condemned the verdict. Awarded the U.S. Department of State's Global Human Rights Defender Award in 2023 and nominated for the Nobel Peace Prize in 2024.",
         "source_url": "https://www.frontlinedefenders.org/en/case/verdict-against-ding-jiaxi-upheld-appeal",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Sentenced April 10, 2023 to 12 years verified via Front Line Defenders, Amnesty, HRW, NCHRD, China Digital Times. Co-accused with Xu Zhiyong (14 years). Both members of New Citizens Movement."
+        "last_verified": "2026-12-24",
+        "verification_note": "Sentenced April 10, 2023 to 12 years verified via Front Line Defenders, Amnesty, HRW, NCHRD, China Digital Times. Co-accused with Xu Zhiyong (14 years). Both members of New Citizens Movement. Re-verified 2026-12-24 against the CECC report of 2026-12-10 and AP (2024-08-17, via WSLS), both read in full. AP quotes Rep. Adam Schiff placing him in a prison in Hubei. Weiquanwang (2026-07-02), citing his wife, names Jiangbei Prison and reports a family visit on June 23, 2026; it is not a Tier 1-2 source, so neither is stated in the record."
       },
       "error": ""
     },

@@ -67,6 +67,12 @@ describe('Profile Pages — All 16', () => {
       });
     }
 
+    // Two pages subtracted a date from itself, so "Days Imprisoned" read "0+".
+    it('shows no counter stuck at zero', () => {
+      renderWithRouter(<Component />);
+      expect(screen.queryAllByText(/^(0|-\d+|NaN)\+$/)).toEqual([]);
+    });
+
     it('shows a status indicator', () => {
       renderWithRouter(<Component />);
       expect(screen.getByText((content) => content.includes(statusText))).toBeTruthy();

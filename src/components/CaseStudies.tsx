@@ -31,6 +31,8 @@ const caseStudies = [
       { date: '2019', event: 'Met with US officials including Mike Pompeo and Nancy Pelosi' },
       { date: '2020-08-10', event: 'Arrested under National Security Law' },
       { date: '2020-12-03', event: 'Denied bail, remanded in custody' },
+      { date: '2020-12-23', event: 'Released on bail to house arrest' },
+      { date: '2020-12-31', event: 'Bail revoked; held ever since' },
       { date: '2021-06-24', event: 'Apple Daily forced to close after asset freeze' },
       { date: '2021-12-13', event: 'NSL trial begins' },
       { date: '2023-12-18', event: 'Trial resumes after delays' },

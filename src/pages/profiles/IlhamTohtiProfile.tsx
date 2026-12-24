@@ -6,7 +6,7 @@
  */
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { calculateAge } from '../../utils/dateUtils';
+import { calculateAge, daysSince } from '../../utils/dateUtils';
 import { useClock } from '../../utils/ssr';
 import GlobalDisclaimer from '../../components/ui/GlobalDisclaimer';
 import { DisclosureSection } from '../../components/DisclosureSection';
@@ -186,9 +186,17 @@ const TIMELINE = [
     date: '2026-01',
     year: '2026',
     title: '12 years since arrest — still imprisoned',
-    detail: 'Scholars at Risk issued a renewed call for Tohti\'s release on the 12th anniversary of his arrest. He has now been imprisoned for over 11 years, with no family contact since 2017. The mass internment campaign he tried to prevent through peaceful dialogue has been documented as one of the worst human rights crises of the 21st century.',
+    detail: 'Scholars at Risk issued a renewed call for Tohti\'s release on the 12th anniversary of his arrest. He had been imprisoned for 12 years, with no family contact since 2017. The mass internment campaign he tried to prevent through peaceful dialogue has been documented as one of the worst human rights crises of the 21st century.',
     category: 'legal',
     source: 'https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/',
+  },
+  {
+    date: '2026-12-10',
+    year: '2026',
+    title: 'Profiled by a US congressional commission',
+    detail: 'The Congressional-Executive Commission on China named Tohti among 12 cases in its report on political prisoners. It says he has been denied family visits since 2017.',
+    category: 'legal',
+    source: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf',
   },
 ];
 
@@ -270,6 +278,7 @@ const SOURCES = [
   { name: 'PEN International', url: 'https://www.pen-international.org/cases/professor-ilham-tohti', tier: 1 },
   { name: 'Front Line Defenders', url: 'https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment', tier: 1 },
   { name: 'Scholars at Risk', url: 'https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/', tier: 1 },
+  { name: 'Congressional-Executive Commission on China (2026 report)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
   { name: 'USCIRF', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/ilham-tohti', tier: 1 },
   { name: 'PEN America', url: 'https://pen.org/10-years-of-injustice-ilham-tohtis-daughter-on-his-lifelong-advocacy/', tier: 1 },
   { name: 'UN OHCHR (Xinjiang Report)', url: 'https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region', tier: 1 },
@@ -388,7 +397,7 @@ export default function IlhamTohtiProfile() {
               <p className="text-sm text-slate-300">
                 On <strong>September 23, 2014</strong>, after a closed two-day trial, the Urumqi Intermediate People&apos;s Court found Tohti guilty
                 of &quot;separatism&quot; and sentenced him to <strong>life imprisonment</strong> with confiscation of all assets — the harshest
-                possible sentence short of death. He was 44 years old. He has now served over 11 years.
+                possible sentence short of death. He was 44 years old. He has now been held for more than 12 years.
               </p>
             </div>
 
@@ -416,7 +425,7 @@ export default function IlhamTohtiProfile() {
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
               {[
                 { label: 'Trial Length', value: '2 days' },
-                { label: 'Days Imprisoned', value: `${Math.floor((new Date('2014-01-15').getTime() - new Date('2014-01-15').getTime()) / (1000 * 60 * 60 * 24))}+` },
+                { label: 'Days Imprisoned', value: `${daysSince('2014-01-15', now).toLocaleString('en-US')}+` },
                 { label: 'Sentence', value: 'Life' },
                 { label: 'Family Contact', value: 'None since 2017' },
               ].map(({ label, value }) => (

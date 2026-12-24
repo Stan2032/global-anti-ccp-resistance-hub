@@ -6,7 +6,7 @@
  */
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { calculateAge } from '../../utils/dateUtils';
+import { calculateAge, daysSince } from '../../utils/dateUtils';
 import { useClock } from '../../utils/ssr';
 import GlobalDisclaimer from '../../components/ui/GlobalDisclaimer';
 import { DisclosureSection } from '../../components/DisclosureSection';
@@ -114,8 +114,17 @@ const TIMELINE = [
     date: '2020-12-03',
     year: '2020',
     title: 'Denied bail, remanded in custody',
-    detail: 'Hong Kong\'s Court of Final Appeal denied bail. Lai has been continuously detained since this date — over 5 years without freedom.',
+    detail: 'Charged with fraud over the lease of Next Digital\'s offices and refused bail. A national security charge followed on December 12. The High Court released Lai to house arrest on December 23.',
     category: 'legal',
+    source: 'https://www.pbs.org/newshour/world/hong-kong-media-tycoon-jimmy-lai-jailed-after-bail-revoked',
+  },
+  {
+    date: '2020-12-31',
+    year: '2020',
+    title: 'Bail revoked by the top court',
+    detail: 'Hong Kong\'s Court of Final Appeal sent Lai back to detention eight days after his release on bail. He has been held ever since.',
+    category: 'legal',
+    source: 'https://www.pbs.org/newshour/world/hong-kong-media-tycoon-jimmy-lai-jailed-after-bail-revoked',
   },
   {
     date: '2021-06-17',
@@ -408,7 +417,7 @@ export default function JimmyLaiProfile() {
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
               {[
                 { label: 'Court Days', value: '156' },
-                { label: 'Days Detained', value: `${Math.floor((new Date('2020-12-03').getTime() - new Date('2020-12-03').getTime()) / (1000 * 60 * 60 * 24))}+` },
+                { label: 'Days Detained', value: `${daysSince('2020-12-31', now).toLocaleString('en-US')}+` },
                 { label: 'Sentence', value: '20 years' },
                 { label: 'Jury', value: 'None' },
               ].map(({ label, value }) => (

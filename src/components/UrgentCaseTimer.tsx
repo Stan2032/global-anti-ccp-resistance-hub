@@ -27,7 +27,7 @@ const UrgentCaseTimer = ({ compact = false }) => {
       chinese: '黎智英',
       status: 'SENTENCED - 20 YEARS',
       statusColor: 'red',
-      detentionDate: '2020-12-03',
+      detentionDate: '2020-12-31', // on bail 23-31 December 2020; held continuously since
       birthDate: 'December 8, 1947',
       location: 'Stanley Prison, Hong Kong',
       description: 'Media tycoon and founder of Apple Daily. Convicted Dec 15, 2025. Sentenced to 20 years on Feb 9, 2026.',

@@ -134,7 +134,7 @@ describe('UrgentCaseTimer', () => {
 
     it('names each case and its start date without JavaScript', () => {
       const html = renderToString(<UrgentCaseTimer compact />).replace(/<!-- -->/g, '');
-      for (const text of ['Jimmy Lai', 'Ilham Tohti', 'Chow Hang-tung', 'Detained since December 3, 2020', 'Detained since September 8, 2021']) {
+      for (const text of ['Jimmy Lai', 'Ilham Tohti', 'Chow Hang-tung', 'Detained since December 31, 2020', 'Detained since September 8, 2021']) {
         expect(html).toContain(text);
       }
     });
@@ -165,7 +165,7 @@ describe('UrgentCaseTimer', () => {
 
     it('shows "Detained since" date for each prisoner', () => {
       render(<UrgentCaseTimer />);
-      expect(screen.getByText(/Detained since: December 3, 2020/)).toBeTruthy();
+      expect(screen.getByText(/Detained since: December 31, 2020/)).toBeTruthy();
       expect(screen.getByText(/Detained since: January 15, 2014/)).toBeTruthy();
       expect(screen.getByText(/Detained since: September 8, 2021/)).toBeTruthy();
       expect(screen.getByText(/Detained since: May 17, 1995/)).toBeTruthy();
