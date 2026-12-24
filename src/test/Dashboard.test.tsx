@@ -10,6 +10,7 @@ vi.mock('../components/LiveStatistics', () => ({ default: () => <div>LiveStatist
 vi.mock('../components/EmergencyAlerts', () => ({ default: () => <div>EmergencyAlerts</div> }));
 vi.mock('../components/NewsDigest', () => ({ default: () => <div>NewsDigest</div> }));
 vi.mock('../components/RecentUpdates', () => ({ default: () => <div>RecentUpdates</div> }));
+vi.mock('../components/NotificationCenter', () => ({ default: () => <div>NotificationCenter</div> }));
 
 // Mock FEED_SOURCES from liveDataService
 vi.mock('../services/liveDataService', () => ({
@@ -42,6 +43,8 @@ vi.mock('../hooks/useLiveData', () => ({
 }));
 
 import Dashboard from '../pages/Dashboard';
+import orgsData from '../data/human_rights_orgs_research.json';
+import prisonersData from '../data/political_prisoners_research.json';
 
 const renderDashboard = () =>
   render(
@@ -75,19 +78,23 @@ describe('Dashboard', () => {
 
   // --- Stats Grid ---
 
-  it('renders all 4 stat card titles', () => {
+  it('renders three figures, and none that says "Coming soon"', () => {
     renderDashboard();
     expect(screen.getByText('Verified Organizations')).toBeTruthy();
     expect(screen.getByText('Detention Facilities')).toBeTruthy();
-    expect(screen.getByText('Active Campaigns')).toBeTruthy();
+    expect(screen.queryByText('Active Campaigns')).toBeNull();
+    expect(screen.queryByText('Coming soon')).toBeNull();
     expect(screen.getByText('Political Prisoners')).toBeTruthy();
   });
 
-  it('shows loading state for stats', () => {
+  it('shows the real counts before the data loads, as a reader without JavaScript sees them', () => {
     renderDashboard();
-    // When loading, stat values show '...'
-    const dots = screen.getAllByText('...');
-    expect(dots.length).toBeGreaterThanOrEqual(2);
+    expect(screen.queryByText('...')).toBeNull();
+    const orgs = orgsData.results.length;
+    const cases = prisonersData.results.filter((r) => !r.error && r.output).length;
+    expect(screen.getByText(String(orgs))).toBeTruthy();
+    expect(screen.getByText(String(cases))).toBeTruthy();
+    expect(screen.getByText('380+')).toBeTruthy();
   });
 
   it('shows stat values when loaded', () => {
@@ -110,17 +117,10 @@ describe('Dashboard', () => {
     renderDashboard();
     expect(screen.getByText('In database')).toBeTruthy();
     expect(screen.getByText('ASPI estimate')).toBeTruthy();
-    expect(screen.getByText('Coming soon')).toBeTruthy();
     expect(screen.getByText('Documented cases')).toBeTruthy();
   });
 
   // --- Intelligence Overview ---
-
-  it('renders intelligence overview section', () => {
-    renderDashboard();
-    expect(screen.getByText('intelligence_overview')).toBeTruthy();
-    expect(screen.getByText('$ feeds --live →')).toBeTruthy();
-  });
 
   it('lists verified intelligence sources from FEED_SOURCES', () => {
     renderDashboard();
@@ -145,26 +145,20 @@ describe('Dashboard', () => {
     expect(screen.getByText('$ access --live-feeds')).toBeTruthy();
   });
 
-  // --- Quick Actions ---
+  // --- Call to action ---
 
-  it('renders quick actions section', () => {
+  it('has one call to action, outside every folded section', () => {
     renderDashboard();
-    expect(screen.getByText('quick_actions')).toBeTruthy();
-  });
-
-  it('renders all 3 quick action buttons', () => {
-    renderDashboard();
-    expect(screen.getByText('Take Action')).toBeTruthy();
-    // "Security" appears in both quick actions and jump nav — use getAllByText
-    expect(screen.getAllByText('Security').length).toBeGreaterThanOrEqual(1);
-    expect(screen.getByText('Education')).toBeTruthy();
+    const cta = screen.getByRole('link', { name: /Take Action/ });
+    expect(cta.getAttribute('href')).toBe('/take-action');
+    expect(cta.closest('details')).toBeNull();
   });
 
   // --- Essential Tools ---
 
   it('renders essential security tools', () => {
     renderDashboard();
-    expect(screen.getByText('essential_tools')).toBeTruthy();
+    expect(screen.getByText('Security tools')).toBeTruthy();
     expect(screen.getByText('Tor Browser')).toBeTruthy();
     expect(screen.getByText('Signal')).toBeTruthy();
     expect(screen.getByText('ProtonMail')).toBeTruthy();
@@ -188,47 +182,30 @@ describe('Dashboard', () => {
 
   // --- Lazy-loaded Sections ---
 
-  it('renders suspense fallbacks for lazy-loaded sections', () => {
+  it('renders every lazy-loaded section', async () => {
     renderDashboard();
-    // Lazy components show loading fallback or actual content
-    const loadingIndicators = screen.getAllByText('$ loading');
-    expect(loadingIndicators.length).toBeGreaterThanOrEqual(1);
+    for (const name of ['EmergencyAlerts', 'UrgentCaseTimer', 'RecentUpdates', 'NewsAggregator', 'LiveStatistics', 'NewsDigest', 'NotificationCenter']) {
+      expect(await screen.findByText(name), name).toBeTruthy();
+    }
   });
 
-  // --- Accessible Section Landmarks ---
+  // --- Folded sections ---
 
-  it('renders section landmarks with IDs for navigation', () => {
+  it('folds everything else into native <details> that keep their anchors', () => {
     renderDashboard();
-    const container = document.body;
-    expect(container.querySelector('#recent-updates')).toBeTruthy();
-    expect(container.querySelector('#live-news')).toBeTruthy();
-    expect(container.querySelector('#security-tools')).toBeTruthy();
-    expect(container.querySelector('#statistics')).toBeTruthy();
-    expect(container.querySelector('#news-digest')).toBeTruthy();
+    const ids = ['recent-updates', 'live-news', 'news-sources', 'security-tools', 'statistics', 'news-digest', 'notifications'];
+    for (const id of ids) {
+      const el = document.getElementById(id);
+      expect(el?.tagName, id).toBe('DETAILS');
+      expect((el as HTMLDetailsElement).open, id).toBe(false);
+    }
+    expect(document.querySelectorAll('details')).toHaveLength(ids.length);
   });
 
-  it('renders section headings with aria-labelledby', () => {
+  it('leads with alerts, figures and urgent cases, in view', async () => {
     renderDashboard();
-    const sections = document.querySelectorAll('section[aria-labelledby]');
-    expect(sections.length).toBe(6);
-    sections.forEach(section => {
-      const headingId = section.getAttribute('aria-labelledby');
-      expect(section.querySelector(`#${headingId}`)).toBeTruthy();
-    });
-  });
-
-  it('renders section jump navigation with anchor links', () => {
-    renderDashboard();
-    const nav = screen.getByLabelText('Dashboard sections');
-    expect(nav).toBeTruthy();
-    const links = nav.querySelectorAll('a');
-    expect(links.length).toBe(6);
-    const hrefs = Array.from(links).map(l => l.getAttribute('href'));
-    expect(hrefs).toContain('#recent-updates');
-    expect(hrefs).toContain('#live-news');
-    expect(hrefs).toContain('#security-tools');
-    expect(hrefs).toContain('#statistics');
-    expect(hrefs).toContain('#news-digest');
-    expect(hrefs).toContain('#notifications');
+    for (const text of ['EmergencyAlerts', 'UrgentCaseTimer', 'Political Prisoners']) {
+      expect((await screen.findByText(text)).closest('details'), text).toBeNull();
+    }
   });
 });
