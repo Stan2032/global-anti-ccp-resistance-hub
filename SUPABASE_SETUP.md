@@ -266,19 +266,6 @@ User fills form → supabaseService.js sends data → Supabase stores it
 
 ---
 
-## (Optional) Full Backend Schema
-
-If you want to migrate the complete Express backend schema (users, campaigns,
-organizations, intelligence reports, etc.) to Supabase, you can run these
-existing migration files in the SQL Editor:
-
-1. `backend/src/db/migrations/001_create_initial_schema.sql` — 15 tables + seed roles
-2. `backend/src/db/migrations/002_create_feed_tables.sql` — feed sources + items
-
-These use standard PostgreSQL and are fully compatible with Supabase.
-
----
-
 ## Quick Reference
 
 | What | Where to find it |

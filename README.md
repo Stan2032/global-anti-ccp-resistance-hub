@@ -148,9 +148,6 @@ Components import JSON directly — Vite bundles it at build time. No API calls 
 ### Optional Integrations
 - **Supabase** — PostgreSQL database for form submissions (incident reports, volunteer sign-ups, newsletter, contact). See [SUPABASE_SETUP.md](SUPABASE_SETUP.md). Without Supabase, forms display "Coming Soon" notices with links to real organizations.
 
-### Backend (Not Deployed)
-A Node.js/Express backend exists in `backend/` but is **not required** — the static SPA works independently. The backend is intended for future server-side features (API, RSS feed polling, admin dashboard). See [API Endpoints](#api-endpoints-backend--not-deployed) below.
-
 ### Deployment
 - **Live site**: [https://global-anti-ccp-resistance-hub.stane203.workers.dev/](https://global-anti-ccp-resistance-hub.stane203.workers.dev/)
 - **Deploys itself.** Cloudflare **Workers Builds** is connected over its Git
@@ -213,48 +210,6 @@ Tier 1-2 source. See `docs/MODERNIZATION.md`.
 ```bash
 npm run deploy          # Build + deploy to Cloudflare Workers (requires wrangler auth)
 ```
-
-### Backend (Optional — Not Required for Static Site)
-```bash
-cd backend
-npm install
-cp .env.example .env
-# Configure PostgreSQL connection and other environment variables
-npm start
-```
-
-## API Endpoints (Backend — Not Deployed)
-
-> **Note:** These endpoints are part of the Express backend in `backend/` and are **not deployed** as part of the static site. They are documented here for future development.
-
-### Intelligence API (`/api/v1/intelligence`)
-
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/sources` | GET | List verified intelligence sources |
-| `/databases` | GET | Research databases and resources |
-| `/tactics` | GET | CCP tactics documentation |
-| `/prisoners` | GET | Political prisoners list |
-| `/prisoners/:name` | GET | Specific prisoner details |
-| `/officials` | GET | Sanctioned CCP officials |
-| `/analyze` | POST | Analyze text for CCP relevance |
-| `/threats/overview` | GET | Regional threats summary |
-| `/threats/taiwan` | GET | Taiwan threat assessment |
-| `/threats/south-china-sea` | GET | SCS assessment |
-| `/belt-and-road` | GET | BRI debt trap data |
-| `/united-front` | GET | UFWD operations |
-| `/cyber` | GET | Cyber warfare data |
-
-### Feed API (`/api/v1/feeds`)
-
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/` | GET | List feed items with filters |
-| `/sources` | GET | List feed sources |
-| `/stats` | GET | Feed statistics |
-| `/:id` | GET | Single feed item |
-| `/:id/share` | POST | Track shares |
-| `/poll` | POST | Trigger immediate poll (admin) |
 
 ## Data Sources
 

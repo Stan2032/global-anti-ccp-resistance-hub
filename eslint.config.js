@@ -10,7 +10,7 @@ export default defineConfig([
   globalIgnores(['dist']),
   {
     files: ['**/*.{js,jsx}'],
-    ignores: ['backend/**', 'src/test/**'],
+    ignores: ['src/test/**'],
     extends: [
       js.configs.recommended,
       reactHooks.configs.flat.recommended,
@@ -32,7 +32,7 @@ export default defineConfig([
   },
   {
     files: ['**/*.{ts,tsx}'],
-    ignores: ['backend/**', 'src/test/**'],
+    ignores: ['src/test/**'],
     extends: [
       js.configs.recommended,
       reactHooks.configs.flat.recommended,
@@ -90,31 +90,6 @@ export default defineConfig([
     },
     rules: {
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^(_|[A-Z])', caughtErrorsIgnorePattern: '^_' }],
-    },
-  },
-  {
-    files: ['backend/**/*.js'],
-    ignores: ['backend/**/*.test.js', 'backend/**/*.spec.js'],
-    extends: [js.configs.recommended],
-    languageOptions: {
-      ecmaVersion: 2022,
-      globals: { ...globals.node, ...globals.es2021 },
-      sourceType: 'module',
-    },
-    rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^_', caughtErrorsIgnorePattern: '^_' }],
-    },
-  },
-  {
-    files: ['backend/**/*.test.js', 'backend/**/*.spec.js'],
-    extends: [js.configs.recommended],
-    languageOptions: {
-      ecmaVersion: 2022,
-      globals: { ...globals.node, ...globals.jest, ...globals.es2021 },
-      sourceType: 'module',
-    },
-    rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]', argsIgnorePattern: '^_', caughtErrorsIgnorePattern: '^_' }],
     },
   },
 ])
