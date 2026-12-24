@@ -29,9 +29,9 @@ const TibetStatus = () => {
 
   const politicalPrisoners = [
     { name: 'Gedhun Choekyi Nyima', status: 'DISAPPEARED', since: '1995', details: '11th Panchen Lama, abducted at age 6' },
-    { name: 'Rinchen Tsultrim', status: 'IMPRISONED', since: '2019', details: 'Monk, 4.5 years for "inciting separatism"' },
+    { name: 'Rinchen Tsultrim', status: 'RELEASED', since: '2019-2024', details: 'Monk, 4.5 years for "inciting separatism"; under surveillance since release' },
     { name: 'Tashi Wangchuk', status: 'RELEASED', since: '2016-2021', details: 'Language rights activist' },
-    { name: 'Go Sherab Gyatso', status: 'IMPRISONED', since: '2020', details: 'Monk, 10 years for "separatism"' }
+    { name: 'Go Sherab Gyatso', status: 'IMPRISONED', since: '2020', details: 'Monk and writer, 10 years for "inciting secession"' }
   ];
 
   const selfImmolations = {
@@ -138,7 +138,7 @@ const TibetStatus = () => {
                         'bg-green-900/50 text-green-300'
                       }`}>{prisoner.status}</span>
                     </div>
-                    <p className="text-slate-400 text-xs mt-1">Since: {prisoner.since}</p>
+                    <p className="text-slate-400 text-xs mt-1">{prisoner.status === 'RELEASED' ? 'Held' : 'Since'}: {prisoner.since}</p>
                   </div>
                 ))}
               </div>

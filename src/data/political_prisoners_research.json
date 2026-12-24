@@ -308,13 +308,13 @@
         "status": "RELEASED",
         "location": "Sichuan province",
         "sentence": "4 years 6 months for inciting secession (sentenced November 27, 2020). Arrested August 1, 2019 for social media posts critical of religious restrictions. Released February 1, 2024 in secret.",
-        "latest_news": "Feb 2024: Released secretly from prison. Authorities prohibited public celebration or photography. Under strict surveillance, required to report daily to county police. Reports of torture, forced labor, and political indoctrination during imprisonment.",
+        "latest_news": "Feb 2024: Released from Mianyang prison after serving his full sentence. Two sources told RFA that he remains under constant surveillance, and would not discuss his health for fear of repercussions. Torture, forced labor and political indoctrination were reported during his imprisonment.",
         "health_status": "Unknown",
         "international_response": "Amnesty International and the US Commission on International Religious Freedom have advocated on his behalf.",
         "source_url": "https://www.rfa.org/english/news/tibet/monk-prison-release-02072024162627.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Arrested Aug 1, 2019. Sentenced Nov 27, 2020 to 4.5 years. Released Feb 1, 2024. Verified via USCIRF, Amnesty International (Canada and USA), Tibet Watch, Licas.news, Phayul."
+        "last_verified": "2026-12-24",
+        "verification_note": "Arrested Aug 1, 2019. Sentenced Nov 27, 2020 to 4.5 years. Released Feb 1, 2024. Verified via USCIRF, Amnesty International (Canada and USA), Tibet Watch, Licas.news, Phayul. Re-verified 2026-12-24 against RFA (2024-02-07) and USCIRF's case page, both read in full; a search found no report of a new arrest."
       },
       "error": ""
     },
@@ -323,15 +323,15 @@
       "output": {
         "prisoner_name": "Go Sherab Gyatso",
         "status": "DETAINED",
-        "location": "Prison near Lhasa, Tibet Autonomous Region",
+        "location": "Chushul Prison, near Lhasa, Tibet Autonomous Region (reported)",
         "sentence": "10 years for inciting secession (sentenced November 2021, secret trial at Lhasa Intermediate Court). Detained October 26, 2020 in Chengdu while seeking medical treatment.",
-        "latest_news": "Remains imprisoned. Health in jeopardy \u2014 chronic lung condition, denied adequate medical care. Previously detained in 1998 (Dalai Lama images), 2008 (Olympics protests), and 2011-2013. Buddhist scholar, educator, and author. PEN International Day of the Imprisoned Writer honoree 2023.",
+        "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled him among 12 political prisoners and said he remains imprisoned, with continuing concerns about his chronic lung condition and access to medical care. Previously detained in 1998 (Dalai Lama images), 2008 (Olympics protests), and 2011-2013. Buddhist scholar, educator, and author. PEN International Day of the Imprisoned Writer honoree 2023.",
         "health_status": "Chronic lung condition, concerns about access to adequate medical care.",
         "international_response": "PEN International and the US Department of State have called for his immediate and unconditional release.",
-        "source_url": "https://www.pen-international.org/cases/go-sherab-gyatso-gosher",
+        "source_url": "https://www.pen-international.org/doiw-2023-go-sherab-gyatso",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Detained Oct 26, 2020. Sentenced Nov 2021 to 10 years. Verified via Tibet Watch, TCHRD North America, Tibet.net, USCIRF, PEN International."
+        "last_verified": "2026-12-24",
+        "verification_note": "Detained Oct 26, 2020. Sentenced Nov 2021 to 10 years. Verified via Tibet Watch, TCHRD North America, Tibet.net, USCIRF, PEN International. Re-verified 2026-12-24 against the CECC report of 2026-12-10, USCIRF's case page and PEN International, all read in full. Chushul Prison is from Tibetan sources quoted by Human Rights Watch in 2022; HRW could not verify the reports about his health."
       },
       "error": ""
     },
@@ -563,13 +563,13 @@
         "status": "DISAPPEARED",
         "location": "Unknown",
         "sentence": "15 years for separatism and espionage (sentenced November 1996, closed hearing). 4 years deprivation of political rights. Founder of Southern Mongolian Democratic Alliance.",
-        "latest_news": "Feb 2025: Disappeared again after hospitalization under suspicious circumstances. Not released as expected in 2010 \u2014 held in extra-judicial detention 4+ additional years. Nominated for 2025 Nobel Peace Prize by Japanese and US lawmakers. Over 100 NGOs called for release (Apr 2025). Wife Xinna and son Uiles also persecuted.",
-        "health_status": "Deteriorating, hospitalized in Feb 2025 with multiple organ failure.",
+        "latest_news": "Missing since February 6, 2025, when he was moved out of intensive care in Hohhot and police refused to tell his wife and son where he was. On December 10, 2026 the US Congressional-Executive Commission on China still described his location as undisclosed. Not released as expected in 2010 \u2014 held in extra-judicial detention 4+ additional years. Nominated for 2025 Nobel Peace Prize by Japanese and US lawmakers. Over 100 NGOs called for release (Apr 2025). Wife Xinna and son Uiles also persecuted.",
+        "health_status": "Unknown. Admitted to hospital on January 25, 2025 with multiple organ failure; no news of his condition since February 6, 2025.",
         "international_response": "Nominated for the 2025 Nobel Peace Prize by Japanese lawmakers; over 100 rights groups have called for his release.",
-        "source_url": "https://southmongolia.org/en/588/",
+        "source_url": "https://www.rfa.org/english/china/2025/02/10/china-inner-mongolia-dissident-hada-visit-ban/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20",
-        "verification_note": "Arrested Dec 1995. Sentenced Nov 1996 to 15 years. Should have been released 2010 but held in extra-judicial detention. Disappeared again Feb 2025. Verified via NCHRD, CSW, UNPO, Concerned Scientists, Wikipedia, HRIC, SMHRIC."
+        "last_verified": "2026-12-24",
+        "verification_note": "Arrested Dec 1995. Sentenced Nov 1996 to 15 years. Should have been released 2010 but held in extra-judicial detention. Disappeared again Feb 2025. Verified via NCHRD, CSW, UNPO, Concerned Scientists, Wikipedia, HRIC, SMHRIC. Re-verified 2026-12-24 against the CECC report of 2026-12-10, RFA (2025-02-10) and CSW (April 2025), all read in full. CSW gives February 5 for the disappearance; RFA, SMHRIC and CECC give February 6."
       },
       "error": ""
     },

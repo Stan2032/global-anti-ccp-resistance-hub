@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll } from 'vitest';
-import { readFileSync } from 'fs';
+import { readFileSync, readdirSync } from 'fs';
 import { resolve } from 'path';
 
 /** Timeline event from timeline_events.json */
@@ -638,5 +638,35 @@ describe('Critical date consistency across data files', () => {
         }
       }
     });
+  });
+});
+
+/**
+ * Some components list prisoners by hand, with their own status label. The
+ * Tibet section called Rinchen Tsultrim imprisoned for almost three years
+ * after his release, while his record said RELEASED.
+ */
+const HELD = new Set(['DETAINED', 'IMPRISONED', 'SENTENCED', 'LIFE SENTENCE']);
+const sameThing = (a: string, b: string) => a === b || (HELD.has(a) && HELD.has(b));
+
+describe('Prisoner statuses written in components', () => {
+  it('agree with the prisoner records', () => {
+    const records = (JSON.parse(readFileSync(resolve(__dirname, '../data/political_prisoners_research.json'), 'utf-8')) as { results: PrisonerEntry[] }).results.map(r => r.output);
+    const dir = resolve(__dirname, '../components');
+    let checked = 0;
+    const wrong: string[] = [];
+    for (const file of readdirSync(dir).filter(f => f.endsWith('.tsx'))) {
+      for (const line of readFileSync(resolve(dir, file), 'utf-8').split('\n')) {
+        const entry = /name: '([^']+)', status: '([^']+)'/.exec(line);
+        const record = entry && records.find(r => r.prisoner_name === entry[1]);
+        if (!entry || !record) continue;
+        checked++;
+        if (!sameThing(entry[2], record.status)) {
+          wrong.push(`${file}: ${entry[1]} is "${entry[2]}", but the record says ${record.status}`);
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(3);
+    expect(wrong).toEqual([]);
   });
 });

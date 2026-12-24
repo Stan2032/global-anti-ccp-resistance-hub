@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**51 of 64** prisoner records, 17 of 25 legal cases, sanctions metadata and
+**48 of 64** prisoner records, 17 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -194,9 +194,9 @@ eight months behind.
 **Sources worth knowing (December 2026):**
 - The CECC report of 10 December 2026, "The Human Cost of China's Repression"
   (cecc.gov, PDF), is a US government record and covers 12 people. Used for
-  Ilham Tohti and Ding Jiaxi. Still to use: Wang Yi, Go Sherab Gyatso, Hada,
-  Peng Lifa, Niu Tengyu, Zhang Zhan (it gives a release date of 27 August
-  2028).
+  Ilham Tohti, Ding Jiaxi, Go Sherab Gyatso and Hada. Still to use: Gao
+  Zhisheng, and Zhang Zhan (it gives a release date of 27 August 2028). Wang
+  Yi, Peng Lifa and Niu Tengyu are in the report but have no record here.
 - The CECC Political Prisoner Database (ppdcecc.gov) has a sourced entry per
   prisoner, but its robots.txt disallows all automated reading. Do not fetch
   it. It offers people a spreadsheet download: if the owner adds that file to
@@ -206,7 +206,7 @@ eight months behind.
   Tier 1-2 source names it.
 
 Other notes from the third pass:
-- **Hada:** no 2026 report from any source.
+- **Hada:** still missing as of the CECC report of 10 December 2026.
 - **The 612 Fund case:** settled 24 December 2026. The appeal is HCMA 446/2022
   (The Witness, hkcourtnews and the court's list). "WKCC 986/2022" had no
   source and is gone. The Witness gives the original summonses as WKS
