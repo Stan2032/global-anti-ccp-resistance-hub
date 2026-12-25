@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 12 of 25 legal cases, sanctions metadata and
+**0 of 65** prisoner records, 9 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -292,8 +292,8 @@ the checker calls unknown (401, 403, 429) has to be checked by hand before
 it counts as good.
 
 Done so far (`c8d6399`): the seven broken links in the Hong Kong legal
-cases, and Du Bin's. Three legal cases still cite missing
-pages (the UK and French parliamentary items, the WUC judicial review).
+cases, and Du Bin's. Two legal cases still cite missing
+pages (the UK and French parliamentary items).
 
 Related: the legal cases' case numbers.
 - Two invented ones were removed; the test that required a number on every
@@ -303,6 +303,9 @@ Related: the legal cases' case numbers.
   21-CR-265, but no page that shows it could be opened.
 - Ilham Tohti's ("Criminal No. 21") was removed: no source gives it. Tong
   Ying-kit's (HCCC 280/2020) is real.
+- The World Uyghur Congress case was largely invented (wrong defendant, dates
+  and outcome). **Check next, same signs:** the German police station case and
+  the Argentine complaint.
 - Others may be invented too: "HCCC 428/2022" for the Apple Daily
   executives, who were co-defendants in Jimmy Lai's case, and the internal
   IDs given to non-court items ("NL-2021-Motion").

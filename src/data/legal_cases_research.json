@@ -258,23 +258,22 @@
       "input": "Uyghur Tribunal — UK independent tribunal on Uyghur genocide",
       "output": {
         "case_name": "Uyghur Tribunal",
-        "case_number": "UT-2021",
+        "case_number": "",
         "jurisdiction": "United Kingdom (Independent)",
-        "court": "Independent People's Tribunal (chaired by Sir Geoffrey Nice KC)",
-        "defendant": "People's Republic of China (in absentia)",
+        "court": "Independent people's tribunal, London (chaired by Sir Geoffrey Nice QC)",
+        "defendant": "People's Republic of China",
         "charges": "Genocide, crimes against humanity, torture",
         "status": "CONCLUDED",
         "key_dates": {
-          "hearing_start": "2021-06-04",
-          "hearing_end": "2021-11-13",
+          "third_hearing": "2021-11-27",
           "judgment_date": "2021-12-09"
         },
-        "outcome": "Found beyond reasonable doubt that the PRC committed genocide against the Uyghurs. Concluded crimes against humanity including imprisonment, torture, rape, forced sterilization, and forced labor.",
-        "significance": "First independent legal assessment to formally conclude genocide against the Uyghurs. Chaired by Sir Geoffrey Nice KC, former lead prosecutor at the International Criminal Tribunal for the former Yugoslavia.",
+        "outcome": "Found beyond reasonable doubt that China committed genocide through measures to prevent Uyghur births, and that it committed torture and crimes against humanity including imprisonment, rape, enforced sterilization, persecution and enforced disappearance.",
+        "significance": "The tribunal had no government backing and its findings are not legally binding. Nice led the prosecution of former Serbian president Slobodan Milosevic.",
         "related_persons": [],
-        "international_response": "Findings cited by multiple governments. Influenced subsequent parliamentary genocide motions in UK, Netherlands, Canada, and France.",
+        "international_response": "China rejected the findings. The judgment came after the votes in the Canadian, Dutch, UK and Lithuanian parliaments in 2021.",
         "source_url": "https://uyghurtribunal.com/wp-content/uploads/2022/01/Uyghur-Tribunal-Judgment-9th-Dec-21.pdf",
-        "last_verified": "2026-03-06"
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -282,7 +281,7 @@
       "input": "Canada genocide motion — House of Commons vote on Uyghur genocide",
       "output": {
         "case_name": "Canadian House of Commons Motion on Uyghur Genocide",
-        "case_number": "M-2021-Uyghur",
+        "case_number": "",
         "jurisdiction": "Canada",
         "court": "House of Commons (Parliamentary)",
         "defendant": "People's Republic of China (named in motion)",
@@ -291,12 +290,12 @@
         "key_dates": {
           "vote_date": "2021-02-22"
         },
-        "outcome": "Motion passed 266-0 (with cabinet abstentions). Declared China's treatment of Uyghurs constitutes genocide. Called on government to adopt Magnitsky sanctions.",
-        "significance": "Among the first national legislatures to formally declare Uyghur genocide. Cabinet ministers abstained rather than vote against.",
+        "outcome": "Passed 266-0, with the cabinet abstaining. The non-binding motion recognized that China is carrying out a genocide against Uyghurs and other Turkic Muslims, called on the government to officially adopt that position, and asked the International Olympic Committee to move the 2022 Winter Olympics if it continued.",
+        "significance": "Brought by Conservative MP Michael Chong. It came a month after the US government called the abuses genocide.",
         "related_persons": [],
-        "international_response": "Influenced similar motions in Netherlands, UK, France, Lithuania, and Belgium.",
-        "source_url": "https://www.bbc.com/news/world-us-canada-56163220",
-        "last_verified": "2026-03-06"
+        "international_response": "China's foreign ministry said the motion \"disregards facts and common sense\" and lodged a protest with Canada.",
+        "source_url": "https://www.ourcommons.ca/Members/en/votes/43/2/56",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -576,24 +575,23 @@
     {
       "input": "UK Overseas Operations tribunal challenge — Uyghur forced labor in supply chains",
       "output": {
-        "case_name": "World Uyghur Congress v. UK Secretary of State (Supply Chain)",
-        "case_number": "UK-JR-2023-UFLPA",
+        "case_name": "World Uyghur Congress v. National Crime Agency (Xinjiang cotton)",
+        "case_number": "[2024] EWCA Civ 715",
         "jurisdiction": "United Kingdom",
-        "court": "High Court of Justice, Administrative Court",
-        "defendant": "UK Secretary of State for Business and Trade",
-        "charges": "Judicial review of government failure to enforce supply chain due diligence on Uyghur forced labor",
+        "court": "Court of Appeal (Civil Division), on appeal from the High Court",
+        "defendant": "National Crime Agency (NCA). The Home Secretary and HMRC were defendants in the High Court only.",
+        "charges": "Judicial review of the refusal to investigate imports of cotton suspected to be made with forced labor in Xinjiang",
         "status": "CONCLUDED",
         "key_dates": {
-          "filing_date": "2023-03-15",
-          "hearing_date": "2023-10-12",
-          "judgment_date": "2024-01-25"
+          "high_court_judgment": "2023-01-20",
+          "appeal_judgment": "2024-06-27"
         },
-        "outcome": "Court ruled the government had not done enough to address Uyghur forced labor in UK supply chains. Ordered enhanced import controls review.",
-        "significance": "Judicial pressure on government to strengthen forced labor import bans. Influenced UK Modern Slavery Act amendments.",
+        "outcome": "The High Court dismissed the claim in January 2023. On June 27, 2024 the Court of Appeal allowed the appeal: the NCA had misread the law on proceeds of crime. Its decision was quashed and sent back to be made again. A search in December 2026 found no report of a new decision.",
+        "significance": "The court held that goods can be proceeds of crime even after someone in the supply chain has paid a fair price for them, and that investigators need not first identify a specific shipment.",
         "related_persons": ["Dolkun Isa (WUC President)"],
-        "international_response": "Cited as model for judicial advocacy in other common law jurisdictions. Influenced Australian and Canadian policy discussions.",
-        "source_url": "https://www.theguardian.com/world/2024/jan/25/uk-court-uyghur-forced-labor-ruling",
-        "last_verified": "2026-03-06"
+        "international_response": "The NCA said it noted the judgment and was considering its next steps. It told the International Bar Association that it did not plan to appeal.",
+        "source_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/715",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     }
