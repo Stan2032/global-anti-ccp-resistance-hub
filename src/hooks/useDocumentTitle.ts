@@ -79,7 +79,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   '/profiles/panchen-lama': {
     title: 'Gedhun Choekyi Nyima — 11th Panchen Lama Profile',
-    description: 'Detailed profile of Gedhun Choekyi Nyima (根敦确吉尼玛): 11th Panchen Lama, abducted at age 6 in 1995, disappeared for 30+ years. World\'s longest-running child enforced disappearance. Timeline, CCP narrative analysis, and sources.',
+    description: 'Detailed profile of Gedhun Choekyi Nyima (根敦确吉尼玛): 11th Panchen Lama, abducted at age 6 in 1995, disappeared for 30+ years. One of the world\'s longest-held prisoners of conscience. Timeline, CCP narrative analysis, and sources.',
   },
   '/profiles/liu-xiaobo': {
     title: 'Liu Xiaobo — Memorial Profile',

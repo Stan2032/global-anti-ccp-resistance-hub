@@ -27,7 +27,7 @@ const REVIEWED: Record<string, { page: string; recordVerified: string }> = {
   'Cardinal Joseph Zen': { page: 'CardinalZenProfile.tsx', recordVerified: '2026-12-24' },
   'Chow Hang-Tung': { page: 'ChowHangTungProfile.tsx', recordVerified: '2026-12-25' },
   'Gao Zhisheng': { page: 'GaoZhishengProfile.tsx', recordVerified: '2026-12-24' },
-  'Gedhun Choekyi Nyima': { page: 'PanchenLamaProfile.tsx', recordVerified: '2026-02-20' },
+  'Gedhun Choekyi Nyima': { page: 'PanchenLamaProfile.tsx', recordVerified: '2026-12-25' },
   'Gui Minhai': { page: 'GuiMinhaiProfile.tsx', recordVerified: '2026-12-24' },
   'Ilham Tohti': { page: 'IlhamTohtiProfile.tsx', recordVerified: '2026-12-24' },
   'Jimmy Lai': { page: 'JimmyLaiProfile.tsx', recordVerified: '2026-12-24' },

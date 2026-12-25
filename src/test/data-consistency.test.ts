@@ -577,11 +577,13 @@ describe('Critical date consistency across data files', () => {
       expect(eh.output.latest_news).toMatch(/Chinese Super League/);
     });
 
-    it('Xin Ruoyu disappeared Aug 23, 2024 for Christian worship app', () => {
+    // CECC, Hudson and Church in Chains date it to late July. August 23 was the
+    // day a source told ChinaAid, a month into the detention.
+    it('Xin Ruoyu disappeared late July 2024 for Christian worship app', () => {
       const xr = prisoners.results.find((r: PrisonerEntry) => r.output.prisoner_name === 'Xin Ruoyu')!;
       expect(xr).toBeDefined();
       expect(xr.output.status).toBe('DISAPPEARED');
-      expect(xr.output.sentence).toMatch(/August 23, 2024/);
+      expect(xr.output.sentence).toMatch(/late July 2024/);
       expect(xr.output.sentence).toMatch(/Song of Songs/);
       expect(verificationNotes['Xin Ruoyu']).toMatch(/VERIFIED/);
     });

@@ -69,7 +69,7 @@ const UrgentCaseTimer = ({ compact = false }) => {
       detentionDate: '1995-05-17',
       birthDate: 'April 25, 1989',
       location: 'Unknown, China',
-      description: 'Recognized as 11th Panchen Lama by Dalai Lama at age 6. Disappeared 3 days later. Longest-held political prisoner.',
+      description: 'Recognized as 11th Panchen Lama by Dalai Lama at age 6. Disappeared 3 days later. One of the world\'s longest-held prisoners of conscience.',
       image: 'user',
       actionUrl: '/prisoners'
     }

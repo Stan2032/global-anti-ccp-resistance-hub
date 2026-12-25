@@ -72,7 +72,7 @@ const QuickFacts = () => {
     {
       id: 6,
       category: 'Tibet',
-      stat: '29 Years',
+      stat: 'Since 1995',
       description: 'Gedhun Choekyi Nyima (Panchen Lama) held since age 6',
       source: 'International Campaign for Tibet',
       sourceUrl: 'https://savetibet.org/',

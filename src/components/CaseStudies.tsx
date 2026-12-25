@@ -149,7 +149,7 @@ const caseStudies = [
     birthYear: 1989,
     nationality: 'Tibetan',
     occupation: '11th Panchen Lama (recognized by Dalai Lama)',
-    summary: 'Abducted at age 6 after being recognized as the reincarnation of the Panchen Lama. Not seen publicly for 30 years.',
+    summary: 'Abducted at age 6 after being recognized as the reincarnation of the Panchen Lama. Not seen publicly since 1995.',
     timeline: [
       { date: '1989-04-25', event: 'Born in Lhari County, Tibet' },
       { date: '1995-05-14', event: 'Recognized as 11th Panchen Lama by Dalai Lama' },
@@ -169,7 +169,7 @@ const caseStudies = [
     },
     significance: [
       'World\'s youngest political prisoner when abducted',
-      'Longest-running enforced disappearance',
+      'One of the world\'s longest-held prisoners of conscience',
       'Symbol of Tibet\'s religious persecution',
       'Second-highest figure in Tibetan Buddhism',
     ],
@@ -184,7 +184,7 @@ const caseStudies = [
       { action: 'Raise awareness', description: 'Share information about the Panchen Lama with your network' },
     ],
     sources: [
-      { name: 'International Campaign for Tibet', url: 'https://savetibet.org/panchen-lama' },
+      { name: 'US Commission on International Religious Freedom', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima' },
       { name: 'UN Human Rights', url: 'https://www.ohchr.org' },
       { name: 'Tibet Action Institute', url: 'https://tibetaction.net' },
     ],

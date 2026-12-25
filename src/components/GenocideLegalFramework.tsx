@@ -230,7 +230,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     keyFindings: [
       'USCIRF: China designated "Country of Particular Concern" for religious freedom annually',
       '16,000+ mosques damaged or destroyed in Xinjiang (ASPI)',
-      'Panchen Lama forcibly disappeared since age 6 (1995) — longest political prisoner',
+      'Panchen Lama forcibly disappeared since age 6 (1995), one of the world\'s longest-held prisoners of conscience',
     ],
     sources: [
       { name: 'USCIRF Annual Report — China', url: 'https://www.uscirf.gov/countries/china' },

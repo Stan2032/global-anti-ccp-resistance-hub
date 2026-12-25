@@ -49,7 +49,7 @@ describe('QuickFacts', () => {
     expect(screen.getByText('1-3 Million')).toBeTruthy();
     expect(screen.getByText('260+')).toBeTruthy();
     expect(screen.getByText('83')).toBeTruthy();
-    expect(screen.getByText('29 Years')).toBeTruthy();
+    expect(screen.getByText('Since 1995')).toBeTruthy();
     expect(screen.getByText('230,000+')).toBeTruthy();
     expect(screen.getByText('#179')).toBeTruthy();
   });

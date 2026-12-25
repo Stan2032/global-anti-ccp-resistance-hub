@@ -267,12 +267,17 @@
         "status": "DISAPPEARED",
         "location": "Unknown",
         "sentence": "Not applicable, disappeared since 1995",
-        "latest_news": "May 2025: 30th anniversary of his disappearance (recognized May 14, 1995; abducted May 17, 1995), with renewed calls for his release from the US State Department and human rights organizations.",
-        "health_status": "Unknown. Chinese authorities claim he is 'living normally' but have provided no evidence.",
-        "international_response": "US State Department, Human Rights Watch, European Parliament, and UN have repeatedly called for his release. Awarded the 2025 Democracy Service Medal by the National Endowment for Democracy.",
+        "latest_news": "Still missing. In May 2026, on the 31st anniversary, the US State Department called for the release of him and his family, and in September a US religious freedom commission asked President Trump to raise the case with Xi Jinping. The Dalai Lama recognized him as the Panchen Lama on May 14, 1995, and Chinese authorities took him on May 17, 1995.",
+        "health_status": "Unknown. In May 2020 China said he had passed the college entrance exam and had a job, but gave no evidence and has let no independent observer see him.",
+        "international_response": "UN human rights experts, the US government, Human Rights Watch and members of the European Parliament have called for his release or for news of him. The National Endowment for Democracy gave him its 2025 Democracy Service Medal.",
         "source_url": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/english/china/2026/09/23/xi-trump-summit-washington-2026/",
+          "https://www.thehansindia.com/news/international/us-calls-on-china-to-release-panchen-lama-1077163",
+          "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima"
+        ]
       },
       "error": ""
     },
@@ -902,14 +907,18 @@
       "output": {
         "prisoner_name": "Xin Ruoyu",
         "status": "DISAPPEARED",
-        "location": "Guangzhou, Guangdong Province",
-        "sentence": "Forcibly disappeared August 23, 2024. No formal charges. Detained in extrajudicial \"small black room\" (\u9ed1\u5c4b) for developing the \"Song of Songs\" (\u96c5\u6b4c) Christian worship app.",
-        "latest_news": "Aug 23, 2024: Taken by Shandong police, brought to Guangzhou. Detained in extrajudicial \"small black room\" \u2014 a secret detention facility outside the normal judicial system. Young mother with a child. The \"Song of Songs\" app offered Chinese and foreign hymns, worship music, Bible readings in multiple versions, and sermons for Chinese-speaking Christians. Listed in CECC Political Prisoner Database. Featured in Olivia Enos article for Forbes/Hudson Institute on Human Rights Day 2025. Her case is emblematic of CCP crackdown on digital religious expression and \"Sinicization\" of Christianity.",
-        "health_status": "Reported to be a 'very frail woman'.",
-        "international_response": "Included in the 2025 annual report of the US Congressional-Executive Commission on China (CECC).",
-        "source_url": "https://chinaaid.org/news/woman-has-gone-missing-after-being-taken-away-by-the-police-for-her-involvement-in-developing-christian-ap/",
+        "location": "Unknown. Believed to be held in Shandong Province",
+        "sentence": "No known charges or trial. Taken by police around late July 2024 for helping to develop \"Song of Songs\" (雅歌), a Christian worship app.",
+        "latest_news": "No news since 2024. Police from Shandong Province took her in Guangzhou around late July 2024, and she was reported to be held in a \"black jail\", a secret detention site outside the legal system. She is a mother in her early thirties with a young child. The app offered hymns, worship music and devotional texts to Chinese-speaking Christians.",
+        "health_status": "Unknown. A prayer letter in 2024 described her as \"very frail\".",
+        "international_response": "The US Congressional-Executive Commission on China lists her in its Political Prisoner Database (2025-00104) and featured her in its 2025 annual report. A Hudson Institute researcher highlighted her case on Human Rights Day 2025.",
+        "source_url": "https://www.cecc.gov/sites/evo-subsites/www.cecc.gov/files/evo-media-document/cecc-2025-ar-executive-summary.pdf",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.hudson.org/human-rights/remembering-political-prisoners-across-china-human-rights-day-olivia-enos",
+          "https://www.churchinchains.ie/news-by-country/east-asia/china/china-young-woman-detained-for-developing-christian-app/"
+        ]
       },
       "error": ""
     },

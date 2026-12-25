@@ -58,7 +58,7 @@ const PROFILES = [
     path: '/profiles/panchen-lama',
     status: 'DISAPPEARED',
     statusColor: 'cyan',
-    sentence: '30 years missing',
+    sentence: 'Missing since 1995',
     birthDate: 'April 25, 1989',
     role: '11th Panchen Lama',
     summary: 'Second-highest Tibetan Buddhist leader. Abducted by the CCP at age 6, the world\'s youngest political prisoner.',

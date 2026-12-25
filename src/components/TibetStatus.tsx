@@ -149,7 +149,7 @@ const TibetStatus = () => {
               <p className="text-slate-300 text-sm">
                 Gedhun Choekyi Nyima was recognized as the 11th Panchen Lama by the Dalai Lama in 1995. 
                 Three days later, at age 6, he was abducted by Chinese authorities. He has not been seen 
-                publicly since and would now be 35 years old. He is the world's longest-held political prisoner.
+                publicly since. He is one of the world's longest-held prisoners of conscience.
               </p>
             </div>
           </div>
