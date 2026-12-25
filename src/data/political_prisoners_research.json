@@ -760,18 +760,23 @@
       "error": ""
     },
     {
-      "input": "Nurmuhammad Tohti - Uyghur businessman",
+      "input": "Nurmuhammad Tohti - Uyghur writer, died after detention",
       "output": {
         "prisoner_name": "Nurmuhammad Tohti",
         "status": "DECEASED",
-        "location": "Xinjiang, China",
-        "sentence": "Detained in a re-education camp without formal charges or trial. Died after being released in deteriorating health.",
-        "latest_news": "June 2019: Died after being released from a re-education camp in Xinjiang. His death exemplifies the pattern of detainees being denied adequate medical care in camps and released only when near death. Limited English-language documentation available.",
-        "health_status": "Deteriorating, denied medical care for diabetes and heart disease",
-        "international_response": "PEN America condemned his death.",
-        "source_url": "https://pen.org/press-release/appalling-death-of-nurmuhammad-tohti/",
+        "location": "Hotan, Xinjiang, China",
+        "sentence": "Never charged, as far as is known. A well-known Uyghur writer, held in a re-education camp from November 2018 to March 2019.",
+        "latest_news": "Died on May 31, 2019, about two months after leaving the camp. The family in Canada learned of it 11 days later, because relatives in Xinjiang were afraid to tell them. Chinese officials confirmed the death, blamed a heart attack, and denied that Tohti had been in a camp.",
+        "health_status": "The family says Tohti was denied treatment for diabetes and heart disease in the camp, and was released only once incapacitated.",
+        "international_response": "PEN America said it was appalled by the death.",
+        "source_url": "https://www.rfa.org/english/news/uyghur/writer-06172019105544.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.voanews.com/a/prominent-uighur-writer-allegedly-died-at-chinese-internment-camp/4959768.html",
+          "https://www.cbc.ca/radio/asithappens/as-it-happens-thursday-edition-1.5182961/daughter-of-uighur-author-says-conditions-at-chinese-re-education-camp-killed-her-father-1.5183092",
+          "https://en.wikipedia.org/wiki/Nurmuhemmet_Tohti"
+        ]
       },
       "error": ""
     },
@@ -1001,18 +1006,22 @@
       "error": ""
     },
     {
-      "input": "Ma Jian - Uyghur football player, detained",
+      "input": "Erfan Hezim - Uyghur football player, detained",
       "output": {
         "prisoner_name": "Erfan Hezim (Ye Erfan)",
         "status": "RELEASED",
-        "location": "Unknown",
-        "sentence": "Detained in a political re-education camp for approximately 11 months (2018-2019), no formal charges. Detained for \"visiting foreign countries\" during professional football career.",
-        "latest_news": "Mar 2019: Released from detention camp. Resumed training with club (gave forced statement of gratitude to CCP). Previously played for Jiangsu Suning (Chinese Super League) and represented China national youth team. Detained in 2018 upon return from club travel to Spain and Dubai. FIFPro called for his release.",
-        "health_status": "Unknown",
-        "international_response": "The International Federation of Professional Footballers (FIFPro) expressed concern. The World Uyghur Congress called for information about his and others' detentions. U.S. lawmakers called for an investigation into the camps.",
+        "location": "China (current whereabouts not reported)",
+        "sentence": "No charges reported. Held in a re-education camp for about 11 months from February 2018, for \"visiting foreign countries\". The trips, to Spain and Dubai, were for football training and matches.",
+        "latest_news": "Freed by early 2019, then signed for the League One club Shaanxi Chang'an Athletic. Hezim had played for Jiangsu Suning in the Chinese Super League before the detention. The Uyghur Post says a Chinese article from November 2019 shows that the detention had largely ended Hezim's career. A search in December 2026 found nothing newer.",
+        "health_status": "No reports found.",
+        "international_response": "FIFPro, the world players' union, called for Hezim's immediate release in June 2018.",
         "source_url": "https://thechinaproject.com/2019/03/01/uyghur-footballer-erfan-hezim-signs-with-new-chinese-club/",
         "confidence": "MEDIUM",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/english/news/uyghur/fifpro-06132018164006.html",
+          "https://en.uyghurpost.com/the-staged-uyghur-football-and-the-realities-behind-it-2/"
+        ]
       },
       "error": ""
     },
