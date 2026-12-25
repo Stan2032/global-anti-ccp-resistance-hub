@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**29 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**26 of 65** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -218,9 +218,6 @@ grown to a fifth of a file that every reader downloads.
 
   The record says RELEASED, and it and the profile now say that his current
   situation is unclear. Change the status only when a new source settles it.
-- **Yashar Shohret (possible new record):** Uyghur rapper, released on
-  10 August 2026 after three years. Amnesty (ASA 17/1364/2026) and Dui Hua
-  (Prisoner Updates #8) both report it.
 
 **Sources worth knowing (December 2026):**
 - The CECC report of 10 December 2026, "The Human Cost of China's Repression"

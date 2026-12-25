@@ -713,13 +713,18 @@
         "prisoner_name": "Abduweli Ayup",
         "status": "EXILE",
         "location": "Bergen, Norway (exile)",
-        "sentence": "18 months for \"illegal fundraising\" (detained August 2013, convicted on politically motivated charges). Sentenced for operating Uyghur-language kindergartens. Released November 2014.",
-        "latest_news": "Living in Bergen, Norway since 2019 via ICORN writer-in-residence program. Previously exiled to Turkey (2015). Founded Uyghur Hjelp (non-profit). Subject of award-winning documentary \"Behind the Mask\" (2024). Won Linguapax International Prize. Master's from University of Kansas (2011).",
-        "health_status": "Unknown",
-        "international_response": "Granted writer-in-residence through the ICORN program in Norway; spoken at the Geneva Summit for Human Rights and Democracy; featured in international media including NPR and VOA.",
-        "source_url": "https://www.npr.org/2025/02/16/nx-s1-5293444/a-uyghur-linguists-journey-from-detainee-to-activist-in-exile",
+        "sentence": "18 months for \"illegal fundraising\" for Uyghur-language schools (detained August 2013, sentenced August 2014). Released early, in November 2014.",
+        "latest_news": "Awarded Norwegian PEN's Ossietzky Prize on December 17, 2026 for his work to protect the Uyghur language and document abuses. He left China in August 2015 for Turkey and has lived in Bergen, Norway since 2019. He founded the aid and documentation group Uyghur Hjelp. He says his brother and sister are imprisoned in China.",
+        "health_status": "He says he was tortured in detention in 2013 and 2014. No recent information.",
+        "international_response": "Bergen took him in as a city-of-refuge writer. A UNESCO-hosted conference in Paris canceled his talk at short notice in February 2025, and he suspected Chinese pressure.",
+        "source_url": "https://www.rfa.org/english/news/uyghur/linguist-12112014153845.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://norskpen.no/nyheter/abduweli-ayup-tildeles-ossietzkyprisen-2026/",
+          "https://norskpen.no/nyheter/intervju-med-mottaker-av-ossietzkyprisen-2026-abduweli-ayup/",
+          "https://www.voanews.com/a/uyghur-linguist-s-presentation-dropped-at-unesco-summit-igniting-fears-of-beijing-s-sway-/7993363.html"
+        ]
       },
       "error": ""
     },
@@ -882,13 +887,17 @@
         "prisoner_name": "Tony Chung",
         "status": "EXILE",
         "location": "London, UK (exile)",
-        "sentence": "3 years and 7 months for secession and money laundering (sentenced November 2021, youngest person sentenced under NSL at age 20). Released and exiled to UK December 2023.",
-        "latest_news": "Aug 2025: Granted political asylum in the UK.",
-        "health_status": "Struggled with depression and other mental illnesses since his arrest in 2020.",
-        "international_response": "UK granted asylum; G7 nations condemned Hong Kong for targeting overseas activists.",
-        "source_url": "https://www.theguardian.com/uk-news/2025/aug/18/hong-kong-activist-tony-chung-says-he-has-been-granted-asylum-in-the-uk",
+        "sentence": "3 years and 7 months for secession and money laundering (sentenced November 2021, at age 20). Released in June 2023 under a one-year supervision order.",
+        "latest_news": "The UK granted him refugee status and five years' residency in August 2025. He had reached London in December 2023, after getting permission to travel to Japan. He said national security police in Hong Kong had pressed him to become an informant. Hong Kong police offer a HK$1 million reward for his arrest, and anonymous letters promoting it were sent to his UK neighbors in 2025.",
+        "health_status": "He was receiving treatment for mental health problems when he was arrested in 2020. No recent information.",
+        "international_response": "The UK granted him asylum. Hong Kong summoned the British consul general in protest.",
+        "source_url": "https://www.aljazeera.com/news/2023/12/29/filled-with-fear-former-hong-kong-student-leader-seeks-uk-asylum",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/english/china/2025/08/19/hong-kong-asylum-tony-chung-ted-hui/",
+          "https://www.rfa.org/english/news/china/tony-chung-wanted-12292023112737.html"
+        ]
       },
       "error": ""
     },
@@ -1099,6 +1108,27 @@
           "https://www.thestandard.com.hk/news/article/345044/Former-lawmakers-appeal-convictions-and-sentences-in-subversion-case",
           "https://hkchr.org/en/archives/4214",
           "https://hklabourrights.org/news/un-experts-call-on-china-to-release-hong-kong-activists-lee-cheuk-yan-and-chow-hang-tung-after-over-50-months-in-pre-trial-detention/"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Yashar Shohret - Uyghur rapper, imprisoned for his songs, released 2026",
+      "output": {
+        "prisoner_name": "Yashar Shohret",
+        "status": "RELEASED",
+        "location": "Not known since his release",
+        "sentence": "3 years for \"promoting extremism\" and \"illegally possessing items promoting extremism\" (sentenced June 20, 2024, Bole City People's Court, Xinjiang). Served in full.",
+        "latest_news": "Released on August 10, 2026 after completing his sentence. Where he is and whether he is under restrictions is not known. A Uyghur rapper who performed as Uigga, he was taken from his home in Chengdu in August 2023. The case against him rested on his Uyghur-language songs and e-books. In November 2022 he had been detained for about three weeks after singing at a White Paper protest.",
+        "health_status": "Unknown since his release. He was reported to have bronchitis and to need regular medication.",
+        "international_response": "Amnesty International campaigned for his release and said he was imprisoned solely for peacefully exercising his rights.",
+        "source_url": "https://duihua.org/prisoner-updates-8/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.amnesty.org/en/wp-content/uploads/2026/08/ASA1713642026ENGLISH.pdf",
+          "https://www.rfa.org/english/uyghur/2025/03/28/uyghur-china-singer-sentenced/",
+          "https://safeguarddefenders.com/en/blog/new-details-emerge-uyghur-rapper-imprisoned-his-music-china"
         ]
       },
       "error": ""
