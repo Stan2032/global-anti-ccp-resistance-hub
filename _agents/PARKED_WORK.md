@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 5 of 25 legal cases, sanctions metadata and
+**0 of 65** prisoner records, 0 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -292,8 +292,8 @@ the checker calls unknown (401, 403, 429) has to be checked by hand before
 it counts as good.
 
 Done so far (`c8d6399`): the seven broken links in the Hong Kong legal
-cases, and Du Bin's. Two legal cases still cite missing
-pages (the UK and French parliamentary items).
+cases, and Du Bin's. No legal case cites a missing page as of
+25 December 2026.
 
 Related: the legal cases' case numbers.
 - Two invented ones were removed; the test that required a number on every
@@ -309,11 +309,13 @@ Related: the legal cases' case numbers.
   the Jian G. spying case. The Argentine complaint is real; its details were not.
 - The EU court challenge by Xinjiang officials was invented; the entry now
   covers the 2021 EU sanctions themselves.
-- Others may be invented too: "HCCC 428/2022" for the Apple Daily
-  executives, who were co-defendants in Jimmy Lai's case, and the internal
-  IDs given to non-court items ("NL-2021-Motion").
-- The tracker shows these to readers as "Case Number". Check each against
-  a judgment or a news report, or remove it.
+- Belgium: confirm the date of the full chamber's vote (a lawmaker's post dated
+  8 July 2021 announces it; the parliament's own site could not be reached).
+- Apple Daily executives: "HCCC 428/2022" was wrong. The court's reasons for
+  sentence of 9 February 2026 give HCCC 52/2022. Gui Minhai's incomplete
+  number and all internal IDs for non-court items were removed.
+- Rule for new entries: take the number from a judgment or a news report, or
+  leave it empty. The tracker shows it to readers as "Case Number".
 
 ---
 

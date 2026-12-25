@@ -235,7 +235,7 @@
       "input": "Gui Minhai — Bookseller kidnapping and conviction, China/Sweden",
       "output": {
         "case_name": "People's Republic of China v. Gui Minhai",
-        "case_number": "Ningbo IPC (2020) Criminal",
+        "case_number": "",
         "jurisdiction": "China — Zhejiang",
         "court": "Ningbo Intermediate People's Court",
         "defendant": "Gui Minhai (Swedish-Chinese citizen)",
@@ -303,7 +303,7 @@
       "input": "Netherlands genocide motion — Dutch parliament Uyghur genocide recognition",
       "output": {
         "case_name": "Dutch Parliament Motion on Uyghur Genocide",
-        "case_number": "NL-2021-Motion",
+        "case_number": "",
         "jurisdiction": "Netherlands",
         "court": "House of Representatives (Parliamentary)",
         "defendant": "People's Republic of China (named in motion)",
@@ -312,12 +312,12 @@
         "key_dates": {
           "vote_date": "2021-02-25"
         },
-        "outcome": "Motion adopted. Declared China's treatment of Uyghurs constitutes genocide.",
-        "significance": "First European parliament to formally recognize Uyghur genocide. Adopted 3 days after Canada's motion.",
+        "outcome": "Passed on February 25, 2021. The non-binding motion said \"a genocide on the Uighur minority is occurring in China\" but did not directly say the Chinese government was responsible. The caretaker government declined to use the term, saying only international courts could decide.",
+        "significance": "The first parliament in Europe to call the abuses genocide, three days after Canada's House of Commons. Proposed by D66 member Sjoerd Sjoerdsma.",
         "related_persons": [],
-        "international_response": "Cited in subsequent European Parliament resolution. Influenced UK, France, and Belgium parliamentary actions.",
-        "source_url": "https://www.reuters.com/article/us-netherlands-china-uyghurs-idUSKBN2AP1GQ",
-        "last_verified": "2026-03-06"
+        "international_response": "The Chinese embassy in The Hague called any suggestion of genocide an \"outright lie\".",
+        "source_url": "https://www.aljazeera.com/news/2021/2/26/dutch-parliament-says-chinas-treatment-of-uighurs-is-genocide",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -325,21 +325,22 @@
       "input": "UK Parliament Uyghur genocide debate and amendment",
       "output": {
         "case_name": "UK Trade Bill Genocide Amendment and Commons Motion",
-        "case_number": "UK-2021-Genocide-Amend",
+        "case_number": "",
         "jurisdiction": "United Kingdom",
         "court": "House of Commons (Parliamentary)",
         "defendant": "People's Republic of China (named in debate)",
         "charges": "Genocide against Uyghurs",
         "status": "CONCLUDED",
         "key_dates": {
-          "commons_vote": "2021-04-22"
+          "trade_bill_vote": "2021-03-22",
+          "commons_motion": "2021-04-22"
         },
-        "outcome": "Non-binding motion passed declaring Uyghurs subject to genocide. Genocide amendment to Trade Bill defeated but prompted government to strengthen supply chain due diligence.",
-        "significance": "Bipartisan support for genocide recognition despite government reluctance. Led to enhanced modern slavery reporting requirements.",
+        "outcome": "On March 22, 2021 MPs rejected, by 318 votes to 300, an amendment to the Trade Bill that would have let a panel of former senior judges in Parliament rule on genocide by a trading partner. On April 22 the Commons passed, unopposed, a non-binding motion that Uyghurs are suffering crimes against humanity and genocide.",
+        "significance": "The first time the British parliament passed a motion declaring genocide unopposed. It was brought by Conservative MP Nusrat Ghani, one of five MPs sanctioned by China. The government maintains that only a court can determine genocide.",
         "related_persons": [],
-        "international_response": "Part of growing international legislative momentum for Uyghur genocide recognition.",
-        "source_url": "https://www.bbc.com/news/uk-politics-56843025",
-        "last_verified": "2026-03-06"
+        "international_response": "The motion followed similar declarations in the United States, Canada and the Netherlands.",
+        "source_url": "https://www.rfa.org/english/news/uyghur/vote-04222021160540.html",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -347,7 +348,7 @@
       "input": "Apple Daily editors — NSL sedition prosecution, Hong Kong",
       "output": {
         "case_name": "HKSAR v. Cheung Kim-hung & Others (Apple Daily)",
-        "case_number": "HCCC 428/2022",
+        "case_number": "HCCC 52/2022",
         "jurisdiction": "Hong Kong",
         "court": "Court of First Instance, High Court",
         "defendant": "Six former Apple Daily executives and editors: Cheung Kim-hung, Chan Pui-man, Ryan Law, Lam Man-chung, Fung Wai-kong and Yeung Ching-kee",
@@ -487,7 +488,7 @@
       "input": "France genocide recognition resolution — National Assembly Uyghur vote",
       "output": {
         "case_name": "French National Assembly Resolution on Uyghur Genocide",
-        "case_number": "FR-2022-Uyghur",
+        "case_number": "",
         "jurisdiction": "France",
         "court": "National Assembly (Parliamentary)",
         "defendant": "People's Republic of China (named in resolution)",
@@ -496,12 +497,12 @@
         "key_dates": {
           "vote_date": "2022-01-20"
         },
-        "outcome": "Adopted 169-1. Resolution recognized China's treatment of Uyghurs as genocide and crimes against humanity.",
-        "significance": "Near-unanimous vote in major European legislature. Passed weeks before Beijing Winter Olympics.",
+        "outcome": "Adopted 169-1. The non-binding resolution called China's treatment of Uyghurs genocide and urged the French government to help protect Uyghurs, including those in France facing Chinese intimidation.",
+        "significance": "Introduced by the opposition Socialist Party and supported by President Macron's party, two weeks before the Beijing Winter Olympics.",
         "related_persons": [],
-        "international_response": "CCP denounced the resolution. French government officially recognized findings but noted legal distinction between parliamentary recognition and government policy.",
-        "source_url": "https://www.bbc.com/news/world-europe-60079770",
-        "last_verified": "2026-03-06"
+        "international_response": "The French government did not adopt the finding: a minister told the Assembly that recognizing genocide was a matter for international organizations.",
+        "source_url": "https://www.rfa.org/english/news/uyghur/french-parliament-01202022172111.html",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -533,21 +534,21 @@
       "input": "Belgian Parliament genocide resolution — Uyghur rights",
       "output": {
         "case_name": "Belgian Parliament Resolution on Uyghur Genocide Risk",
-        "case_number": "BE-2021-Uyghur",
+        "case_number": "",
         "jurisdiction": "Belgium",
-        "court": "Federal Parliament (Parliamentary)",
+        "court": "Chamber of Representatives (Parliamentary)",
         "defendant": "People's Republic of China (named in resolution)",
-        "charges": "Serious risk of genocide against Uyghurs",
+        "charges": "Crimes against humanity and serious risk of genocide against Uyghurs",
         "status": "CONCLUDED",
         "key_dates": {
-          "vote_date": "2021-06-10"
+          "committee_vote": "2021-06-15"
         },
-        "outcome": "Resolution adopted recognizing a 'serious risk of genocide' against Uyghurs. Called for independent UN investigation.",
-        "significance": "Used 'serious risk of genocide' language, building on ICJ Genocide Convention obligations. Called for EU-level action.",
+        "outcome": "The foreign relations committee passed the text on June 15, 2021, before a vote by the full chamber. It recognized crimes against humanity against Uyghurs and warned of a \"serious risk of genocide\". It also called for policies from extradition to investment to be re-examined.",
+        "significance": "Co-written by Samuel Cogolati, co-chair of the Inter-Parliamentary Alliance on China. The wording warns of a risk of genocide rather than declaring one.",
         "related_persons": [],
-        "international_response": "Added to growing list of parliamentary recognitions across Europe.",
-        "source_url": "https://www.dekamer.be/doc/PCRI/pdf/55/ip301.pdf",
-        "last_verified": "2026-03-06"
+        "international_response": "The World Uyghur Congress called it an important step toward wider recognition of the genocide.",
+        "source_url": "https://www.rfa.org/english/news/uyghur/genocide-declarations-06152021171101.html",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -555,7 +556,7 @@
       "input": "Lithuania parliamentary genocide declaration — Uyghur",
       "output": {
         "case_name": "Lithuanian Parliament Resolution on Uyghur Genocide",
-        "case_number": "LT-2021-Uyghur",
+        "case_number": "",
         "jurisdiction": "Lithuania",
         "court": "Seimas (Parliamentary)",
         "defendant": "People's Republic of China (named in resolution)",
@@ -564,12 +565,12 @@
         "key_dates": {
           "vote_date": "2021-05-20"
         },
-        "outcome": "Resolution adopted. Recognized genocide and crimes against humanity against Uyghurs. Called for UN investigation and sanctions.",
-        "significance": "Lithuania became one of the most vocal European critics of CCP. Subsequently faced economic coercion from CCP over Taiwan policy.",
+        "outcome": "Passed 86-1 with seven abstentions. It condemned crimes against humanity and \"the Uighur genocide\", and called on the United Nations to open a legal inquiry and on the EU to review its cooperation with China.",
+        "significance": "The resolution also called for Hong Kong's National Security Law to be revoked, for independent human rights experts to be let into Tibet, and for an end to organ harvesting from prisoners of conscience.",
         "related_persons": [],
-        "international_response": "CCP downgraded diplomatic relations and imposed trade restrictions on Lithuania. EU filed WTO case on Lithuania's behalf.",
-        "source_url": "https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=2",
-        "last_verified": "2026-03-06"
+        "international_response": "The Chinese embassy in Lithuania called it \"another shoddy political show based on lies and disinformation\".",
+        "source_url": "https://www.lrt.lt/en/news-in-english/19/1413940/lithuanian-parliament-passes-resolution-condemning-uyghur-genocide-in-china",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
