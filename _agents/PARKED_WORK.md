@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**36 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**32 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -182,6 +182,11 @@ grown to a fifth of a file that every reader downloads.
   appears.
 - **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
   3 December, no hearing date.
+- **Andy Li (waiting on a source):** SCMP and Ming Pao reported on
+  2 November 2026, from unnamed sources, that he was released early, along
+  with Tong Ying-kit, Cheung Kim-hung and Wayland Chan. Move him to RELEASED
+  once a source readable in full confirms it. The Tong Ying-kit and Apple
+  Daily legal cases do not mention these reports yet.
 - **Zhengis Reskhan (possible new record):** Kazakh writer in Xinjiang,
   sentenced to seven and a half years, reported by HRW on 3 December 2026.
   HRW could not verify it independently; needs a second Tier 1-2 source.

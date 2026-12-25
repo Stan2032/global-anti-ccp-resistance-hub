@@ -104,7 +104,7 @@ const TIMELINE = [
     date: '2021-09',
     year: '2021',
     title: 'Denied bail — pre-trial detention begins',
-    detail: 'Courts repeatedly denied bail applications. Chow began what would become more than 4 years of pre-trial detention — the longest pre-trial detention of any NSL defendant. Amnesty International designated her a prisoner of conscience.',
+    detail: 'Courts repeatedly denied bail applications. Chow was held for nearly five years before the verdict. Amnesty International designated her a prisoner of conscience.',
     category: 'persecution',
   },
   {
@@ -120,13 +120,21 @@ const TIMELINE = [
     title: 'UN Working Group rules detention arbitrary',
     detail: 'The United Nations Working Group on Arbitrary Detention determined that Chow\'s detention was arbitrary and called for her immediate and unconditional release. The Working Group found that the charges arose from activities protected under international human rights law — specifically the rights to freedom of expression and peaceful assembly.',
     category: 'international',
-    sourceUrl: 'https://hkchr.org/en/archives/4201',
+    sourceUrl: 'https://hkchr.org/en/archives/4214',
   },
   {
-    date: '2024',
-    year: '2024',
+    date: '2025-03-06',
+    year: '2025',
+    title: 'Top court overturns an earlier conviction',
+    detail: 'The Court of Final Appeal quashed the convictions of Chow and two other Alliance leaders for refusing to give national security police information about the group. They had been sentenced to four and a half months in 2023.',
+    category: 'persecution',
+    sourceUrl: 'https://frontlinedefenders.org/en/case/chow-hang-tung-sentenced-seven-years-and-three-months-prison',
+  },
+  {
+    date: '2025-10',
+    year: '2025',
     title: 'Over 1,500 days in pre-trial detention',
-    detail: 'Passed 1,500 days in pre-trial detention. Reports emerged of prolonged periods of solitary confinement. Amnesty Canada documented that conditions may constitute torture or cruel, inhuman treatment under international law.',
+    detail: 'Passed 1,500 days in detention without trial, after the trial was postponed again to January 2026.',
     category: 'persecution',
     sourceUrl: 'https://hklabourrights.org/news/lee-cheuk-yan-chow-hang-tung-1500-days-in-jailed-without-trial/',
   },
@@ -145,6 +153,14 @@ const TIMELINE = [
     detail: 'Trial for "inciting subversion of state power" began at West Kowloon Magistrates\' Courts. Chow pleaded not guilty and chose to represent herself — a remarkable decision that demonstrated her legal expertise and defiance. Co-defendants Lee Cheuk-yan also pleaded not guilty; Albert Ho pleaded guilty. Trial expected to last several months.',
     category: 'persecution',
     sourceUrl: 'https://www.nchrd.org/2026/01/hong-kong-drop-charges-against-tiananmen-vigil-organizers-end-sham-trial/',
+  },
+  {
+    date: '2026-01',
+    year: '2026',
+    title: 'UN experts raise her solitary confinement',
+    detail: 'Five UN human rights experts wrote to the Chinese government about the detention of Chow and Lee Cheuk-yan. They said her repeated solitary confinement may amount to torture or cruel, inhuman or degrading treatment. The Hong Kong Centre for Human Rights says she spent 82 days in isolation in 2023 alone.',
+    category: 'international',
+    sourceUrl: 'https://hkchr.org/en/archives/4214',
   },
   {
     date: '2026-02-14',
@@ -174,7 +190,7 @@ const TIMELINE = [
     date: '2026-08-21',
     year: '2026',
     title: 'Convicted of inciting subversion',
-    detail: 'Convicted of inciting subversion of state power under the National Security Law, with Lee Cheuk-yan and Albert Ho, for organising the annual Tiananmen vigils. She had been held in pre-trial detention since September 2021, repeatedly denied bail.',
+    detail: 'Convicted of inciting subversion of state power under the National Security Law, with Lee Cheuk-yan, over their roles in the Hong Kong Alliance, which organized the annual Tiananmen vigils. Albert Ho had already pleaded guilty. She had been held in pre-trial detention since September 2021, repeatedly denied bail.',
     category: 'persecution',
     sourceUrl: 'https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/',
   },
@@ -186,6 +202,14 @@ const TIMELINE = [
     category: 'persecution',
     sourceUrl: 'https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/',
   },
+  {
+    date: '2026-10-05',
+    year: '2026',
+    title: 'Appeals conviction and sentence',
+    detail: 'Filed an appeal against both her conviction and her sentence. Lee Cheuk-yan also appealed. No hearing date had been set when the appeals were reported.',
+    category: 'persecution',
+    sourceUrl: 'https://www.thestandard.com.hk/news/article/345044/Former-lawmakers-appeal-convictions-and-sentences-in-subversion-case',
+  },
 ];
 
 const CHARGES = [
@@ -194,7 +218,7 @@ const CHARGES = [
     law: 'Hong Kong National Security Law (NSL), Article 22/23',
     filed: 'September 2021',
     verdict: 'CONVICTED — August 21, 2026 (pleaded not guilty)',
-    sentence: '7 years 3 months (sentenced September 11, 2026)',
+    sentence: '7 years 3 months (sentenced September 11, 2026; appeal filed October 5, 2026)',
     detail: 'Charged for her role in organizing the Hong Kong Alliance\'s annual Tiananmen candlelight vigils. The prosecution argued that commemorating the victims of the 1989 Tiananmen massacre and calling for accountability constitutes "inciting subversion of state power." This is the first prosecution specifically targeting historical memory and commemoration as subversion.',
   },
   {
@@ -216,7 +240,7 @@ const CCP_NARRATIVES = [
   {
     claim: '"Chow Hang-Tung was arrested for violating the law, not for her beliefs"',
     reality: 'Chow was arrested on June 4, 2021 — the anniversary of the Tiananmen massacre — for urging people to light candles in memory of the victims. The timing, the charge, and the target all demonstrate that this is a prosecution of historical memory and peaceful expression, not genuine law enforcement. The UN Working Group on Arbitrary Detention explicitly found her detention to be arbitrary.',
-    sourceUrl: 'https://hkchr.org/en/archives/4201',
+    sourceUrl: 'https://hkchr.org/en/archives/4214',
   },
   {
     claim: '"Her prolonged detention is necessary for national security"',
@@ -234,7 +258,7 @@ const INTERNATIONAL_RESPONSES = [
   {
     entity: 'UN Working Group on Arbitrary Detention',
     response: 'Determined detention to be arbitrary. Called for immediate and unconditional release. Found charges arise from protected activities under international law.',
-    sourceUrl: 'https://hkchr.org/en/archives/4201',
+    sourceUrl: 'https://hkchr.org/en/archives/4214',
   },
   {
     entity: 'Amnesty International',
@@ -273,8 +297,10 @@ const SOURCES = [
   { name: 'Lawyers for Lawyers (Joint Statement)', url: 'https://www.lawyersforlawyers.org/wp-content/uploads/2026/03/ChowHangTung_JointStatement_6_3_2026.pdf', tier: 2 },
   { name: 'HK Labour Rights Monitor', url: 'https://hklabourrights.org/news/lee-cheuk-yan-chow-hang-tung-1500-days-in-jailed-without-trial/', tier: 2 },
   { name: 'Hong Kong Watch', url: 'https://www.hongkongwatch.org/all-posts/2026/3/11/hong-kong-watch-briefing-on-human-rights-developments-february-2026', tier: 2 },
-  { name: 'Amnesty Canada (Solitary confinement)', url: 'https://amnesty.ca/human-rights-news/hong-kong-trial-tiananmen-activists-attempt-erase-historical-memory/', tier: 1 },
-  { name: 'HKCHR (UN WGAD ruling)', url: 'https://hkchr.org/en/archives/4201', tier: 2 },
+  { name: 'Amnesty Canada (trial)', url: 'https://amnesty.ca/human-rights-news/hong-kong-trial-tiananmen-activists-attempt-erase-historical-memory/', tier: 1 },
+  { name: 'Front Line Defenders (case history)', url: 'https://frontlinedefenders.org/en/case/chow-hang-tung-sentenced-seven-years-and-three-months-prison', tier: 2 },
+  { name: 'The Standard (appeal, October 2026)', url: 'https://www.thestandard.com.hk/news/article/345044/Former-lawmakers-appeal-convictions-and-sentences-in-subversion-case', tier: 2 },
+  { name: 'HKCHR (UN findings and solitary confinement)', url: 'https://hkchr.org/en/archives/4214', tier: 2 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────

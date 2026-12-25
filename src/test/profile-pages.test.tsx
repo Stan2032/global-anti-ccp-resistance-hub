@@ -247,6 +247,7 @@ describe('Profile Pages — agree with the verified prisoner records', () => {
     const page = text(<ChowHangTungProfile />);
     expect(page).toContain('7 years 3 months for inciting subversion under the National Security Law, sentenced September 11, 2026');
     expect(page).toContain('CONVICTED — August 21, 2026');
+    expect(page).toContain('appeal filed October 5, 2026');
     expect(page).not.toMatch(/On trial|ON TRIAL|If Chow is convicted|The court is considering/);
   });
 

@@ -733,14 +733,19 @@
       "output": {
         "prisoner_name": "Andy Li",
         "status": "DETAINED",
-        "location": "Siu Lam Psychiatric Center, Hong Kong",
+        "location": "Not confirmed (last known: Siu Lam Psychiatric Centre, Hong Kong)",
         "sentence": "7 years 3 months for conspiracy to collude with foreign forces, sentenced February 9, 2026 \u2014 the same day Jimmy Lai received 20 years. Pleaded guilty August 19, 2021; sentencing was deferred for four and a half years while he served as a prosecution witness against Lai. Allegations of torture during mainland detention.",
-        "latest_news": "Sentenced February 9, 2026 to 7 years 3 months, having been held since August 2020 \u2014 first by mainland authorities after the Hong Kong 12 were intercepted at sea, then in Hong Kong. Human Rights Watch reports the court reduced his sentence and that of Wayland Chan (6 years 3 months) because they testified against Lai. He gave that testimony in March 2024 amid international concern that it had been obtained through torture; the UN Special Rapporteur on torture wrote to the Chinese authorities about it.",
-        "health_status": "Held in solitary confinement at a psychiatric facility; allegations of torture",
+        "latest_news": "Reported to have been released early. On November 2, 2026 the South China Morning Post and Ming Pao, both citing unnamed sources, said he was already free; he had been expected to stay in prison until 2028. The prison service would not comment, and he has not been seen in public, so this page still lists him as detained. He was sentenced on February 9, 2026, with a reduction for testifying against Jimmy Lai. A UN expert had raised concerns that his evidence was obtained through torture.",
+        "health_status": "Unknown. He was reported to have been held in solitary confinement at a psychiatric facility before his sentencing, and to have been tortured in detention in mainland China.",
         "international_response": "UN Special Rapporteur on torture raised concerns about coerced testimony",
         "source_url": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.scmp.com/news/hong-kong/politics/article/3373012/hong-kongs-first-national-security-law-convict-among-4-released-early-sources-say",
+          "https://news.cts.com.tw/cna/politics/202611/202611023096465.html",
+          "https://www.hongkongwatch.org/political-prisoner/2024/10/30/andy-li-yu-hin"
+        ]
       },
       "error": ""
     },
@@ -829,14 +834,18 @@
       "output": {
         "prisoner_name": "Lee Cheuk-yan",
         "status": "DETAINED",
-        "location": "Unknown prison, Hong Kong",
+        "location": "Prison, Hong Kong (which one is not confirmed)",
         "sentence": "7 years for inciting subversion under the National Security Law, sentenced September 11, 2026. Earlier: 20 months for unauthorized assemblies (served).",
-        "latest_news": "Convicted August 21, 2026 of inciting subversion and sentenced September 11, 2026 to 7 years at the High Court, for organising the annual Tiananmen vigils. Held in pre-trial detention since September 2021 and repeatedly denied bail. Amnesty International designates him a prisoner of conscience and says his right to appeal must be protected.",
-        "health_status": "In detention since September 2021 (over 4 years pre-trial). Age 67. Reports of prolonged isolation. Amnesty Canada raised concerns about prolonged solitary confinement of HK political prisoners.",
-        "international_response": "Amnesty International: Condemned prosecution. Council of Global Unions / BWI: Published statement demanding release. ITUC: Called for immediate release. NCHRD: Demanded all charges be dropped, called trial a 'sham trial.' Hong Kong Labour Rights Monitor: Documented trial proceedings extensively.",
+        "latest_news": "Appealed in October 2026 against both his conviction and his sentence. He was convicted on August 21, 2026 of inciting subversion over his role in the Hong Kong Alliance, which organized the annual Tiananmen vigils, and was sentenced on September 11 to 7 years. He had been held without bail since September 2021.",
+        "health_status": "No recent public information. He is 69.",
+        "international_response": "Amnesty International calls him a prisoner of conscience. Five UN human rights experts wrote to the Chinese government in January 2026 about his long detention before trial, and said he should be released if the charges are unfounded. Hong Kong Labour Rights Monitor and international trade unions are campaigning for him.",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.thestandard.com.hk/news/article/345044/Former-lawmakers-appeal-convictions-and-sentences-in-subversion-case",
+          "https://hklabourrights.org/news/un-experts-call-on-china-to-release-hong-kong-activists-lee-cheuk-yan-and-chow-hang-tung-after-over-50-months-in-pre-trial-detention/"
+        ]
       },
       "error": ""
     },
@@ -1040,14 +1049,20 @@
       "output": {
         "prisoner_name": "Albert Ho",
         "status": "DETAINED",
-        "location": "Unknown prison, Hong Kong",
+        "location": "Prison, Hong Kong (which one is not confirmed)",
         "sentence": "5 years 2 months for inciting subversion under the National Security Law, sentenced September 11, 2026 after pleading guilty. Earlier: 18 months for unauthorized assemblies (served).",
-        "latest_news": "Convicted and sentenced September 11, 2026 to 5 years 2 months for inciting subversion, having pleaded guilty. Co-defendants Chow Hang-Tung (7 years 3 months) and Lee Cheuk-yan (7 years) were convicted on August 21, 2026. The Hong Kong Alliance itself was fined HK$1.5 million.",
-        "health_status": "Reported to be in poor health. In detention since September 2021 (over 4 years). Age 74. Family has expressed concerns about his wellbeing in custody.",
-        "international_response": "Amnesty International, NCHRD, and international legal observers have condemned the prosecution. Amnesty called it 'a cynical attempt to erase historical memory.' NCHRD demanded all charges be dropped. International Bar Association expressed concern about fair trial rights.",
+        "latest_news": "Serving 5 years 2 months, the shortest of the three sentences, after pleading guilty. As of October 2026 he had not appealed. He was released on bail in August 2022 to be treated for lung cancer, then sent back to custody in March 2023, when police accused him of interfering with witnesses in another case.",
+        "health_status": "Has had lung cancer. In March 2023 the UN human rights office called his condition critical. No recent public information. He is 75.",
+        "international_response": "The UN human rights office called in March 2023 for his release so that he could continue urgent medical care. Amnesty International and the Hong Kong Centre for Human Rights condemned his sentence.",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.thestandard.com.hk/news/article/345044/Former-lawmakers-appeal-convictions-and-sentences-in-subversion-case",
+          "https://www.rfa.org/english/news/china/albert-ho-03302023154631.html",
+          "https://www.scmp.com/news/hong-kong/politics/article/3214380/former-opposition-lawmaker-albert-ho-remanded-custody-after-arrest-hong-kong-national-security",
+          "https://hkchr.org/en/archives/4340"
+        ]
       },
       "error": ""
     },
@@ -1056,14 +1071,20 @@
       "output": {
         "prisoner_name": "Chow Hang-Tung",
         "status": "DETAINED",
-        "location": "Tai Lam Centre for Women, Hong Kong",
+        "location": "Prison, Hong Kong (which one is not confirmed)",
         "sentence": "7 years 3 months for inciting subversion under the National Security Law, sentenced September 11, 2026. Pleaded not guilty and represented herself.",
-        "latest_news": "Convicted August 21, 2026 of inciting subversion and sentenced September 11, 2026 to 7 years 3 months at the High Court \u2014 the heaviest of the three \u2014 for organising the annual Tiananmen vigils. A human rights lawyer, she represented herself. Held in pre-trial detention since September 2021 and repeatedly denied bail. Amnesty International designates her a prisoner of conscience. Amnesty's Sarah Brooks called the sentencing \"a triple tragedy: for the activists being unjustly punished; the survivors and victims of the Tiananmen crackdown itself; and the generations of Hongkongers denied the space to discuss one of the most consequential events in modern Chinese history.\"",
-        "health_status": "Subjected to prolonged periods of solitary confinement during detention. Amnesty Canada reported she has been held in solitary for extended periods. Physical and mental health concerns raised by international observers.",
-        "international_response": "Amnesty International: Prisoner of conscience, called trial 'a cynical attempt to erase historical memory.' UN Working Group on Arbitrary Detention: Ruled detention arbitrary, called for immediate release. Lawyers for Lawyers (international): Joint statement demanding fair trial rights. NCHRD: Demanded all charges be dropped. Council of Global Unions: Condemned prosecution.",
+        "latest_news": "Appealed on October 5, 2026 against both her conviction and her sentence. No hearing date had been set when the appeal was reported. She was convicted on August 21, 2026 of inciting subversion over her role in the Hong Kong Alliance, which organized the annual Tiananmen vigils, and was sentenced on September 11 to 7 years 3 months, the longest of the three sentences. A lawyer, she represented herself. She has been held since September 2021.",
+        "health_status": "Repeatedly held in solitary confinement: 82 days in 2023 alone, according to the Hong Kong Centre for Human Rights. No recent public information on her health.",
+        "international_response": "The UN Working Group on Arbitrary Detention found in 2023 that her detention was arbitrary. In January 2026 five UN experts said her solitary confinement may amount to torture or cruel treatment. Amnesty International calls her a prisoner of conscience, and the EU has criticized her solitary confinement.",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
         "confidence": "HIGH",
-        "last_verified": "2026-09-19"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://frontlinedefenders.org/en/case/chow-hang-tung-sentenced-seven-years-and-three-months-prison",
+          "https://www.thestandard.com.hk/news/article/345044/Former-lawmakers-appeal-convictions-and-sentences-in-subversion-case",
+          "https://hkchr.org/en/archives/4214",
+          "https://hklabourrights.org/news/un-experts-call-on-china-to-release-hong-kong-activists-lee-cheuk-yan-and-chow-hang-tung-after-over-50-months-in-pre-trial-detention/"
+        ]
       },
       "error": ""
     }
