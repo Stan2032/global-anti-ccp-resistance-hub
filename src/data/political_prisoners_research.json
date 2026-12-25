@@ -501,14 +501,20 @@
       "output": {
         "prisoner_name": "Chang Weiping",
         "status": "RELEASED",
-        "location": "Haikou, Hainan",
-        "sentence": "3.5 years for inciting subversion of state power (arrested October 22, 2020, Baoji, Shaanxi \u2014 third detention). Previously detained January and October 2020. Disclosed torture during RSDL in video before re-arrest.",
-        "latest_news": "Jul 2024: Released from prison. Sent to live in Haikou, Hainan under travel ban. Previously disclosed being tortured during Residential Surveillance at a Designated Location (RSDL) in a video filmed before his re-arrest Oct 2020. Martin Ennals Award nominee.",
-        "health_status": "Unknown, but reported being tortured during detention.",
-        "international_response": "Amnesty International condemned the sentence and called for his release. The verdict prompted an international outcry.",
+        "location": "Haikou, Hainan, China",
+        "sentence": "3.5 years for subversion of state power (sentenced June 8, 2023, Feng County, Shaanxi). Held from October 22, 2020, after releasing a video about being tortured in detention that January. Released July 8, 2024.",
+        "latest_news": "Released on July 8, 2024 and taken by police to Haikou, where Chang is registered but has no home or relatives. Officials banned Chang from leaving China for two years. That period should have ended in July 2026, but a search in December 2026 found no report on whether it did.",
+        "health_status": "Reported being tortured in January 2020. In July 2024, Chen Zijuan, Chang's wife, said Chang looked much thinner and older but was in fair spirits.",
+        "international_response": "After the release, Amnesty International warned that Chang might not be allowed to live freely. Chen Zijuan and their son have lived in the United States since 2022.",
         "source_url": "https://www.rfa.org/english/news/china/human-rights-lawyer-chang-weiping-07092024135023.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.frontlinedefenders.org/en/case/human-rights-lawyer-chang-weiping-sentenced-three-and-half-years-prison",
+          "https://www.cna.com.tw/news/acn/202407140184.aspx",
+          "https://www.cna.com.tw/news/acn/202407100274.aspx",
+          "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/chang-weiping"
+        ]
       },
       "error": ""
     },
@@ -518,13 +524,20 @@
         "prisoner_name": "Pu Zhiqiang",
         "status": "RELEASED",
         "location": "Beijing, China",
-        "sentence": "3 years suspended sentence for \"picking quarrels and provoking trouble\" and \"inciting ethnic hatred\" (sentenced December 22, 2015, Beijing Second Intermediate Court). Disbarred and prohibited from practicing law.",
-        "latest_news": "Dec 2015: Suspended sentence means no prison time served beyond 19 months pre-trial detention. Disbarred \u2014 cannot practice law. Convicted over critical social media posts about government policies on Tibet and Xinjiang.",
-        "health_status": "Unknown",
-        "international_response": "The US, UK, and EU condemned the verdict. Amnesty International and Human Rights Watch also condemned the verdict and called for his release.",
+        "sentence": "3 years, suspended for 3 years, for \"picking quarrels and provoking trouble\" and \"inciting ethnic hatred\" over seven social media posts (sentenced December 22, 2015, Beijing No. 2 Intermediate Court). Held for about 19 months before the verdict. Disbarred in April 2016.",
+        "latest_news": "Asked the same Beijing court on December 10, 2020 to overturn the conviction, and the court accepted the request. No report of a decision was found in December 2026. After being disbarred, Pu went back to the same law firm as an administrative worker.",
+        "health_status": "No recent reports found.",
+        "international_response": "Amnesty International called the verdict a \"gross injustice\". US and EU diplomats went to the court during the December 2015 trial and criticized how the case was handled.",
         "source_url": "https://www.bbc.com/news/world-asia-china-36042739",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/mandarin/yataibaodao/renquanfazhi/bx-12102020135704.html",
+          "https://www.rfa.org/mandarin/Xinwen/8-04302016123412.html",
+          "https://amnesty.org.nz/china-guilty-verdict-against-lawyer-pu-zhiqiang-gross-injustice/",
+          "https://www.aljazeera.com/news/2015/12/celebrated-chinese-lawyer-handed-suspended-sentence-151222032640427.html",
+          "https://www.chinesepen.org/blog/archives/43528"
+        ]
       },
       "error": ""
     },

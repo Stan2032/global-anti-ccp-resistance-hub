@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**16 of 65** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**14 of 65** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -205,6 +205,8 @@ grown to a fifth of a file that every reader downloads.
   24 December 2026. The court's own lists need a browser (Playwright):
   `hkcfa.hk/en/work/forthcoming/leave_applications/index.html`. The same site
   lists hearings with dates, useful for every Hong Kong appeal here.
+- **Chang Weiping:** the two-year travel ban should have ended in July 2026. No
+  report on it was found on 25 December 2026.
 - **Chen Guangcheng:** his Tokyo defamation case had a second hearing set for
   7 April 2026. No report of it was found on 25 December 2026.
 - **Tam Tak-chi:** supporters' accounts point to a release between March and
