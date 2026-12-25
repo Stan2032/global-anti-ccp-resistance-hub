@@ -97,12 +97,18 @@
         "status": "RELEASED",
         "location": "Beijing, China",
         "sentence": "4.5 years for subverting state power (sentenced January 28, 2019, Tianjin No. 2 Intermediate Court). Released April 5, 2020.",
-        "latest_news": "Apr 2020: Released after serving sentence (time served counted from Aug 2015 detention). Faces ongoing surveillance and harassment. Family pressured.",
-        "health_status": "Unknown, but his wife expressed concerns about his mental health in December 2019.",
-        "international_response": "His case has drawn international attention, with his wife's protests and interviews with international media. The US has called for his freedom of movement, and foreign diplomats and journalists were denied entry to his trial. A Japanese media outlet interviewed him in March 2024.",
+        "latest_news": "Still working on rights cases under police pressure. In May 2026, Wang said the Ministry of Public Security had called its list of powers a state secret, and that Wang had challenged that answer. Wang is also suing the former state TV reporter Wang Zhi'an for defamation; no ruling was found. By July 2025 the family had moved home six times since the 2020 release.",
+        "health_status": "No recent reports found.",
+        "international_response": "Rights groups including Chinese Human Rights Defenders have documented the pressure on the family. Their son was forced out of school at least five times by April 2024.",
         "source_url": "https://duihua.org/prisoner-updates-2024-4/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://wqw2010.blogspot.com/2026/05/202658.html",
+          "https://diyin.org/article/2025/07/10-years-709-crackdown-lawyer-wang-quanzhang/",
+          "https://www.nchrd.org/2024/04/xi-jinping-and-collective-punishment-of-human-rights-defenders-families/",
+          "https://en.wikipedia.org/wiki/Wang_Quanzhang"
+        ]
       },
       "error": ""
     },
@@ -357,14 +363,19 @@
       "output": {
         "prisoner_name": "Jiang Tianyong",
         "status": "RELEASED",
-        "location": "Under house arrest in China",
-        "sentence": "2 years for inciting subversion of state power (sentenced November 21, 2017, Changsha Intermediate Court). Released February 28, 2019. Under constant surveillance and effective house arrest since.",
-        "latest_news": "Ongoing surveillance at family home in Henan province. Deteriorating health (poor vision, memory loss, swollen legs) attributed to torture and forced medication in prison. Denied access to doctor of choice.",
-        "health_status": "Enduring health problems from mistreatment in prison; denied access to medical care.",
+        "location": "Xinyang, Henan, China",
+        "sentence": "2 years for inciting subversion of state power (sentenced November 21, 2017, in Changsha). Released February 28, 2019, then held under house arrest at the family home for about three years.",
+        "latest_news": "No longer under house arrest by March 2024, but still tracked: Jin Bianling, Jiang's wife, told VOA that cameras watch the family home and police call about any trips. Jiang was refused a passport in 2023 and cannot join family in the United States. A search in December 2026 found no newer reports.",
+        "health_status": "In 2019, family reported swollen feet and memory loss after forced medication in prison. No recent reports found.",
         "international_response": "Awarded the 2022 IBA Human Rights Award. Lawyers for Lawyers and other groups have called for an end to his house arrest.",
         "source_url": "https://www.ibanet.org/China-Jiang-Tianyong-receives-IBA-Human-Rights-Award-2022",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.voachinese.com/a/jiang-tianyong-release-to-house-arrest-but-not-freedom-20240301/7510049.html",
+          "https://forbinfull.org/2023/08/30/worse-than-physical-torture-how-china-uses-exit-bans-to-inflict-suffering-on-human-rights-defenders-and-their-loved-ones/",
+          "https://chinachange.org/2019/06/25/lawyer-jiang-tianyong-freed-from-prison-but-not-free-health-deteriorating/"
+        ]
       },
       "error": ""
     },
@@ -373,14 +384,19 @@
       "output": {
         "prisoner_name": "Li Yuhan",
         "status": "RELEASED",
-        "location": "Home",
-        "sentence": "6.5 years for picking quarrels and provoking trouble and fraud (sentenced October 25, 2023, Heping District Court, Shenyang). Secret trial held October 2021, verdict delayed 2 years. Released approximately April 2024 (time served since October 2017 detention).",
-        "latest_news": "Apr 2024: Released after completing sentence (time served). Detained since October 9, 2017. Represented Wang Yu during 709 Crackdown. Multiple heart attacks and severe health decline during 6+ years of pre-trial detention. Sentence included time served.",
-        "health_status": "Deteriorating, with knee injuries, cardiovascular issues, high blood pressure, and vision and hearing loss. Allegations of ill-treatment in detention.",
-        "international_response": "Awarded the Franco-German Prize for Human Rights and the Rule of Law in 2020. Amnesty International and other NGOs have campaigned for her release.",
+        "location": "Shenyang, China",
+        "sentence": "6.5 years for picking quarrels and provoking trouble and fraud (sentenced October 25, 2023, Heping District Court, Shenyang). Held from October 9, 2017. Released March 24, 2024.",
+        "latest_news": "Released on March 24, 2024. Three weeks later, Li went to Beijing for medical care, but police pressured the host and Li had to leave. A search in December 2026 found no newer reports.",
+        "health_status": "In April 2024, friends reported heart problems and memory loss, and said Li needed someone to help. No recent reports found.",
+        "international_response": "Awarded the Franco-German Prize for Human Rights and the Rule of Law in 2020 and ChinaAid's Lin Zhao Freedom Award in 2023.",
         "source_url": "https://www.frontlinedefenders.org/en/case/woman-human-rights-defender-li-yuhan-returned-home-after-completing-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/mandarin/yataibaodao/renquanfazhi/lu1-04152024125829.html",
+          "https://www.chinaaid.net/2024/03/75.html",
+          "https://wqw2010.blogspot.com/2024/04/66.html"
+        ]
       },
       "error": ""
     },
