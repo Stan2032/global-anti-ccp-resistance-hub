@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**30 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**29 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -213,10 +213,14 @@ grown to a fifth of a file that every reader downloads.
     2024, then release under surveillance.
   - Tibet Times reports he was arrested again at home on 10 November 2024 and
     not heard from since; Phayul reported a "state security" arrest.
-  - Nothing found after November 2024.
+  - Nothing found after November 2024, searched again on 25 December 2026 in
+    English and Chinese.
 
-  The record still says RELEASED, and so does his profile page. Settle this
-  before anything else in this list.
+  The record says RELEASED, and it and the profile now say that his current
+  situation is unclear. Change the status only when a new source settles it.
+- **Yashar Shohret (possible new record):** Uyghur rapper, released on
+  10 August 2026 after three years. Amnesty (ASA 17/1364/2026) and Dui Hua
+  (Prisoner Updates #8) both report it.
 
 **Sources worth knowing (December 2026):**
 - The CECC report of 10 December 2026, "The Human Cost of China's Repression"
@@ -272,7 +276,7 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   `.../hong-kong-publisher-jimmy-lai-sentenced-to-20-years`, and BBC
   article IDs that return "Page cannot be found".
 - **Where they are:** `timeline_events.json` (38), the profile pages
-  (Xu Zhiyong 16 (replaced 2026-12-24), Tashi Wangchuk 15, Nathan Law 15, Ren Zhiqiang 14 (replaced
+  (Xu Zhiyong 16 (replaced 2026-12-24), Tashi Wangchuk 15 (replaced 2026-12-25), Nathan Law 15, Ren Zhiqiang 14 (replaced
   2026-12-24), Benny
   Tai 13 (replaced 2026-12-24), Agnes Chow 12, Cardinal Zen 11, Joshua Wong 10, Gao Zhisheng 10,
   Jimmy Lai 8), then `ForcedLabourList` and about 40 other files. The counts

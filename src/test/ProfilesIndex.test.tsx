@@ -52,7 +52,7 @@ describe('ProfilesIndex', () => {
     const exiledBadges = screen.getAllByText('EXILED');
     expect(exiledBadges.length).toBe(2);
     expect(screen.getByText('AT RISK')).toBeTruthy();
-    expect(screen.getByText('RELEASED — SURVEILLANCE')).toBeTruthy();
+    expect(screen.getByText('RELEASED — UNCLEAR')).toBeTruthy();
   });
 
   it('should render links for built profiles', () => {

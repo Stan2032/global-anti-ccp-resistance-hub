@@ -286,14 +286,20 @@
       "output": {
         "prisoner_name": "Tashi Wangchuk",
         "status": "RELEASED",
-        "location": "Yushu, Qinghai",
+        "location": "Not confirmed (last known: Yushu, Qinghai)",
         "sentence": "5 years for inciting separatism (sentenced May 22, 2018, Yushu Intermediate Court, Qinghai). Released January 28, 2021. 5 years deprivation of political rights. Previously detained 15 days for provocation.",
-        "latest_news": "Released Jan 28, 2021 after completing 5-year sentence. Returned to family in Yushu, Qinghai. Still under surveillance and deprivation of political rights until 2026.",
-        "health_status": "Unknown",
-        "international_response": "UN human rights experts condemned the 5-year jail term in 2018. PEN America celebrated his release in 2021.",
-        "source_url": "https://savetibet.org/tibetan-language-rights-activist-tashi-wangchuk-detained-again-for-slanderous-videos-on-chinese-tiktok/",
+        "latest_news": "It is not clear whether he is free today. After leaving prison in January 2021 he kept speaking up for Tibetan-language schooling and was detained again in October 2023 and October 2024. Radio Free Asia reported that he was let out on November 4, 2024, after 15 days, and placed under strict surveillance. Tibet Times reported that police took him from his home again a few days later. No report since November 2024 has settled this.",
+        "health_status": "Unknown. He was reported to have been beaten by police in October 2023.",
+        "international_response": "The UN Working Group on Arbitrary Detention called for his release in 2017, and UN experts condemned his sentence in 2018. Human Rights Watch and Amnesty International condemned the verdict.",
+        "source_url": "https://rfa.org/english/tibet/2024/11/13/tibet-language-rights-activist-detained/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://tibetwatch.org/former-political-prisoner-detained-for-social-media-posts/",
+          "https://www.nchrd.org/2019/03/tashi-wangchuk/",
+          "https://www.hrw.org/news/2018/05/23/china-activist-convicted-promoting-tibetan-language",
+          "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/tashi-wangchuk"
+        ]
       },
       "error": ""
     },

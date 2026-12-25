@@ -30,7 +30,7 @@ const TibetStatus = () => {
   const politicalPrisoners = [
     { name: 'Gedhun Choekyi Nyima', status: 'DISAPPEARED', since: '1995', details: '11th Panchen Lama, abducted at age 6' },
     { name: 'Rinchen Tsultrim', status: 'RELEASED', since: '2019-2024', details: 'Monk, 4.5 years for "inciting separatism"; under surveillance since release' },
-    { name: 'Tashi Wangchuk', status: 'RELEASED', since: '2016-2021', details: 'Language rights activist' },
+    { name: 'Tashi Wangchuk', status: 'RELEASED', since: '2016-2021', details: 'Language rights activist; detained again in 2023 and 2024, current situation unclear' },
     { name: 'Go Sherab Gyatso', status: 'IMPRISONED', since: '2020', details: 'Monk and writer, 10 years for "inciting secession"' }
   ];
 

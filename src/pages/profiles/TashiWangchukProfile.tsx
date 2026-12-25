@@ -35,8 +35,8 @@ const PROFILE = {
   chineseName: '扎西文色',
   birthDate: '1985',
   nationality: 'Chinese (Tibetan)',
-  status: 'RELEASED — UNDER SURVEILLANCE',
-  currentLocation: 'Yushu, Qinghai Province, China',
+  status: 'RELEASED — CURRENT SITUATION UNCLEAR',
+  currentLocation: 'Not confirmed (last known: Yushu, Qinghai Province)',
   sentence: '5 years for "inciting separatism" (served full sentence, released January 2021)',
   occupation: 'Shopkeeper & Tibetan Language Rights Advocate',
 };
@@ -68,9 +68,9 @@ const TIMELINE = [
     date: '2016-01-27',
     year: '2016',
     title: 'Arrested by Chinese authorities',
-    detail: 'Detained by police in Yushu, approximately two months after the NYT documentary was published. Initially held in a form of residential surveillance at a designated location (RSDL) — a form of secret detention.',
+    detail: 'Detained by police in Yushu, approximately two months after the NYT documentary was published. He was held in secret, and his family was not told until March 24.',
     category: 'persecution',
-    sourceUrl: 'https://www.amnesty.org/en/documents/asa17/8256/2018/en/',
+    sourceUrl: 'https://www.hrw.org/news/2018/05/23/china-activist-convicted-promoting-tibetan-language',
   },
   {
     date: '2016-03',
@@ -78,31 +78,54 @@ const TIMELINE = [
     title: 'Formally charged with "inciting separatism"',
     detail: 'Formally arrested and charged with "inciting separatism" under Article 103 of China\'s Criminal Law. The charge carried a maximum sentence of 15 years. His advocacy for Tibetan language education — conducted through legal channels — was reframed as an attempt to split the nation.',
     category: 'persecution',
-    sourceUrl: 'https://www.hrw.org/news/2018/05/22/china-tibetan-language-advocate-faces-verdict',
+    sourceUrl: 'https://www.hrw.org/news/2018/05/23/china-activist-convicted-promoting-tibetan-language',
   },
   {
     date: '2018-01-04',
     year: '2018',
     title: 'Trial at Yushu Intermediate People\'s Court',
-    detail: 'Trial began at Yushu Intermediate People\'s Court. Lasted only half a day. Foreign diplomats and journalists were denied access to the courtroom.',
+    detail: 'Tried in Yushu behind closed doors. Diplomats from the United States, Canada, the European Union and the United Kingdom were refused entry. The court adjourned without a verdict.',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-42561363',
+    sourceUrl: 'https://tibet.net/language-rights-advocate-tashi-wangchuk-released-after-serving-five-year-sentence/',
   },
   {
     date: '2018-05-22',
     year: '2018',
     title: 'Sentenced to 5 years in prison',
-    detail: 'Convicted and sentenced to 5 years in prison for "inciting separatism." The conviction was based primarily on his appearance in the NYT documentary and his social media posts advocating for Tibetan language education. Human Rights Watch called the sentence "a gross injustice."',
+    detail: 'Convicted and sentenced to 5 years in prison for "inciting separatism." The main evidence was his appearance in the New York Times documentary. Amnesty International called the verdict "a gross injustice." A higher court later rejected his appeal.',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-44213391',
+    sourceUrl: 'https://www.sbs.com.au/news/article/china-jails-tibetan-language-activist-for-inciting-separatism/c4x5e38e5',
   },
   {
     date: '2021-01-28',
     year: '2021',
     title: 'Released after serving full sentence',
-    detail: 'Released from prison after serving his entire 5-year sentence. No time was reduced despite calls from international human rights organizations. Reports indicate he remains under surveillance and is restricted from traveling or speaking to foreign media.',
+    detail: 'Released after serving his entire 5-year sentence. His lawyer said he could not tell whether he was fully free. He was also deprived of political rights for five more years.',
     category: 'life',
-    sourceUrl: 'https://www.rfa.org/english/news/tibet/released-01282021172305.html',
+    sourceUrl: 'https://rfa.org/english/news/tibet/wangchuk-01282021175202.html',
+  },
+  {
+    date: '2023-10',
+    year: '2023',
+    title: 'Detained and beaten over a video',
+    detail: 'Held for three days and reportedly beaten by police in Yushu after he posted a video of officials refusing him a business license. His new shop was forced to close.',
+    category: 'persecution',
+    sourceUrl: 'https://www.rfa.org/mandarin/Xinwen/9-10292023171633.html',
+  },
+  {
+    date: '2024-10-20',
+    year: '2024',
+    title: 'Detained for 15 days over social media posts',
+    detail: 'Police accused him of spreading false information on Chinese social media. Radio Free Asia reported that he was let out on November 4 and placed under strict surveillance.',
+    category: 'persecution',
+    sourceUrl: 'https://rfa.org/english/tibet/2024/11/13/tibet-language-rights-activist-detained/',
+  },
+  {
+    date: '2024-11',
+    year: '2024',
+    title: 'Reported to have been arrested again',
+    detail: 'Tibet Times, a Tibetan exile newspaper, reported that police took him from his home a few days after that release. This has not been independently confirmed, and no later report has made clear whether he is free.',
+    category: 'persecution',
   },
 ];
 
@@ -113,7 +136,7 @@ const CHARGES = [
     filed: 'March 2016',
     verdict: 'GUILTY — May 22, 2018',
     sentence: '5 years imprisonment',
-    detail: 'Tashi Wangchuk was convicted of "inciting separatism" for advocating that Tibetan children should be able to learn in their native language. His evidence of "separatism" consisted of: appearing in a New York Times documentary, posting on social media about Tibetan language rights, and attempting to file a lawsuit in Beijing courts arguing that local governments were not implementing China\'s own Regional Ethnic Autonomy Law. At no point did he advocate independence or separatism — he explicitly called for implementation of existing Chinese law. Amnesty International declared him a prisoner of conscience.',
+    detail: 'Tashi Wangchuk was convicted of "inciting separatism" for advocating that Tibetan children should be able to learn in their native language. His evidence of "separatism" consisted of: appearing in a New York Times documentary, posting on social media about Tibetan language rights, and attempting to file a lawsuit in Beijing courts arguing that local governments were not implementing China\'s own Regional Ethnic Autonomy Law. At no point did he advocate independence or separatism — he explicitly called for implementation of existing Chinese law. Amnesty International and Human Rights Watch condemned the verdict.',
   },
 ];
 
@@ -126,52 +149,54 @@ const CCP_NARRATIVES = [
   {
     claim: '"Tibetan language education is fully protected in China"',
     reality: 'Despite constitutional and legal protections for minority languages, Chinese government policies have systematically reduced Tibetan-medium education. In 2010, major protests erupted across Tibetan areas of Qinghai province against plans to replace Tibetan with Mandarin as the language of instruction. Human Rights Watch has documented the progressive elimination of Tibetan-language schooling, with colonial boarding schools separating Tibetan children from their families and culture.',
-    sourceUrl: 'https://www.hrw.org/report/2020/03/04/chinas-bilingual-education-policy-tibet',
+    sourceUrl: 'https://www.hrw.org/report/2020/03/04/chinas-bilingual-education-policy-tibet/tibetan-medium-schooling-under-threat',
   },
   {
     claim: '"The trial was conducted fairly and in accordance with Chinese law"',
-    reality: 'The trial lasted only half a day. Foreign diplomats and journalists who traveled to the remote courthouse in Yushu were denied access. Tashi Wangchuk\'s lawyer reported that he was not given adequate time to prepare a defense. The conviction was based primarily on his exercise of free expression — speaking to media and posting on social media — rather than any act of violence or genuine separatist activity.',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-42561363',
+    reality: 'The trial was held behind closed doors, and foreign diplomats were refused entry. He was held for nearly two years before it, with limited access to his family and his lawyers, and was reportedly tortured early in his detention. The main evidence was an interview he gave to a newspaper, not any act of violence.',
+    sourceUrl: 'https://tibet.net/language-rights-advocate-tashi-wangchuk-released-after-serving-five-year-sentence/',
   },
 ];
 
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'United States',
-    response: 'The US State Department called for Tashi Wangchuk\'s release and raised his case in annual human rights reports. Members of Congress cited his case as evidence of deteriorating human rights conditions for Tibetans in China.',
+    response: 'The US Embassy in Beijing criticized his prosecution, and US diplomats were refused entry to his trial.',
+    sourceUrl: 'https://www.lagb.org.uk/statement-on-tashi-wangchuk/',
   },
   {
     entity: 'European Union',
-    response: 'The EU raised Tashi Wangchuk\'s case in its human rights dialogues with China and called for his release.',
+    response: 'The EU called on China to release him, and its diplomats were refused entry to his trial.',
+    sourceUrl: 'https://tibet.net/language-rights-advocate-tashi-wangchuk-released-after-serving-five-year-sentence/',
   },
   {
     entity: 'Amnesty International',
-    response: 'Declared Tashi Wangchuk a prisoner of conscience — imprisoned solely for peacefully exercising his right to freedom of expression. Ran an Urgent Action campaign for his release.',
-    sourceUrl: 'https://www.amnesty.org/en/documents/asa17/8256/2018/en/',
+    response: 'Said he was "being cruelly punished for peacefully drawing attention to the systematic erosion of Tibetan culture."',
+    sourceUrl: 'https://www.sbs.com.au/news/article/china-jails-tibetan-language-activist-for-inciting-separatism/c4x5e38e5',
   },
   {
     entity: 'Human Rights Watch',
-    response: 'Called the sentence "a gross injustice" and stated that "Tashi Wangchuk\'s only crime was to peacefully advocate for Tibetan language education." HRW China Director Sophie Richardson called it "a painful alarm about Beijing\'s tightening grip on Tibet."',
-    sourceUrl: 'https://www.hrw.org/news/2018/05/22/china-tibetan-language-advocate-faces-verdict',
+    response: 'Its China director, Sophie Richardson, said: "His conviction on bogus separatism charges shows that critics of government policy on minorities have no legal protections."',
+    sourceUrl: 'https://www.hrw.org/news/2018/05/23/china-activist-convicted-promoting-tibetan-language',
   },
   {
     entity: 'United Nations',
-    response: 'UN human rights experts called for Tashi Wangchuk\'s release, noting that advocating for minority language rights is protected under international human rights law.',
-  },
-  {
-    entity: 'PEN International',
-    response: 'Named Tashi Wangchuk an honorary member, highlighting his case as an example of the criminalization of peaceful expression in China.',
+    response: 'The Working Group on Arbitrary Detention called for his release in December 2017. In June 2018 several UN human rights experts condemned his sentence.',
+    sourceUrl: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/tashi-wangchuk',
   },
 ];
 
 const SOURCES = [
   { name: 'New York Times — Documentary', url: 'https://www.nytimes.com/2015/11/29/world/asia/china-tibet-language-education.html', tier: 2 },
-  { name: 'BBC — Trial coverage', url: 'https://www.bbc.com/news/world-asia-china-42561363', tier: 1 },
-  { name: 'BBC — Sentencing', url: 'https://www.bbc.com/news/world-asia-china-44213391', tier: 1 },
-  { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2018/05/22/china-tibetan-language-advocate-faces-verdict', tier: 1 },
-  { name: 'Amnesty International', url: 'https://www.amnesty.org/en/documents/asa17/8256/2018/en/', tier: 1 },
-  { name: 'Radio Free Asia — Release', url: 'https://www.rfa.org/english/news/tibet/released-01282021172305.html', tier: 2 },
-  { name: 'HRW — Bilingual Education Report', url: 'https://www.hrw.org/report/2020/03/04/chinas-bilingual-education-policy-tibet', tier: 1 },
+  { name: 'Central Tibetan Administration — Trial and release', url: 'https://tibet.net/language-rights-advocate-tashi-wangchuk-released-after-serving-five-year-sentence/', tier: 2 },
+  { name: 'SBS News — Sentencing', url: 'https://www.sbs.com.au/news/article/china-jails-tibetan-language-activist-for-inciting-separatism/c4x5e38e5', tier: 1 },
+  { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2018/05/23/china-activist-convicted-promoting-tibetan-language', tier: 1 },
+  { name: 'Chinese Human Rights Defenders — Case file', url: 'https://www.nchrd.org/2019/03/tashi-wangchuk/', tier: 2 },
+  { name: 'USCIRF — Case page', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/tashi-wangchuk', tier: 1 },
+  { name: 'Radio Free Asia — October 2024 detention', url: 'https://rfa.org/english/tibet/2024/11/13/tibet-language-rights-activist-detained/', tier: 2 },
+  { name: 'Tibet Watch — October 2024 detention', url: 'https://tibetwatch.org/former-political-prisoner-detained-for-social-media-posts/', tier: 2 },
+  { name: 'Radio Free Asia — Release', url: 'https://rfa.org/english/news/tibet/wangchuk-01282021175202.html', tier: 2 },
+  { name: 'HRW — Bilingual Education Report', url: 'https://www.hrw.org/report/2020/03/04/chinas-bilingual-education-policy-tibet/tibetan-medium-schooling-under-threat', tier: 1 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────
@@ -219,7 +244,7 @@ export default function TashiWangchukProfile() {
                 TIBETAN LANGUAGE ADVOCATE
               </span>
               <span className="px-3 py-1 rounded-full text-xs font-semibold bg-[#111820]/60 text-[#22d3ee] border border-[#1c2a35]">
-                PRISONER OF CONSCIENCE
+                IMPRISONED 2016–2021
               </span>
               <span className="px-3 py-1 rounded-full text-xs bg-[#111820] text-slate-300">
                 Age {calculateAge(PROFILE.birthDate, undefined, now)}
@@ -247,8 +272,8 @@ export default function TashiWangchukProfile() {
                 <div className="text-slate-400 text-xs">Tibetans affected</div>
               </div>
               <div className="bg-[#111820]/50 p-2 text-center">
-                <div className="text-cyan-400 font-bold text-lg">½ day</div>
-                <div className="text-slate-400 text-xs">Trial duration</div>
+                <div className="text-cyan-400 font-bold text-lg">2</div>
+                <div className="text-slate-400 text-xs">Detentions since release</div>
               </div>
             </div>
 
