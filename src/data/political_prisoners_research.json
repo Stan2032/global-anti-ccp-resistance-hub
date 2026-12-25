@@ -723,18 +723,23 @@
       "error": ""
     },
     {
-      "input": "Abdurahman Hasan - Uyghur religious leader",
+      "input": "Abdurahman Hasan - Uyghur businessman in exile, wife sentenced",
       "output": {
         "prisoner_name": "Abdurahman Hasan",
         "status": "EXILE",
-        "location": "Turkey (exile)",
-        "sentence": "Unknown",
-        "latest_news": "Dec 2020: ANI News reported Abdurahman Hasan, a Uyghur businessman in Turkey, pleading for information about his son missing in Xinjiang since 2017. Wife and mother also reportedly detained in camps. NOTE: This is a separate individual from Idris Hasan (Yidiresi Aishan), the Uyghur activist who was detained in Morocco 2021-2025 and freed Feb 12, 2025.",
-        "health_status": "Unknown",
-        "international_response": "Abdurahman Hasan, a Uyghur businessman, spoke to Istiqla TV, a Turkish-based media outlet, in 2018 to raise awareness about the atrocities in Xinjiang.",
+        "location": "Turkey",
+        "sentence": "Not detained. A Uyghur businessman from Kashgar who left for Turkey in January 2017. His wife, Tunsagul Nurmemet, and his mother were detained that summer. Leaked police files say his wife was sentenced to 16 years on December 24, 2017.",
+        "latest_news": "In 2022 he identified his wife's photo in the leaked Xinjiang Police Files, in a BBC interview in Istanbul reported by El País. In 2018 he said he did not know where his two young children were. A search in December 2026 found nothing newer.",
+        "health_status": "No reports found.",
+        "international_response": "None found for this family.",
         "source_url": "https://aninews.in/news/world/middle-east/uyghur-businessman-pleads-for-information-of-his-son-missing-since-chinese-invasion20201202092536/",
-        "confidence": "LOW",
-        "last_verified": "2026-02-20"
+        "confidence": "MEDIUM",
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://u.osu.edu/mclc/2022/05/25/secret-police-files-on-chinas-repression-in-xinjiang/",
+          "https://static1.squarespace.com/static/62ea9bb2a38bea14984bc3ca/t/630653624e5cec46d13e1a29/1661358947634/Xinjiang+police+files+Zenz.pdf",
+          "https://freedomsherald.wordpress.com/2018/01/21/china-execute-my-mother-and-my-wife-instead-i-will-pay-for-the-bullets/"
+        ]
       },
       "error": ""
     },
@@ -1046,18 +1051,22 @@
       "error": ""
     },
     {
-      "input": "Guan Heng - Citizen journalist, filmed Uyghur camps, US deportation risk",
+      "input": "Guan Heng - Citizen journalist, filmed Uyghur camps, given US asylum",
       "output": {
         "prisoner_name": "Guan Heng",
         "status": "RELEASED",
-        "location": "New York, USA",
-        "sentence": "No sentence; filmed Xinjiang detention facilities. Fled China 2021. Detained by US ICE August 2025. Granted asylum January 28, 2026. Released February 2026.",
-        "latest_news": "Jan 28, 2026: Granted asylum by US immigration judge. Released from ICE detention Feb 2026 after 5+ months. Fled China via Hong Kong \u2192 Ecuador \u2192 Bahamas \u2192 US by boat. Filmed and published video evidence of Xinjiang detention facilities on YouTube. Family questioned by Chinese authorities. Supported by Rep. Ro Khanna and Rep. Raja Krishnamoorthi.",
-        "health_status": "Unknown",
-        "international_response": "The Committee to Protect Journalists (CPJ) and US Congressman Raja Krishnamoorthi have advocated on his behalf, urging the US government to grant him asylum.",
-        "source_url": "https://www.reuters.com/world/china/us-drops-uganda-deportation-order-against-chinese-dissident-lawyer-says-2025-12-19/",
+        "location": "United States",
+        "sentence": "Never sentenced. Secretly filmed detention facilities in Xinjiang in 2020 and fled China in 2021. Held by US immigration (ICE) from August 2025. Granted asylum on January 28, 2026.",
+        "latest_news": "Freed on February 3, 2026, after more than five months in US detention, and reunited with his mother. The US had dropped a plan to deport him to Uganda in December 2025. The government had 30 days to appeal the asylum ruling. A search in December 2026 found no report that it did.",
+        "health_status": "No reports found.",
+        "international_response": "Reporters Without Borders and the Committee to Protect Journalists campaigned against his deportation, and several members of the US Congress supported him.",
+        "source_url": "https://rsf.org/en/rsf-celebrates-asylum-chinese-national-who-documented-uyghur-detention-camps",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://gulfnews.com/world/americas/chinese-national-who-exposed-rights-abuses-is-freed-from-us-detention-after-being-granted-asylum-1.500432367",
+          "https://cpj.org/2025/12/chinese-citizen-journalist-seeking-asylum-in-u-s-could-faces-deportation/"
+        ]
       },
       "error": ""
     },
