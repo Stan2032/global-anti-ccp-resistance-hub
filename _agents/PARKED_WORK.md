@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**39 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**36 of 64** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -182,6 +182,9 @@ grown to a fifth of a file that every reader downloads.
   appears.
 - **Joshua Wong:** sentenced to 10 years on 5 November 2026; appeal filed on
   3 December, no hearing date.
+- **Zhengis Reskhan (possible new record):** Kazakh writer in Xinjiang,
+  sentenced to seven and a half years, reported by HRW on 3 December 2026.
+  HRW could not verify it independently; needs a second Tier 1-2 source.
 - **`ChinaExitBan.tsx`:** every entry checked 24 December 2026; the date is on
   the page. Removed "Liu Kai" and "Dominic Barton (family)": no source found.
   Not found: whether Ian Stones has been freed. Yu Wensheng's family was stopped

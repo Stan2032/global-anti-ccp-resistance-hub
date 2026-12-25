@@ -605,14 +605,20 @@
       "output": {
         "prisoner_name": "Rahile Dawut",
         "status": "DETAINED",
-        "location": "Xinjiang, China",
-        "sentence": "Life for endangering state security",
-        "latest_news": "Sep 2023: Confirmed to have been sentenced to life in prison after a secret trial in December 2018.",
-        "health_status": "Unknown",
-        "international_response": "Human Rights Watch, the Dui Hua Foundation, and academic institutions including Cambridge, Cornell, and Harvard have called for her release. The UN has also urged China to end the repression of Uyghur culture.",
+        "location": "Not disclosed (Xinjiang, China)",
+        "sentence": "Life for endangering state security (convicted of \"splittism\" at a secret trial in December 2018; appeal rejected)",
+        "latest_news": "Received the Axel Springer Freedom Foundation's 2026 Award for Courage at the German parliament on November 9, 2026. A letter from her daughter, Akida Pulat, was read out. China has never said where she is held. Her life sentence, from a secret trial in December 2018, became known only in September 2023.",
+        "health_status": "Unknown. China has not given any information.",
+        "international_response": "Human Rights Watch, Chinese Human Rights Defenders and the Dui Hua Foundation have raised her case. In September and October 2025, UN experts expressed serious concern about her enforced disappearance.",
         "source_url": "https://www.hrw.org/news/2023/09/22/chinese-court-imposes-life-sentence-uyghur-scholar",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://campaignforuyghurs.org/imprisoned-uyghur-scholar-dr-rahile-dawut-honored-with-2026-award-for-courage/",
+          "https://bitterwinter.org/abducted-by-the-chinese-state-a-uyghur-womans-message-to-her-mother/",
+          "https://www.nchrd.org/2025/12/china-end-long-term-imprisonment-of-human-rights-defenders/",
+          "https://www.hrw.org/news/2026/12/03/china-prominent-ethnic-kazakh-writer-imprisoned-in-xinjiang"
+        ]
       },
       "error": ""
     },
@@ -638,13 +644,18 @@
         "prisoner_name": "Yalqun Rozi",
         "status": "DETAINED",
         "location": "Urumqi, Xinjiang",
-        "sentence": "15 years for inciting subversion of state power and splittism (detained October 2016, sentenced January 2018). Uyghur writer, literary critic, and textbook editor. Textbooks previously approved by authorities were retrospectively deemed \"problematic.\"",
-        "latest_news": "May 2023: UN Working Group on Arbitrary Detention confirmed his detention violates international law (Opinion No. A/HRC/WGAD/2022/64). PEN International and PEN America continue advocacy. Campaign for Uyghurs marks anniversary of imprisonment annually. Family now outside China.",
-        "health_status": "Unknown",
-        "international_response": "UN Working Group on Arbitrary Detention ruled the detention as arbitrary; Listed as a victim by USCIRF.",
-        "source_url": "https://en.wikipedia.org/wiki/Yalqun_Rozi",
+        "sentence": "15 years for inciting subversion of state power (detained October 2016, sentenced January 2018). Uyghur writer, literary critic and textbook editor. The authorities had approved his school textbooks and used them for years before calling them a crime.",
+        "latest_news": "Still in prison. In 2026 he received the Graciela Fernández Meijide human rights award in Argentina, and PEN International featured him in its Day of the Imprisoned Writer campaign in November. Human Rights Watch named him again in December 2026.",
+        "health_status": "Not independently confirmed. The complaint sent to the UN said he was refused medical treatment, and that a photo released in 2021, apparently from his trial, showed him severely emaciated.",
+        "international_response": "The UN Working Group on Arbitrary Detention ruled in 2022 that his detention is arbitrary and that he should be released immediately (Opinion 64/2022). PEN International and Campaign for Uyghurs are calling for his release.",
+        "source_url": "https://www.pen-international.org/committee-news/day-of-the-imprisoned-writer-2026",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://digitallibrary.un.org/record/4011752/files/A_HRC_WGAD_2022_64-EN.pdf",
+          "https://campaignforuyghurs.org/yalqun-rozi-awarded-the-2026-graciela-fernandez-meijide-award/",
+          "https://www.hrw.org/news/2026/12/03/china-prominent-ethnic-kazakh-writer-imprisoned-in-xinjiang"
+        ]
       },
       "error": ""
     },
@@ -669,14 +680,19 @@
       "output": {
         "prisoner_name": "Perhat Tursun",
         "status": "DETAINED",
-        "location": "Xinjiang, China",
-        "sentence": "16 years (seized January 2018 in Urumqi, sentence surfaced in 2020). Charges and trial details never made public. Renowned poet and novelist.",
-        "latest_news": "Remains imprisoned and incommunicado since Jan 2018. Won Tucholsky Prize from PEN Sweden (2022). Author of \"The Art of Suicide\" (novel) and \"One Hundred Love Lyrics\" (poetry). Part of sweeping crackdown targeting Uyghur intellectuals and cultural figures from 2017 onward.",
-        "health_status": "Unknown",
-        "international_response": "His case is monitored by PEN America, USCIRF, and the Congressional-Executive Commission on China. His novel 'The Backstreets' was runner-up for the Observer/Anthony Burgess prize for arts journalism in 2023.",
-        "source_url": "https://pen.org/writer-at-risk/perhat-tursun/",
+        "location": "Not disclosed (Xinjiang, China)",
+        "sentence": "16 years, according to reports (seized January 2018 in Urumqi; the sentence was first reported in early 2020). China has not made the charges or trial public. Poet and novelist.",
+        "latest_news": "Named by Human Rights Watch in December 2026 among Uyghur writers serving long sentences. There has been no direct news of him since he was taken in January 2018. His novel \"The Backstreets\" was published in English in 2022.",
+        "health_status": "Unknown. China has not given any information.",
+        "international_response": "PEN International, Human Rights Watch and the US Commission on International Religious Freedom have raised his case. Swedish PEN gave him its Tucholsky Prize in 2022.",
+        "source_url": "https://www.pen-international.org/news/china-xinjiang-severe-prison-sentences-uyghur-writers-latest-example-government-efforts-erase-uyghur-culture",
         "confidence": "MEDIUM",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.hrw.org/news/2026/12/03/china-prominent-ethnic-kazakh-writer-imprisoned-in-xinjiang",
+          "https://thechinaproject.com/2020/02/05/disappearance-of-perhat-tursun-uyghur-worlds-greatest-author/",
+          "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/perhat-tursun"
+        ]
       },
       "error": ""
     },
