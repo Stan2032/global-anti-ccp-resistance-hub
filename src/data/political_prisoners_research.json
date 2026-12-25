@@ -989,14 +989,19 @@
       "output": {
         "prisoner_name": "Chen Guangcheng",
         "status": "EXILE",
-        "location": "Washington, D.C., USA",
-        "sentence": "4 years 3 months for damaging property and organising a mob to disturb traffic",
-        "latest_news": "Apr 2022: Named a 2022 Bradley Prize winner",
+        "location": "United States",
+        "sentence": "4 years 3 months for damaging property and organizing a mob to disturb traffic (sentenced August 24, 2006). Then held under house arrest until he escaped in April 2012.",
+        "latest_news": "Suing the commentator Wang Zhi'an in Tokyo for 330 million yen over a video claiming that he is not blind. The first hearing was on February 10, 2026, without Wang, and the next was set for April 7. No report of the outcome was found. He still speaks publicly in the US, where he became a citizen in June 2021.",
         "health_status": "Unknown",
-        "international_response": "US government negotiated his release to the US; recipient of multiple international awards.",
+        "international_response": "After he escaped to the US Embassy in Beijing in 2012, US diplomats negotiated with China, and he was allowed to leave for the United States with his family.",
         "source_url": "https://www.voanews.com/a/usa_blind-chinese-dissident-who-escaped-2012-now-us-citizen/6208193.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rti.org.tw/news?uid=3&pid=191340",
+          "https://www.chinaaid.net/2026/02/220.html",
+          "https://humanrights.catholic.edu/2026-life-legal/"
+        ]
       },
       "error": ""
     },
@@ -1006,13 +1011,18 @@
         "prisoner_name": "Ai Weiwei",
         "status": "EXILE",
         "location": "Montemor-o-Novo, Portugal",
-        "sentence": "N/A (detained for 81 days in April-June 2011 without charge; subsequently faced tax evasion charges widely viewed as politically motivated). Left China 2015 for Berlin.",
-        "latest_news": "Late 2025: Quietly returned to China for brief family visit after decade in exile \u2014 first return since 2015.",
+        "sentence": "Never charged. Held for 81 days in 2011. His design company was later ordered to pay $2.4 million in taxes and fines, and his passport was withheld until July 2015.",
+        "latest_news": "Visited Beijing for three weeks from mid-December 2025, his first time in China since he left in 2015. He said he was questioned for nearly two hours at the airport and then left alone. He took his son to meet his mother, who is in her nineties. He lives in Portugal.",
         "health_status": "Unknown",
         "international_response": "Widespread condemnation of his 2011 detention by the US, EU, and human rights organizations. Recipient of numerous awards, including Amnesty International's Ambassador of Conscience Award in 2015.",
-        "source_url": "https://news.artnet.com/art-world/ai-weiwei-sculpture-destroyed-2540881",
+        "source_url": "https://www.voanews.com/a/east-asia-pacific_good-feeling-ai-weiwei-picks-portugal-new-show-home/6206560.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.artasiapacific.com/news/ai-weiwei-returns-to-china-after-10-years/",
+          "https://artlyst.com/ai-weiwei-returns-to-beijing-after-ten-year-hiatus/",
+          "https://www.aljazeera.com/features/2015/7/22/dissident-chinese-artist-gets-his-passport-back"
+        ]
       },
       "error": ""
     },

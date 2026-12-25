@@ -187,7 +187,7 @@ const SuccessStories = () => {
       date: 'April 2012',
       category: 'releases',
       impact: 'HIGH',
-      description: 'Blind lawyer Chen Guangcheng escaped house arrest and reached US Embassy, later granted asylum.',
+      description: 'Blind lawyer Chen Guangcheng escaped house arrest and reached the US Embassy, and was later allowed to leave for the United States.',
       outcome: 'Prominent dissident freed, continues advocacy',
       lessons: 'Individual courage combined with diplomatic support can succeed'
     },
