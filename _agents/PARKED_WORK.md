@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 9 of 25 legal cases, sanctions metadata and
+**0 of 65** prisoner records, 7 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -303,9 +303,10 @@ Related: the legal cases' case numbers.
   21-CR-265, but no page that shows it could be opened.
 - Ilham Tohti's ("Criminal No. 21") was removed: no source gives it. Tong
   Ying-kit's (HCCC 280/2020) is real.
-- The World Uyghur Congress case was largely invented (wrong defendant, dates
-  and outcome). **Check next, same signs:** the German police station case and
-  the Argentine complaint.
+- The World Uyghur Congress case and the German police station case were
+  largely invented. The first now covers the real 2024 judgment. No German
+  prosecution over a police station was found, so that entry was replaced by
+  the Jian G. spying case. The Argentine complaint is real; its details were not.
 - Others may be invented too: "HCCC 428/2022" for the Apple Daily
   executives, who were co-defendants in Jimmy Lai's case, and the internal
   IDs given to non-court items ("NL-2021-Motion").

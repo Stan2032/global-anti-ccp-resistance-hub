@@ -367,25 +367,25 @@
       "error": ""
     },
     {
-      "input": "German prosecution of CCP agents for overseas police station",
+      "input": "German conviction of a Chinese intelligence agent (Jian G.)",
       "output": {
-        "case_name": "Federal Prosecutor v. Unnamed CCP Agents (German Police Station Case)",
-        "case_number": "GBA 2023-StA-DEU",
+        "case_name": "Germany v. Jian G. (Spying on Dissidents and the European Parliament)",
+        "case_number": "3 StR 210/26",
         "jurisdiction": "Germany",
-        "court": "Federal Court of Justice (Bundesgerichtshof)",
-        "defendant": "Three individuals (German citizen and two others)",
-        "charges": "Spying for Chinese intelligence services (Section 99 StGB)",
-        "status": "PENDING_TRIAL",
+        "court": "Federal Court of Justice (Bundesgerichtshof), on appeal from the Dresden Higher Regional Court",
+        "defendant": "Jian G., former aide to AfD politician Maximilian Krah",
+        "charges": "Working as an agent for a Chinese intelligence service",
+        "status": "CONVICTED",
         "key_dates": {
-          "arrest_date": "2023-04-17",
-          "indictment_date": "2024-01-15"
+          "verdict_date": "2025-09-30",
+          "appeal_rejected_date": "2026-10-14"
         },
-        "outcome": "Pending. First prosecution in Europe directly linked to CCP overseas police service stations.",
-        "significance": "Landmark case — first European criminal prosecution of CCP overseas police station operatives. Part of Safeguard Defenders investigation.",
+        "outcome": "Sentenced in September 2025 to four years and nine months in prison. The Federal Court of Justice rejected his appeal, so the verdict is final; the decision was announced on December 14, 2026.",
+        "significance": "The court found he had worked for Chinese intelligence since at least 2007, first spying on Chinese opposition groups in Germany. As an aide in the European Parliament he saved several hundred documents, most marked sensitive, and passed at least 20 to Chinese intelligence.",
         "related_persons": [],
-        "international_response": "Cited by other European governments as justification for investigating CCP police stations on their soil.",
-        "source_url": "https://www.reuters.com/world/europe/germany-arrests-three-suspected-spying-china-2023-04-17/",
-        "last_verified": "2026-03-06"
+        "international_response": "Krah, a member of the European Parliament until 2025, dismissed him after the arrest in April 2024.",
+        "source_url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-3str21026-spion-china-jian-g-europaparlament-maximilian-krah-2026-12-14",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -508,23 +508,24 @@
     {
       "input": "Argentina universal jurisdiction complaint — Uyghur genocide",
       "output": {
-        "case_name": "Argentine Court Universal Jurisdiction — Uyghur Genocide Investigation",
-        "case_number": "CFP 2021/00001-ARG",
+        "case_name": "Argentine Universal Jurisdiction Case — Uyghur Genocide Complaint",
+        "case_number": "CFP 2774/2022",
         "jurisdiction": "Argentina",
-        "court": "Federal Criminal Court No. 1",
-        "defendant": "Xi Jinping, senior CCP officials (under universal jurisdiction)",
+        "court": "Federal courts of Buenos Aires; Federal Court of Criminal Cassation",
+        "defendant": "Unnamed Chinese officials",
         "charges": "Genocide, crimes against humanity",
         "status": "PENDING_INVESTIGATION",
         "key_dates": {
-          "complaint_filed": "2021-07-06",
-          "accepted_date": "2022-06-03"
+          "complaint_filed": "2022-08-16",
+          "first_cassation_ruling": "2024-07-11",
+          "second_cassation_ruling": "2025-06-18"
         },
-        "outcome": "Court accepted the complaint under universal jurisdiction principles. Investigation ongoing.",
-        "significance": "First court to accept a case against CCP leadership for Uyghur genocide under universal jurisdiction.",
-        "related_persons": ["Dolkun Isa (World Uyghur Congress President, complainant)"],
-        "international_response": "Praised by human rights organizations as a model for accountability. CCP objected to what it called interference in internal affairs.",
-        "source_url": "https://www.reuters.com/world/americas/argentine-court-accepts-uyghur-case-against-china-2022-06-03/",
-        "last_verified": "2026-03-06"
+        "outcome": "Prosecutors shelved the complaint and lower courts refused to open a case. The Court of Cassation, Argentina's highest criminal court, ruled for the complainants on July 11, 2024 and again on June 18, 2025, when it removed the appeal judges and ordered a new decision. A search in December 2026 found no report that an investigation has formally opened.",
+        "significance": "Argentina's constitution lets its courts try international crimes wherever they were committed. The complaint was brought by the World Uyghur Congress, the Uyghur Human Rights Project and Lawyers for Uyghur Rights.",
+        "related_persons": ["Dolkun Isa (former World Uyghur Congress president, complainant)"],
+        "international_response": "TRIAL International lists the case in its 2026 review of universal jurisdiction cases around the world.",
+        "source_url": "https://www.justsecurity.org/118048/argentina-china-accountable-atrocities-uyghurs/",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
