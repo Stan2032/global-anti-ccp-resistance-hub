@@ -165,13 +165,19 @@
         "prisoner_name": "Agnes Chow",
         "status": "EXILE",
         "location": "Toronto, Canada (exile)",
-        "sentence": "Released after serving sentence for 2019 protests; under investigation for \"collusion with foreign forces\"",
-        "latest_news": "Dec 2023: Announced exile in Canada, jumping bail. Feb 2024: Hong Kong police issued an arrest warrant.",
-        "health_status": "Unknown",
-        "international_response": "Hong Kong police condemned her actions and issued an arrest warrant.",
-        "source_url": "https://www.bbc.com/news/world-asia-china-67605633",
+        "sentence": "10 months for inciting an unauthorized assembly in June 2019 (sentenced December 2, 2020). Released on June 12, 2021. Arrested in August 2020 on suspicion of \"collusion with foreign forces\" but never charged.",
+        "latest_news": "Living in Canada and wanted by Hong Kong police, who said in February 2024 that they would pursue her for life. She left for Toronto in September 2023 to study, and said on December 3 that she would not return to report to police. She said police gave back her passport only after she went on an escorted trip to Shenzhen.",
+        "health_status": "Said in December 2023 that she had been diagnosed with depression and post-traumatic stress disorder.",
+        "international_response": "Amnesty International called for her release when she was jailed in 2020, and Human Rights Watch called for the case to be dropped.",
+        "source_url": "https://www.voanews.com/a/prominent-hong-kong-activist-quits-for-canada-after-2-year-silence/7382633.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.cbc.ca/news/world/agnes-chow-hong-kong-canada-toronto-1.7048087",
+          "https://www.rfa.org/english/news/china/exiled-activists-02082024094435.html",
+          "https://www.aljazeera.com/news/2026/2/9/jimmy-lai-sentenced-whats-happened-to-other-hk-pro-democracy-protesters",
+          "https://www.amnesty.org/en/latest/news/2020/12/hong-kong-jailed-opposition-activists-must-be-released/"
+        ]
       },
       "error": ""
     },
@@ -181,13 +187,19 @@
         "prisoner_name": "Nathan Law",
         "status": "EXILE",
         "location": "London, UK (exile)",
-        "sentence": "Wanted under National Security Law",
-        "latest_news": "Sep 2025: Denied entry to Singapore, deported to the US.",
+        "sentence": "Not convicted of any national security offense. Wanted for \"inciting secession\" and \"collusion with foreign forces\". An 8-month jail term over a 2014 protest was overturned in February 2018.",
+        "latest_news": "Living in exile in the UK, which granted him asylum in 2021. Singapore refused him entry on September 27, 2025, although he had a visa, and sent him back to the US, where he had flown from. Hong Kong canceled his passport in June 2024. In November 2026 Joshua Wong was jailed for 10 years for conspiring with him to seek foreign sanctions.",
         "health_status": "Unknown",
-        "international_response": "Granted asylum in the UK; HK authorities offered a HK$1m reward for his arrest.",
-        "source_url": "https://www.bbc.com/news/articles/c8rv1r11y30o",
+        "international_response": "The UK granted him asylum. The UK, the US and Australia condemned the HK$1 million reward that Hong Kong police offered for his arrest in July 2023.",
+        "source_url": "https://www.thestandard.com.hk/news/article/312822/Singapore-denies-Nathan-Law-entry-citing-not-be-in-national-interests",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.bbc.com/news/articles/c8rv1r11y30o",
+          "https://www.hrw.org/news/2023/07/04/hong-kong-warrants-aim-activists-abroad",
+          "https://www.thestandard.com.hk/news/article/63557/Passports-of-six-fugitives-sheltered-by-UK-revoked",
+          "https://www.hrw.org/news/2018/02/06/hong-kong-student-leaders-sentences-overturned"
+        ]
       },
       "error": ""
     },

@@ -224,7 +224,7 @@ const PROFILES = [
     sentence: 'Released, fled to Canada',
     birthDate: 'December 3, 1996',
     role: 'Pro-Democracy Activist',
-    summary: 'Former Demosistō member. Served prison sentence, then fled to Canada in December 2023 rather than comply with NSL bail conditions.',
+    summary: 'Former Demosistō member. Served prison sentence, then left for Canada in September 2023 and announced that December that she would not return to report to police.',
     location: 'Toronto, Canada (exile)',
     region: 'hong-kong',
     themeGradient: '',

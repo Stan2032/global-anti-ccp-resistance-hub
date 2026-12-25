@@ -67,7 +67,7 @@ Her testimony helped bring international attention to the Uyghur genocide and co
       summary: 'Former youngest elected legislator in Hong Kong, now living in exile in London after NSL passage.',
       fullStory: `Nathan Law was one of the leaders of the 2014 Umbrella Movement and became the youngest person ever elected to Hong Kong's Legislative Council in 2016 at age 23.
 
-He was disqualified from office in 2017 and later imprisoned for his role in the protests. After the passage of the National Security Law in June 2020, he fled to London, where he continues to advocate for Hong Kong democracy.
+He was disqualified from office in 2017 and jailed that August for his role in the protests. The jail term was overturned in 2018. After the passage of the National Security Law in June 2020, he fled to London, where he continues to advocate for Hong Kong democracy.
 
 The Hong Kong government has issued arrest warrants for him under the NSL, and offered bounties of HK$1 million for information leading to his arrest. Despite the threats, he continues to testify before governments worldwide and advocate for sanctions against CCP officials.
 

@@ -22,7 +22,7 @@ import prisonersData from '../data/political_prisoners_research.json';
  * against those records in September 2026.
  */
 const REVIEWED: Record<string, { page: string; recordVerified: string }> = {
-  'Agnes Chow': { page: 'AgnesChowProfile.tsx', recordVerified: '2026-02-20' },
+  'Agnes Chow': { page: 'AgnesChowProfile.tsx', recordVerified: '2026-12-25' },
   'Benny Tai': { page: 'BennyTaiProfile.tsx', recordVerified: '2026-12-24' },
   'Cardinal Joseph Zen': { page: 'CardinalZenProfile.tsx', recordVerified: '2026-12-24' },
   'Chow Hang-Tung': { page: 'ChowHangTungProfile.tsx', recordVerified: '2026-12-25' },
@@ -33,7 +33,7 @@ const REVIEWED: Record<string, { page: string; recordVerified: string }> = {
   'Jimmy Lai': { page: 'JimmyLaiProfile.tsx', recordVerified: '2026-12-24' },
   'Joshua Wong': { page: 'JoshuaWongProfile.tsx', recordVerified: '2026-12-24' },
   'Liu Xiaobo': { page: 'LiuXiaoboProfile.tsx', recordVerified: '2026-02-20' },
-  'Nathan Law': { page: 'NathanLawProfile.tsx', recordVerified: '2026-02-20' },
+  'Nathan Law': { page: 'NathanLawProfile.tsx', recordVerified: '2026-12-25' },
   'Ren Zhiqiang': { page: 'RenZhiqiangProfile.tsx', recordVerified: '2026-12-24' },
   'Tashi Wangchuk': { page: 'TashiWangchukProfile.tsx', recordVerified: '2026-12-25' },
   'Xu Zhiyong': { page: 'XuZhiyongProfile.tsx', recordVerified: '2026-12-24' },

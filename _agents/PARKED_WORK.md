@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**26 of 65** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**24 of 65** prisoner records, 16 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -273,9 +273,9 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   `.../hong-kong-publisher-jimmy-lai-sentenced-to-20-years`, and BBC
   article IDs that return "Page cannot be found".
 - **Where they are:** `timeline_events.json` (38), the profile pages
-  (Xu Zhiyong 16 (replaced 2026-12-24), Tashi Wangchuk 15 (replaced 2026-12-25), Nathan Law 15, Ren Zhiqiang 14 (replaced
+  (Xu Zhiyong 16 (replaced 2026-12-24), Tashi Wangchuk 15 (replaced 2026-12-25), Nathan Law 15 (replaced 2026-12-25), Ren Zhiqiang 14 (replaced
   2026-12-24), Benny
-  Tai 13 (replaced 2026-12-24), Agnes Chow 12, Cardinal Zen 11, Joshua Wong 10, Gao Zhisheng 10,
+  Tai 13 (replaced 2026-12-24), Agnes Chow 12 (replaced 2026-12-25), Cardinal Zen 11, Joshua Wong 10, Gao Zhisheng 10,
   Jimmy Lai 8), then `ForcedLabourList` and about 40 other files. The counts
   are occurrences: a page often cites one link several times.
 
