@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 16 of 25 legal cases, sanctions metadata and
+**0 of 65** prisoner records, 14 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -292,14 +292,16 @@ the checker calls unknown (401, 403, 429) has to be checked by hand before
 it counts as good.
 
 Done so far (`c8d6399`): the seven broken links in the Hong Kong legal
-cases, and Du Bin's. Six legal cases outside Hong Kong still cite missing
-pages (Tong Ying-kit, Ilham Tohti, Gui Minhai, the UK and French
-parliamentary items, Operation Fox Hunt, the WUC judicial review). So does
-Rachung Gendun's prisoner record.
+cases, and Du Bin's. Five legal cases still cite missing
+pages (Tong Ying-kit, Ilham Tohti, the UK and French parliamentary items,
+the WUC judicial review).
 
 Related: the legal cases' case numbers.
 - Two invented ones were removed; the test that required a number on every
   case is what invited them.
+- 25 December 2026: both US cases had wrong numbers. The police station case is
+  now 23-CR-316, from the indictment. Fox Hunt has none: search results give
+  21-CR-265, but no page that shows it could be opened.
 - Others may be invented too: "HCCC 428/2022" for the Apple Daily
   executives, who were co-defendants in Jimmy Lai's case, and the internal
   IDs given to non-court items ("NL-2021-Motion").

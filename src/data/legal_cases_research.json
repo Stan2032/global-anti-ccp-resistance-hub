@@ -391,48 +391,47 @@
     {
       "input": "US DOJ prosecution of CCP transnational repression agents — Operation Fox Hunt",
       "output": {
-        "case_name": "United States v. Fan et al. (Operation Fox Hunt)",
-        "case_number": "21-CR-00366 (E.D.N.Y.)",
+        "case_name": "United States v. McMahon et al. (Operation Fox Hunt)",
+        "case_number": "",
         "jurisdiction": "United States",
         "court": "United States District Court, Eastern District of New York",
-        "defendant": "Fan \"Frank\" Liu, Qiming Lin, and others",
-        "charges": "Acting as illegal agents of the PRC, stalking, money laundering conspiracy",
+        "defendant": "Michael McMahon, Zhu Yong and Zheng Congying",
+        "charges": "Acting as illegal agents of the PRC, interstate stalking and conspiracy",
         "status": "CONVICTED",
         "key_dates": {
-          "arrest_date": "2020-10-28",
-          "trial_start": "2023-01-09",
-          "verdict_date": "2023-06-20"
+          "verdict_date": "2023-06-20",
+          "pardon_date": "2025-11-07"
         },
-        "outcome": "Convicted. Agents found guilty of acting on behalf of the PRC to surveil, harass, and coerce Chinese nationals in the US to return to China.",
-        "significance": "First successful US prosecution of CCP Operation Fox Hunt agents. Established precedent for prosecuting transnational repression.",
+        "outcome": "All three were convicted of stalking a New Jersey family to force a former Chinese official to return to China. McMahon and Zhu were also convicted of acting as illegal agents; Zheng was acquitted of the agent charges. Sentences in 2025: McMahon 18 months, Zhu 24 months, Zheng 16 months. President Trump pardoned McMahon, a former New York police sergeant, on November 7, 2025.",
+        "significance": "The first trial to come out of US prosecutions over Operation Fox Hunt, China's campaign to make people abroad return.",
         "related_persons": [],
-        "international_response": "FBI Director cited case as evidence of CCP's global campaign of transnational repression.",
-        "source_url": "https://www.justice.gov/opa/pr/five-individuals-charged-variously-acting-illegal-agents-people-s-republic-china",
-        "last_verified": "2026-03-06"
+        "international_response": "US prosecutors called it part of a \"global and extralegal repatriation effort\". McMahon's supporters in Congress backed the pardon; McMahon said he did not know he was working for China.",
+        "source_url": "https://www.voanews.com/a/7145356.html",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
     {
       "input": "US DOJ prosecution of CCP secret police station in New York",
       "output": {
-        "case_name": "United States v. Chen & Lu (NYC Police Station)",
-        "case_number": "23-CR-00118 (E.D.N.Y.)",
+        "case_name": "United States v. Lu & Chen (NYC Police Station)",
+        "case_number": "23-CR-316 (E.D.N.Y.)",
         "jurisdiction": "United States",
         "court": "United States District Court, Eastern District of New York",
         "defendant": "Lu Jianwang and Chen Jinping",
-        "charges": "Acting as agents of the PRC government, obstruction of justice",
+        "charges": "Acting as an illegal agent of the PRC, conspiracy, obstruction of justice",
         "status": "CONVICTED",
         "key_dates": {
           "arrest_date": "2023-04-17",
-          "trial_start": "2024-05-13",
-          "verdict_date": "2024-06-20"
+          "chen_plea_date": "2024-12-18",
+          "lu_verdict_date": "2026-05-13"
         },
-        "outcome": "Both found guilty. Operated a secret police station in Manhattan's Chinatown on behalf of the PRC Ministry of Public Security.",
-        "significance": "First US conviction related to CCP overseas police stations. Station located at 107 E Broadway, NYC.",
+        "outcome": "Chen Jinping pleaded guilty in December 2024 to conspiring to act as an illegal agent. A jury convicted Lu Jianwang on May 13, 2026, of acting as an illegal agent and of obstructing justice, and acquitted him of conspiracy. Lu's lawyer said he would appeal. In May 2026 neither had been sentenced, and a search in December 2026 found no report of a sentence.",
+        "significance": "Chen's guilty plea was the first time anyone was held to account in court over one of China's overseas police stations. The station was in Manhattan's Chinatown.",
         "related_persons": [],
-        "international_response": "Case prompted investigations of similar CCP police stations across Europe, Canada, and Australia.",
-        "source_url": "https://www.justice.gov/usao-edny/pr/two-arrested-operating-illegal-overseas-police-station-prc",
-        "last_verified": "2026-03-06"
+        "international_response": "The FBI raided the station in October 2022, after a report by a group that monitors Chinese transnational repression.",
+        "source_url": "https://www.courthousenews.com/jury-convicts-nyc-man-accused-of-running-secret-chinese-police-station-in-manhattan/",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
