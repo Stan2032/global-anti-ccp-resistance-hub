@@ -567,14 +567,20 @@
       "output": {
         "prisoner_name": "Liu Feiyue",
         "status": "RELEASED",
-        "location": "Hubei province",
-        "sentence": "5 years for inciting subversion of state power (sentenced January 29, 2019, Suizhou Intermediate Court, Hubei). Founder of Civil Rights and Livelihood Watch. Released November 2021.",
-        "latest_news": "Nov 2021: Released after completing full 5-year sentence. Subject to 3 years deprivation of political rights (ongoing surveillance). Assets seized (approx 1 million yuan).",
-        "health_status": "Unknown",
-        "international_response": "Front Line Defenders, Human Rights Watch, Amnesty International, PEN America, Reporters Without Borders, and the German government condemned his sentencing and called for his release.",
+        "location": "Hubei, China",
+        "sentence": "5 years for inciting subversion of state power (sentenced January 29, 2019, Suizhou, Hubei), plus 3 years without political rights. About 1 million yuan was confiscated. Held from November 17, 2016. Released November 17, 2021.",
+        "latest_news": "Writing again for Minsheng Guancha (Civil Rights and Livelihood Watch), the website Liu founded. It published an article signed by Liu and dated June 30, 2026, about a 2009 protest campaign.",
+        "health_status": "No recent reports found.",
+        "international_response": "The UN Working Group on Arbitrary Detention found in 2018 that the detention was arbitrary. Amnesty International and Human Rights Watch called for Liu's release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/liu-feiyue-released-after-completing-5-year-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.msguancha.com/a/lanmu6/2026/0704/25600.html",
+          "https://www.rfa.org/mandarin/yataibaodao/renquanfazhi/gf-11172021063901.html",
+          "https://www.hrw.org/news/2019/01/29/china-rights-website-founder-sentenced-5-years",
+          "https://www.nchrd.org/2016/12/liu-feiyue/"
+        ]
       },
       "error": ""
     },
@@ -583,14 +589,20 @@
       "output": {
         "prisoner_name": "Wu Gan",
         "status": "RELEASED",
-        "location": "Fujian, China (Released)",
-        "sentence": "8 years for subverting state power (sentenced December 26, 2017, Tianjin No. 2 Intermediate Court). Also 5 years deprivation of political rights. Refused to plead guilty, resulting in harsher sentence. Released May 2023.",
-        "latest_news": "May 2023: Released after completing full 8-year sentence. Known as \"Super Vulgar Butcher\" for provocative performance art protests against officials. Part of broader 709 Crackdown.",
-        "health_status": "Previously reported to have hypertension and a heart ailment; current status unknown.",
-        "international_response": "The United States and Germany called for his release. Amnesty International campaigned for his release.",
+        "location": "Xiamen, Fujian, China",
+        "sentence": "8 years for subversion of state power (sentenced December 26, 2017, Tianjin), plus 5 years without political rights. Held from May 2015. Released in May 2023.",
+        "latest_news": "Released on May 18, 2023, and went home to Xiamen. Wu's father said police had put cameras on the road to his own home. In a letter that June, Wu wrote that prison \"hasn't frightened me; it has only made me stronger\". A search in December 2026 found no newer reports.",
+        "health_status": "In 2019, Wu's father reported poor health and a possible spinal injury from torture. In June 2023, Wu wrote of needing rest but being in good spirits.",
+        "international_response": "Amnesty International called for Wu's immediate and unconditional release before the 2017 trial.",
         "source_url": "https://duihua.org/prisoner-updates-2023-7/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://chinadigitaltimes.net/2023/06/translation-eight-years-in-prison-hasnt-frightened-me-it-has-only-made-me-stronger/",
+          "https://www.voachinese.com/a/china-human-rights-activist-wu-gan-released-20230519/7100138.html",
+          "https://en.wikipedia.org/wiki/Wu_Gan",
+          "https://amnesty.org.nz/china-trial-prominent-activist-butcher-cruel-farce/"
+        ]
       },
       "error": ""
     },
