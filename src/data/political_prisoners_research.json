@@ -455,12 +455,19 @@
         "status": "RELEASED",
         "location": "Beijing, China",
         "sentence": "3 years and 8 months for inciting subversion of state power (sentenced February 5, 2024). Released August 3, 2024 after time served counted from 2021 detention. 2 years deprivation of political rights.",
-        "latest_news": "Aug 2024: Released and returned to Beijing. Partner of Xu Zhiyong (14-year sentence). Convicted for helping manage Xu's blog. Amnesty: \"prisoner of conscience convicted for speaking out about torture.\"",
-        "health_status": "Diagnosed with depression and reportedly in need of medical treatment.",
-        "international_response": "The European Union, PEN America, and Amnesty International condemned her conviction and called for her release. The Netherlands embassy awarded her the Embassy Tulip award.",
+        "latest_news": "Campaigning for partner Xu Zhiyong, who is serving 14 years, and against Li's own conviction. By Li's own account, the prison refused a request to visit Xu in March 2026, and an application for the two to marry has not been approved. On December 1, 2026, Li went to China's top court for the fourth time in a year to appeal; it has still not opened a case.",
+        "health_status": "Li had depression in detention. In September 2024, a month after release, Li's health was reported to be improving. No newer reports found.",
+        "international_response": "Amnesty International said Li was convicted \"for speaking out about torture\". The Dutch embassy in Beijing gave Li its Embassy Tulip award in December 2022.",
         "source_url": "https://www.frontlinedefenders.org/en/case/li-qiaochu-returns-home-after-completing-sentence",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://wqw2010.blogspot.com/2026/12/4.html",
+          "https://wqw2010.blogspot.com/2026/12/53812.html",
+          "https://wqw2010.blogspot.com/2026/04/2026331.html",
+          "https://www.voachinese.com/a/announcement-of-rights-activist-li-qiaochu-20240817/7746363.html",
+          "https://msguancha.com/a/lanmu4/2024/0904/23732.html"
+        ]
       },
       "error": ""
     },
@@ -486,13 +493,18 @@
         "prisoner_name": "Wang Jianbing",
         "status": "RELEASED",
         "location": "Gansu province, China",
-        "sentence": "3 years and 6 months for inciting subversion of state power",
-        "latest_news": "Mar 2025: Released from prison after completing his sentence, but was immediately escorted by police to his parents' home in Gansu province, raising concerns about his freedom.",
-        "health_status": "Health issues developed during solitary confinement have worsened, and he has been denied access to medicine.",
-        "international_response": "Amnesty International and the US State Department have called for his release. The UN Working Group on Arbitrary Detention determined his detention was arbitrary.",
+        "sentence": "3 years 6 months for inciting subversion of state power (sentenced June 14, 2024, Guangzhou). Held from September 19, 2021. Released March 18, 2025, with 3 more years without political rights.",
+        "latest_news": "Released on March 18, 2025. Police did not let Wang stay in Guangzhou and took Wang by train to the family home in Gansu, about 2,000 km away. A search in December 2026 found no newer reports.",
+        "health_status": "Wang's health got much worse in detention, and Amnesty International said Wang was denied medicine. In March 2025, after the release, activists said Wang was in good spirits and focused on recovering.",
+        "international_response": "The UN Working Group on Arbitrary Detention found in 2022 that the detention was arbitrary. Amnesty International campaigned for Wang's release.",
         "source_url": "https://www.amnesty.org/en/latest/news/2025/03/china-authorities-must-ensure-labour-activists-wang-jianbings-full-freedom-after-unjust-imprisonment/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.amnesty.org/en/wp-content/uploads/2025/03/ASA1791742025ENGLISH.pdf",
+          "https://www.scmp.com/news/china/politics/article/3266600/prominent-chinese-activists-sentenced-5-years-charges-inciting-subversion",
+          "https://www.cecc.gov/publications/china-monitor/china-monitor-4"
+        ]
       },
       "error": ""
     },
