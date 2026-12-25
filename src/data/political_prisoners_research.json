@@ -421,14 +421,18 @@
       "output": {
         "prisoner_name": "Chen Mei",
         "status": "RELEASED",
-        "location": "China",
-        "sentence": "15 months for picking quarrels and provoking trouble (sentenced August 2021). Released August 2021 on time served (detained April 2020). Co-arrested with Cai Wei for archiving censored COVID-19 articles on GitHub (Terminus 2049 project).",
-        "latest_news": "Aug 2021: Released after sentencing \u2014 16 months pre-trial detention exceeded 15-month sentence. Archived ~100 censored COVID articles including Dr. Ai Fen interviews and MeToo movement coverage.",
-        "health_status": "Unknown",
-        "international_response": "Amnesty International, Human Rights Watch, and other NGOs condemned his detention and called for his release.",
+        "location": "Beijing, China",
+        "sentence": "15 months for picking quarrels and provoking trouble (sentenced August 13, 2021, Beijing). Held from April 2020. Released August 15, 2021.",
+        "latest_news": "Released on August 15, 2021, and went home to Beijing. Chen and Cai Wei helped run Terminus 2049, a GitHub archive of about 600 censored articles, about 100 of them on COVID-19. A search in December 2026 found no newer reports.",
+        "health_status": "In August 2021, Chen's brother said Chen was in fairly good health but needed rest.",
+        "international_response": "Human Rights Watch and Amnesty International called for Chen's release in 2020.",
         "source_url": "https://www.frontlinedefenders.org/en/case/cai-wei-and-chen-mei-sentenced-released-time-served-1",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/english/news/china/banned-08182021133234.html",
+          "https://www.hrw.org/news/2020/04/27/china-free-covid-19-activists-citizen-journalists"
+        ]
       },
       "error": ""
     },
@@ -438,13 +442,18 @@
         "prisoner_name": "Cai Wei",
         "status": "RELEASED",
         "location": "Beijing, China",
-        "sentence": "1 year and 3 months for \"picking quarrels and provoking trouble\" (sentenced August 2021). Released August 2021 on time served (detained April 2020). Arrested alongside Chen Mei for COVID-19 article archiving project.",
-        "latest_news": "Aug 2021: Released after sentencing \u2014 pre-trial detention exceeded sentence. Family-hired lawyers denied access; state-appointed lawyers represented defendants.",
+        "sentence": "15 months for picking quarrels and provoking trouble (sentenced August 13, 2021, Beijing). Held from April 2020. Released August 15, 2021.",
+        "latest_news": "Released on August 15, 2021, with Chen Mei, after the two were tried over the Terminus 2049 archive. The state replaced the lawyers their families had hired. A search in December 2026 found no newer reports.",
         "health_status": "Unknown",
-        "international_response": "Front Line Defenders, Amnesty International, and other human rights organizations reported on the case and advocated for his release.",
+        "international_response": "Human Rights Watch and Chinese Human Rights Defenders called for Cai's release in 2020.",
         "source_url": "https://www.frontlinedefenders.org/en/case/cai-wei-and-chen-mei-sentenced-released-time-served",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/mandarin/yataibaodao/renquanfazhi/gf-08162021080955.html",
+          "https://duihua.org/prisoner-updates-2021-7-part-i/",
+          "https://www.nchrd.org/2020/11/chrd-communique-alleging-arbitrary-detention-of-three-citizen-journalists-for-documenting-the-covid-19-pandemic-november-6-2020/"
+        ]
       },
       "error": ""
     },
