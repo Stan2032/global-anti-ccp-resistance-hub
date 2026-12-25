@@ -225,13 +225,18 @@
         "prisoner_name": "Martin Lee",
         "status": "RELEASED",
         "location": "Hong Kong",
-        "sentence": "11 months imprisonment, suspended for 24 months for organizing an unauthorized assembly on August 18, 2019 (sentenced April 2021). JP title stripped December 2024.",
-        "latest_news": "Aug 2024: Hong Kong's top court upheld the convictions of 7 prominent pro-democracy activists, including Martin Lee, for their roles in a 2019 protest.",
+        "sentence": "11 months, suspended for 24 months, over an unauthorized assembly on August 18, 2019 (sentenced in April 2021). The conviction for organizing it was later overturned; the conviction for taking part was upheld.",
+        "latest_news": "Stripped of the title of justice of the peace on December 27, 2024. In August 2024, Hong Kong's top court had rejected the final appeal by Lee and six others. A search in December 2026 found no newer reports.",
         "health_status": "Unknown",
-        "international_response": "The court's decision to give Martin Lee a suspended sentence was met with international condemnation. The UK, US, and EU have all condemned the verdict and the broader crackdown on dissent in Hong Kong.",
-        "source_url": "https://apnews.com/article/hong-kong-protests-appeal-jimmy-lai-martin-21f272cd378e3a154c0b4af0c1c550fd",
+        "international_response": "The August 2024 ruling added to a debate over whether foreign judges should sit on Hong Kong's top court, because a former head of Britain's Supreme Court, David Neuberger, was one of the five judges.",
+        "source_url": "https://www.voanews.com/a/hong-kong-court-dismisses-bid-by-media-tycoon-jimmy-lai-to-overturn-conviction/7738805.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.scmp.com/news/hong-kong/politics/article/3292436/hong-kong-opposition-politician-martin-lee-stripped-jp-title",
+          "https://www.thestandard.com.hk/breaking-news/article/219304/Seven-activists-fail-to-overturn-their-convictions-over-2019-protest",
+          "https://en.wikipedia.org/wiki/Martin_Lee"
+        ]
       },
       "error": ""
     },
@@ -815,13 +820,18 @@
         "prisoner_name": "Claudia Mo",
         "status": "RELEASED",
         "location": "Hong Kong",
-        "sentence": "4 years and 2 months for conspiracy to commit subversion (sentenced November 19, 2024). Released late April 2025 due to time served since 2021 arrest.",
-        "latest_news": "Apr 2025: Released from Lo Wu Correctional Institution along with Kwok Ka-ki, Jeremy Tam, and Gary Fan \u2014 first Hong Kong 47 defendants to complete sentences.",
+        "sentence": "4 years 2 months for conspiracy to commit subversion, after pleading guilty (sentenced November 19, 2024). Held from February 28, 2021. Released April 29, 2025.",
+        "latest_news": "Released on April 29, 2025 with Jeremy Tam, Kwok Ka-ki and Gary Fan, the first of the Hong Kong 47 to finish their sentences. Days later, Mo described prison as \"Kafkaesque\" in a Facebook post. A search in December 2026 found no newer reports.",
         "health_status": "Unknown",
-        "international_response": "The Hong Kong 47 case has drawn widespread international condemnation, but specific responses to her release are not detailed in the provided search results.",
-        "source_url": "https://www.reuters.com/world/china/first-batch-hong-kong-democrats-freed-after-4-years-jail-subversion-2025-04-28/",
+        "international_response": "Western governments, including the United States, called the Hong Kong 47 trial politically motivated and called for the defendants to be freed.",
+        "source_url": "https://en.wikipedia.org/wiki/Claudia_Mo",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.courthousenews.com/4-former-hong-kong-lawmakers-freed-after-years-in-prison-under-a-beijing-imposed-security-law/",
+          "https://www.malaymail.com/news/world/2025/05/02/ex-hk-lawmaker-claudia-mo-calls-her-national-security-jail-term-kafkaesque/175321",
+          "https://www.malaymail.com/news/world/2025/04/29/first-batch-of-hong-kong-democrats-walk-free-after-four-years-behind-bars-in-landmark-subversion-case/174856"
+        ]
       },
       "error": ""
     },
@@ -847,13 +857,18 @@
         "prisoner_name": "Jimmy Sham",
         "status": "RELEASED",
         "location": "Hong Kong",
-        "sentence": "4 years and 3 months for conspiring to commit subversion",
-        "latest_news": "May 30, 2025: Released from prison after serving over four years.",
+        "sentence": "4 years 3 months for conspiracy to commit subversion (sentenced November 19, 2024). Held from February 28, 2021. Released May 30, 2025.",
+        "latest_news": "Has kept campaigning since his release on May 30, 2025. He watched from the public gallery on September 10, 2025 as lawmakers rejected a bill giving limited rights to same-sex couples. A search in December 2026 found no newer reports.",
         "health_status": "Unknown",
-        "international_response": "While in prison, Sham won a landmark LGBTQ rights case at Hong Kong's top court, which ruled the government must provide a framework for recognizing same-sex partnerships.",
-        "source_url": "https://apnews.com/article/hong-kong-sham-prison-democracy-lgbtq-f5163025625a9bb41cf2fbe9c90022b7",
+        "international_response": "Amnesty International said the bill was flawed, but that rejecting it showed \"an alarming disdain\" for LGBTQ rights. The bill followed a September 2023 ruling, in a case Sham brought, that the government must create a way to recognize same-sex partnerships.",
+        "source_url": "https://en.wikipedia.org/wiki/Jimmy_Sham",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.lbc.co.uk/article/hong-kong-jimmy-sham-released-rpWbh_2/",
+          "https://malaymail.com/news/world/2025/09/10/hong-kong-rejects-same-sex-partnership-bill-despite-mounting-calls-for-reform/190680",
+          "https://en.wikipedia.org/wiki/Sham_Tsz_Kit_v_Secretary_for_Justice"
+        ]
       },
       "error": ""
     },
