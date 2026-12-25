@@ -140,7 +140,7 @@ const TIMELINE = [
   {
     date: '2008-12-08',
     year: '2008',
-    title: 'Detained — Charter 08 released the next day',
+    title: 'Detained two days before Charter 08 is released',
     detail: 'Detained by Beijing police on December 8, 2008, two days before the planned release of Charter 08 — a manifesto calling for constitutional democracy, separation of powers, judicial independence, and human rights. Despite his arrest, Charter 08 was published on December 10 (International Human Rights Day) with over 300 initial signatures, eventually reaching over 10,000.',
     category: 'persecution',
     source: 'https://www.hrw.org/news/2017/07/13/china-democratic-voice-liu-xiaobo-dies-custody',
@@ -172,7 +172,7 @@ const TIMELINE = [
     date: '2010-12-10',
     year: '2010',
     title: 'Empty chair at Nobel ceremony in Oslo',
-    detail: 'Unable to attend or send a representative, Liu\'s Nobel Prize was presented to an empty chair — an image that became one of the most powerful symbols of Chinese repression. China pressured 19 countries to boycott the ceremony. His wife Liu Xia was placed under house arrest to prevent her from attending.',
+    detail: 'Unable to attend or send a representative, Liu\'s Nobel Prize was presented to an empty chair — an image that became one of the most powerful symbols of Chinese repression. China warned diplomats in Oslo of "consequences" for supporting Liu, and fifteen invited countries stayed away. His wife Liu Xia was placed under house arrest to prevent her from attending.',
     category: 'international',
     source: 'https://www.nobelprize.org/prizes/peace/2010/ceremony-speech/',
   },
@@ -195,7 +195,7 @@ const TIMELINE = [
     date: '2017-07-13',
     year: '2017',
     title: 'Died in state custody at age 61',
-    detail: 'Died of multiple organ failure caused by liver cancer at Shenyang hospital, surrounded by security guards. He was the first Nobel Peace Prize laureate to die in state custody since Carl von Ossietzky died under Nazi Germany surveillance in 1938. His body was cremated and ashes scattered at sea within days — his family said under government pressure, preventing any future memorial site.',
+    detail: 'Died of multiple organ failure caused by liver cancer at Shenyang hospital, while guarded by state security. He was the first Nobel Peace Prize laureate to die in state custody since Carl von Ossietzky died under Nazi Germany surveillance in 1938. His body was cremated and ashes scattered at sea within days. The government said this was the family\'s wish. Supporters said it was done to prevent any memorial site.',
     category: 'memorial',
     source: 'https://www.bbc.com/news/world-asia-china-40597514',
   },
@@ -214,6 +214,14 @@ const TIMELINE = [
     detail: 'After 8 years of house arrest (never charged with any crime), Liu Xia was permitted to leave China for Berlin, Germany. She had suffered severe depression during her years of confinement. Her release was widely attributed to German diplomatic pressure.',
     category: 'legacy',
     source: 'https://www.frontlinedefenders.org/en/case/case-history-liu-xia',
+  },
+  {
+    date: '2026-02',
+    year: '2026',
+    title: 'Writer jailed for remembering him',
+    detail: 'Zan Aizong, a writer and member of the Independent Chinese PEN Center, was sentenced to three years in prison for taking part in a peaceful memorial for Liu in July 2024.',
+    category: 'legacy',
+    source: 'https://www.pen-international.org/news/china-nine-years-after-liu-xiaobos-death-in-custody-risks-for-writers-persist',
   },
 ];
 
@@ -248,7 +256,7 @@ const CCP_NARRATIVES = [
   },
   {
     claim: '"The Nobel Prize was a blasphemy and interference in China\'s internal affairs"',
-    reality: 'China pressured 19 countries to boycott the Nobel ceremony and placed Liu\'s wife under house arrest to prevent her attending. The Norwegian Nobel Committee\'s mandate — established by Alfred Nobel\'s will — explicitly awards the Peace Prize to those who have "done the most or the best work for fraternity between nations, for the abolition or reduction of standing armies and for the holding and promotion of peace congresses." Liu\'s lifelong non-violent advocacy for human rights exemplifies exactly this. The CCP\'s rage was not about the Prize\'s legitimacy — it was about the global spotlight on their repression.',
+    reality: 'China warned diplomats in Oslo of "consequences" for supporting Liu, and placed Liu\'s wife under house arrest to prevent her attending. The Norwegian Nobel Committee\'s mandate — established by Alfred Nobel\'s will — explicitly awards the Peace Prize to those who have "done the most or the best work for fraternity between nations, for the abolition or reduction of standing armies and for the holding and promotion of peace congresses." Liu\'s lifelong non-violent advocacy for human rights exemplifies exactly this. The CCP\'s rage was not about the Prize\'s legitimacy — it was about the global spotlight on their repression.',
     sources: ['NobelPrize.org', 'Britannica', 'Journal of Democracy'],
   },
   {
@@ -261,12 +269,12 @@ const CCP_NARRATIVES = [
 const INTERNATIONAL_RESPONSES = [
   { org: 'Norwegian Nobel Committee', action: 'Awarded 2010 Nobel Peace Prize "for his long and non-violent struggle for fundamental human rights in China"', year: '2010' },
   { org: 'European Parliament', action: 'Passed resolution condemning his imprisonment and calling for his release (Resolution 2010/C 305 E/02)', year: '2010' },
-  { org: 'US Government', action: 'Called for immediate release; CECC and Tom Lantos Commission held hearings. Secretary Clinton called his sentencing "a violation of internationally recognized norms"', year: '2009-2017' },
-  { org: 'PEN International', action: 'Named him Honorary Member; PEN America awarded him the Barbara Goldsmith Freedom to Write Award (2009)', year: '2009' },
-  { org: 'Human Rights Watch', action: 'Called his death "a tragedy" and said "the government bore heavy responsibility for his death." Demanded accountability for denied medical treatment', year: '2017' },
-  { org: 'Amnesty International', action: 'Designated him a prisoner of conscience. Called his death "an alarming signal that China is heading in a more repressive direction." Campaigned for Liu Xia\'s release', year: '2009-2018' },
+  { org: 'US Government', action: 'The State Department called for his release three days after he was detained. US diplomats were refused entry to his trial', year: '2008-2009' },
+  { org: 'PEN International', action: 'Several national PEN centers made him an honorary member. PEN America awarded him the Barbara Goldsmith Freedom to Write Award (2009)', year: '2009' },
+  { org: 'Human Rights Watch', action: 'Said the government had "denied him freely choosing his medical treatment" and called its "arrogance, cruelty, and callousness" shocking', year: '2017' },
+  { org: 'Amnesty International', action: 'Designated him a prisoner of conscience. Called him "a giant of human rights" after his death. Campaigned for Liu Xia\'s release', year: '2009-2018' },
   { org: 'German Government', action: 'Offered to treat Liu in German hospitals (denied by China). Successfully negotiated Liu Xia\'s release to Berlin in July 2018', year: '2017-2018' },
-  { org: 'UN Human Rights Experts', action: 'Multiple UN Special Rapporteurs called for his release. The UN Working Group on Arbitrary Detention declared his detention arbitrary', year: '2009-2017' },
+  { org: 'UN Human Rights Experts', action: 'The UN Working Group on Arbitrary Detention found that his imprisonment violated international law and called for his immediate release', year: '2011' },
 ];
 
 const SOURCES = [
@@ -453,7 +461,7 @@ export default function LiuXiaoboProfile() {
                 { label: 'Trial Duration', value: '~2 hours', sub: 'Dec 23, 2009' },
                 { label: 'Prison Sentence', value: '11 years', sub: 'Dec 25, 2009' },
                 { label: 'Times Imprisoned', value: '4 times', sub: '1989, 1995, 1996, 2008' },
-                { label: 'Years in Detention', value: '~17 total', sub: 'Across all detentions' },
+                { label: 'Years in Detention', value: '~14 total', sub: 'Across all detentions' },
               ].map((stat, i) => (
                 <div key={i} className="bg-[#111820] border border-[#1c2a35] p-3 text-center">
                   <div className="text-xl font-bold text-yellow-400">{stat.value}</div>
@@ -559,7 +567,7 @@ export default function LiuXiaoboProfile() {
                   { award: 'Nobel Peace Prize', year: '2010', org: 'Norwegian Nobel Committee', note: 'Presented to an empty chair — one of history\'s most powerful images of repression' },
                   { award: 'PEN/Barbara Goldsmith Freedom to Write Award', year: '2009', org: 'PEN America', note: 'For outstanding courage in defense of free expression' },
                   { award: 'Homo Homini Award', year: '2009', org: 'People in Need', note: 'For contribution to the defense of human rights' },
-                  { award: 'Honorary Member', year: '2010', org: 'PEN International', note: 'Lifetime honorary membership for imprisoned writers' },
+                  { award: 'Honorary Member', year: 'Various', org: 'National PEN centers', note: 'Including the German, American, Portuguese, Czech and Sydney centers' },
                 ].map((a, i) => (
                   <div key={i} className="bg-[#111820] border border-[#1c2a35] p-3">
                     <div className="flex items-center gap-2">
@@ -616,7 +624,7 @@ export default function LiuXiaoboProfile() {
                 — Liu Xiaobo, statement prepared for his trial, December 23, 2009
               </p>
               <p className="text-slate-400 text-xs mt-2">
-                His full statement, titled &quot;I Have No Enemies: My Final Statement,&quot; was read by his wife Liu Xia at the Nobel ceremony. In it, he forgave his persecutors and expressed hope for China&apos;s future.
+                His full statement, titled &quot;I Have No Enemies: My Final Statement,&quot; was read aloud at the Nobel ceremony, which neither he nor his wife Liu Xia was allowed to attend. In it, he forgave his persecutors and expressed hope for China&apos;s future.
               </p>
             </div>
           </div>

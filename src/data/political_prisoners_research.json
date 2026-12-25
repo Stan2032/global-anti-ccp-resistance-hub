@@ -1137,13 +1137,17 @@
         "prisoner_name": "Liu Xiaobo",
         "status": "DECEASED",
         "location": "Shenyang, China",
-        "sentence": "11 years for inciting subversion of state power (sentenced December 25, 2009). Detained December 8, 2008. Died July 13, 2017 of liver cancer in custody.",
-        "latest_news": "July 2017: Died in custody from liver cancer",
+        "sentence": "11 years for inciting subversion of state power (sentenced December 25, 2009). Detained December 8, 2008. Died July 13, 2017 of liver cancer, under guard in hospital on medical parole.",
+        "latest_news": "Still censored in China. In February 2026, the writer Zan Aizong was sentenced to three years for joining a 2024 memorial for Liu Xiaobo, PEN International says.",
         "health_status": "Died of multiple organ failure due to liver cancer",
         "international_response": "Awarded the 2010 Nobel Peace Prize for his long and non-violent struggle for fundamental human rights in China.",
         "source_url": "https://www.bbc.com/news/world-asia-china-40597514",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.pen-international.org/news/china-nine-years-after-liu-xiaobos-death-in-custody-risks-for-writers-persist",
+          "https://www.hrw.org/news/2017/07/13/china-democratic-voice-liu-xiaobo-dies-custody"
+        ]
       },
       "error": ""
     },
@@ -1169,13 +1173,16 @@
         "prisoner_name": "Rachung Gendun",
         "status": "RELEASED",
         "location": "Ngaba (Aba) Prefecture, Sichuan, China",
-        "sentence": "Approximately 3.5 years imprisonment (exact sentence not publicly disclosed).",
-        "latest_news": "Nov 2024: Released on November 16, 2024 in poor health after serving 3.5 years for sending prayer money to monasteries in exile for his uncle Taphun, who self-immolated in March 2022.",
-        "health_status": "Poor health upon release",
-        "international_response": "Tibet Watch documented his case. Students for a Free Tibet and International Campaign for Tibet have raised awareness.",
-        "source_url": "https://www.tibetwatch.org/news/2024/11/rachung-gendun-released",
+        "sentence": "3 years 6 months. A senior monk at Kirti Monastery, arrested on April 1, 2021, for sending offerings to the Dalai Lama and Kirti Rinpoche in exile.",
+        "latest_news": "Released on November 16, 2024, and taken to hospital in Chengdu. His mother died that June without seeing him again. His uncle Taphun died after self-immolating in March 2022. No newer reports found in December 2026.",
+        "health_status": "In poor health on release.",
+        "international_response": "Tibet Watch documented the case.",
+        "source_url": "https://tibetwatch.org/tibetan-monk-released-in-poor-health/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.rfa.org/english/tibet/2024/12/06/released-monk-poor-health/"
+        ]
       },
       "error": ""
     },
