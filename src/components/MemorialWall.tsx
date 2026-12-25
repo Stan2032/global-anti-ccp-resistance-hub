@@ -321,7 +321,7 @@ export default function MemorialWall() {
           </div>
           <div className="bg-[#0a0e14]/50 p-3 text-center">
             <p className="text-lg font-bold text-[#22d3ee]">60,000+/yr</p>
-            <p className="text-xs text-slate-400">Organ Harvesting Est.</p>
+            <p className="text-xs text-slate-400">Transplants in China, Est.</p>
           </div>
         </div>
       </div>

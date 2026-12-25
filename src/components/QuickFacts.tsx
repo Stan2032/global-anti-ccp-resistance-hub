@@ -27,17 +27,17 @@ const QuickFacts = () => {
     {
       id: 1,
       category: 'Political Prisoners',
-      stat: '1,000+',
-      description: 'Political prisoners currently detained in China',
-      source: 'Dui Hua Foundation',
-      sourceUrl: 'https://duihua.org/',
+      stat: '2,755',
+      description: 'Political and religious prisoners known or believed to be held in China (June 2025)',
+      source: 'CECC 2025 Annual Report',
+      sourceUrl: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/2025-12/fullcecc2025.pdf',
       color: 'red'
     },
     {
       id: 2,
       category: 'Overseas Police Stations',
-      stat: '102+',
-      description: 'CCP police stations operating in 53 countries',
+      stat: '1,247',
+      description: 'Liaison points for Chinese police in at least 91 countries',
       source: 'Safeguard Defenders',
       sourceUrl: 'https://safeguarddefenders.com/',
       color: 'orange'
@@ -45,19 +45,19 @@ const QuickFacts = () => {
     {
       id: 3,
       category: 'Uyghur Detention',
-      stat: '1-3 Million',
-      description: 'Uyghurs detained in "re-education" camps',
-      source: 'Multiple sources including ASPI',
+      stat: '1 Million+',
+      description: 'Uyghurs detained in "re-education" camps since 2017',
+      source: 'Adrian Zenz, CHRD, UN CERD',
       sourceUrl: 'https://www.aspi.org.au/',
       color: 'cyan'
     },
     {
       id: 4,
       category: 'Hong Kong',
-      stat: '260+',
-      description: 'Political prisoners under National Security Law',
-      source: 'Hong Kong Watch',
-      sourceUrl: 'https://www.hongkongwatch.org/',
+      stat: '1,951',
+      description: 'People jailed for political reasons since June 2019',
+      source: 'Brian Kern (Kong Tsung-gan)',
+      sourceUrl: 'https://briankernkongtsunggan.substack.com/p/the-political-prisoners-of-hong-kong',
       color: 'yellow'
     },
     {
@@ -81,8 +81,8 @@ const QuickFacts = () => {
     {
       id: 7,
       category: 'Transnational Repression',
-      stat: '230,000+',
-      description: 'People "persuaded" to return to China (2021-2023)',
+      stat: '230,000',
+      description: 'People China says it "persuaded" to return (April 2021 to July 2022)',
       source: 'Safeguard Defenders',
       sourceUrl: 'https://safeguarddefenders.com/',
       color: 'cyan'
@@ -90,8 +90,8 @@ const QuickFacts = () => {
     {
       id: 8,
       category: 'Press Freedom',
-      stat: '#179',
-      description: 'China\'s ranking out of 180 countries',
+      stat: '#178',
+      description: 'China\'s ranking out of 180 countries (2026)',
       source: 'Reporters Without Borders',
       sourceUrl: 'https://rsf.org/',
       color: 'pink'

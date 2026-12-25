@@ -41,10 +41,10 @@ export const STATISTICS: Record<string, StatisticEntry> = {
   },
 
   overseasPoliceStations: {
-    value: '100+',
-    context: 'CCP overseas police stations identified in 53 countries',
-    sources: ['Safeguard Defenders', 'FBI', 'European Parliament'],
-    lastVerified: '2026-03-08',
+    value: '1,247',
+    context: 'liaison points for Chinese police identified in at least 91 countries',
+    sources: ['Safeguard Defenders (November 2026)', 'CTV News'],
+    lastVerified: '2026-12-25',
   },
 
   hongKong47: {
@@ -62,10 +62,10 @@ export const STATISTICS: Record<string, StatisticEntry> = {
   },
 
   uflpaEntityList: {
-    value: '144',
+    value: '190',
     context: 'companies on the UFLPA Entity List banned from supplying goods to the US',
-    sources: ['DHS UFLPA Strategy 2025 Update', 'CSIS', 'UHRP Sanctions Tracker'],
-    lastVerified: '2026-03-08',
+    sources: ['US Department of Homeland Security (October 2026)', 'ICPA Forced Labor Enforcement Tracker'],
+    lastVerified: '2026-12-25',
   },
 
   confuciusInstitutes: {

@@ -13,11 +13,11 @@ import { useClock } from '../utils/ssr';
 const KEY_FACTS = [
   { label: 'Political prisoners documented', value: '65+', source: 'CECC, HRW, Amnesty' },
   { label: 'Uyghurs detained in camps since 2017', value: 'More than 1 million (up to 1.8 million)', source: 'Zenz 2019, CHRD, UN CERD' },
-  { label: 'Overseas CCP police stations', value: '102+', source: 'Safeguard Defenders' },
-  { label: 'HK political prisoners (NSL)', value: '260+', source: 'Hong Kong Watch' },
+  { label: 'Overseas liaison points for Chinese police', value: '1,247', source: 'Safeguard Defenders' },
+  { label: 'HK political prisoners since June 2019', value: '1,951', source: 'Brian Kern' },
   { label: 'Forced labor companies flagged', value: '190', source: 'US UFLPA Entity List' },
   { label: 'Detention facilities (Xinjiang)', value: '380+', source: 'ASPI Xinjiang Data Project' },
-  { label: 'Journalists imprisoned', value: '44', source: 'CPJ, RSF' },
+  { label: 'Journalists imprisoned', value: '45', source: 'CPJ, December 2026' },
   { label: 'Sanctioned officials/entities', value: '46', source: 'US, UK, EU, CA, AU sanctions' },
 ];
 

@@ -59,41 +59,41 @@ describe('LiveStatistics', () => {
   it('renders Political Prisoners statistic', () => {
     render(<LiveStatistics />);
     expect(screen.getByText('Political Prisoners')).toBeTruthy();
-    expect(screen.getByText('Documented political prisoners in China')).toBeTruthy();
-    expect(screen.getByText(/CECC, Dui Hua Foundation/)).toBeTruthy();
+    expect(screen.getByText(/prisoner records in the US CECC database/)).toBeTruthy();
+    expect(screen.getByText(/CECC 2025 Annual Report/)).toBeTruthy();
   });
 
   it('renders Uyghurs Detained statistic', () => {
     render(<LiveStatistics />);
     expect(screen.getByText('Uyghurs Detained')).toBeTruthy();
-    expect(screen.getByText('Estimated Uyghurs in detention camps')).toBeTruthy();
-    expect(screen.getByText(/Adrian Zenz, ASPI/)).toBeTruthy();
+    expect(screen.getByText(/Uyghurs and other Muslims held in camps since 2017/)).toBeTruthy();
+    expect(screen.getByText(/Adrian Zenz, CHRD, UN CERD/)).toBeTruthy();
   });
 
   it('renders Overseas Police Stations statistic', () => {
     render(<LiveStatistics />);
-    expect(screen.getByText('Overseas Police Stations')).toBeTruthy();
-    expect(screen.getByText('CCP police stations in 53 countries')).toBeTruthy();
+    expect(screen.getByText('Overseas Police Network')).toBeTruthy();
+    expect(screen.getByText('Liaison points for Chinese police in at least 91 countries')).toBeTruthy();
     expect(screen.getAllByText(/Safeguard Defenders/).length).toBeGreaterThanOrEqual(1);
   });
 
   it('renders Confucius Institutes statistic', () => {
     render(<LiveStatistics />);
     expect(screen.getByText('Confucius Institutes')).toBeTruthy();
-    expect(screen.getByText('Propaganda centers worldwide')).toBeTruthy();
+    expect(screen.getByText(/fewer than five were left by 2023/)).toBeTruthy();
   });
 
   it('renders HK Political Prisoners statistic', () => {
     render(<LiveStatistics />);
     expect(screen.getByText('HK Political Prisoners')).toBeTruthy();
-    expect(screen.getByText(/Arrested under National Security Law/)).toBeTruthy();
-    expect(screen.getAllByText(/Hong Kong Watch/).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByText(/People jailed for political reasons since June 2019/)).toBeTruthy();
+    expect(screen.getAllByText(/Brian Kern/).length).toBeGreaterThanOrEqual(1);
   });
 
   it('renders Forced Returns statistic', () => {
     render(<LiveStatistics />);
     expect(screen.getByText('Forced Returns')).toBeTruthy();
-    expect(screen.getByText(/People "persuaded" to return to China/)).toBeTruthy();
+    expect(screen.getByText(/People China says it "persuaded" to return/)).toBeTruthy();
   });
 
   it('renders Journalists Imprisoned statistic', () => {
@@ -105,8 +105,8 @@ describe('LiveStatistics', () => {
 
   it('renders Organ Harvesting Victims statistic', () => {
     render(<LiveStatistics />);
-    expect(screen.getByText('Organ Harvesting Victims')).toBeTruthy();
-    expect(screen.getByText('Estimated annual forced organ extractions')).toBeTruthy();
+    expect(screen.getByText('Organ Transplants')).toBeTruthy();
+    expect(screen.getByText(/Low estimate of transplants a year in China/)).toBeTruthy();
     expect(screen.getAllByText(/China Tribunal/).length).toBeGreaterThanOrEqual(1);
   });
 
@@ -114,12 +114,12 @@ describe('LiveStatistics', () => {
 
   it('shows trend indicators for all statistics', () => {
     render(<LiveStatistics />);
-    expect(screen.getByText('+47 this month')).toBeTruthy();
-    expect(screen.getByText('Ongoing since 2017')).toBeTruthy();
-    expect(screen.getByText('14 under investigation')).toBeTruthy();
-    expect(screen.getByText('118 closed in US')).toBeTruthy();
-    expect(screen.getByText('#1 worldwide')).toBeTruthy();
-    expect(screen.getByText('Ongoing crime')).toBeTruthy();
+    expect(screen.getByText('2,755 believed still held')).toBeTruthy();
+    expect(screen.getByText('Since 2017')).toBeTruthy();
+    expect(screen.getByText('Nov 2026 report')).toBeTruthy();
+    expect(screen.getByText('Nearly all closed in US')).toBeTruthy();
+    expect(screen.getByText('Dec 2026 census')).toBeTruthy();
+    expect(screen.getByText('2019 finding')).toBeTruthy();
   });
 
   // --- Context Sections ---

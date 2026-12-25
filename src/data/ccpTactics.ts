@@ -105,7 +105,7 @@ export const CCP_TACTICS: Record<string, TacticCategory> = {
         name: 'Overseas Police Stations',
         description: 'The CCP operates undisclosed "service stations" in foreign countries that pressure dissidents to return to China.',
         examples: [
-          '100+ stations identified in 53 countries (Safeguard Defenders)',
+          '1,247 liaison points identified in 91 countries (Safeguard Defenders, 2026)',
           'Operations in US, Canada, UK, Netherlands, Ireland',
           'Harassment of Uyghur and Hong Kong activists abroad'
         ],

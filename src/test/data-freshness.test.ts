@@ -105,6 +105,20 @@ describe('Data Freshness Validation', () => {
     });
   });
 
+  describe('Dashboard statistics freshness', () => {
+    it('no dashboard card is stale (> 180 days since last verification)', () => {
+      const cards: { id: string; trend: string; lastVerified: string }[] = JSON.parse(
+        readFileSync(resolve(DATA_DIR, 'live_statistics.json'), 'utf-8'),
+      );
+      for (const card of cards) {
+        const days = (Date.now() - new Date(card.lastVerified).getTime()) / 86_400_000;
+        expect(days, `${card.id} was last verified ${card.lastVerified}`).toBeLessThanOrEqual(180);
+        // Fixed text cannot stay true as "this month".
+        expect(card.trend, card.id).not.toMatch(/this (week|month|year)/i);
+      }
+    });
+  });
+
   describe('Sanctions tracker freshness', () => {
     let sanctionsData: SanctionsData;
 

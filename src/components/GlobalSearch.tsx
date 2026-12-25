@@ -102,7 +102,7 @@ const searchableContent: SearchableItem[] = [
   { type: 'topic', title: 'Tibet Rights', description: 'Tibetan independence movement', path: '/education', Icon: BookOpen, keywords: ['dalai lama', 'buddhism', 'independence'] },
   { type: 'topic', title: 'Taiwan Sovereignty', description: 'Cross-strait relations and defense', path: '/intelligence', icon: '🇹🇼', keywords: ['cross-strait', 'defense', 'independence'] },
   { type: 'topic', title: 'Transnational Repression', description: 'CCP activities abroad', path: '/education', Icon: Globe, keywords: ['police stations', 'fox hunt', 'diaspora'] },
-  { type: 'topic', title: 'Overseas Police Stations', description: '102+ stations in 53 countries', path: '/intelligence', Icon: ShieldAlert, keywords: ['police', 'stations', 'safeguard defenders'] },
+  { type: 'topic', title: 'Overseas Police Stations', description: '1,247 liaison points in 91 countries', path: '/intelligence', Icon: ShieldAlert, keywords: ['police', 'stations', 'safeguard defenders'] },
 
   // Actions
   { type: 'action', title: 'Sign Petitions', description: 'Add your voice to active campaigns', path: '/take-action', Icon: PenLine, keywords: ['petition', 'sign', 'campaign'] },

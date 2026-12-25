@@ -44,25 +44,25 @@ describe('QuickFacts', () => {
 
   it('renders all 8 statistics', () => {
     render(<QuickFacts />);
-    expect(screen.getByText('1,000+')).toBeTruthy();
-    expect(screen.getByText('102+')).toBeTruthy();
-    expect(screen.getByText('1-3 Million')).toBeTruthy();
-    expect(screen.getByText('260+')).toBeTruthy();
+    expect(screen.getByText('2,755')).toBeTruthy();
+    expect(screen.getByText('1,247')).toBeTruthy();
+    expect(screen.getByText('1 Million+')).toBeTruthy();
+    expect(screen.getByText('1,951')).toBeTruthy();
     expect(screen.getByText('83')).toBeTruthy();
     expect(screen.getByText('Since 1995')).toBeTruthy();
-    expect(screen.getByText('230,000+')).toBeTruthy();
-    expect(screen.getByText('#179')).toBeTruthy();
+    expect(screen.getByText('230,000')).toBeTruthy();
+    expect(screen.getByText('#178')).toBeTruthy();
   });
 
   it('renders descriptions for all facts', () => {
     render(<QuickFacts />);
-    expect(screen.getByText('Political prisoners currently detained in China')).toBeTruthy();
-    expect(screen.getByText('CCP police stations operating in 53 countries')).toBeTruthy();
+    expect(screen.getByText('Political and religious prisoners known or believed to be held in China (June 2025)')).toBeTruthy();
+    expect(screen.getByText('Liaison points for Chinese police in at least 91 countries')).toBeTruthy();
     expect(screen.getByText(/Uyghurs detained in "re-education" camps/)).toBeTruthy();
-    expect(screen.getByText('Political prisoners under National Security Law')).toBeTruthy();
+    expect(screen.getByText('People jailed for political reasons since June 2019')).toBeTruthy();
     expect(screen.getByText('Global brands linked to Uyghur forced labor')).toBeTruthy();
     expect(screen.getByText(/Gedhun Choekyi Nyima.*held since age 6/)).toBeTruthy();
-    expect(screen.getByText(/People "persuaded" to return to China/)).toBeTruthy();
+    expect(screen.getByText(/People China says it "persuaded" to return/)).toBeTruthy();
     expect(screen.getByText(/China's ranking out of 180 countries/)).toBeTruthy();
   });
 
@@ -70,11 +70,11 @@ describe('QuickFacts', () => {
 
   it('renders source attributions for all facts', () => {
     render(<QuickFacts />);
-    expect(screen.getByText(/Dui Hua Foundation/)).toBeTruthy();
+    expect(screen.getByText(/CECC 2025 Annual Report/)).toBeTruthy();
     // Safeguard Defenders appears twice (facts 2 and 7)
     expect(screen.getAllByText(/Safeguard Defenders/).length).toBe(2);
-    expect(screen.getByText(/Multiple sources including ASPI/)).toBeTruthy();
-    expect(screen.getByText(/Hong Kong Watch/)).toBeTruthy();
+    expect(screen.getByText(/Adrian Zenz, CHRD, UN CERD/)).toBeTruthy();
+    expect(screen.getByText(/Brian Kern/)).toBeTruthy();
     expect(screen.getByText(/ASPI Uyghurs for Sale Report/)).toBeTruthy();
     expect(screen.getByText(/International Campaign for Tibet/)).toBeTruthy();
     expect(screen.getByText(/Reporters Without Borders/)).toBeTruthy();
@@ -82,10 +82,10 @@ describe('QuickFacts', () => {
 
   it('source links use HTTPS and open in new tab', () => {
     render(<QuickFacts />);
-    const duiHuaLink = screen.getByText(/Dui Hua Foundation/);
-    expect(duiHuaLink.getAttribute('target')).toBe('_blank');
-    expect(duiHuaLink.getAttribute('rel')).toContain('noopener');
-    expect(duiHuaLink.getAttribute('href')).toBe('https://duihua.org/');
+    const ceccLink = screen.getByText(/CECC 2025 Annual Report/);
+    expect(ceccLink.getAttribute('target')).toBe('_blank');
+    expect(ceccLink.getAttribute('rel')).toContain('noopener');
+    expect(ceccLink.getAttribute('href')).toBe('https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/2025-12/fullcecc2025.pdf');
   });
 
   // --- Copy to Clipboard ---
@@ -96,19 +96,19 @@ describe('QuickFacts', () => {
 
   it('copies fact to clipboard with its Copy button', async () => {
     render(<QuickFacts />);
-    fireEvent.click(copyButtonFor('1,000+'));
+    fireEvent.click(copyButtonFor('2,755'));
 
     expect(navigator.clipboard.writeText).toHaveBeenCalledTimes(1);
     const clipboardText = vi.mocked(navigator.clipboard.writeText).mock.calls[0][0];
     expect(clipboardText).toContain('Political Prisoners');
-    expect(clipboardText).toContain('1,000+');
-    expect(clipboardText).toContain('Dui Hua Foundation');
+    expect(clipboardText).toContain('2,755');
+    expect(clipboardText).toContain('CECC 2025 Annual Report');
     expect(clipboardText).not.toContain('#');
   });
 
   it('the Copy button says "Copied!" and keeps focus where it was', async () => {
     render(<QuickFacts />);
-    const button = copyButtonFor('1,000+');
+    const button = copyButtonFor('2,755');
     expect(button.textContent).toBe('Copy');
     button.focus();
     fireEvent.click(button);
@@ -131,10 +131,10 @@ describe('QuickFacts', () => {
 
   it('clipboard text does not include hashtags', async () => {
     render(<QuickFacts />);
-    fireEvent.click(copyButtonFor('102+'));
+    fireEvent.click(copyButtonFor('1,247'));
 
     const clipboardText = vi.mocked(navigator.clipboard.writeText).mock.calls[0][0];
-    expect(clipboardText).toContain('CCP police stations');
+    expect(clipboardText).toContain('Liaison points for Chinese police');
     expect(clipboardText).not.toContain('#');
   });
 

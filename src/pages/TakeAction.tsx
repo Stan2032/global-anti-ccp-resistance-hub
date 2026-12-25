@@ -44,8 +44,8 @@ const TakeAction = () => {
   const actions = actionsData.map(a => ({ ...a, Icon: ICON_MAP[a.icon] || AlertTriangle }));
 
   const impactStats = [
-    { label: 'Political Prisoners Documented', value: '10,000+' },
-    { label: 'Countries with CCP Police Stations', value: '53' },
+    { label: 'Political Prisoners Documented', value: '11,262' },
+    { label: 'Countries with CCP Police Liaison Points', value: '91' },
     { label: 'Uyghurs in Detention', value: '1M+' },
     { label: 'Organizations in Our Directory', value: '24' },
   ];

@@ -56,10 +56,10 @@ describe('TakeAction', () => {
 
   it('renders all 4 impact statistics', () => {
     renderTakeAction();
-    expect(screen.getByText('10,000+')).toBeTruthy();
+    expect(screen.getByText('11,262')).toBeTruthy();
     expect(screen.getByText('Political Prisoners Documented')).toBeTruthy();
-    expect(screen.getByText('53')).toBeTruthy();
-    expect(screen.getByText('Countries with CCP Police Stations')).toBeTruthy();
+    expect(screen.getByText('91')).toBeTruthy();
+    expect(screen.getByText('Countries with CCP Police Liaison Points')).toBeTruthy();
     expect(screen.getByText('1M+')).toBeTruthy();
     expect(screen.getByText('Uyghurs in Detention')).toBeTruthy();
     expect(screen.getByText('24')).toBeTruthy();

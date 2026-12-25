@@ -137,7 +137,11 @@ with the browser check, not by reasoning.
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
 **0 of 65** prisoner records, 0 of 25 legal cases, sanctions metadata and
-8 statistics are past verification (2026-10-13). `npm run test:content` lists
+9 statistics are past verification (2026-12-25). Those 9 are in
+`src/data/statistics.ts` and no page shows them; check or delete them. The
+cards readers see come from `live_statistics.json`, re-sourced 2026-12-25 and
+now covered by the freshness test. Confucius Institutes: gao.gov refuses
+automated reading, so the count is cited from press reports. `npm run test:content` lists
 exactly what is overdue.
 
 Triage by time-sensitivity, not alphabetically. Of the first three records

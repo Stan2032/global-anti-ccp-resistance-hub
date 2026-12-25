@@ -130,7 +130,7 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2022-09',
     lastUsed: '2025-12',
     frequency: 'recurring',
-    debunkSummary: 'Safeguard Defenders documented 102+ stations across 53 countries used for transnational repression operations including coerced returns, surveillance, and intimidation of diaspora communities. Multiple countries have launched investigations and closed stations.',
+    debunkSummary: 'In 2022 Safeguard Defenders documented 102 stations across 53 countries, and in 2026 it counted 1,247 liaison points in 91 countries, used for transnational repression operations including coerced returns, surveillance, and intimidation of diaspora communities. Multiple countries have launched investigations and closed stations.',
     evidenceType: ['police_stations', 'international_responses', 'legal_cases'],
     evidenceKeywords: { stations: '', responses: 'police', cases: 'police' },
     counterSources: [
@@ -193,7 +193,7 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2008-08',
     lastUsed: '2025-12',
     frequency: 'recurring',
-    debunkSummary: 'China ranks near the bottom of press freedom indices (RSF: 172/180). Multiple foreign correspondents have been expelled. Domestic journalists face imprisonment, surveillance, and censorship. The Great Firewall blocks international news sources.',
+    debunkSummary: 'China ranks near the bottom of press freedom indices (RSF: 178/180 in 2026). Multiple foreign correspondents have been expelled. Domestic journalists face imprisonment, surveillance, and censorship. The Great Firewall blocks international news sources.',
     evidenceType: ['political_prisoners'],
     evidenceKeywords: { prisoners: 'journalist' },
     counterSources: [
