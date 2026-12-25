@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 14 of 25 legal cases, sanctions metadata and
+**0 of 65** prisoner records, 12 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -185,8 +185,8 @@ grown to a fifth of a file that every reader downloads.
 - **Andy Li (waiting on a source):** SCMP and Ming Pao reported on
   2 November 2026, from unnamed sources, that he was released early, along
   with Tong Ying-kit, Cheung Kim-hung and Wayland Chan. Move him to RELEASED
-  once a source readable in full confirms it. The Tong Ying-kit and Apple
-  Daily legal cases do not mention these reports yet.
+  once a source readable in full confirms it. The Tong Ying-kit legal case
+  mentions these reports (25 December 2026); the Apple Daily one does not yet.
 - **Zhengis Reskhan (possible new record):** Kazakh writer in Xinjiang,
   sentenced to seven and a half years, reported by HRW on 3 December 2026.
   HRW could not verify it independently; needs a second Tier 1-2 source.
@@ -292,9 +292,8 @@ the checker calls unknown (401, 403, 429) has to be checked by hand before
 it counts as good.
 
 Done so far (`c8d6399`): the seven broken links in the Hong Kong legal
-cases, and Du Bin's. Five legal cases still cite missing
-pages (Tong Ying-kit, Ilham Tohti, the UK and French parliamentary items,
-the WUC judicial review).
+cases, and Du Bin's. Three legal cases still cite missing
+pages (the UK and French parliamentary items, the WUC judicial review).
 
 Related: the legal cases' case numbers.
 - Two invented ones were removed; the test that required a number on every
@@ -302,6 +301,8 @@ Related: the legal cases' case numbers.
 - 25 December 2026: both US cases had wrong numbers. The police station case is
   now 23-CR-316, from the indictment. Fox Hunt has none: search results give
   21-CR-265, but no page that shows it could be opened.
+- Ilham Tohti's ("Criminal No. 21") was removed: no source gives it. Tong
+  Ying-kit's (HCCC 280/2020) is real.
 - Others may be invented too: "HCCC 428/2022" for the Apple Daily
   executives, who were co-defendants in Jimmy Lai's case, and the internal
   IDs given to non-court items ("NL-2021-Motion").

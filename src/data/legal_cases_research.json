@@ -160,7 +160,7 @@
         "jurisdiction": "Hong Kong",
         "court": "Court of First Instance, High Court",
         "defendant": "Tong Ying-kit",
-        "charges": "Incitement to secession and terrorism under NSL",
+        "charges": "Incitement to secession and terrorist activities under the National Security Law",
         "status": "CONVICTED",
         "key_dates": {
           "arrest_date": "2020-07-01",
@@ -168,12 +168,12 @@
           "verdict_date": "2021-07-27",
           "sentencing_date": "2021-07-30"
         },
-        "outcome": "Sentenced to 9 years imprisonment. First person convicted under the National Security Law.",
-        "significance": "Set legal precedent for NSL prosecutions. Established that protest slogans could constitute secession.",
+        "outcome": "Sentenced to 9 years: 6.5 years for incitement to secession and 8 years for terrorism, partly served at the same time. He dropped his appeal in January 2022. On November 2, 2026, SCMP and Ming Pao, citing unnamed sources, reported that he had been released early; no official confirmation was found.",
+        "significance": "First person convicted under the National Security Law. The judges ruled that the slogan \"Liberate Hong Kong, revolution of our times\" was capable of inciting others to commit secession.",
         "related_persons": [],
-        "international_response": "UK, US, and EU condemned the verdict. Amnesty International called it a political prosecution.",
-        "source_url": "https://www.bbc.com/news/world-asia-china-57983019",
-        "last_verified": "2026-03-06"
+        "international_response": "An October 2021 analysis published by Georgetown University's law school criticized the verdict, saying it expanded an already vague and overbroad definition of terrorism.",
+        "source_url": "https://www.aljazeera.com/news/2021/7/30/hong-kong-man-sentenced-to-9-years-in-first-national-security-law-case",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
@@ -181,23 +181,25 @@
       "input": "Ilham Tohti — Separatism conviction, Xinjiang",
       "output": {
         "case_name": "People's Republic of China v. Ilham Tohti",
-        "case_number": "Urumqi IPC (2014) Criminal No. 21",
+        "case_number": "",
         "jurisdiction": "China — Xinjiang",
         "court": "Urumqi Intermediate People's Court",
         "defendant": "Ilham Tohti",
         "charges": "Separatism",
         "status": "CONVICTED",
         "key_dates": {
-          "arrest_date": "2014-01-15",
+          "detention_date": "2014-01-15",
+          "arrest_date": "2014-02-20",
           "trial_start": "2014-09-17",
-          "verdict_date": "2014-09-23"
+          "sentencing_date": "2014-09-23",
+          "appeal_rejected_date": "2014-11-21"
         },
-        "outcome": "Sentenced to life imprisonment. All assets confiscated.",
-        "significance": "Prominent Uyghur economist and bridge-builder. Awarded Sakharov Prize by European Parliament (2019). PEN/Barbara Goldsmith Freedom to Write Award (2014).",
+        "outcome": "Sentenced to life imprisonment, with all his assets confiscated. His appeal was rejected on November 21, 2014, at a session inside the detention center, called at such short notice that his lawyer could not attend.",
+        "significance": "Uyghur economist and founder of the Uighurbiz website, who called for dialogue between Uyghurs and Han Chinese. His family has not been allowed to see him since 2017.",
         "related_persons": [],
-        "international_response": "European Parliament awarded Sakharov Prize. UN Working Group on Arbitrary Detention found detention arbitrary. Widespread international condemnation.",
-        "source_url": "https://www.bbc.com/news/world-asia-china-29321701",
-        "last_verified": "2026-03-06"
+        "international_response": "The UN Working Group on Arbitrary Detention found his detention arbitrary in April 2014 (Opinion No. 3/2014) and asked for his immediate release. The European Parliament awarded him the Sakharov Prize in 2019.",
+        "source_url": "https://www.rfa.org/english/news/uyghur/separatism-verdict-11212014161952.html",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
