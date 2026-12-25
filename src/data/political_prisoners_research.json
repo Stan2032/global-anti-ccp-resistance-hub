@@ -76,12 +76,17 @@
         "status": "DETAINED",
         "location": "Bazhong Prison, Sichuan province",
         "sentence": "12 years for leaking state secrets and illegally providing state secrets to foreign entities (sentenced July 29, 2019, Mianyang Intermediate People's Court, Sichuan)",
-        "latest_news": "August 2023: Marked four years since sentencing, family and lawyers repeatedly denied in-person meetings.",
-        "health_status": "Suffers from heart disease, a potentially fatal kidney condition, and hydrocephalus; denied adequate medical care.",
-        "international_response": "PEN International, Reporters Without Borders (RSF), and United Nations experts have called for his immediate and unconditional release.",
-        "source_url": "https://www.pen-international.org/news/china-release-citizen-journalist-huang-qi",
+        "latest_news": "Still in prison. His mother, Pu Wenqing, who is 93 and has cancer, is under strict surveillance and has asked for years to see him. In December 2025, Chinese Human Rights Defenders named him among 10 long-term prisoners it wants released.",
+        "health_status": "Has kidney disease, heart disease, high blood pressure and fluid on the brain. Rights groups say he has been tortured and denied medical treatment. His current condition is not independently confirmed.",
+        "international_response": "UN experts wrote to China in February 2025 asking about his health and treatment, and in August 2025 said its replies gave little specific information. Amnesty International, CPJ and Chinese Human Rights Defenders have all raised his case.",
+        "source_url": "https://www.nchrd.org/2025/12/china-end-long-term-imprisonment-of-human-rights-defenders/",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://cpj.org/data/people/huang-qi/",
+          "https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/",
+          "https://srdefenders.org/china-must-uphold-the-rights-of-imprisoned-human-rights-defenders-press-release/"
+        ]
       },
       "error": ""
     },
@@ -517,13 +522,17 @@
         "prisoner_name": "Qin Yongmin",
         "status": "DETAINED",
         "location": "Qianjiang City Prison, Hubei",
-        "sentence": "13 years for subversion of state power",
-        "latest_news": "April 2024: His case was mentioned in a Radio Free Asia report about the trial of another activist, confirming his ongoing imprisonment.",
-        "health_status": "Deteriorating; reportedly forced to perform hard manual labor and suffering from high blood pressure.",
-        "international_response": "Front Line Defenders and Reporters Without Borders (RSF) have condemned his sentence and called for his immediate release.",
+        "sentence": "13 years for subversion of state power (sentenced July 11, 2018, Wuhan). Held since January 2015.",
+        "latest_news": "In August 2025, a UN expert named him among seven human rights defenders serving 10 years or more in China. She had asked about the health and treatment of all seven, and said China gave specific answers on only two, without naming them.",
+        "health_status": "Not independently confirmed since December 2018, when his wife visited him and said he was being forced to do hard manual work and had received death threats. Reporters Without Borders said then that his health was declining.",
+        "international_response": "UN experts asked China in February 2025 about his health and visits. Front Line Defenders, Human Rights Watch and Reporters Without Borders have called for his release.",
         "source_url": "https://www.frontlinedefenders.org/en/case/case-history-qin-yongmin",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://rsf.org/en/rsf-urges-china-free-senior-citizen-journalist-victim-torture",
+          "https://www.hrw.org/news/2018/07/11/china-free-veteran-democracy-activist"
+        ]
       },
       "error": ""
     },
