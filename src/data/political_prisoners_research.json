@@ -647,14 +647,19 @@
       "output": {
         "prisoner_name": "Tenzin Nyima",
         "status": "DECEASED",
-        "location": "Died in custody, Wonpo, Kardze, Sichuan",
-        "sentence": "Died before sentencing. First detained November 2019 for peaceful protest at Dza Wonpo Monastery, Sershul County, eastern Tibet. Re-arrested 2020, severely beaten in custody.",
-        "latest_news": "Jan 2021: Died from injuries sustained in police custody. Released to family in a comatose state. Died shortly after. His case drew international condemnation from HRW, Amnesty, and UN human rights experts who accused Chinese authorities of torture and failing to provide medical treatment.",
-        "health_status": "Died from injuries inflicted during detention; was in a comatose state and injuries were declared beyond treatment.",
-        "international_response": "Human Rights Watch, International Campaign for Tibet, and Free Tibet condemned his death and called for an independent investigation.",
+        "location": "Dza Wonpo, Sershul County, Kardze, Sichuan (eastern Tibet)",
+        "sentence": "No sentence announced. A monk at Dza Wonpo monastery, also called Tamay. First detained in November 2019 after a peaceful protest for Tibetan independence, released in May 2020, and detained again on August 11, 2020. Tried in November 2020 for inciting separatism, while in a coma.",
+        "latest_news": "Died on January 19, 2021, aged 19, soon after the family brought Tenzin Nyima home from hospital. In April 2021, Human Rights Watch reported that police had searched homes in Dza Wonpo and detained residents who posted about the death.",
+        "health_status": "Handed to the family in October 2020 with serious injuries, unable to speak or move, and then fell into a coma. Tibetans in exile blamed beatings and malnourishment in custody. Two hospitals said nothing more could be done.",
+        "international_response": "Human Rights Watch called for a prompt and impartial investigation, and the International Campaign for Tibet for an independent one.",
         "source_url": "https://www.hrw.org/news/2021/04/07/counterterrorism-police-clean-after-tibetan-monks-death",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://www.hrw.org/news/2021/01/21/china-tibetan-monk-dies-beating-custody",
+          "https://freetibet.org/latest/19-year-old-tibetan-monk-tenzin-nyima-dies-from-injuries-after-police-detention/",
+          "https://savetibet.eu/news/tibetan-monk-dies-after-beating-in-custody-pattern-of-torture-and-mistreatment-in-tibet-must-end/"
+        ]
       },
       "error": ""
     },
@@ -663,14 +668,19 @@
       "output": {
         "prisoner_name": "Lobsang Lhundup",
         "status": "RELEASED",
-        "location": "Unknown",
-        "sentence": "4 years for disrupting social order (sentenced in secret trial). Arrested June 2019 in Chengdu. Pen name: Dhi Lhaden. Released August 2023 from Mianyang prison.",
-        "latest_news": "Aug 2023: Released from Mianyang prison after serving full 4-year sentence. Author of \"The Art of Passive Resistance\" which criticized CCP rule in Tibet \u2014 used as evidence in trial. Held incommunicado for 2 years before trial.",
-        "health_status": "Unknown",
-        "international_response": "UN experts raised concerns about his arrest and detention.",
+        "location": "Returned home (place not reported)",
+        "sentence": "4 years for disrupting social order, after a secret trial in 2021. A Tibetan writer, pen name Dhi Lhaden. Detained in June 2019 in Chengdu and held incommunicado for two years. Release from Mianyang prison reported in August 2023.",
+        "latest_news": "Back home after the full 4-year sentence, but \"constantly under scrutiny\", a source told Radio Free Asia in August 2023. The Tibetan Centre for Human Rights and Democracy says the release was in June and news of it was delayed. A search in December 2026 found no newer reports.",
+        "health_status": "Not known. In 2023, rights groups could not get reliable information.",
+        "international_response": "Six UN human rights experts asked China in February 2022 to explain the detention.",
         "source_url": "https://www.rfa.org/english/news/tibet/writer-released-08072023152749.html",
         "confidence": "HIGH",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-25",
+        "additional_sources": [
+          "https://tchrd.org/2023/08/10/concerns-over-well-being-of-writer-dhi-lhaden-despite-release-from-prison/",
+          "https://freetibet.org/latest/tibetan-writer-released-four-years/",
+          "https://freetibet.org/latest/human-rights-experts-challenge-china-over-prisoners/"
+        ]
       },
       "error": ""
     },
