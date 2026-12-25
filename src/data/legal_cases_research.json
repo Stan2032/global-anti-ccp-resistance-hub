@@ -440,46 +440,46 @@
       "input": "Uyghur Forced Labor Prevention Act enforcement cases, United States",
       "output": {
         "case_name": "UFLPA Enforcement — CBP Import Detentions",
-        "case_number": "UFLPA-2022-Ongoing",
+        "case_number": "",
         "jurisdiction": "United States",
         "court": "US Customs and Border Protection (Administrative)",
         "defendant": "Multiple importers (goods from Xinjiang region)",
         "charges": "Presumptive forced labor under UFLPA (Public Law 117-78)",
         "status": "ONGOING",
         "key_dates": {
+          "law_signed": "2021-12-23",
           "law_effective": "2022-06-21",
-          "first_enforcement": "2022-06-21"
+          "list_last_expanded": "2026-10-29"
         },
-        "outcome": "As of 2025, over 8,000 shipments detained or denied entry. Total value exceeding $3 billion. Major sectors: cotton/textiles, polysilicon/solar, tomatoes, PVC.",
-        "significance": "Shifts burden of proof to importers to demonstrate goods are not made with forced labor. Most significant US trade enforcement action against CCP forced labor.",
+        "outcome": "From June 2022 to November 24, 2025, US customs stopped 65,707 shipments worth $3.91 billion and denied entry to 24,215 of them. The list of banned companies grew to 190 in October 2026, after 43 were added in August and three in October.",
+        "significance": "Goods made wholly or partly in Xinjiang, or by a listed company, are presumed to be made with forced labor. The importer has to prove otherwise.",
         "related_persons": [],
-        "international_response": "EU and UK developing similar legislation. Companies restructuring supply chains to avoid Xinjiang region.",
-        "source_url": "https://www.cbp.gov/trade/forced-labor/UFLPA",
-        "last_verified": "2026-03-06"
+        "international_response": "The EU has passed its own ban on products made with forced labor (Regulation 2024/3015).",
+        "source_url": "https://www.cbp.gov/newsroom/stats/trade/uyghur-forced-labor-prevention-act-statistics",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },
     {
-      "input": "EU Magnitsky sanctions challenge — CCP officials legal appeal",
+      "input": "EU human rights sanctions on Xinjiang officials",
       "output": {
-        "case_name": "Chen Mingguo & Wang Junzheng v. Council of the EU",
-        "case_number": "T-2021/EU-Magnitsky",
+        "case_name": "EU Sanctions on Xinjiang Officials",
+        "case_number": "",
         "jurisdiction": "European Union",
-        "court": "General Court of the European Union",
-        "defendant": "Council of the European Union (challenged by sanctioned officials)",
-        "charges": "Legal challenge to EU sanctions designations over Xinjiang",
-        "status": "CONCLUDED",
+        "court": "Council of the European Union (sanctions decision, not a court case)",
+        "defendant": "Zhu Hailun, Wang Junzheng, Wang Mingshan, Chen Mingguo and the Public Security Bureau of the Xinjiang Production and Construction Corps",
+        "charges": "Serious human rights violations in Xinjiang, including large-scale arbitrary detention of Uyghurs",
+        "status": "ACTIVE",
         "key_dates": {
           "sanctions_imposed": "2021-03-22",
-          "appeal_filed": "2021-06-01",
-          "judgment_date": "2023-09-20"
+          "listings_extended_to": "2027-12-08"
         },
-        "outcome": "EU General Court upheld sanctions. Found sufficient evidence of involvement in serious human rights violations in Xinjiang.",
-        "significance": "First legal challenge to EU human rights sanctions on CCP officials. Court's rejection strengthened the EU sanctions framework.",
+        "outcome": "Assets in the EU frozen and travel to the EU banned since March 22, 2021. In December 2026 the EU kept all listings under its human rights sanctions in place until December 8, 2027.",
+        "significance": "The EU's first punitive measures against China since the arms embargo that followed the 1989 Tiananmen massacre. The United States, United Kingdom and Canada acted on the same day.",
         "related_persons": ["Chen Mingguo", "Wang Junzheng"],
-        "international_response": "EU sanctions remain in force and have been renewed annually since 2021. CCP imposed retaliatory sanctions on EU parliamentarians.",
-        "source_url": "https://curia.europa.eu/juris/liste.jsf?language=en&num=T-2021",
-        "last_verified": "2026-03-06"
+        "international_response": "China immediately imposed sanctions on 10 people from the EU, including members of the European Parliament and the researcher Adrian Zenz.",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0481",
+        "last_verified": "2026-12-25"
       },
       "error": ""
     },

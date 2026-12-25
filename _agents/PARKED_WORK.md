@@ -136,7 +136,7 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 7 of 25 legal cases, sanctions metadata and
+**0 of 65** prisoner records, 5 of 25 legal cases, sanctions metadata and
 8 statistics are past verification (2026-10-13). `npm run test:content` lists
 exactly what is overdue.
 
@@ -307,6 +307,8 @@ Related: the legal cases' case numbers.
   largely invented. The first now covers the real 2024 judgment. No German
   prosecution over a police station was found, so that entry was replaced by
   the Jian G. spying case. The Argentine complaint is real; its details were not.
+- The EU court challenge by Xinjiang officials was invented; the entry now
+  covers the 2021 EU sanctions themselves.
 - Others may be invented too: "HCCC 428/2022" for the Apple Daily
   executives, who were co-defendants in Jimmy Lai's case, and the internal
   IDs given to non-court items ("NL-2021-Motion").

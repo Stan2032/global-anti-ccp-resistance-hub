@@ -264,14 +264,14 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'ILO Convention No. 29, Article 1',
     title: 'Suppression of forced or compulsory labor',
     legalText: 'Each Member of the International Labour Organisation which ratifies this Convention undertakes to suppress the use of forced or compulsory labour in all its forms.',
-    documentedActions: 'State-imposed forced labor programs in Xinjiang transferring Uyghur workers to factories across China. Cotton-picking by detained populations. UFLPA entity list identifies 144 companies linked to Xinjiang forced labor. 30+ global brands identified in ASPI "Uyghurs for Sale" investigation.',
+    documentedActions: 'State-imposed forced labor programs in Xinjiang transferring Uyghur workers to factories across China. Cotton-picking by detained populations. UFLPA entity list identifies 190 companies linked to Xinjiang forced labor. 30+ global brands identified in ASPI "Uyghurs for Sale" investigation.',
     evidenceType: ['forced_labor', 'sanctions', 'international_responses'],
     evidenceKeywords: { companies: '', responses: 'forced labor' },
     severity: 'critical',
     recognitions: 20,
     keyFindings: [
       'ASPI "Uyghurs for Sale": 80,000+ Uyghurs transferred to factories across China',
-      'US UFLPA Entity List: 144 companies banned from importing to US',
+      'US UFLPA Entity List: 190 companies banned from importing to US',
       'EU Corporate Sustainability Due Diligence Directive addresses supply chain forced labor',
     ],
     sources: [
