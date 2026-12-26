@@ -297,6 +297,13 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   2026-12-26) and about 36 other files. The counts
   are occurrences: a page often cites one link several times.
 
+**Quotes (2026-12-26):** most quotes in `SurvivorStories` and `VictimStories`
+could not be traced and were replaced with ones read at source. "Glaciar
+Chow" was removed there and from `VideoTestimonials`: no source knows the
+name, and the two entries contradicted each other. Still to check:
+`VideoTestimonials` (generic links, durations, one dead PBS link) and the
+Joshua Wong and Jimmy Lai quotes in `CaseStudies`.
+
 **How to fix each one:** find the real page for the same claim, read it,
 and replace the link only if it says what the site says. If it doesn't,
 the claim needs re-sourcing like any P7 record.

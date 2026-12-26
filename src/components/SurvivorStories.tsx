@@ -48,14 +48,14 @@ She now lives in the United States and continues to advocate for Uyghur rights, 
       location: 'France → Xinjiang → France',
       year: '2017-2019',
       ImageIcon: User,
-      summary: 'French citizen detained for 2 years in Xinjiang camps',
-      fullStory: `Gulbahar Haitiwaji, a French citizen of Uyghur origin, was lured back to China in 2017 under the pretense of signing retirement papers. She was detained for over two years in the camps.
+      summary: 'Uyghur resident of France detained for more than two years in Xinjiang',
+      fullStory: `Gulbahar Haitiwaji, a Uyghur who had lived in France since 2006, was asked to return to China in November 2016 to sign retirement papers. Her passport was confiscated, and in January 2017 she was detained. She was allowed to return to France in August 2019.
 
-Her daughter Gulhumar campaigned tirelessly for her release, eventually securing French government intervention. Gulbahar wrote a book "How I Survived a Chinese 'Reeducation' Camp" documenting her experience.
+Her daughter campaigned for her release, and the French government took up her case. She then wrote a book about her experience.
 
-She described forced political indoctrination, being forced to renounce her faith, and witnessing the suffering of thousands of other detainees.`,
-      sources: ['The Guardian', 'France 24', 'Her book'],
-      quote: '"They wanted to erase everything that made me Uyghur."',
+She described daily indoctrination, shackles, bitter cold, and being chained to her bed for 20 days.`,
+      sources: ['Radio Free Asia', 'ABC News', 'Kulturaustausch'],
+      quote: '"I would never want the Chinese to get the impression they won."',
       verified: true,
     },
     {
@@ -68,35 +68,16 @@ She described forced political indoctrination, being forced to renounce her fait
       summary: 'Former Hong Kong legislator in exile',
       fullStory: `Nathan Law was one of the leaders of the 2014 Umbrella Movement and became the youngest legislator in Hong Kong's history at age 23. After the National Security Law was imposed in 2020, he fled to the UK.
 
-He continues to advocate for Hong Kong democracy from exile, meeting with world leaders and testifying before parliaments. He has been placed on China's wanted list and faces arrest if he returns.
-
-Despite the personal cost, he remains committed to speaking out: "I cannot be silent while my friends are in prison."`,
-      sources: ['Time Magazine', 'BBC', 'UK Parliament'],
-      quote: '"Exile is not a choice. It is a consequence of fighting for freedom."',
+He continues to advocate for Hong Kong democracy from exile, meeting with world leaders and testifying before parliaments. He has been placed on China's wanted list and faces arrest if he returns.`,
+      sources: ['The Independent', 'Al Jazeera'],
+      quote: '"I am a political refugee in the UK."',
       verified: true,
     },
     {
       id: 4,
-      name: 'Glaciar Chow',
-      category: 'hongkong',
-      location: 'Hong Kong → Canada',
-      year: '2021-present',
-      ImageIcon: User,
-      summary: 'Former district councillor forced into exile',
-      fullStory: `Glaciar Chow was a pro-democracy district councillor in Hong Kong. After the National Security Law, she was forced to resign and flee to Canada.
-
-She now works to support Hong Kong refugees and advocates for international action. Her story represents thousands of Hong Kongers who have had to leave their homes.
-
-"I never imagined I would become a refugee from my own city."`,
-      sources: ['HKFP', 'Globe and Mail'],
-      quote: '"Hong Kong will always be my home, even if I can never return."',
-      verified: true,
-    },
-    {
-      id: 5,
       name: 'Lobsang Sangay',
       category: 'tibet',
-      location: 'Tibet → India → United States',
+      location: 'India → United States',
       year: '1968-present',
       ImageIcon: User,
       summary: 'Former President of the Central Tibetan Administration',
@@ -105,12 +86,12 @@ She now works to support Hong Kong refugees and advocates for international acti
 A Harvard Law graduate, he has dedicated his life to the Tibetan cause through non-violent means. He continues to advocate for genuine autonomy for Tibet and the preservation of Tibetan culture.
 
 His family fled Tibet after the 1959 uprising, and he has never been able to visit his ancestral homeland.`,
-      sources: ['Harvard Law', 'CTA', 'BBC'],
-      quote: '"We Tibetans have been refugees for over 60 years, but our spirit remains unbroken."',
+      sources: ['Council on Foreign Relations'],
+      quote: '"India has done the most for Tibetans... So we always say India is our host; we are their guest."',
       verified: true,
     },
     {
-      id: 6,
+      id: 5,
       name: 'Ai Weiwei',
       category: 'dissident',
       location: 'China → Germany → UK → Portugal',
@@ -121,30 +102,30 @@ His family fled Tibet after the 1959 uprising, and he has never been able to vis
 
 His passport was confiscated for four years. After leaving China in 2015, he has lived in Germany, the UK, and Portugal, continuing to create art that challenges authoritarianism.
 
-His work documents human rights abuses, including the refugee crisis and the Xinjiang camps. He uses his platform to amplify the voices of the oppressed.`,
-      sources: ['The Guardian', 'New York Times', 'His documentaries'],
+His work documents human rights abuses, including the refugee crisis. He uses his platform to amplify the voices of the oppressed.`,
+      sources: ['Royal Academy of Arts', 'The Art Story'],
       quote: '"Everything is art. Everything is politics."',
       verified: true,
     },
     {
-      id: 7,
+      id: 6,
       name: 'Chen Guangcheng',
       category: 'dissident',
       location: 'Shandong → United States',
       year: '2012-present',
       ImageIcon: User,
       summary: 'Blind activist who escaped house arrest',
-      fullStory: `Chen Guangcheng, known as "the barefoot lawyer," is a self-taught legal advocate who exposed forced abortions under China's one-child policy. Despite being blind, he documented thousands of cases.
+      fullStory: `Chen Guangcheng, known as "the barefoot lawyer," is a self-taught legal advocate who exposed forced abortions under China's one-child policy.
 
 After years of imprisonment and house arrest, he made a dramatic escape in 2012, eventually reaching the US Embassy in Beijing. He now lives in the United States and continues his advocacy.
 
 His escape, climbing walls and evading guards despite his blindness, became a symbol of resistance against CCP oppression.`,
-      sources: ['CNN', 'New York Times', 'His memoir'],
-      quote: '"The darkness I live in is nothing compared to the darkness of injustice."',
+      sources: ['PBS NewsHour', 'CECC'],
+      quote: '"I was cut off from everything. I was isolated from the rest of the world."',
       verified: true,
     },
     {
-      id: 8,
+      id: 7,
       name: 'Jewher Ilham',
       category: 'family',
       location: 'China → United States',

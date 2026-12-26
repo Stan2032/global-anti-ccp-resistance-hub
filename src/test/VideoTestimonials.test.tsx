@@ -36,7 +36,7 @@ describe('VideoTestimonials', () => {
 
   it('renders description with total count', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText(/10 verified testimonies/)).toBeTruthy();
+    expect(screen.getByText(/9 verified testimonies/)).toBeTruthy();
   });
 
   it('renders content advisory banner', () => {
@@ -51,13 +51,12 @@ describe('VideoTestimonials', () => {
 
   // ── Testimonial data ──────────────────────────────────
 
-  it('renders all 10 testimonials by default', () => {
+  it('renders all 9 testimonials by default', () => {
     render(<VideoTestimonials />);
     expect(screen.getByText('Tursunay Ziawudun')).toBeTruthy();
     expect(screen.getByText('Gulbahar Haitiwaji')).toBeTruthy();
     expect(screen.getByText('Sayragul Sauytbay')).toBeTruthy();
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Dolkun Isa')).toBeTruthy();
     expect(screen.getByText('Lobsang Sangay')).toBeTruthy();
     expect(screen.getByText('Jewher Ilham')).toBeTruthy();
@@ -68,12 +67,12 @@ describe('VideoTestimonials', () => {
   it('shows VERIFIED badge for each testimonial', () => {
     render(<VideoTestimonials />);
     const badges = screen.getAllByText('VERIFIED');
-    expect(badges.length).toBe(10);
+    expect(badges.length).toBe(9);
   });
 
   it('shows result count', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText('Showing 10 of 10 testimonials')).toBeTruthy();
+    expect(screen.getByText('Showing 9 of 9 testimonials')).toBeTruthy();
   });
 
   // ── Category filters ──────────────────────────────────
@@ -101,7 +100,6 @@ describe('VideoTestimonials', () => {
     render(<VideoTestimonials />);
     fireEvent.click(screen.getByText('Political Persecution'));
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
@@ -112,7 +110,6 @@ describe('VideoTestimonials', () => {
     expect(screen.getByText('Dolkun Isa')).toBeTruthy();
     expect(screen.getByText('Lobsang Sangay')).toBeTruthy();
     expect(screen.getByText('Chen Guangcheng')).toBeTruthy();
-    expect(screen.queryByText('Glaciar Chow')).toBeFalsy();
   });
 
   it('filters by Family Members category', () => {
@@ -132,8 +129,8 @@ describe('VideoTestimonials', () => {
 
   it('shows category counts in filter buttons', () => {
     render(<VideoTestimonials />);
-    // Multiple (10) — one in categories, one in regions
-    expect(screen.getAllByText('(10)').length).toBeGreaterThanOrEqual(1);
+    // Multiple (9) — one in categories, one in regions
+    expect(screen.getAllByText('(9)').length).toBeGreaterThanOrEqual(1);
     // Detention survivors = 3
     expect(screen.getAllByText('(3)').length).toBeGreaterThanOrEqual(1);
   });
@@ -166,7 +163,6 @@ describe('VideoTestimonials', () => {
     const btn = regionBtns.find((el) => el.closest('button[aria-pressed]'));
     fireEvent.click(btn || regionBtns[0]);
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
@@ -212,7 +208,7 @@ describe('VideoTestimonials', () => {
     const { container } = render(<VideoTestimonials />);
     expect(container.querySelectorAll('[aria-expanded]')).toHaveLength(0);
     const all = testimonies(container);
-    expect(all).toHaveLength(10);
+    expect(all).toHaveLength(9);
     all.forEach((c) => {
       expect(c.firstElementChild?.tagName).toBe('SUMMARY');
       expect(c.open).toBe(false);
@@ -271,7 +267,7 @@ describe('VideoTestimonials', () => {
   it('source links open in new tab', () => {
     render(<VideoTestimonials />);
     const links = screen.getAllByText(/Watch on/).map(el => el.closest('a')!);
-    expect(links).toHaveLength(10);
+    expect(links).toHaveLength(9);
     links.forEach((link) => {
       expect(link.getAttribute('target')).toBe('_blank');
       expect(link.getAttribute('rel')).toContain('noopener');
@@ -320,8 +316,8 @@ describe('VideoTestimonials', () => {
 
   it('all testimonials have consent verified flag', () => {
     render(<VideoTestimonials />);
-    // All 10 should have VERIFIED badge
-    expect(screen.getAllByText('VERIFIED').length).toBe(10);
+    // All 9 should have VERIFIED badge
+    expect(screen.getAllByText('VERIFIED').length).toBe(9);
   });
 
   it('testimonials span multiple regions', () => {
@@ -342,7 +338,6 @@ describe('VideoTestimonials', () => {
     const input = screen.getByPlaceholderText('Search by name, region, source...');
     fireEvent.change(input, { target: { value: 'Wong' } });
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.queryByText('Glaciar Chow')).toBeFalsy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
 

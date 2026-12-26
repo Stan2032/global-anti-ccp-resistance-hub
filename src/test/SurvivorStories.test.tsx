@@ -30,7 +30,6 @@ describe('SurvivorStories', () => {
     expect(screen.getByText('Tursunay Ziawudun')).toBeTruthy();
     expect(screen.getByText('Gulbahar Haitiwaji')).toBeTruthy();
     expect(screen.getByText('Nathan Law')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Lobsang Sangay')).toBeTruthy();
     expect(screen.getByText('Ai Weiwei')).toBeTruthy();
     expect(screen.getByText('Chen Guangcheng')).toBeTruthy();
@@ -50,7 +49,6 @@ describe('SurvivorStories', () => {
     render(<SurvivorStories />);
     fireEvent.click(screen.getAllByText('Hong Kong')[0]);
     expect(screen.getByText('Nathan Law')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
 
@@ -66,7 +64,7 @@ describe('SurvivorStories', () => {
     const { container } = render(<SurvivorStories />);
     expect(container.querySelectorAll('[aria-expanded]')).toHaveLength(0);
     const stories = [...container.querySelectorAll('details')];
-    expect(stories).toHaveLength(8);
+    expect(stories).toHaveLength(7);
     stories.forEach(d => {
       expect(d.open).toBe(false);
       expect(within(d).getByText('Sources:')).toBeTruthy();
@@ -85,7 +83,7 @@ describe('SurvivorStories', () => {
   it('names each toggle after its story, for screen readers', () => {
     const { container } = render(<SurvivorStories />);
     const toggles = [...container.querySelectorAll('summary')].map(s => s.textContent);
-    expect(toggles).toHaveLength(8);
+    expect(toggles).toHaveLength(7);
     expect(new Set(toggles).size).toBe(toggles.length);
     toggles.forEach(t => expect(t).toMatch(/Read full story from \S.* →/));
   });
@@ -101,8 +99,8 @@ describe('SurvivorStories', () => {
 
   it('renders quotes for stories', () => {
     render(<SurvivorStories />);
-    expect(screen.getByText(/They wanted to erase everything/)).toBeTruthy();
-    expect(screen.getByText(/Exile is not a choice/)).toBeTruthy();
+    expect(screen.getByText(/get the impression they won/)).toBeTruthy();
+    expect(screen.getByText(/political refugee in the UK/)).toBeTruthy();
   });
 
   it('shares the testimonies section with working links', () => {
@@ -125,6 +123,6 @@ describe('SurvivorStories', () => {
   it('renders verified badges for all stories', () => {
     render(<SurvivorStories />);
     const badges = screen.getAllByText('✓');
-    expect(badges.length).toBe(8);
+    expect(badges.length).toBe(7);
   });
 });

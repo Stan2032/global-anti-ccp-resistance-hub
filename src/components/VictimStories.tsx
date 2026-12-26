@@ -48,15 +48,15 @@ const VictimStories = () => {
       summary: 'Detained three times in Xinjiang camps, witnessed deaths and torture. Testified before US Congress.',
       fullStory: `Mihrigul Tursun was detained three times in Xinjiang's internment camps between 2015 and 2018. During her detentions, she was subjected to torture, including electric shocks to her head, and witnessed the deaths of fellow detainees.
 
-She was separated from her infant triplets during her first detention. When she was released, one of her children had died under mysterious circumstances, and the other two were severely ill.
+She was separated from her infant triplets during her first detention. When she was released, one of her children had died, and the other two had developed health problems.
 
 In 2018, she managed to escape to the United States, where she testified before the Congressional-Executive Commission on China (CECC), providing one of the first detailed accounts of conditions inside the camps.
 
-Her testimony helped bring international attention to the Uyghur genocide and contributed to the passage of the Uyghur Human Rights Policy Act.`,
-      quote: '"They put a helmet-like thing on my head. Every time I was electrocuted, my whole body would shake violently. I thought I would die."',
+Her testimony helped bring international attention to the camps.`,
+      quote: '"The authorities put a helmet-like thing on my head, and each time I was electrocuted, my whole body would shake violently and I would feel the pain in my veins."',
       year: 2018,
       verified: true,
-      sources: ['CECC Testimony', 'BBC', 'Washington Post']
+      sources: ['CECC Testimony', 'TIME', 'Associated Press']
     },
     {
       id: 2,
@@ -72,10 +72,10 @@ He was disqualified from office in 2017 and jailed that August for his role in t
 The Hong Kong government has issued arrest warrants for him under the NSL, and offered bounties of HK$1 million for information leading to his arrest. Despite the threats, he continues to testify before governments worldwide and advocate for sanctions against CCP officials.
 
 He was nominated for the Nobel Peace Prize in 2018 alongside other Umbrella Movement leaders.`,
-      quote: '"I will continue my advocacy work for Hong Kong. The world must know what is happening to our city."',
+      quote: '"I am a political refugee in the UK."',
       year: 2020,
       verified: true,
-      sources: ['The Guardian', 'Reuters', 'Hong Kong Watch']
+      sources: ['The Independent', 'Al Jazeera']
     },
     {
       id: 3,
@@ -83,18 +83,16 @@ He was nominated for the Nobel Peace Prize in 2018 alongside other Umbrella Move
       category: 'uyghur',
       location: 'Xinjiang → Sweden',
       title: 'Former Camp Teacher Who Exposed the System',
-      summary: 'Ethnic Kazakh who was forced to teach in camps, first to publicly testify about the camp system.',
+      summary: 'Ethnic Kazakh who was forced to teach in a camp, and one of the first to speak publicly about the camp system.',
       fullStory: `Sayragul Sauytbay was an ethnic Kazakh Chinese citizen who worked as a government employee in Xinjiang. In 2017, she was forced to teach Chinese language and propaganda in one of the internment camps.
 
-She witnessed systematic torture, forced sterilizations, and political indoctrination. Detainees were forced to renounce their religion, sing propaganda songs, and memorize Xi Jinping's speeches.
+In 2018, she fled to Kazakhstan and was put on trial for crossing the border illegally. She told the court that the camp was a prison. She was given a six-month suspended sentence and was not sent back to China.
 
-In 2018, she escaped to Kazakhstan and became the first person to publicly testify about the camp system in a court case. Her testimony was crucial in bringing international attention to the camps.
-
-She was granted asylum in Sweden in 2019 and continues to speak out about the atrocities she witnessed. She received the International Women of Courage Award from the US State Department in 2020.`,
-      quote: '"I saw how people were tortured. I saw how they were humiliated. I saw how they died. I cannot stay silent."',
+Kazakhstan refused her asylum, and in June 2019 she left for Sweden, where she was granted asylum. She now lives there and continues to speak out about the atrocities she witnessed. She received the International Women of Courage Award from the US State Department in 2020.`,
+      quote: '"Here, I can speak the truths that the CCP tried to bury in the camps."',
       year: 2018,
       verified: true,
-      sources: ['BBC', 'The Guardian', 'US State Department']
+      sources: ['Human Rights Watch', 'Associated Press', 'Bitter Winter']
     },
     {
       id: 4,
@@ -110,29 +108,29 @@ After exposing these abuses, he was imprisoned from 2006 to 2010, then placed un
 In April 2012, he made a dramatic escape from house arrest, traveling hundreds of kilometers to the US Embassy in Beijing despite being blind. His escape sparked a diplomatic crisis between the US and China.
 
 He was eventually allowed to travel to the United States, where he became a visiting fellow at New York University and continues to advocate for human rights in China.`,
-      quote: '"The Chinese government fears the truth more than anything else. That is why they tried so hard to silence me."',
+      quote: '"I was cut off from everything. I was isolated from the rest of the world."',
       year: 2012,
       verified: true,
-      sources: ['New York Times', 'CNN', 'The Atlantic']
+      sources: ['PBS NewsHour', 'CECC']
     },
     {
       id: 5,
       name: 'Tenzin Tsundue',
       category: 'tibet',
-      location: 'Tibet → India',
+      location: 'India',
       title: 'Tibetan Poet and Activist',
-      summary: 'Born as refugee in India, famous for unfurling "Free Tibet" banner during Hu Jintao\'s visit.',
-      fullStory: `Tenzin Tsundue was born in 1975 in a Tibetan refugee settlement in India. He has never seen his homeland but has dedicated his life to the Tibetan freedom movement.
+      summary: 'Born as refugee in India, famous for unfurling "Free Tibet" banner during Zhu Rongji\'s visit.',
+      fullStory: `Tenzin Tsundue was born to Tibetan refugees in India. He has never seen his homeland but has dedicated his life to the Tibetan freedom movement.
 
-He gained international attention in 2002 when he scaled a 14-story building in Mumbai and unfurled a "Free Tibet" banner during Chinese Premier Zhu Rongji's visit. He was arrested but the image became iconic.
+He gained international attention in 2002 when he climbed 14 floors up a Mumbai hotel and unfurled a "Free Tibet" banner during Chinese Premier Zhu Rongji's visit. He was arrested but the image became iconic.
 
-He repeated similar protests during visits by other Chinese leaders, including Hu Jintao and Wen Jiabao. He always wears a red bandana, which he has vowed not to remove until Tibet is free.
+He staged a similar protest in Bangalore in April 2005, when Premier Wen Jiabao visited. He is known for his red headband.
 
 He is also an accomplished poet and writer, using literature to keep Tibetan culture and the freedom struggle alive. His works have been translated into multiple languages.`,
-      quote: '"I wear this red band on my head until Tibet is free. It is my promise to my people."',
+      quote: '"We Tibetan refugees continue our struggle from exile with a dream that one day we will be able to return home."',
       year: 2002,
       verified: true,
-      sources: ['BBC', 'The Hindu', 'International Campaign for Tibet']
+      sources: ['Business Standard', 'Friends of Tibet']
     },
     {
       id: 6,
@@ -148,10 +146,10 @@ He was one of five Hong Kong booksellers who disappeared in 2015-2016. His case 
 He was briefly released in 2017 but re-detained in 2018 while traveling with Swedish diplomats. In 2020, he was sentenced to 10 years in prison for "illegally providing intelligence overseas."
 
 Sweden has repeatedly demanded his release, and his case has become a major point of tension in EU-China relations. He remains imprisoned in China.`,
-      quote: 'His daughter Angela Gui: "My father was kidnapped for selling books. This is what the CCP does to its critics."',
+      quote: 'His daughter Angela Gui: "Despite having been told to stay quiet, I believe speaking up is the only option I have."',
       year: 2015,
       verified: true,
-      sources: ['BBC', 'The Guardian', 'Swedish Government']
+      sources: ['CECC hearing, May 2016']
     },
     {
       id: 7,
@@ -178,7 +176,7 @@ Her father, Ilham Tohti, was awarded the Sakharov Prize for Freedom of Thought i
       category: 'domestic',
       location: 'Beijing → United States',
       title: 'Tiananmen Square Student Leader',
-      summary: 'Top of the "Most Wanted" list after 1989, spent 11 years in prison, now teaches in Taiwan.',
+      summary: 'Top of the "Most Wanted" list after 1989, spent about seven years in prison, now in exile.',
       fullStory: `Wang Dan was one of the most prominent student leaders during the 1989 Tiananmen Square protests. He was number one on the government's "Most Wanted" list after the massacre.
 
 He was arrested in 1989 and spent nearly four years in prison. After his release, he continued his activism and was arrested again in 1995, receiving an 11-year sentence for "conspiring to subvert the government."
@@ -186,10 +184,10 @@ He was arrested in 1989 and spent nearly four years in prison. After his release
 In 1998, he was released on medical parole and exiled to the United States, where he earned a PhD in history from Harvard University.
 
 He has taught at universities in Taiwan and continues to advocate for democracy in China. He remains a prominent voice commemorating the Tiananmen Square massacre each year.`,
-      quote: '"The spirit of 1989 lives on. The Chinese people will one day have democracy."',
+      quote: '"The 1989 Democracy Movement did not constitute the beginning of China\'s journey toward democracy but a mark of progress on that journey."',
       year: 1989,
       verified: true,
-      sources: ['Harvard University', 'BBC', 'New York Times']
+      sources: ['CBS News', 'PBS NewsHour']
     }
   ];
 
