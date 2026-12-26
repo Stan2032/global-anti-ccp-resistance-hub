@@ -77,7 +77,7 @@ const GlossaryTerms = () => {
       chinese: '社会信用体系',
       pinyin: 'Shèhuì Xìnyòng Tǐxì',
       category: 'surveillance',
-      definition: 'Government initiative to assess the "trustworthiness" of citizens and businesses, with rewards and punishments affecting travel, loans, and opportunities.',
+      definition: 'A set of government records and blacklists covering businesses and individuals, such as people who ignore court orders, who can be barred from flights or high-speed trains. There is no single national score for every citizen, although some cities have run scoring trials.',
       related: ['Surveillance', 'Big Data', 'Control']
     },
     // Xinjiang/Uyghur

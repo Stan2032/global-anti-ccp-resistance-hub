@@ -137,12 +137,13 @@ with the browser check, not by reasoning.
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
 **0 of 65** prisoner records, 0 of 25 legal cases and
-9 statistics are past verification (2026-12-26). The sanctions tracker was
+0 statistics are past verification (2026-12-26). The sanctions tracker was
 checked on 2026-12-26 against the US, UK, Canadian and Australian list files
 (and EU listings on 2026-12-25); the US delisted six Hong Kong officials on
 17 July 2026. The US also lists Hong Kong and NPC officials the tracker leaves
-out (39 people remain under the Hong Kong Autonomy Act). The 9 statistics are in
-`src/data/statistics.ts` and no page shows them; check or delete them. The
+out (39 people remain under the Hong Kong Autonomy Act). `GenocideLegalFramework.tsx`
+shows a "recognitions" count on each article (8 to 25) with no source; it needs one
+or should go. The dashboard
 cards readers see come from `live_statistics.json`, re-sourced 2026-12-25 and
 now covered by the freshness test. Confucius Institutes: gao.gov refuses
 automated reading, so the count is cited from press reports. `npm run test:content` lists

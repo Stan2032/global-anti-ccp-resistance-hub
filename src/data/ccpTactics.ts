@@ -42,10 +42,10 @@ export const CCP_TACTICS: Record<string, TacticCategory> = {
     tactics: [
       {
         name: 'Mass Surveillance',
-        description: 'The CCP has built the world\'s most extensive surveillance state, using facial recognition, AI, and big data to monitor 1.4 billion citizens.',
+        description: 'The CCP has built the world\'s most extensive surveillance state, using facial recognition, AI, and big data to monitor its citizens.',
         examples: [
-          'Skynet and Sharp Eyes camera networks with 600+ million cameras',
-          'Social credit system tracking citizen behavior',
+          'Skynet and Sharp Eyes camera networks (Comparitech estimates 700 million cameras nationwide)',
+          'Social credit blacklists that can bar people from flights and high-speed trains',
           'WeChat and Weibo monitoring for "sensitive" content',
           'DNA collection from Uyghurs and Tibetans'
         ],

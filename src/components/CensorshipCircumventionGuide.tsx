@@ -19,7 +19,7 @@ const CENSORSHIP_CATEGORIES = [
   { id: 'firewall', label: 'Great Firewall', icon: WifiOff, description: 'IP blocking, DNS poisoning, deep packet inspection, protocol filtering' },
   { id: 'content', label: 'Content Filtering', icon: Eye, description: 'Keyword blacklists, image recognition, automated deletion, shadow banning' },
   { id: 'vpn', label: 'VPN Crackdowns', icon: Lock, description: 'VPN bans, provider shutdowns, app store removals, criminal penalties' },
-  { id: 'social', label: 'Social Media Monitoring', icon: MessageSquare, description: 'Real-name registration, AI surveillance, account deletion, social credit impact' },
+  { id: 'social', label: 'Social Media Monitoring', icon: MessageSquare, description: 'Real-name registration, AI surveillance, account deletion, social credit blacklists' },
   { id: 'infrastructure', label: 'Infrastructure Control', icon: Server, description: 'Data localization, cable monitoring, internet shutdowns, license requirements' },
 ];
 
@@ -66,8 +66,8 @@ const CENSORSHIP_METHODS = [
     detail: 'All internet accounts linked to government ID. Phone numbers require biometric verification. SIM card registration with facial recognition since 2019. Pseudonymity eliminated.', source: 'Reuters, BBC, HRW', year: 2012 },
   { id: 'social-ai', category: 'social', name: 'AI-Powered Surveillance', risk: 'critical',
     detail: 'Machine learning monitors social media for dissent signals. Sentiment analysis flags potential organizers. Network analysis maps relationships between activists. Automated alerts to police.', source: 'HRW, ASPI, Reuters', year: 2018 },
-  { id: 'social-credit', category: 'social', name: 'Social Credit System Integration', risk: 'high',
-    detail: 'Online behavior impacts social credit score. "Spreading rumors" (dissent) penalized. Restrictions on travel, education, employment. System integration between platforms and government.', source: 'BBC, Reuters, Wired', year: 2014 },
+  { id: 'social-credit', category: 'social', name: 'Social Credit Blacklists', risk: 'high',
+    detail: 'Government blacklists can restrict travel and other services, mostly for ignoring court orders. Journalist Liu Hu was barred from flying after a court rejected an apology for tweets. Some cities tried scores that deducted points for petitions or online comments, but there is no national score for every citizen.', source: 'MERICS, Brookings, CBS News', year: 2014 },
   { id: 'infra-local', category: 'infrastructure', name: 'Data Localization Requirements', risk: 'high',
     detail: 'All "critical information infrastructure" must store data on Chinese servers. Foreign companies must provide access to encryption keys. Cross-border data transfer requires security review.', source: 'Reuters, FT, BBC', year: 2017 },
   { id: 'infra-cable', category: 'infrastructure', name: 'Submarine Cable Monitoring', risk: 'high',

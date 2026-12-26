@@ -33,13 +33,6 @@ export const STATISTICS: Record<string, StatisticEntry> = {
     lastVerified: '2026-10-22',
   },
 
-  surveillanceCameras: {
-    value: '600+ million',
-    context: 'cameras in China\'s Skynet and Sharp Eyes surveillance networks',
-    sources: ['Human Rights Watch', 'ASPI', 'Comparitech'],
-    lastVerified: '2026-03-08',
-  },
-
   overseasPoliceStations: {
     value: '1,247',
     context: 'liaison points for Chinese police identified in at least 91 countries',
@@ -47,67 +40,11 @@ export const STATISTICS: Record<string, StatisticEntry> = {
     lastVerified: '2026-12-25',
   },
 
-  hongKong47: {
-    value: '47',
-    context: 'pro-democracy activists prosecuted under the National Security Law',
-    sources: ['Hong Kong Free Press', 'BBC', 'Reuters'],
-    lastVerified: '2026-03-08',
-  },
-
-  hongKongNSLArrests: {
-    value: '386',
-    context: 'people arrested under Hong Kong national security laws since 2020, with 176 convicted',
-    sources: ['Hong Kong Free Press', 'AFP/France24', 'Reuters'],
-    lastVerified: '2026-03-08',
-  },
-
   uflpaEntityList: {
     value: '190',
     context: 'companies on the UFLPA Entity List banned from supplying goods to the US',
     sources: ['US Department of Homeland Security (October 2026)', 'ICPA Forced Labor Enforcement Tracker'],
     lastVerified: '2026-12-25',
-  },
-
-  confuciusInstitutes: {
-    value: '500+',
-    context: 'Confucius Institutes established worldwide (many now closed)',
-    sources: ['National Association of Scholars', 'ASPI', 'US Senate Report'],
-    lastVerified: '2026-03-08',
-  },
-
-  tiananmenYear: {
-    value: '1989',
-    context: 'Tiananmen Square massacre — peaceful pro-democracy protests violently suppressed',
-    sources: ['Declassified UK cables', 'Amnesty International', 'HRIC'],
-    lastVerified: '2026-03-08',
-  },
-
-  organHarvesting: {
-    value: 'proven beyond reasonable doubt',
-    context: 'China Tribunal (2019) found forced organ harvesting from prisoners of conscience',
-    sources: ['China Tribunal', 'ETAC', 'Doctors Against Forced Organ Harvesting'],
-    lastVerified: '2026-03-08',
-  },
-
-  forcedLabor: {
-    value: '1+ million',
-    context: 'Uyghurs estimated to be in forced labor programs linked to global supply chains',
-    sources: ['ASPI', 'UFLPA enforcement data', 'Sheffield Hallam University'],
-    lastVerified: '2026-03-08',
-  },
-
-  socialCreditSystem: {
-    value: '1.4 billion',
-    context: 'citizens subject to social credit system tracking behavior and compliance',
-    sources: ['Human Rights Watch', 'Freedom House', 'MIT Technology Review'],
-    lastVerified: '2026-03-08',
-  },
-
-  greatFirewall: {
-    value: 'Google, Facebook, Twitter, Wikipedia',
-    context: 'major platforms blocked by the Great Firewall of China',
-    sources: ['Citizen Lab', 'GreatFire.org', 'Freedom House'],
-    lastVerified: '2026-03-08',
   },
 };
 
