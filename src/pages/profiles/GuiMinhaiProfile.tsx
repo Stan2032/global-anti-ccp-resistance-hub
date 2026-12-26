@@ -216,7 +216,8 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'European Union',
-    response: 'Multiple EU resolutions have condemned the Causeway Bay Books abductions. The European Parliament called for Gui\'s immediate release.',
+    response: 'The European Parliament passed resolutions on his case in November 2016 and October 2025. The second, adopted by 546 votes to 3, called for his immediate and unconditional release and for access to a doctor, his family and consular officials.',
+    sourceUrl: 'https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1851821',
   },
   {
     entity: 'Amnesty International',

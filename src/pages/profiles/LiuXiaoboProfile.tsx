@@ -268,11 +268,11 @@ const CCP_NARRATIVES = [
 
 const INTERNATIONAL_RESPONSES = [
   { org: 'Norwegian Nobel Committee', action: 'Awarded 2010 Nobel Peace Prize "for his long and non-violent struggle for fundamental human rights in China"', year: '2010' },
-  { org: 'European Parliament', action: 'Passed resolution condemning his imprisonment and calling for his release (Resolution 2010/C 305 E/02)', year: '2010' },
+  { org: 'European Parliament', action: 'Called for his immediate and unconditional release in January 2010, and again, with his wife Liu Xia, a week before he died in July 2017', year: '2010, 2017', url: 'https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1497561' },
   { org: 'US Government', action: 'The State Department called for his release three days after he was detained. US diplomats were refused entry to his trial', year: '2008-2009' },
   { org: 'PEN International', action: 'Several national PEN centers made him an honorary member. PEN America awarded him the Barbara Goldsmith Freedom to Write Award (2009)', year: '2009' },
   { org: 'Human Rights Watch', action: 'Said the government had "denied him freely choosing his medical treatment" and called its "arrogance, cruelty, and callousness" shocking', year: '2017' },
-  { org: 'Amnesty International', action: 'Designated him a prisoner of conscience. Called him "a giant of human rights" after his death. Campaigned for Liu Xia\'s release', year: '2009-2018' },
+  { org: 'Amnesty International', action: 'Designated him a prisoner of conscience. Called him "a giant of human rights" after his death. Campaigned for Liu Xia\'s release', year: '2009-2018', url: 'https://www.amnesty.org.uk/press-releases/liu-xiaobo-giant-human-rights-who-leaves-lasting-legacy-china-and-world' },
   { org: 'German Government', action: 'Offered to treat Liu in German hospitals (denied by China). Successfully negotiated Liu Xia\'s release to Berlin in July 2018', year: '2017-2018' },
   { org: 'UN Human Rights Experts', action: 'The UN Working Group on Arbitrary Detention found that his imprisonment violated international law and called for his immediate release', year: '2011' },
 ];
@@ -591,6 +591,12 @@ export default function LiuXiaoboProfile() {
                     <h4 className="text-white font-semibold text-sm">{r.org}</h4>
                     <p className="text-slate-300 text-sm mt-1">{r.action}</p>
                     <span className="text-slate-400 text-xs">{r.year}</span>
+                    {r.url && (
+                      <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-[#22d3ee] hover:text-white ml-3">
+                        <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                        Source<span className="sr-only">: {r.org}</span>
+                      </a>
+                    )}
                   </div>
                 </div>
               ))}

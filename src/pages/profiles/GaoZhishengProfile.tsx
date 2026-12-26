@@ -207,11 +207,13 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'USCIRF (US Commission on International Religious Freedom)',
-    response: 'Named Gao as a victim of religious freedom violations. Recommended sanctions.',
+    response: 'Lists him in its database of religious prisoners as "forcibly disappeared for his work defending human rights and religious minorities".',
+    sourceUrl: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gao-zhisheng',
   },
   {
     entity: 'Lawyers for Lawyers',
-    response: 'Advocacy organization tracking his case. Called for urgent action on his disappearance.',
+    response: 'Wrote jointly with the Law Society of England and Wales urging China to disclose his whereabouts and to release him if the state is holding him.',
+    sourceUrl: 'https://www.lawyersforlawyers.org/letter-on-the-alleged-enforced-disappearance-of-gao-zhisheng/',
   },
   {
     entity: 'ChinaAid',
@@ -220,7 +222,8 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'UN Working Group on Enforced Disappearances',
-    response: 'Took up his case after his 2017 disappearance.',
+    response: 'Already in December 2011, during an earlier disappearance, its chair called his secret detention "an enforced disappearance and a crime under international law".',
+    sourceUrl: 'https://www.scoop.co.nz/stories/WO1112/S00751/china-un-experts-denounce-secret-detention-of-gao-zhisheng.htm',
   },
 ];
 

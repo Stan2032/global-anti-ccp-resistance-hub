@@ -294,6 +294,7 @@ export default function PanchenLamaProfile() {
   // the anniversary of his disappearance.
   const ageAtAbduction = calculateAge(PROFILE.birthDate, PROFILE.disappearedOn);
   const currentAge = calculateAge(PROFILE.birthDate, undefined, now);
+  const dalaiLamaAge = calculateAge('July 6, 1935', undefined, now);
   const yearsMissing = calculateAge(PROFILE.disappearedOn, undefined, now);
 
   return (
@@ -414,7 +415,7 @@ export default function PanchenLamaProfile() {
                   The Panchen Lama is the second-highest authority in Tibetan Buddhism. Historically, the Panchen Lama
                   and Dalai Lama recognize each other&apos;s reincarnations — creating an unbroken spiritual lineage spanning centuries.
                   By disappearing the Dalai Lama&apos;s chosen Panchen Lama and installing their own puppet, the CCP broke this lineage.
-                  When the current Dalai Lama (now 90) dies, the CCP plans to use their installed Panchen Lama to &quot;recognize&quot; a
+                  When the current Dalai Lama (now {dalaiLamaAge}) dies, the CCP plans to use their installed Panchen Lama to &quot;recognize&quot; a
                   politically compliant 15th Dalai Lama — effectively hijacking the entire Tibetan Buddhist religious hierarchy.
                 </p>
               </div>

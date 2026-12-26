@@ -305,8 +305,11 @@ name, and the two entries contradicted each other.
 generic or to an unrelated programme, and its durations and "Consent
 Verified" labels had nothing behind them. The unsourced Jimmy Lai and Panchen
 Lama quotes in `CaseStudies` were never displayed and are removed, and the
-reactions to the Lai verdict there and on the Lai profile are re-sourced. Still
-to check: the reactions and quotes on the other profile pages.
+reactions to the Lai verdict there and on the Lai profile are re-sourced. The
+reactions on all 16 profile pages now carry a source except where listed on
+`LiuXiaobo`, whose sources are in its own list. Still to check: links on those
+pages to sites that refuse automated reading (OHCHR, ChinaAid, Amnesty
+documents).
 
 **How to fix each one:** find the real page for the same claim, read it,
 and replace the link only if it says what the site says. If it doesn't,

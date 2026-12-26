@@ -223,11 +223,13 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'European Union',
-    response: 'Condemned her re-arrest and second sentencing as a violation of press freedom.',
+    response: 'Called for her immediate release after her first sentence in December 2020, citing credible reports of "torture and ill-treatment". Called again in November 2021 for her release and urgent medical treatment.',
+    sourceUrl: 'https://www.eeas.europa.eu/eeas/china-statement-spokesperson-deteriorating-health-situation-zhang-zhan_en',
   },
   {
     entity: 'United States',
-    response: 'State Department condemned both sentences and called for her release.',
+    response: 'In December 2020 Secretary of State Mike Pompeo strongly condemned her first conviction and called for her immediate and unconditional release.',
+    sourceUrl: 'https://malaysia.news.yahoo.com/eu-criticises-china-jailing-citizen-145648935.html',
   },
 ];
 
