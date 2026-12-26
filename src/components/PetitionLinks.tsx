@@ -8,78 +8,68 @@ import { PenLine, Megaphone } from 'lucide-react';
 
 const PetitionLinks = () => {
 
+  // Each link was opened and read on 2026-12-26. No signature counts: they go
+  // stale, and the ones shown before matched no real petition.
   const petitions = [
     {
       id: 1,
       title: 'Free Jimmy Lai',
-      organization: 'Committee for Freedom in Hong Kong',
-      signatures: '150,000+',
-      target: '200,000',
-      progress: 75,
+      organization: 'Support Jimmy Lai campaign',
       urgency: 'CRITICAL',
-      url: 'https://www.change.org/p/free-jimmy-lai',
-      description: 'Demand the release of Hong Kong media tycoon Jimmy Lai, sentenced to 20 years in prison for exercising press freedom.',
-      actions: ['Sign petition', 'Write to your MP/Representative', 'Share on social media']
+      url: 'https://supportjimmylai.com/',
+      cta: 'Open Campaign',
+      description: 'Call for the release of Hong Kong publisher Jimmy Lai, sentenced to 20 years in prison in February 2026.',
+      actions: ['Share his story', 'Write to your MP/Representative', 'Follow the case updates']
     },
     {
       id: 2,
-      title: 'End Uyghur Forced Labor',
-      organization: 'Coalition to End Forced Labour in the Uyghur Region',
-      signatures: '500,000+',
-      target: '1,000,000',
-      progress: 50,
+      title: 'Free Rahile Dawut and Other Uyghur Scholars',
+      organization: 'Change.org, listed by the Uyghur Human Rights Project',
       urgency: 'CRITICAL',
-      url: 'https://enduyghurforcedlabour.org/take-action/',
-      description: 'Call on brands to exit Xinjiang and stop profiting from Uyghur forced labor.',
-      actions: ['Sign petition', 'Check brand complicity', 'Boycott complicit brands']
+      url: 'https://www.change.org/p/xi-jinping-petition-for-the-immediate-release-of-professor-rahile-dawut-and-other-uyghur-scholars',
+      cta: 'Sign Now',
+      description: 'Petition for the immediate release of Uyghur folklore professor Rahile Dawut and other detained scholars.',
+      actions: ['Sign petition', 'Share the petition']
     },
     {
       id: 3,
-      title: 'Sanction CCP Officials',
-      organization: 'Hong Kong Watch',
-      signatures: '75,000+',
-      target: '100,000',
-      progress: 75,
+      title: 'Tell Shein: Stop Profiting from Uyghur Forced Labor',
+      organization: 'Action Network, listed by the Uyghur Human Rights Project',
       urgency: 'HIGH',
-      url: 'https://www.hongkongwatch.org/sanctions',
-      description: 'Urge governments to impose Magnitsky sanctions on Hong Kong and CCP officials responsible for human rights abuses.',
-      actions: ['Sign petition', 'Contact foreign ministry', 'Support sanctions legislation']
+      url: 'https://actionnetwork.org/petitions/tell-shein-stop-profiting-from-uyghur-forced-labor',
+      cta: 'Sign Now',
+      description: 'Petition calling on the fashion company Shein to stop profiting from Uyghur forced labor.',
+      actions: ['Sign petition', 'Check brands before you buy']
     },
     {
       id: 4,
-      title: 'Free Tibet',
-      organization: 'International Campaign for Tibet',
-      signatures: '200,000+',
-      target: '500,000',
-      progress: 40,
+      title: 'End Uyghur Forced Labor',
+      organization: 'Coalition to End Forced Labour in the Uyghur Region',
       urgency: 'HIGH',
-      url: 'https://savetibet.org/take-action/',
-      description: 'Support Tibetan freedom and the right to self-determination. Demand China end religious persecution.',
-      actions: ['Sign petition', 'Support Tibetan businesses', 'Attend local events']
+      url: 'https://enduyghurforcedlabour.org/call-to-action/',
+      cta: 'Read the Call to Action',
+      description: 'Call on companies in every industry to remove the Uyghur Region from their supply chains.',
+      actions: ['Ask your organization to endorse it', 'Send it to brands you buy from']
     },
     {
       id: 5,
-      title: 'Protect Taiwan',
-      organization: 'Taiwan Foundation for Democracy',
-      signatures: '100,000+',
-      target: '250,000',
-      progress: 40,
+      title: 'Sanction Hong Kong Rights Abusers',
+      organization: 'Hong Kong Watch',
       urgency: 'HIGH',
-      url: 'https://www.tfd.org.tw/',
-      description: 'Support Taiwan\'s democracy and sovereignty against CCP threats.',
-      actions: ['Sign petition', 'Support Taiwan recognition', 'Buy Taiwanese products']
+      url: 'https://www.hongkongwatch.org/sanctions',
+      cta: 'Open Campaign',
+      description: 'Urge governments to impose targeted sanctions on people responsible for human rights violations in Hong Kong.',
+      actions: ['Contact your foreign ministry', 'Support sanctions legislation']
     },
     {
       id: 6,
-      title: 'Close CCP Police Stations',
-      organization: 'Safeguard Defenders',
-      signatures: '50,000+',
-      target: '100,000',
-      progress: 50,
-      urgency: 'CRITICAL',
-      url: 'https://safeguarddefenders.com/',
-      description: 'Demand governments investigate and shut down illegal CCP overseas police stations.',
-      actions: ['Sign petition', 'Report suspicious activity', 'Contact law enforcement']
+      title: 'Free Tibet',
+      organization: 'Free Tibet',
+      urgency: 'HIGH',
+      url: 'https://freetibet.org/take-action/join-a-campaign/',
+      cta: 'Choose a Campaign',
+      description: 'Current campaigns on forced displacement, Tibetan children and the intimidation of Tibetans in exile.',
+      actions: ['Join a campaign', 'Share it with others']
     }
   ];
 
@@ -96,7 +86,7 @@ const PetitionLinks = () => {
     <div className="space-y-4">
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-xl font-bold text-white flex items-center gap-2">
-          <PenLine className="w-5 h-5" /> Active Petitions
+          <PenLine className="w-5 h-5" /> Petitions and Campaigns
         </h2>
         <span className="text-sm text-slate-400">{petitions.length} campaigns</span>
       </div>
@@ -117,20 +107,6 @@ const PetitionLinks = () => {
               
               <p className="text-sm text-slate-400 mb-3">{petition.organization}</p>
               
-              {/* Progress Bar */}
-              <div className="mb-3">
-                <div className="flex justify-between text-xs text-slate-400 mb-1">
-                  <span>{petition.signatures} signed</span>
-                  <span>Goal: {petition.target}</span>
-                </div>
-                <div className="h-2 bg-[#111820] rounded-full overflow-hidden">
-                  <div 
-                    className="h-full bg-[#4afa82] transition-all"
-                    style={{ width: `${petition.progress}%` }}
-                  />
-                </div>
-              </div>
-
               {/* Native, so the details open without JavaScript */}
               <details className="mb-3">
                 <summary className="text-sm text-[#22d3ee] hover:text-white cursor-pointer list-none [&::-webkit-details-marker]:hidden">
@@ -159,7 +135,8 @@ const PetitionLinks = () => {
                   rel="noopener noreferrer"
                   className="flex-1 bg-red-600 hover:bg-red-700 text-white text-center py-2 px-4 text-sm font-semibold transition-colors"
                 >
-                  Sign Now
+                  {petition.cta}
+                  <span className="sr-only">: {petition.title}</span>
                 </a>
               </div>
             </div>

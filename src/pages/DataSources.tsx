@@ -16,7 +16,6 @@ import {
   RefreshCw,
   Building,
   Newspaper,
-  GraduationCap,
   Download
 } from 'lucide-react';
 import dataSourcesData from '../data/data_sources.json';
@@ -263,28 +262,6 @@ const DataSources = () => {
           <Suspense fallback={<SectionLoader />}>
             <DataExport />
           </Suspense>
-        </div>
-
-        {/* Full Documentation */}
-        <div
-          className="bg-[#111820] border border-[#1c2a35] p-8 text-center"
-        >
-          <GraduationCap className="w-16 h-16 text-[#22d3ee] mx-auto mb-4" />
-          <h2 className="text-3xl font-bold mb-4">Complete Documentation</h2>
-          <p className="text-slate-300 mb-6 max-w-2xl mx-auto">
-            For detailed information about our data collection methodology, verification process, 
-            quality standards, and limitations, please see our complete documentation.
-          </p>
-          <a
-            href="https://github.com/Stan2032/global-anti-ccp-resistance-hub/blob/master/DATA_SOURCES.md"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center space-x-2 px-6 py-3 bg-[#22d3ee] hover:bg-[#22d3ee]/80 text-[#0a0e14] font-semibold transition-colors"
-          >
-            <FileText className="w-5 h-5" />
-            <span>View Full DATA_SOURCES.md</span>
-            <ExternalLink className="w-4 h-4" />
-          </a>
         </div>
 
         {/* Report Issues */}

@@ -55,7 +55,7 @@ const DonationGuide = () => {
       cause: 'uyghur',
       description: 'Grassroots advocacy organization led by Uyghur activists',
       website: 'https://campaignforuyghurs.org',
-      donateUrl: 'https://campaignforuyghurs.org/donate/',
+      donateUrl: 'https://campaignforuyghurs.org/donation/',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -143,7 +143,7 @@ const DonationGuide = () => {
       cause: 'tibet',
       description: 'Grassroots network of students and activists for Tibetan independence',
       website: 'https://studentsforafreetibet.org',
-      donateUrl: 'https://studentsforafreetibet.org/donate/',
+      donateUrl: 'https://studentsforafreetibet.org/support-sft',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -239,20 +239,6 @@ const DonationGuide = () => {
     },
     
     // Independent Media
-    {
-      id: 15,
-      name: 'Radio Free Asia',
-      acronym: 'RFA',
-      category: 'media',
-      cause: 'general',
-      description: 'Independent news organization covering Asia',
-      website: 'https://www.rfa.org',
-      donateUrl: 'https://www.rfa.org/about/donate',
-      taxDeductible: false,
-      country: 'USA',
-      rating: 'Recommended',
-      impact: 'Independent journalism in Uyghur, Tibetan, Cantonese, Mandarin',
-    },
     {
       id: 16,
       name: 'Hong Kong Free Press',

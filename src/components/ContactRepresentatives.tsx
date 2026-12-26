@@ -37,7 +37,6 @@ const ContactRepresentatives = () => {
       links: [
         { name: 'Find Your MP', url: 'https://members.parliament.uk/FindYourMP' },
         { name: 'Write to Your MP', url: 'https://www.writetothem.com/' },
-        { name: 'APPG on Hong Kong', url: 'https://www.hongkongwatch.org/all-party-parliamentary-group' },
       ]
     },
     ca: {

@@ -278,7 +278,9 @@ long tail.
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical
 
 `npm run check:links` (with `NODE_USE_ENV_PROXY=1` behind a proxy) checked
-930 cited links in October 2026. 169 return 404, and another 167 could not
+930 cited links in October 2026; on 26 December it was 1,078, with 107
+broken, and 90 after that day's fixes to the help, donation, petition and
+contact links. In October 169 returned 404, and another 167 could not
 be checked because the sites refuse bots, rate-limit, or did not answer.
 - **Most of the 404s were never real pages.** They are plausible slugs on
   the right site: HRW's Jimmy Lai page cited as

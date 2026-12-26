@@ -20,14 +20,14 @@ const LegalResourcesHub = () => {
       topics: ['Asylum', 'Immigration', 'Transnational Repression'],
       resources: [
         {
-          title: 'Asylum Application Guide for Chinese Dissidents',
-          type: 'Guide',
+          title: 'Find Free or Low-Cost Immigration Legal Help',
+          type: 'Directory',
           topic: 'Asylum',
-          description: 'Comprehensive guide on applying for political asylum in the US. Includes eligibility criteria, documentation requirements, and process timeline.',
-          organization: 'Human Rights First',
-          url: 'https://www.humanrightsfirst.org/resource/asylum-seekers',
-          lastUpdated: '2024-11',
-          language: 'English, Chinese'
+          description: 'Search by state, county or detention facility for nonprofit immigration legal services in the US.',
+          organization: 'Immigration Advocates Network',
+          url: 'https://www.immigrationadvocates.org/legaldirectory/',
+          lastUpdated: '2026-12',
+          language: 'English'
         },
         {
           title: 'Reporting CCP Transnational Repression to FBI',
@@ -103,13 +103,13 @@ const LegalResourcesHub = () => {
           language: 'English, French'
         },
         {
-          title: 'Legal Aid for Refugees',
+          title: 'Refugee Support Organizations',
           type: 'Directory',
           topic: 'Immigration',
-          description: 'Province-by-province directory of free legal aid services for refugees and asylum seekers.',
+          description: 'Member organizations that help refugees and immigrants across Canada, including community legal clinics.',
           organization: 'Canadian Council for Refugees',
-          url: 'https://ccrweb.ca/en/legal-aid',
-          lastUpdated: '2024-12',
+          url: 'https://ccrweb.ca/en/members',
+          lastUpdated: '2026-12',
           language: 'English, French'
         }
       ],
@@ -213,13 +213,13 @@ const LegalResourcesHub = () => {
           language: 'English'
         },
         {
-          title: 'Refugee Legal Services Directory',
-          type: 'Directory',
+          title: 'Finding Legal or Migration Advice',
+          type: 'Guide',
           topic: 'Immigration',
-          description: 'State-by-state directory of free legal services for refugees and asylum seekers.',
+          description: 'How to find a registered migration agent for a refugee application in Australia, and what to expect from one.',
           organization: 'Refugee Council of Australia',
-          url: 'https://www.refugeecouncil.org.au/get-help/',
-          lastUpdated: '2024-12',
+          url: 'https://www.refugeecouncil.org.au/migration-advice/',
+          lastUpdated: '2026-12',
           language: 'English'
         }
       ],

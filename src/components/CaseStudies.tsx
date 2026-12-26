@@ -64,7 +64,7 @@ const caseStudies = [
       { country: 'Australia', response: 'Government expressed "grave concerns"' },
     ],
     howToHelp: [
-      { action: 'Sign petition', link: 'https://www.change.org/p/free-jimmy-lai', description: 'Join 500,000+ signatures calling for his release' },
+      { action: 'Join the campaign', link: 'https://supportjimmylai.com/', description: 'Support Jimmy Lai campaign, with case updates and messages to share' },
       { action: 'Contact representatives', description: 'Urge your government to raise his case' },
       { action: 'Share on social media', description: 'Raise awareness of his case with your network' },
       { action: 'Support HKDC', link: 'https://hongkongdc.org', description: 'Hong Kong Democracy Council advocacy' },

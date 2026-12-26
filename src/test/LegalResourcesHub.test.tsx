@@ -39,7 +39,7 @@ describe('LegalResourcesHub', () => {
 
   it('renders resource titles by default', () => {
     render(<LegalResourcesHub />);
-    expect(screen.getByText('Asylum Application Guide for Chinese Dissidents')).toBeTruthy();
+    expect(screen.getByText('Find Free or Low-Cost Immigration Legal Help')).toBeTruthy();
     expect(screen.getByText('BN(O) Visa Route for Hong Kongers')).toBeTruthy();
   });
 
@@ -48,7 +48,7 @@ describe('LegalResourcesHub', () => {
     const ukButtons = screen.getAllByText('United Kingdom');
     fireEvent.click(ukButtons[0]);
     expect(screen.getByText('BN(O) Visa Route for Hong Kongers')).toBeTruthy();
-    expect(screen.queryByText('Asylum Application Guide for Chinese Dissidents')).toBeFalsy();
+    expect(screen.queryByText('Find Free or Low-Cost Immigration Legal Help')).toBeFalsy();
   });
 
   it('renders emergency contacts section', () => {
