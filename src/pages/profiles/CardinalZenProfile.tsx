@@ -28,8 +28,8 @@ import {
 
 
 // ─── DATA ──────────────────────────────────────────────────────────
-// All dates verified against BBC, Vatican News, Amnesty International,
-// Reuters, and other Tier 1/2 sources. Zero CCP state media cited.
+// Checked on 2026-12-26 against the Holy See, Vatican News, Amnesty, HRW, AP and
+// UK government pages linked below. Zero CCP state media cited.
 
 const PROFILE = {
   name: 'Cardinal Joseph Zen',
@@ -47,43 +47,48 @@ const TIMELINE = [
     date: '1932-01-13',
     year: '1932',
     title: 'Born in Shanghai, China',
-    detail: 'Born in Shanghai, China, into a Catholic family.',
+    detail: 'Born in Shanghai, China.',
     category: 'life',
+    sourceUrl: 'https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zen-se-kiun_j.html',
   },
   {
     date: '1948',
     year: '1948',
-    title: 'Fled to Hong Kong',
-    detail: 'Fled to Hong Kong ahead of the Communist revolution.',
+    title: 'Moved to Hong Kong',
+    detail: 'Moved from Shanghai to Hong Kong.',
     category: 'life',
   },
   {
     date: '1961',
     year: '1961',
     title: 'Ordained as a Salesian priest',
-    detail: 'Ordained as a Salesian priest in Hong Kong.',
+    detail: 'Ordained as a Salesian priest in Turin, Italy, on February 11, 1961.',
     category: 'religious',
+    sourceUrl: 'https://catholic-hierarchy.org/bishop/bzenz.html',
   },
   {
-    date: '1996',
-    year: '1996–2000s',
-    title: 'Teaching in mainland China seminaries',
-    detail: 'Spent extended periods teaching in mainland China\'s seminaries, giving him firsthand experience of the CCP\'s restrictions on religious practice.',
+    date: '1989',
+    year: '1989 to 1996',
+    title: 'Taught in mainland China seminaries',
+    detail: 'Taught philosophy and theology in seminaries in mainland China. In September 1996 he was named coadjutor bishop of Hong Kong.',
     category: 'religious',
+    sourceUrl: 'https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zen-se-kiun_j.html',
   },
   {
     date: '2002-09-23',
     year: '2002',
     title: 'Appointed Bishop of Hong Kong',
-    detail: 'Appointed Bishop of Hong Kong by Pope John Paul II (installed 2003).',
+    detail: 'Became Bishop of Hong Kong on September 23, 2002.',
     category: 'religious',
+    sourceUrl: 'https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zen-se-kiun_j.html',
   },
   {
-    date: '2006-02-22',
+    date: '2006-03-24',
     year: '2006',
     title: 'Created Cardinal by Pope Benedict XVI',
-    detail: 'Created Cardinal by Pope Benedict XVI — the second Chinese-born cardinal in history.',
+    detail: 'Created cardinal by Pope Benedict XVI on March 24, 2006.',
     category: 'religious',
+    sourceUrl: 'https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zen-se-kiun_j.html',
   },
   {
     date: '2009',
@@ -91,20 +96,23 @@ const TIMELINE = [
     title: 'Retired as Bishop of Hong Kong',
     detail: 'Retired as Bishop of Hong Kong. Continued to be outspoken on religious freedom and democracy.',
     category: 'life',
+    sourceUrl: 'https://catholic-hierarchy.org/bishop/bzenz.html',
   },
   {
     date: '2014',
     year: '2014',
     title: 'Supported the Umbrella Movement',
-    detail: 'Supported the Umbrella Movement, visiting protest sites and expressing solidarity with pro-democracy demonstrators.',
+    detail: 'Backed the Occupy Central campaign for free elections. On December 3 he went to the police with its three leaders and asked to be arrested. The police did not arrest them.',
     category: 'international',
+    sourceUrl: 'https://www.americamagazine.org/politics-society/dispatches/2014/12/03/cardinal-zen-and-occupy-central-leaders-surrender-police-hong-kong/',
   },
   {
     date: '2019',
     year: '2019',
-    title: 'Co-founded the 612 Humanitarian Relief Fund',
-    detail: 'Co-founded the 612 Humanitarian Relief Fund to provide legal and medical aid to those arrested during the 2019 anti-extradition bill protests.',
+    title: 'Helped run the 612 Humanitarian Relief Fund',
+    detail: 'Became a trustee of the 612 Humanitarian Relief Fund, set up in June 2019 to help pay legal and medical costs for people arrested during the protests. It closed in October 2021.',
     category: 'life',
+    sourceUrl: 'https://www.gov.uk/government/publications/six-monthly-report-on-hong-kong-january-to-june-2022/six-monthly-report-on-hong-kong-1-january-to-30-june-2022',
   },
   {
     date: '2020-06-30',
@@ -117,17 +125,17 @@ const TIMELINE = [
     date: '2022-05-11',
     year: '2022',
     title: 'Arrested by National Security police',
-    detail: 'Arrested by National Security police at age 90, alongside fellow fund trustees (including singer Denise Ho and barrister Margaret Ng), for "collusion with foreign forces."',
+    detail: 'Arrested by National Security police at age 90, with fellow trustees Margaret Ng, Denise Ho and Hui Po-keung, on suspicion of "collusion with foreign forces", and released on bail that night. A fifth trustee, Cyd Ho, was already in jail in another case.',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-61414162',
+    sourceUrl: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrests-of-activists-including-90-year-old-cardinal-a-shocking-escalation-of-repression/',
   },
   {
-    date: '2022-11',
+    date: '2022-11-25',
     year: '2022',
     title: 'Convicted under Societies Ordinance',
     detail: 'Convicted of failing to properly register the 612 Fund under the Societies Ordinance. Fined HK$4,000 (approx US$512). No national security charge followed the May 2022 arrest.',
     category: 'persecution',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-61414162',
+    sourceUrl: 'https://www.ncronline.org/news/hong-kong-court-convicts-cardinal-zen-5-others-over-fund',
   },
   {
     date: '2025-12',
@@ -162,73 +170,77 @@ const CHARGES = [
     filed: 'May 2022',
     verdict: 'GUILTY — November 2022; upheld on appeal September 3, 2026',
     sentence: 'Fined HK$4,000 (approx US$512)',
-    detail: 'Convicted alongside other trustees of the 612 Humanitarian Relief Fund for not properly registering the fund as a society. The fund had provided legal and medical assistance to protesters arrested during the 2019 anti-extradition bill demonstrations. While the fine was minimal, the conviction established the principle that providing humanitarian assistance to arrested protesters can be criminalized.',
+    detail: 'Convicted alongside other trustees of the 612 Humanitarian Relief Fund for not properly registering the fund as a society. The fund had provided legal and medical assistance to protesters arrested during the 2019 anti-extradition bill demonstrations. These were the first convictions for failing to register a society.',
   },
   {
     charge: '"Collusion with foreign forces" under the NSL',
     law: 'National Security Law',
     filed: 'Arrested May 11, 2022',
-    verdict: 'Investigation status unclear',
+    verdict: 'No charge laid',
     sentence: 'None — not charged',
-    detail: 'Cardinal Zen was arrested by National Security police alongside other fund trustees. The arrest of a 90-year-old Cardinal — one of the most senior Catholic figures in Asia — sent shockwaves through the international community. The prosecution that followed was for the lesser Societies Ordinance offence. As of September 2026, more than four years after the arrest, no national security charge has been laid.',
+    detail: 'Cardinal Zen was arrested by National Security police alongside other fund trustees. The arrest sent shockwaves through the Catholic world. The prosecution that followed was for the lesser Societies Ordinance offence. No national security charge has been reported in the more than four years since.',
   },
 ];
 
 const CCP_NARRATIVES = [
   {
     claim: '"Cardinal Zen was arrested for violating the Societies Ordinance, not for his religious or political views"',
-    reality: 'The arrest was carried out by National Security police — not ordinary law enforcement — and the initial accusation was "collusion with foreign forces" under the NSL. The subsequent prosecution under the lesser Societies Ordinance charge appears to have been a strategic decision to avoid the international outcry that a full NSL prosecution of a 90-year-old Cardinal would generate. The message was clear: even the most prominent religious leaders are not immune.',
-    sourceUrl: 'https://www.bbc.com/news/world-asia-china-61414162',
+    reality: 'National security police made the arrest, on suspicion of "collusion with foreign forces" under the National Security Law, which can carry life in prison. The charge of failing to register the fund came afterwards. No national security charge has followed.',
+    sourceUrl: 'https://www.hrw.org/news/2022/05/13/hong-kong-prominent-democracy-advocates-arrested',
   },
   {
     claim: '"Hong Kong guarantees freedom of religion"',
-    reality: 'While Hong Kong\'s Basic Law nominally protects religious freedom, the arrest of Cardinal Zen demonstrates that religious leaders who speak on political matters face prosecution. Cardinal Zen\'s "crime" was providing legal aid to arrested protesters — an act of charity entirely consistent with Catholic social teaching. The arrest has had a chilling effect on religious institutions in Hong Kong.',
-    sourceUrl: 'https://www.vaticannews.va/en/church/news/2022-05/cardinal-zen-arrested-hong-kong-national-security-law.html',
+    reality: 'Cardinal Zen has not presented this case as religious persecution. After the verdict in November 2022 he said he was a Hong Kong citizen who supported humanitarian work, and that he had not seen religious freedom eroded in Hong Kong. The case is about freedom of association: these were the first convictions for failing to register a society.',
+    sourceUrl: 'https://www.ncronline.org/news/hong-kong-court-convicts-cardinal-zen-5-others-over-fund',
   },
   {
     claim: '"The 612 Fund was an illegal organization funding criminal activities"',
-    reality: 'The 612 Humanitarian Relief Fund provided legal representation and medical assistance to people arrested during protests — a function similar to bail funds and legal aid organizations worldwide. It was founded by respected civic leaders including a Cardinal, a former legislator, and a barrister. The fund operated openly and publicly. Criminalizing humanitarian legal assistance is a hallmark of authoritarian systems.',
-    sourceUrl: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrest-cardinal-zen/',
+    reality: 'The fund helped pay legal and medical costs for people arrested in the 2019 protests. The trustees were convicted only of not registering it, an offense punished with a fine. Amnesty International said that treating legal and medical aid as a crime undermines the right to a fair trial.',
+    sourceUrl: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrests-of-activists-including-90-year-old-cardinal-a-shocking-escalation-of-repression/',
   },
 ];
 
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'The Vatican / Holy See',
-    response: 'Expressed that it had "learned with concern the news of the arrest of Cardinal Zen." The Vatican\'s response was notably restrained due to the ongoing Sino-Vatican agreement on bishop appointments. Vatican Secretary of State said the arrest should not be "over-interpreted."',
-    sourceUrl: 'https://www.vaticannews.va/en/church/news/2022-05/cardinal-zen-arrested-hong-kong-national-security-law.html',
+    response: 'Said it had "learned with concern" of the arrest and was following developments "with extreme attention". The Secretary of State, Cardinal Pietro Parolin, said he was "very sorry" and hoped the arrest would not complicate dialogue with China.',
+    sourceUrl: 'https://www.catholicnewsagency.com/news/251230/cardinal-parolin-hopes-cardinal-zen-arrest-will-not-complicate-vatican-china-dialogue',
+  },
+  {
+    entity: 'Pope Francis',
+    response: 'Asked in September 2022 whether the trial violated religious freedom, he did not answer directly. He said Zen "says what he feels, and it is evident that there are limitations there", and that he preferred to support dialogue.',
+    sourceUrl: 'https://press.vatican.va/content/francesco/en/speeches/2022/september/documents/20220915-kazakhstan-voloritorno.html',
   },
   {
     entity: 'United States',
-    response: 'State Department condemned the arrest. Congressional leaders expressed concern.',
+    response: 'The State Department said Hong Kong authorities had shown they "will pursue all means necessary to stifle dissent and undercut protected rights and freedoms".',
+    sourceUrl: 'https://editorials.voa.gov/a/u-s-condemns-arrest-of-pro-democracy-activists-in-hong-kong/6582960.html',
   },
   {
     entity: 'United Kingdom',
-    response: 'Expressed concern over the arrest of a 90-year-old cardinal and the broader implications for religious freedom.',
+    response: 'Called the decision to target leading pro-democracy figures, including Cardinal Zen, under the National Security Law "unacceptable".',
+    sourceUrl: 'https://www.gov.uk/government/publications/six-monthly-report-on-hong-kong-january-to-june-2022/six-monthly-report-on-hong-kong-1-january-to-30-june-2022',
   },
   {
     entity: 'Amnesty International',
-    response: 'Condemned the arrest as a "shocking attack on freedom of expression."',
-    sourceUrl: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrest-cardinal-zen/',
-  },
-  {
-    entity: 'International Catholic community',
-    response: 'Pope Francis did not publicly comment directly, reflecting the delicate balance of the Sino-Vatican agreement, but Catholic leaders worldwide expressed solidarity with Cardinal Zen.',
+    response: 'Called the arrests "a shocking escalation", even by Hong Kong\'s recent standards of worsening repression.',
+    sourceUrl: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrests-of-activists-including-90-year-old-cardinal-a-shocking-escalation-of-repression/',
   },
 ];
 
 const SOURCES = [
-  { name: 'BBC (arrest)', url: 'https://www.bbc.com/news/world-asia-china-61414162', tier: 1 },
-  { name: 'Vatican News', url: 'https://www.vaticannews.va/en/church/news/2022-05/cardinal-zen-arrested-hong-kong-national-security-law.html', tier: 1 },
-  { name: 'Amnesty International', url: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrest-cardinal-zen/', tier: 1 },
-  { name: 'The Independent', url: 'https://www.independent.co.uk/news/world/asia/cardinal-zen-hong-kong-arrested-b2075168.html', tier: 2 },
+  { name: 'Holy See Press Office (biography)', url: 'https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zen-se-kiun_j.html', tier: 1 },
+  { name: 'Human Rights Watch (arrests)', url: 'https://www.hrw.org/news/2022/05/13/hong-kong-prominent-democracy-advocates-arrested', tier: 1 },
+  { name: 'Associated Press via National Catholic Reporter (verdict)', url: 'https://www.ncronline.org/news/hong-kong-court-convicts-cardinal-zen-5-others-over-fund', tier: 1 },
+  { name: 'UK Government: Six-monthly report on Hong Kong', url: 'https://www.gov.uk/government/publications/six-monthly-report-on-hong-kong-january-to-june-2022/six-monthly-report-on-hong-kong-1-january-to-30-june-2022', tier: 1 },
+  { name: 'Vatican News', url: 'https://www.vaticannews.va/en/pope/news/2022-05/cardinal-zen-arrested-in-hong-kong-holy-see-expresses-concern.html', tier: 1 },
+  { name: 'Amnesty International', url: 'https://www.amnesty.org/en/latest/news/2022/05/hong-kong-arrests-of-activists-including-90-year-old-cardinal-a-shocking-escalation-of-repression/', tier: 1 },
   { name: 'Pillar Catholic', url: 'https://www.pillarcatholic.com/p/hong-kong-court-hears-cardinal-zen', tier: 2 },
   { name: 'Hong Kong Free Press (appeal ruling)', url: 'https://hongkongfp.com/2026/09/03/hong-kong-court-upholds-convictions-of-cardinal-joseph-zen-trustees-of-2019-protester-relief-fund/', tier: 1 },
   { name: 'Hong Kong Free Press (top court application)', url: 'https://hongkongfp.com/2026/10/05/cardinal-zen-singer-denise-ho-and-3-other-trustees-take-2019-protest-fund-convictions-to-top-court/', tier: 1 },
   { name: 'Court of Final Appeal (applications awaiting a hearing date)', url: 'https://www.hkcfa.hk/en/work/forthcoming/leave_applications/index.html', tier: 1 },
   { name: 'Associated Press (appeal ruling)', url: 'https://www.wsls.com/news/world/2026/09/03/hong-kong-court-upholds-convictions-of-cardinal-joseph-zen-and-others-over-protester-relief-fund/', tier: 2 },
-  { name: 'America Magazine', url: 'https://www.americamagazine.org/politics-society/2022/05/11/cardinal-zen-arrested-hong-kong-242953', tier: 2 },
-  { name: 'Reuters', url: 'https://www.reuters.com/world/china/hong-kong-cardinal-joseph-zen-arrested-2022-05-11/', tier: 1 },
+  { name: 'America Magazine', url: 'https://www.americamagazine.org/politics-society/2022/05/12/cardinal-zen-arrest-hong-kong-242979/', tier: 2 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────
@@ -296,12 +308,12 @@ export default function CardinalZenProfile() {
                 <div className="text-slate-400 text-xs">Age at arrest</div>
               </div>
               <div className="bg-[#111820]/50 p-2 text-center">
-                <div className="text-amber-400 font-bold text-lg">1000s</div>
-                <div className="text-slate-400 text-xs">Fund beneficiaries</div>
+                <div className="text-amber-400 font-bold text-lg">HK$4,000</div>
+                <div className="text-slate-400 text-xs">Fine</div>
               </div>
               <div className="bg-[#111820]/50 p-2 text-center">
                 <div className="text-amber-400 font-bold text-lg">60+</div>
-                <div className="text-slate-400 text-xs">Years of service</div>
+                <div className="text-slate-400 text-xs">Years as a priest</div>
               </div>
               <div className="bg-[#111820]/50 p-2 text-center">
                 <div className="text-amber-400 font-bold text-lg">5</div>
@@ -323,22 +335,28 @@ export default function CardinalZenProfile() {
         </h3>
         <p className="text-sm text-slate-300 mb-3">
           The 612 Humanitarian Relief Fund was established in 2019 to provide legal and medical assistance to
-          individuals arrested during Hong Kong&#39;s anti-extradition bill protests. It was co-founded by Cardinal Zen
-          alongside other prominent civic figures. The fund operated openly and publicly before being forced to
-          disband under pressure from authorities.
+          individuals arrested during Hong Kong&#39;s anti-extradition bill protests. Cardinal Zen was one of its
+          five trustees. National security police began investigating the fund in September 2021, and it closed
+          that October.
         </p>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
           <div className="bg-[#0a0e14]/50 rounded p-2">
             <span className="text-amber-400 font-semibold">Cardinal Joseph Zen</span> — Bishop Emeritus of Hong Kong. <span className="text-amber-300">Convicted, fined HK$4,000.</span>
           </div>
           <div className="bg-[#0a0e14]/50 rounded p-2">
-            <span className="text-slate-300 font-semibold">Denise Ho</span> — Singer and activist. Co-trustee arrested alongside Cardinal Zen.
+            <span className="text-slate-300 font-semibold">Denise Ho</span> — Singer and activist. Trustee, arrested the same day as Cardinal Zen.
           </div>
           <div className="bg-[#0a0e14]/50 rounded p-2">
-            <span className="text-slate-300 font-semibold">Margaret Ng</span> — Barrister and former legislator. Co-trustee arrested alongside Cardinal Zen.
+            <span className="text-slate-300 font-semibold">Margaret Ng</span> — Barrister and former legislator. Trustee, arrested the same day as Cardinal Zen.
           </div>
           <div className="bg-[#0a0e14]/50 rounded p-2">
-            <span className="text-slate-300 font-semibold">Hui Po-keung &amp; Sze Ching-wee</span> — Academic and activist. Co-trustees also arrested.
+            <span className="text-slate-300 font-semibold">Hui Po-keung</span> — Scholar. Trustee, arrested at the airport as he left for a university post in Europe.
+          </div>
+          <div className="bg-[#0a0e14]/50 rounded p-2">
+            <span className="text-slate-300 font-semibold">Cyd Ho</span> — Former legislator. Trustee, already in jail in another case at the time of the arrests.
+          </div>
+          <div className="bg-[#0a0e14]/50 rounded p-2">
+            <span className="text-slate-300 font-semibold">Sze Ching-wee</span> — The fund&#39;s secretary, not a trustee. Fined HK$2,500.
           </div>
         </div>
       </div>
@@ -406,8 +424,7 @@ export default function CardinalZenProfile() {
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><AlertTriangle className="w-5 h-5 text-amber-400" /> CCP Narrative Analysis</h2>
             <p className="text-sm text-slate-400">
-              The prosecution of Cardinal Zen demonstrates the CCP&#39;s strategy of using lesser charges to avoid
-              international backlash while still sending a chilling message. Each claim below is analyzed against
+              Each claim below is analyzed against
               independently verifiable facts. Zero CCP state media are cited as evidence.
             </p>
             {CCP_NARRATIVES.map((n, i) => (

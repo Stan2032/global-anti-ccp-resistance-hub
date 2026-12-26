@@ -223,7 +223,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'Article 18',
     title: 'Freedom of thought, conscience, and religion',
     legalText: 'Everyone shall have the right to freedom of thought, conscience and religion, including freedom to have or adopt a religion of their choice.',
-    documentedActions: 'Systematic persecution of religious groups: Uyghur Muslims (mosque demolitions, Quran confiscation, fasting bans), Tibetan Buddhists (monastery closures, political education requirements, ban on Dalai Lama imagery), Christians (cross removals, church demolitions), Falun Gong (imprisonment, torture, organ harvesting). Cardinal Zen arrested in Hong Kong for supporting pro-democracy protesters.',
+    documentedActions: 'Systematic persecution of religious groups: Uyghur Muslims (mosque demolitions, Quran confiscation, fasting bans), Tibetan Buddhists (monastery closures, political education requirements, ban on Dalai Lama imagery), Christians (cross removals, church demolitions), Falun Gong (imprisonment, torture, organ harvesting).',
     evidenceType: ['political_prisoners', 'detention_facilities', 'international_responses'],
     evidenceKeywords: { prisoners: 'religion', facilities: '', responses: '' },
     severity: 'critical',
