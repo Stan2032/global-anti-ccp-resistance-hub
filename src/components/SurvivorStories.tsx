@@ -151,13 +151,11 @@ His escape, climbing walls and evading guards despite his blindness, became a sy
       year: '2013-present',
       ImageIcon: User,
       summary: 'Daughter of imprisoned Uyghur economist Ilham Tohti',
-      fullStory: `Jewher Ilham is the daughter of Ilham Tohti, the Uyghur economist sentenced to life in prison in 2014 for "separatism." She was 19 when she last saw her father at the Beijing airport.
+      fullStory: `Jewher Ilham is the daughter of Ilham Tohti, the Uyghur economist sentenced to life in prison in 2014 for "separatism." She last saw her father at the Beijing airport in February 2013, when he was stopped from flying to the United States with her.
 
-She has dedicated her life to advocating for her father's release, speaking at the UN, meeting with world leaders, and keeping his case in the public eye.
-
-"My father is not a separatist. He wanted dialogue and understanding. His only crime was speaking the truth."`,
-      sources: ['PEN International', 'UN Human Rights Council', 'NPR'],
-      quote: '"I will never stop fighting for my father. He taught me that silence is complicity."',
+She campaigns for his release. She told Amnesty International that Chinese authorities offered her conditional contact with him if she stopped speaking publicly about his case.`,
+      sources: ['Amnesty International', 'Front Line Defenders'],
+      quote: '"It should be a daughter\'s fundamental right to see her father, and as a human being it is my right to call out injustice anytime I see it."',
       verified: true,
     },
   ];

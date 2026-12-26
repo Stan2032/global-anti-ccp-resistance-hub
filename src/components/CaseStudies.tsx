@@ -96,11 +96,11 @@ const caseStudies = [
       { date: '1994', event: 'Began teaching at Minzu University of China' },
       { date: '2006', event: 'Founded Uighurbiz.net website promoting dialogue' },
       { date: '2008', event: 'Website shut down by authorities' },
-      { date: '2013-11', event: 'Prevented from traveling to US for fellowship' },
+      { date: '2013-02', event: 'Prevented from traveling to US for fellowship' },
       { date: '2014-01-15', event: 'Arrested at home in Beijing' },
       { date: '2014-09-23', event: 'Sentenced to life imprisonment for "separatism"' },
+      { date: '2017', event: 'Family prison visits stopped' },
       { date: '2019-10-24', event: 'Awarded Sakharov Prize for Freedom of Thought' },
-      { date: '2022', event: 'Reported to be in poor health in prison' },
     ],
     charges: [
       { charge: 'Separatism', law: 'Criminal Law Article 103', maxSentence: 'Life imprisonment or death' },
@@ -119,9 +119,9 @@ const caseStudies = [
     ],
     internationalResponse: [
       { country: 'European Parliament', response: 'Awarded Sakharov Prize 2019' },
-      { country: 'United States', response: 'State Department called for release' },
-      { country: 'PEN International', response: 'Named honorary member' },
-      { country: 'United Nations', response: 'UN experts called trial unfair' },
+      { country: 'European Union', response: 'Called for immediate and unconditional release (2024)' },
+      { country: 'PEN International', response: 'Called for release during UN review of China (2024)' },
+      { country: 'United Nations', response: 'Working group found detention arbitrary (2014)' },
     ],
     howToHelp: [
       { action: 'Learn about his work', description: 'Read his writings on Uyghur-Han relations' },
@@ -129,13 +129,13 @@ const caseStudies = [
       { action: 'Contact representatives', description: 'Urge sanctions on officials responsible' },
     ],
     sources: [
-      { name: 'European Parliament', url: 'https://www.europarl.europa.eu/sakharovprize/en/ilham-tohti' },
-      { name: 'PEN International', url: 'https://pen-international.org/news/ilham-tohti' },
-      { name: 'Uyghur Human Rights Project', url: 'https://uhrp.org/ilham-tohti' },
+      { name: 'European Union (Sakharov Prize)', url: 'https://www.eeas.europa.eu/delegations/china/sakharov-prize-daughter-2019-laureate-ilham-tohti-receives-prize-his-behalf_en' },
+      { name: 'PEN International', url: 'https://www.pen-international.org/cases/professor-ilham-tohti' },
+      { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence' },
+      { name: 'Global Voices (trial statement)', url: 'https://globalvoices.org/2014/09/19/uyghur-scholar-ilham-tohti-denies-separatism-charges-at-trial/' },
     ],
     quotes: [
-      { text: 'I am not a separatist. I have consistently opposed separatism and terrorism.', context: 'Court statement' },
-      { text: 'Uyghurs and Han Chinese are not enemies. We must find a way to live together.', context: 'Lecture' },
+      { text: 'I support the unity of the country and oppose separatism. The idea of separating the country has never occurred to me and I have never been involved in any separatist activities.', context: 'At his trial, September 2014, as relayed by his lawyer Liu Xiaoyuan (translated)' },
     ],
   },
   {

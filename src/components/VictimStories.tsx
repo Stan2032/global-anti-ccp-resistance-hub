@@ -162,15 +162,15 @@ Sweden has repeatedly demanded his release, and his case has become a major poin
       summary: 'Advocates for her father\'s release after he was sentenced to life for "separatism."',
       fullStory: `Jewher Ilham is the daughter of Ilham Tohti, the Uyghur economist sentenced to life imprisonment in 2014. She was with her father at the Beijing airport in 2013 when he was detained and prevented from traveling to the United States.
 
-She managed to board the plane alone and has lived in the US ever since, unable to return to China or contact her father. She has not spoken to him since 2013.
+She managed to board the plane alone and has lived in the US ever since, without seeing her father again. They last spoke over Skype on January 14, 2014, hours before his arrest.
 
-She has become a tireless advocate for her father's release and for Uyghur rights more broadly. She has testified before the US Congress, the European Parliament, and the United Nations.
+She has become a tireless advocate for her father's release and for Uyghur rights more broadly.
 
 Her father, Ilham Tohti, was awarded the Sakharov Prize for Freedom of Thought in 2019. Jewher accepted the award on his behalf.`,
-      quote: '"My father is not a separatist. He wanted dialogue and understanding. For that, they gave him life in prison."',
+      quote: '"It should be a daughter\'s fundamental right to see her father, and as a human being it is my right to call out injustice anytime I see it."',
       year: 2013,
       verified: true,
-      sources: ['CECC', 'European Parliament', 'PEN International']
+      sources: ['Amnesty International', 'European Union', 'Front Line Defenders']
     },
     {
       id: 8,
