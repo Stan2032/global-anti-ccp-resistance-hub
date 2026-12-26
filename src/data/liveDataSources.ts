@@ -61,6 +61,10 @@ export interface FeedStats {
 // NO SIMULATED DATA - All data comes from real RSS feeds
 // If RSS feeds fail, we show empty state with clear error message
 
+/** Whether a feed item's link is on the topic its feed entry asks for. */
+export const matchesLinkPattern = (link: string, linkPattern?: string): boolean =>
+  !linkPattern || new RegExp(linkPattern, 'i').test(link);
+
 /**
  * Fetch one RSS feed through this site's own Worker.
  *
@@ -71,8 +75,11 @@ export interface FeedStats {
  *
  * Takes a source key, not a URL — the Worker will only fetch URLs it has
  * written down, so a key is all the browser needs to send.
+ *
+ * Some outlets no longer publish a feed per topic, so an entry can carry a
+ * `linkPattern`: only items whose link matches it are kept.
  */
-const fetchFeedBySource = async (sourceKey: string): Promise<FeedItem[]> => {
+const fetchFeedBySource = async (sourceKey: string, linkPattern?: string): Promise<FeedItem[]> => {
   try {
     const response = await fetch(`/api/v1/feed?source=${encodeURIComponent(sourceKey)}`, {
       headers: { Accept: 'application/xml, text/xml' },
@@ -105,7 +112,9 @@ const fetchFeedBySource = async (sourceKey: string): Promise<FeedItem[]> => {
       return '';
     };
 
-    return [...entries].slice(0, 5).map((entry, index) => ({
+    const wanted = [...entries].filter(entry => matchesLinkPattern(text(entry, 'link'), linkPattern));
+
+    return wanted.slice(0, 5).map((entry, index) => ({
       id: `rss_${sourceKey}_${Date.now()}_${index}`,
       title: text(entry, 'title'),
       description:
@@ -163,7 +172,7 @@ export const dataProcessor = {
       // Fetch ALL feeds in parallel (not sequential)
       const allFeedPromises: Promise<FeedItemWithRegion[]>[] = [
         ...liveDataFeeds.newsFeeds.map(feed => 
-          fetchFeedBySource(feed.id)
+          fetchFeedBySource(feed.id, 'linkPattern' in feed ? feed.linkPattern : undefined)
             .then(items => items.map(item => ({
               ...item,
               region: feed.region,
@@ -175,7 +184,7 @@ export const dataProcessor = {
             })
         ),
         ...liveDataFeeds.humanRightsFeeds.map(feed => 
-          fetchFeedBySource(feed.id)
+          fetchFeedBySource(feed.id, 'linkPattern' in feed ? feed.linkPattern : undefined)
             .then(items => items.map(item => ({
               ...item,
               region: feed.region,

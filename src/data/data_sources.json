@@ -11,7 +11,7 @@
     },
     {
       "name": "Radio Free Asia - China",
-      "url": "https://www.rfa.org/english/news/china",
+      "url": "https://www.rfa.org/english/china/",
       "type": "Government-Funded News",
       "region": "China",
       "frequency": "Daily",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Radio Free Asia - Uyghur",
-      "url": "https://www.rfa.org/english/news/uyghur",
+      "url": "https://www.rfa.org/english/uyghur/",
       "type": "Government-Funded News",
       "region": "Xinjiang",
       "frequency": "Daily",
@@ -29,7 +29,7 @@
     },
     {
       "name": "Radio Free Asia - Tibet",
-      "url": "https://www.rfa.org/english/news/tibet",
+      "url": "https://www.rfa.org/english/tibet/",
       "type": "Government-Funded News",
       "region": "Tibet",
       "frequency": "Daily",
@@ -74,7 +74,7 @@
     },
     {
       "name": "BBC News - China",
-      "url": "https://www.bbc.com/news/topics/c1vel0q9gynt",
+      "url": "https://www.bbc.com/news/world/asia/china",
       "type": "Mainstream News",
       "region": "China",
       "frequency": "Daily",
@@ -106,13 +106,13 @@
       "icon_name": "Shield",
       "sources": [
         { "name": "Dui Hua Foundation", "url": "https://duihua.org/" },
-        { "name": "CECC Political Prisoner Database", "url": "https://www.cecc.gov/political-prisoner-database" },
-        { "name": "Human Rights Watch", "url": "https://www.hrw.org/tag/political-prisoners" },
+        { "name": "CECC Political Prisoner Database", "url": "https://www.cecc.gov/resources/political-prisoner-database" },
+        { "name": "Human Rights Watch", "url": "https://www.hrw.org/asia/china-and-tibet" },
         { "name": "Amnesty International", "url": "https://www.amnesty.org/" },
         { "name": "Committee to Protect Journalists", "url": "https://cpj.org/" }
       ],
       "data_file": "political_prisoners_research.json",
-      "count": "60 prisoners documented"
+      "count": "Individual case records"
     },
     {
       "category": "Detention Facilities",
@@ -122,7 +122,7 @@
         { "name": "Xinjiang Police Files", "url": "https://www.xinjiangpolicefiles.org/" },
         { "name": "China Cables (ICIJ)", "url": "https://www.icij.org/investigations/china-cables/" },
         { "name": "Uyghur Human Rights Project", "url": "https://uhrp.org/" },
-        { "name": "Human Rights Watch", "url": "https://www.hrw.org/tag/xinjiang" }
+        { "name": "Human Rights Watch", "url": "https://www.hrw.org/tag/uyghurs" }
       ],
       "data_file": "detention_facilities_research.json",
       "count": "Satellite imagery analysis"
@@ -143,9 +143,9 @@
       "category": "Forced Labor Companies",
       "icon_name": "Building",
       "sources": [
-        { "name": "ASPI Uyghurs for Sale", "url": "https://www.aspi.org.au/report/uyghurs-sale" },
+        { "name": "ASPI Uyghurs for Sale", "url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25" },
         { "name": "US Customs and Border Protection", "url": "https://www.cbp.gov/trade/programs-administration/forced-labor" },
-        { "name": "Sheffield Hallam University", "url": "https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/in-broad-daylight" },
+        { "name": "Sheffield Hallam University", "url": "https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/forced-labour-reports" },
         { "name": "Business & Human Rights Resource Centre", "url": "https://www.business-humanrights.org/" }
       ],
       "data_file": "forced_labor_companies_research.json",
