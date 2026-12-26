@@ -301,8 +301,15 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
 replaced. Behind one of them the site named Che Dalha as Tibet's party chief;
 he never was. It was Wang Junzheng (2021 to September 2026), and is now Hu
 Changsheng. Hu is on none of the US, UK, EU or Canadian lists; Australia's
-list could not be downloaded. Still to check: Pema Thinley's Chinese name in
-`sanctioned_officials_research.json`.
+list could not be downloaded that day.
+
+**Officials' posts (2026-12-26):** 19 of the 37 records in
+`sanctioned_officials_research.json` were updated, most because the post or
+status was out of date (Raymond Siu, Erick Tsang, Luo Huining, Liu Jianchao, Pema
+Thinley and others). `Not confirmed` means no readable source for the current
+post. Not re-checked against a current source: Chris Tang, Paul Lam, Sonny Au,
+Dong Jingwei, Chen Mingguo, Wang Yi. Three posts rest on Wikipedia alone:
+Zhao Kezhi, Guo Shengkun and Pema Thinley's dates.
 
 **Research papers (2026-12-26):** the citation counts had no source and are
 gone. Seven of the 15 entries named reports that could not be found by that

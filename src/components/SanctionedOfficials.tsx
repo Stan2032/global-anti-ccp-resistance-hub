@@ -37,6 +37,7 @@ interface ResearchOutput {
   canada_sanctions: string;
   australia_sanctions: string;
   key_abuses: string;
+  chinese_name?: string;
   current_status: string;
   source_url: string;
   [key: string]: unknown;
@@ -162,7 +163,7 @@ function transformResearchEntry(entry: ResearchEntry): Official {
 
   return {
     name: output.name,
-    chinese: CHINESE_NAMES[output.name] || '',
+    chinese: CHINESE_NAMES[output.name] || output.chinese_name || '',
     position: output.position,
     category: AREA_TO_CATEGORY[output.responsibility_area] || 'central',
     sanctionedBy,
