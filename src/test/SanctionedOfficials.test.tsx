@@ -74,7 +74,7 @@ describe('SanctionedOfficials', () => {
   it('renders the advocacy call to action', () => {
     render(<SanctionedOfficials />);
     expect(screen.getByText('Advocate for More Sanctions')).toBeTruthy();
-    expect(screen.getByText('CECC Sanctions Resources →')).toBeTruthy();
+    expect(screen.getByText('CECC Resources →')).toBeTruthy();
     expect(screen.getByText('US Treasury SDN List →')).toBeTruthy();
   });
 

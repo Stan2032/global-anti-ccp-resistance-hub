@@ -243,7 +243,7 @@ const SOURCES = [
   { name: 'RSF (Reporters Without Borders)', url: 'https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang', tier: 1 },
   { name: 'US Congressional-Executive Commission on China (December 2026)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
   { name: 'Court judgment, September 2025 (Chinese, published by Weiquanwang)', url: 'https://wqw2010.blogspot.com/2025/12/blog-post_3.html', tier: 2 },
-  { name: 'Hong Kong Free Press (HKFP)', url: 'https://hongkongfp.com/2024/05/13/chinese-citizen-journalist-zhang-zhan-released-after-4-years-in-jail-for-covid-reporting/', tier: 2 },
+  { name: 'Radio Free Asia (end of first sentence, May 2024)', url: 'https://rfa.org/english/news/china/zhang-zhan-released-covid-05132024145307.html', tier: 1 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────

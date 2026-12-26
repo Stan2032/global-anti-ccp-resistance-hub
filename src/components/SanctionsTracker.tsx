@@ -217,12 +217,12 @@ const SanctionsTracker = () => {
             Contact Representatives
           </a>
           <a 
-            href="https://www.cecc.gov/victims-database" 
+            href="https://www.cecc.gov/resources/political-prisoner-database" 
             target="_blank" 
             rel="noopener noreferrer"
             className="px-4 py-2 bg-[#111820] hover:bg-[#1c2a35] text-white text-sm font-medium transition-colors"
           >
-            CECC Victims Database
+            CECC Political Prisoner Database
           </a>
         </div>
       </div>

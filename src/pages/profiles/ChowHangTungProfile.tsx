@@ -90,7 +90,7 @@ const TIMELINE = [
     title: 'Arrested on June 4th — Tiananmen anniversary',
     detail: 'Arrested on the 32nd anniversary of the Tiananmen massacre for "inciting others to take part in an unauthorized assembly." She had publicly urged Hong Kong people to light candles in memory of the 1989 victims, even as police banned the annual vigil for a second year.',
     category: 'persecution',
-    sourceUrl: 'https://hongkongfp.com/2021/06/04/breaking-hong-kong-alliance-vice-chair-chow-hang-tung-arrested-on-tiananmen-anniversary/',
+    sourceUrl: 'https://www.rnz.co.nz/news/world/444076/tiananmen-hong-kong-vigil-organiser-arrested-on-32nd-anniversary',
   },
   {
     date: '2021-09-08',

@@ -289,8 +289,8 @@ const DisinfoTracker = () => {
           <a href="https://chinadigitaltimes.net/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             China Digital Times
           </a>
-          <a href="https://www.propublica.org/series/china-propaganda" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
-            ProPublica - China Propaganda
+          <a href="https://www.propublica.org/article/how-china-built-a-twitter-propaganda-machine-then-let-it-loose-on-coronavirus" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+            ProPublica - China's Twitter Propaganda (2020)
           </a>
           <a href="https://www.disinfo.eu/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             EU DisinfoLab

@@ -136,7 +136,8 @@ function inferSourceType(url: string | null): string {
       || hostname.endsWith('.federalregister.gov'))
       return 'Government';
     if (hostname === 'www.opensanctions.org' || hostname === 'opensanctions.org'
-      || hostname === 'safeguarddefenders.com' || hostname === 'www.safeguarddefenders.com')
+      || hostname === 'safeguarddefenders.com' || hostname === 'www.safeguarddefenders.com'
+      || hostname === 'savetibet.org' || hostname === 'www.hrw.org')
       return 'NGO Report';
     if (hostname === 'bitterwinter.org' || hostname === 'www.bitterwinter.org')
       return 'News Report';
@@ -386,12 +387,12 @@ const SanctionedOfficials = () => {
         </p>
         <div className="flex flex-wrap gap-2">
           <a
-            href="https://www.cecc.gov/resources/executive-branch-tools-to-address-human-rights-abuses-in-china"
+            href="https://www.cecc.gov/resources"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded text-sm transition-colors"
           >
-            CECC Sanctions Resources →
+            CECC Resources →
           </a>
           <a
             href="https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"

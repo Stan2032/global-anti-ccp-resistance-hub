@@ -297,6 +297,14 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   2026-12-26) and about 36 other files. The counts
   are occurrences: a page often cites one link several times.
 
+**Link check (2026-12-26):** the 22 links the checker still found dead are
+replaced. Behind one of them the site named Che Dalha as Tibet's party chief;
+he never was. It was Wang Junzheng (2021 to September 2026), and is now Hu
+Changsheng. Hu is on none of the US, UK, EU or Canadian lists; Australia's
+list could not be downloaded. Still to check: the page and citation counts in
+`ResearchPapers`, which have no source, and Pema Thinley's Chinese name in
+`sanctioned_officials_research.json`.
+
 **Quotes (2026-12-26):** most quotes in `SurvivorStories` and `VictimStories`
 could not be traced and were replaced with ones read at source. "Glaciar
 Chow" was removed there and from `VideoTestimonials`: no source knows the

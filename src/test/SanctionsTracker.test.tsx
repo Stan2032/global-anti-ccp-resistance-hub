@@ -167,13 +167,13 @@ describe('SanctionsTracker', () => {
     render(<SanctionsTracker />);
     expect(screen.getByText('Advocate for More Sanctions')).toBeTruthy();
     expect(screen.getByText('Contact Representatives')).toBeTruthy();
-    expect(screen.getByText('CECC Victims Database')).toBeTruthy();
+    expect(screen.getByText('CECC Political Prisoner Database')).toBeTruthy();
   });
 
-  it('links to CECC Victims Database with external target', () => {
+  it('links to CECC Political Prisoner Database with external target', () => {
     render(<SanctionsTracker />);
-    const ceccLink = screen.getByText('CECC Victims Database').closest('a');
-    expect(ceccLink!.href).toBe('https://www.cecc.gov/victims-database');
+    const ceccLink = screen.getByText('CECC Political Prisoner Database').closest('a');
+    expect(ceccLink!.href).toBe('https://www.cecc.gov/resources/political-prisoner-database');
     expect(ceccLink!.target).toBe('_blank');
     expect(ceccLink!.rel).toContain('noopener');
   });

@@ -389,7 +389,7 @@ const AIDisinfoDetector = () => {
         <h3 className="text-white font-bold mb-3">Learn More About CCP Propaganda</h3>
         <div className="space-y-2">
           <a
-            href="https://freedomhouse.org/report/special-report/2021/beijings-global-megaphone"
+            href="https://freedomhouse.org/report/beijing-global-media-influence/2022/authoritarian-expansion-power-democratic-resilience"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 p-3 bg-[#111820]/50 hover:bg-[#111820] transition-colors text-sm text-slate-300"

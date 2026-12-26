@@ -129,7 +129,7 @@ const DonationGuide = () => {
       cause: 'tibet',
       description: 'Leading organization promoting Tibetan human rights and self-determination',
       website: 'https://savetibet.org',
-      donateUrl: 'https://savetibet.org/donate/',
+      donateUrl: 'https://savetibet.org/ways-to-give/',
       taxDeductible: true,
       country: 'USA',
       rating: 'Highly Recommended',

@@ -98,7 +98,7 @@
       "input": "Wang Junzheng - XPCC Secretary",
       "output": {
         "name": "Wang Junzheng",
-        "position": "Party Secretary of the Tibet Autonomous Region",
+        "position": "Former Party Secretary of the Tibet Autonomous Region (2021-2026)",
         "responsibility_area": "Xinjiang",
         "us_sanctions": "Yes - March 2021",
         "uk_sanctions": "Yes - March 2021",
@@ -106,7 +106,7 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "Wang Junzheng is linked to serious human rights abuses against ethnic minorities in Xinjiang, including arbitrary detention and severe physical abuse. These abuses occurred during his tenure as Secretary of the Party Committee of the Xinjiang Production and Construction Corps (XPCC).",
-        "current_status": "Active in Tibet",
+        "current_status": "Replaced as Tibet Party Secretary in September 2026",
         "source_url": "https://home.treasury.gov/news/press-releases/jy0070",
         "chinese_name": "王君正",
         "birth_year": 1963,
@@ -117,8 +117,8 @@
             "action": "Deputy Secretary of Xinjiang"
           },
           {
-            "year": 2020,
-            "action": "Sanctioned by US for Xinjiang role"
+            "year": 2021,
+            "action": "Sanctioned by the US, UK, EU and Canada for Xinjiang role"
           },
           {
             "year": 2021,
@@ -131,7 +131,7 @@
         ],
         "detailed_responsibilities": [
           "Former Deputy Secretary of Xinjiang during camp expansion",
-          "Now implementing similar policies in Tibet",
+          "Tibet Party Secretary from October 2021 to September 2026",
           "Overseeing forced labor transfer programs",
           "Expanding surveillance infrastructure"
         ]
@@ -393,20 +393,20 @@
       "error": ""
     },
     {
-      "input": "Che Dalha - TAR Party Secretary",
+      "input": "Hu Changsheng - TAR Party Secretary",
       "output": {
-        "name": "Che Dalha (Qi Zhala)",
-        "position": "Party Secretary of the Tibet Autonomous Region (since 2021)",
+        "name": "Hu Changsheng",
+        "position": "Party Secretary of the Tibet Autonomous Region (since September 2026)",
         "responsibility_area": "Tibet",
         "us_sanctions": "No",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As TAR Party Secretary since October 2021, has continued and expanded the coercive labor transfer programs, religious restrictions, and surveillance systems in Tibet. Under his leadership, Tibetan monasteries face ongoing restrictions on religious practice, Tibetan language education has been further marginalized in schools, and the network of 'convenience police stations' has expanded. Continues Wu Yingjie's policies of political indoctrination campaigns in monasteries and residential surveillance.",
+        "key_abuses": "On taking office in September 2026 he vowed to 'deepen the anti-separatist struggle' in Tibet. According to the International Campaign for Tibet, security forces fired on Tibetans in Kardze prefecture while he was its Party Secretary (2012-2015), and controls on Tibetan monasteries in Gansu tightened while he led that province (2022-2026).",
         "current_status": "Active - Current TAR Party Secretary",
-        "source_url": "https://www.hrw.org/world-report/2025/country-chapters/china-and-tibet",
-        "last_verified": "2026-02-20"
+        "source_url": "https://savetibet.org/new-tibet-autonomous-region-party-secretary-vows-to-prioritize-national-security-and-stability-deepen-anti-separatist-struggle/",
+        "last_verified": "2026-12-26"
       },
       "error": ""
     },
@@ -421,9 +421,9 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "TAR Party Secretary during the March 2008 Tibetan uprising. Ordered the violent military crackdown on protesters across the Tibetan Plateau, resulting in an estimated 100-220 deaths and over 5,000 detained. Called the Dalai Lama 'a wolf in monk's robes, a devil with a human face' in official rhetoric. Imposed martial law conditions including communications blackouts, mass arrests, and forced patriotic education campaigns in monasteries. Under his tenure, self-immolations by Tibetans began as a form of protest against religious suppression.",
+        "key_abuses": "TAR Party Secretary during the March 2008 Tibetan protests. On March 16, 2008 he called for 'quick arrests, quick hearings and quick sentencing' of those involved. Human Rights Watch documented security forces using lethal force against protesters, and beatings, disappearances and unfair trials afterwards.",
         "current_status": "Retired - formerly Vice Chairman of CPPCC (2018-2023)",
-        "source_url": "https://www.hrw.org/reports/2010/03/22/i-saw-it-my-own-eyes",
+        "source_url": "https://www.hrw.org/report/2010/07/21/i-saw-it-my-own-eyes/abuses-chinese-security-forces-tibet-2008-2010",
         "last_verified": "2026-02-20"
       },
       "error": ""

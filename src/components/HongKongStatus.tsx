@@ -143,7 +143,7 @@ const HongKongStatus = () => {
           <a href="https://www.hkdc.us/" target="_blank" rel="noopener noreferrer" className="bg-[#111820] hover:bg-[#1c2a35] p-4">
             <h4 className="text-white font-semibold">HK Democracy Council</h4>
           </a>
-          <a href="https://www.cecc.gov/freedom-in-hong-kong" target="_blank" rel="noopener noreferrer" className="bg-[#111820] hover:bg-[#1c2a35] p-4">
+          <a href="https://www.cecc.gov/issues/developments-hong-kong-and-macau" target="_blank" rel="noopener noreferrer" className="bg-[#111820] hover:bg-[#1c2a35] p-4">
             <h4 className="text-white font-semibold">CECC Hong Kong</h4>
           </a>
         </div>

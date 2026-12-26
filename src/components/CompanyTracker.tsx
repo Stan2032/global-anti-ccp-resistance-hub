@@ -481,7 +481,7 @@ const CompanyTracker = () => {
             <p className="text-slate-400 text-xs mb-2">
               "In Broad Daylight" - Comprehensive supply chain research
             </p>
-            <a href="https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/in-broad-daylight" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline text-xs">
+            <a href="https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/forced-labour-reports" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline text-xs">
               View Report →
             </a>
           </div>

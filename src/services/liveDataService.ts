@@ -284,7 +284,7 @@ export async function fetchPoliticalPrisoners(): Promise<NormalisedPrisoner[]> {
       sentence: r.output!.sentence || '',
       location: r.output!.location || '',
       description: r.output!.latest_news || r.input,
-      source: r.output!.source_url || 'https://www.cecc.gov/victims',
+      source: r.output!.source_url || 'https://www.cecc.gov/resources/political-prisoner-database',
       confidence: r.output!.confidence || 'MEDIUM',
       lastUpdated: r.output!.last_verified || '',
     }));

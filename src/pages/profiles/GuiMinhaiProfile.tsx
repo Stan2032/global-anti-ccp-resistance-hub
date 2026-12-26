@@ -262,7 +262,7 @@ const SOURCES = [
   { name: 'Hong Kong Free Press (HKFP)', url: 'https://hongkongfp.com/2025/12/14/china-defends-jailing-chinese-swedish-bookseller-gui-minhai-after-un-group-urges-release/', tier: 2 },
   { name: 'RSF — July 2026 appeal', url: 'https://rsf.org/en/sweden-given-extraordinary-opportunity-secure-release-publisher-gui-minhai-chinese-foreign-minister', tier: 1 },
   { name: 'PEN International', url: 'https://www.pen-international.org/cases/gui-minhai', tier: 1 },
-  { name: 'Free Gui Minhai Campaign', url: 'https://www.freeguiminhai.com/timeline', tier: 2 },
+  { name: 'Free Gui Minhai Campaign', url: 'https://www.freeguiminhai.com/timelinesummary', tier: 2 },
   { name: 'OMCT (World Organisation Against Torture)', url: 'https://www.omct.org/en/resources/statements/china-arbitrary-detention-of-swedish-publisher-gui-minhai', tier: 1 },
 ];
 
