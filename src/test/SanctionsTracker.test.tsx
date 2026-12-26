@@ -50,8 +50,8 @@ describe('SanctionsTracker', () => {
     // Use unique (single-occurrence) targets that only appear once
     // Carrie Lam is US-only, appears exactly once in the data
     expect(screen.getByText('Carrie Lam')).toBeTruthy();
-    // You Quan is Canada-only in the tracker
-    expect(screen.getByText('You Quan')).toBeTruthy();
+    // The XPCC police bureau is listed by the UK, EU and Canada, not the US
+    expect(screen.getAllByText(/^Xinjiang Production and Construction Corps Public Security Bureau/).length).toBe(3);
   });
 
   it('filters sanctions when a country is clicked', () => {
@@ -62,20 +62,20 @@ describe('SanctionsTracker', () => {
     // US-only target (Carrie Lam) should be visible
     expect(screen.getByText('Carrie Lam')).toBeTruthy();
     
-    // Canada-only target should NOT be visible
-    expect(screen.queryByText('You Quan')).toBeNull();
+    // Target not listed by the US should NOT be visible
+    expect(screen.queryByText(/^Xinjiang Production and Construction Corps Public Security Bureau/)).toBeNull();
   });
 
   it('returns to all sanctions when All Countries is clicked', () => {
     render(<SanctionsTracker />);
     // Filter to US first
     fireEvent.click(screen.getByText('United States'));
-    // Canada-only target should be hidden
-    expect(screen.queryByText('You Quan')).toBeNull();
+    // Target not listed by the US should be hidden
+    expect(screen.queryByText(/^Xinjiang Production and Construction Corps Public Security Bureau/)).toBeNull();
     // Return to all
     fireEvent.click(screen.getByText('All Countries'));
     // Now it should be visible again
-    expect(screen.getByText('You Quan')).toBeTruthy();
+    expect(screen.getAllByText(/^Xinjiang Production and Construction Corps Public Security Bureau/).length).toBe(3);
   });
 
   it('says so when a country has no sanctions, and marks delisted people', () => {
@@ -126,8 +126,8 @@ describe('SanctionsTracker', () => {
     
     // US individual should be hidden
     expect(screen.queryByText('Carrie Lam')).toBeNull();
-    // Canadian individual should be hidden
-    expect(screen.queryByText('You Quan')).toBeNull();
+    // Another individual should be hidden
+    expect(screen.queryByText('Hu Lianhe')).toBeNull();
   });
 
   // --- Sanction Details ---

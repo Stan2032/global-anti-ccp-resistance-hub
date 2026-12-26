@@ -575,6 +575,126 @@
       "law": "Special Economic Measures Act",
       "status": "active",
       "source_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+    },
+    {
+      "id": 51,
+      "country": "us",
+      "type": "entity",
+      "target": "Xinjiang Public Security Bureau",
+      "role": "Regional police force",
+      "reason": "Mass surveillance and detention of Uyghurs",
+      "date": "2020-07-09",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1055"
+    },
+    {
+      "id": 52,
+      "country": "us",
+      "type": "individual",
+      "target": "Huo Liujun",
+      "role": "Former head of the Xinjiang Public Security Bureau",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2020-07-09",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1055"
+    },
+    {
+      "id": 53,
+      "country": "us",
+      "type": "individual",
+      "target": "Sun Jinlong",
+      "role": "Former Political Commissar of the XPCC",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2020-07-31",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1073"
+    },
+    {
+      "id": 54,
+      "country": "us",
+      "type": "individual",
+      "target": "Peng Jiarui",
+      "role": "Deputy Party Secretary and Commander of the XPCC",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2020-07-31",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1073"
+    },
+    {
+      "id": 55,
+      "country": "us",
+      "type": "individual",
+      "target": "You Quan",
+      "role": "Former Director of United Front Work Department",
+      "reason": "Undermining Hong Kong autonomy",
+      "date": "2021-01-15",
+      "law": "Hong Kong Autonomy Act",
+      "status": "active",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
+    },
+    {
+      "id": 56,
+      "country": "us",
+      "type": "individual",
+      "target": "Shohrat Zakir",
+      "role": "Former Chairman of Xinjiang (2018 to 2021)",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2021-12-10",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy0526"
+    },
+    {
+      "id": 57,
+      "country": "us",
+      "type": "individual",
+      "target": "Erkin Tuniyaz",
+      "role": "Chairman of Xinjiang when sanctioned",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2021-12-10",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy0526"
+    },
+    {
+      "id": 58,
+      "country": "us",
+      "type": "individual",
+      "target": "Zhang Hongbo",
+      "role": "Director of the Tibetan Public Security Bureau",
+      "reason": "Serious human rights abuses in Tibet",
+      "date": "2022-12-09",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy1155"
+    },
+    {
+      "id": 59,
+      "country": "us",
+      "type": "individual",
+      "target": "Gao Qi",
+      "role": "Former head of the Yili Prefecture Public Security Bureau",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2023-12-08",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy1972"
+    },
+    {
+      "id": 60,
+      "country": "us",
+      "type": "individual",
+      "target": "Hu Lianhe",
+      "role": "Deputy Office Director, Communist Party group coordinating Xinjiang policy",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2023-12-08",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy1972"
     }
   ]
 }

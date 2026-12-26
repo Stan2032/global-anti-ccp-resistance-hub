@@ -892,6 +892,75 @@
         "detailed_responsibilities": []
       },
       "error": ""
+    },
+    {
+      "input": "Sun Jinlong - Former Political Commissar of the Xinjiang Production and Construction Corps",
+      "output": {
+        "name": "Sun Jinlong",
+        "position": "Former Political Commissar of the Xinjiang Production and Construction Corps",
+        "responsibility_area": "Xinjiang",
+        "us_sanctions": "Yes - July 2020",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
+        "canada_sanctions": "No",
+        "australia_sanctions": "No",
+        "key_abuses": "Senior leader of the XPCC, the paramilitary body the US sanctioned over serious abuses against ethnic minorities in Xinjiang",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1073",
+        "last_verified": "2026-12-26",
+        "chinese_name": "孙金龙",
+        "birth_year": null,
+        "in_power_since": null,
+        "key_actions": [],
+        "detailed_responsibilities": []
+      },
+      "error": ""
+    },
+    {
+      "input": "Gao Qi - Former head of the Yili Prefecture Public Security Bureau",
+      "output": {
+        "name": "Gao Qi",
+        "position": "Former head of the Yili Prefecture Public Security Bureau",
+        "responsibility_area": "Xinjiang",
+        "us_sanctions": "Yes - December 2023",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
+        "canada_sanctions": "No",
+        "australia_sanctions": "No",
+        "key_abuses": "Led the police in Yili Prefecture, Xinjiang, while they carried out abuses against Uyghurs and other minorities, according to the US Treasury",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy1972",
+        "last_verified": "2026-12-26",
+        "chinese_name": "高琪",
+        "birth_year": null,
+        "in_power_since": null,
+        "key_actions": [],
+        "detailed_responsibilities": []
+      },
+      "error": ""
+    },
+    {
+      "input": "Hu Lianhe - Deputy Office Director, Communist Party group coordinating Xinjiang policy",
+      "output": {
+        "name": "Hu Lianhe",
+        "position": "Deputy Office Director, Communist Party group coordinating Xinjiang policy",
+        "responsibility_area": "Xinjiang",
+        "us_sanctions": "Yes - December 2023",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
+        "canada_sanctions": "No",
+        "australia_sanctions": "No",
+        "key_abuses": "Held a senior post in the Communist Party body coordinating Xinjiang policy during mass detentions, according to the US Treasury",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy1972",
+        "last_verified": "2026-12-26",
+        "chinese_name": "胡联合",
+        "birth_year": null,
+        "in_power_since": null,
+        "key_actions": [],
+        "detailed_responsibilities": []
+      },
+      "error": ""
     }
   ]
 }
