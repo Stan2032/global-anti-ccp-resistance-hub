@@ -303,6 +303,13 @@ he never was. It was Wang Junzheng (2021 to September 2026), and is now Hu
 Changsheng. Hu is on none of the US, UK, EU or Canadian lists; Australia's
 list could not be downloaded that day.
 
+**Forced labour companies (2026-12-26):** `forced_labor_companies_research.json`
+was checked against ASPI's full PDF and the UFLPA Entity List page. Fully
+re-checked records carry `last_verified`; the rest still hold company
+responses, and some claims (isotope tests, the Canadian ombudsperson, the
+Globalworks report), whose sources were not opened. "Target Corporation" was
+really Target Australia and is renamed.
+
 **Officials' posts (2026-12-26):** 19 of the 37 records in
 `sanctioned_officials_research.json` were updated, most because the post or
 status was out of date (Raymond Siu, Erick Tsang, Luo Huining, Liu Jianchao, Pema

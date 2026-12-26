@@ -18,7 +18,7 @@ interface CompanySource {
   type: string;
   organization?: string;
   verified: boolean;
-  date: string;
+  date?: string;
 }
 
 interface TrackedCompany {
@@ -32,7 +32,7 @@ interface TrackedCompany {
   uflpaActions?: string | null;
   action: string;
   source: CompanySource;
-  lastUpdated: string;
+  lastUpdated?: string;
   isFromResearch?: boolean;
 }
 
@@ -107,7 +107,7 @@ const CompanyTracker = () => {
             const url = new URL(data.source_url);
             const hostname = url.hostname.toLowerCase();
             
-            if (hostname === 'www.aspi.org.au' || hostname === 'aspi.org.au') {
+            if (hostname === 'ad-aspi.s3.ap-southeast-2.amazonaws.com') {
               sourceName = 'ASPI - Uyghurs for Sale';
               sourceOrg = 'Australian Strategic Policy Institute';
               sourceType = 'NGO Report';
@@ -123,6 +123,8 @@ const CompanyTracker = () => {
               sourceName = 'Sheffield Hallam University Report';
               sourceOrg = 'Sheffield Hallam University';
               sourceType = 'Academic Research';
+            } else {
+              sourceName = hostname.replace(/^www\./, '');
             }
           } catch {
             // Invalid URL, use defaults
@@ -145,9 +147,8 @@ const CompanyTracker = () => {
             type: sourceType,
             organization: sourceOrg,
             verified: true,
-            date: '2024-03'
           },
-          lastUpdated: '2024-11',
+          lastUpdated: data.last_verified,
           isFromResearch: true
         };
       });
@@ -158,23 +159,6 @@ const CompanyTracker = () => {
     // Hardcoded companies for additional context
     const hardcoded: TrackedCompany[] = [
       {
-        id: 1,
-        name: 'Shein',
-        category: 'fashion',
-        status: 'avoid',
-        issue: 'Documented links to Xinjiang cotton and forced labor',
-        evidence: 'Multiple investigations found Xinjiang cotton in products',
-        action: 'Avoid purchasing',
-        source: {
-          name: 'Bloomberg Investigation',
-          url: 'https://www.bloomberg.com',
-          type: 'News Report',
-          verified: true,
-          date: '2024-11'
-        },
-        lastUpdated: '2024-11',
-      },
-      {
         id: 8,
         name: 'Hikvision',
         category: 'tech',
@@ -183,48 +167,29 @@ const CompanyTracker = () => {
         evidence: 'US Entity List, documented surveillance contracts',
         action: 'Do not purchase, advocate for removal',
         source: {
-          name: 'US Commerce Department Entity List',
-          url: 'https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list',
-          type: 'Government Document',
-          organization: 'U.S. Department of Commerce',
+          name: 'IPVM investigation',
+          url: 'https://ipvm.com/reports/hikvision-xinjiang',
+          type: 'News Report',
           verified: true,
-          date: '2024-11'
         },
-        lastUpdated: '2024-11',
+        lastUpdated: '2026-12-26',
       },
       {
         id: 9,
         name: 'TikTok (ByteDance)',
         category: 'tech',
         status: 'avoid',
-        issue: 'CCP data access, censorship of Xinjiang content',
-        evidence: 'Internal documents, content moderation leaks',
+        issue: 'Staff in China repeatedly accessed US user data',
+        evidence: 'Leaked recordings of internal meetings, reported by BuzzFeed News in 2022',
         action: 'Consider alternatives, support legislation',
         source: {
-          name: 'BuzzFeed News Investigation',
-          url: 'https://www.buzzfeednews.com',
+          name: 'TechCrunch, on leaked TikTok recordings',
+          url: 'https://techcrunch.com/2022/06/17/tiktok-oracle-us-traffic-china-access',
           type: 'News Report',
           verified: true,
-          date: '2024-11'
+          date: '2022-06-17'
         },
-        lastUpdated: '2024-11',
-      },
-      {
-        id: 15,
-        name: 'Costco',
-        category: 'retail',
-        status: 'improving',
-        issue: 'Taking steps to audit supply chain',
-        evidence: 'Announced enhanced due diligence',
-        action: 'Monitor progress',
-        source: {
-          name: 'Company Statements',
-          url: 'https://www.costco.com',
-          type: 'NGO Report',
-          verified: true,
-          date: '2024-05'
-        },
-        lastUpdated: '2024-05',
+        lastUpdated: '2026-12-26',
       },
     ];
     
@@ -414,7 +379,7 @@ const CompanyTracker = () => {
               )}
               
               <div className="flex items-center justify-between text-xs text-slate-400">
-                <span>Updated: {company.lastUpdated}</span>
+                <span>{company.lastUpdated && `Checked: ${company.lastUpdated}`}</span>
                 <span className="capitalize">{company.category.replace('-', ' ')}</span>
               </div>
             </div>
