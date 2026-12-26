@@ -111,6 +111,14 @@ const TIMELINE = [
     category: 'persecution',
     sourceUrl: 'https://www.voanews.com/a/jailed-chinese-businessman-s-daughter-asks-xi-jinping-to-release-her-father/7815141.html',
   },
+  {
+    date: '2026-11',
+    year: '2026',
+    title: 'Businessman asks Xi Jinping for medical parole',
+    detail: 'Xue Jian, chairman of the Wenfeng Group, asked Xi in an open letter from Tokyo to grant Ren medical parole. Citing Ren\'s daughter, Xue said that Ren wakes more than ten times a night because of prostate disease, has asthma, and sometimes struggles even to make a phone call. This has not been independently confirmed.',
+    category: 'persecution',
+    sourceUrl: 'https://www.chinarightsrecord.org/article/xue-jian-open-letter-to-xi-ren-zhiqiang-2026/',
+  },
 ];
 
 const CHARGES = [
@@ -200,6 +208,7 @@ const SOURCES = [
   { name: 'Voice of America — 2024 letter', url: 'https://www.voanews.com/a/jailed-chinese-businessman-s-daughter-asks-xi-jinping-to-release-her-father/7815141.html', tier: 2 },
   { name: 'China Digital Times — 2024 letter in English', url: 'https://chinadigitaltimes.net/2024/10/translation-in-open-letter-to-xi-jinping-ren-xinyi-pleads-for-medical-parole-for-her-father-ren-zhiqiang/', tier: 2 },
   { name: 'Radio Free Asia — Calls for medical parole', url: 'https://www.rfa.org/english/news/china/china-ren-zhiqiang-health-10072024140210.html', tier: 2 },
+  { name: 'China Rights Record — 2026 letter', url: 'https://www.chinarightsrecord.org/article/xue-jian-open-letter-to-xi-ren-zhiqiang-2026/', tier: 2 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────
@@ -333,8 +342,8 @@ export default function RenZhiqiangProfile() {
               <p className="text-sm text-slate-300">
                 Ren Zhiqiang is serving an 18-year prison sentence, one of the harshest penalties imposed on a
                 prominent critic of Xi Jinping. The court said he would not appeal. In October 2024 his daughter said
-                he was seriously ill and had been refused surgery. Nothing has been independently confirmed about
-                his health since.
+                he was seriously ill and had been refused surgery. In November 2026 a businessman who knows him, citing
+                her, said he was still unwell. Neither account has been independently confirmed.
               </p>
             </div>
 

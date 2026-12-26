@@ -34,7 +34,7 @@ const REVIEWED: Record<string, { page: string; recordVerified: string }> = {
   'Joshua Wong': { page: 'JoshuaWongProfile.tsx', recordVerified: '2026-12-24' },
   'Liu Xiaobo': { page: 'LiuXiaoboProfile.tsx', recordVerified: '2026-12-25' },
   'Nathan Law': { page: 'NathanLawProfile.tsx', recordVerified: '2026-12-25' },
-  'Ren Zhiqiang': { page: 'RenZhiqiangProfile.tsx', recordVerified: '2026-12-24' },
+  'Ren Zhiqiang': { page: 'RenZhiqiangProfile.tsx', recordVerified: '2026-12-26' },
   'Tashi Wangchuk': { page: 'TashiWangchukProfile.tsx', recordVerified: '2026-12-25' },
   'Xu Zhiyong': { page: 'XuZhiyongProfile.tsx', recordVerified: '2026-12-24' },
   'Zhang Zhan': { page: 'ZhangZhanProfile.tsx', recordVerified: '2026-12-24' },

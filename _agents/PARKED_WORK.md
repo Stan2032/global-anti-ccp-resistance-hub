@@ -309,6 +309,12 @@ re-checked in full carry `last_verified`. Still without a readable source for
 the company's response: Samsung, Dell, HP, Huawei and Xiaomi. "Target Corporation" was
 really Target Australia and is renamed.
 
+**Chinese-language check (2026-12-26):** searched in Chinese for Ekpar Asat,
+Xin Ruoyu, Ren Zhiqiang, Huang Qi, Qin Yongmin, Hada and Kwok Yin-sang. No
+status was wrong; Ren, Huang and Qin were updated. Still to search: the other
+detained mainland prisoners and those marked released. Weiquanwang's monthly
+list (wqw2010.blogspot.com) is a quick cross-check, but absence proves nothing.
+
 **Recent news (2026-12-26):** seven repeated items were removed from
 `recent_news_research.json` (34 to 27) and six corrected. Items are shown
 newest first. Not every remaining item was re-read. Prisoner records can miss
