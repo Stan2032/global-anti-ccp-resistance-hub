@@ -50,8 +50,8 @@ describe('SanctionsTracker', () => {
     // Use unique (single-occurrence) targets that only appear once
     // Carrie Lam is US-only, appears exactly once in the data
     expect(screen.getByText('Carrie Lam')).toBeTruthy();
-    // Xinjiang Public Security Bureau is UK-only
-    expect(screen.getByText('Xinjiang Public Security Bureau')).toBeTruthy();
+    // The XPCC police bureau is listed by the UK, EU and Canada, not the US
+    expect(screen.getAllByText(/^Xinjiang Production and Construction Corps Public Security Bureau/).length).toBe(3);
   });
 
   it('filters sanctions when a country is clicked', () => {
@@ -62,20 +62,29 @@ describe('SanctionsTracker', () => {
     // US-only target (Carrie Lam) should be visible
     expect(screen.getByText('Carrie Lam')).toBeTruthy();
     
-    // UK-only target should NOT be visible
-    expect(screen.queryByText('Xinjiang Public Security Bureau')).toBeNull();
+    // Target not listed by the US should NOT be visible
+    expect(screen.queryByText(/^Xinjiang Production and Construction Corps Public Security Bureau/)).toBeNull();
   });
 
   it('returns to all sanctions when All Countries is clicked', () => {
     render(<SanctionsTracker />);
     // Filter to US first
     fireEvent.click(screen.getByText('United States'));
-    // UK target should be hidden
-    expect(screen.queryByText('Xinjiang Public Security Bureau')).toBeNull();
+    // Target not listed by the US should be hidden
+    expect(screen.queryByText(/^Xinjiang Production and Construction Corps Public Security Bureau/)).toBeNull();
     // Return to all
     fireEvent.click(screen.getByText('All Countries'));
-    // Now UK target should be visible again
-    expect(screen.getByText('Xinjiang Public Security Bureau')).toBeTruthy();
+    // Now it should be visible again
+    expect(screen.getAllByText(/^Xinjiang Production and Construction Corps Public Security Bureau/).length).toBe(3);
+  });
+
+  it('says so when a country has no sanctions, and marks delisted people', () => {
+    render(<SanctionsTracker />);
+    expect(screen.getAllByText('delisted').length).toBe(
+      sanctionsData.sanctions.filter(s => s.status === 'delisted').length,
+    );
+    fireEvent.click(screen.getByText('Australia'));
+    expect(screen.getByText(/Australia has not sanctioned any Chinese officials/)).toBeTruthy();
   });
 
   // --- Type Filters ---
@@ -117,8 +126,8 @@ describe('SanctionsTracker', () => {
     
     // US individual should be hidden
     expect(screen.queryByText('Carrie Lam')).toBeNull();
-    // UK individual should be hidden
-    expect(screen.queryByText('Xinjiang Public Security Bureau')).toBeNull();
+    // Another individual should be hidden
+    expect(screen.queryByText('Hu Lianhe')).toBeNull();
   });
 
   // --- Sanction Details ---
@@ -158,13 +167,13 @@ describe('SanctionsTracker', () => {
     render(<SanctionsTracker />);
     expect(screen.getByText('Advocate for More Sanctions')).toBeTruthy();
     expect(screen.getByText('Contact Representatives')).toBeTruthy();
-    expect(screen.getByText('CECC Victims Database')).toBeTruthy();
+    expect(screen.getByText('CECC Political Prisoner Database')).toBeTruthy();
   });
 
-  it('links to CECC Victims Database with external target', () => {
+  it('links to CECC Political Prisoner Database with external target', () => {
     render(<SanctionsTracker />);
-    const ceccLink = screen.getByText('CECC Victims Database').closest('a');
-    expect(ceccLink!.href).toBe('https://www.cecc.gov/victims-database');
+    const ceccLink = screen.getByText('CECC Political Prisoner Database').closest('a');
+    expect(ceccLink!.href).toBe('https://www.cecc.gov/resources/political-prisoner-database');
     expect(ceccLink!.target).toBe('_blank');
     expect(ceccLink!.rel).toContain('noopener');
   });

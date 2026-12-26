@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, within } from '@testing-library/react';
 import React from 'react';
 import VideoTestimonials from '../components/VideoTestimonials';
 
@@ -7,6 +7,19 @@ import VideoTestimonials from '../components/VideoTestimonials';
 Object.assign(navigator, {
   clipboard: { writeText: vi.fn().mockResolvedValue(undefined) },
 });
+
+// Each testimony is a native <details>; inside it, the content warning is a
+// second <details> that the details sit behind. Neither needs JavaScript.
+const testimonies = (container: HTMLElement) => {
+  const all = [...container.querySelectorAll('details')].filter(d => !d.parentElement!.closest('details'));
+  expect(all.length, 'testimonies render as <details>').toBeGreaterThan(0);
+  return all;
+};
+const warningIn = (card: HTMLElement) => {
+  const gate = card.querySelector('details');
+  expect(gate, 'a content-warning <details> inside the card').toBeTruthy();
+  return gate as HTMLDetailsElement;
+};
 
 describe('VideoTestimonials', () => {
   // ── Rendering ──────────────────────────────────────────
@@ -23,7 +36,7 @@ describe('VideoTestimonials', () => {
 
   it('renders description with total count', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText(/10 verified testimonies/)).toBeTruthy();
+    expect(screen.getByText(/9 testimonies from survivors/)).toBeTruthy();
   });
 
   it('renders content advisory banner', () => {
@@ -31,20 +44,19 @@ describe('VideoTestimonials', () => {
     expect(screen.getByText('Content Advisory')).toBeTruthy();
   });
 
-  it('renders consent verification badge', () => {
+  it('says where the links go', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText(/All testimonials verified/)).toBeTruthy();
+    expect(screen.getByText(/Links go to the original source\. No CCP state media/)).toBeTruthy();
   });
 
   // ── Testimonial data ──────────────────────────────────
 
-  it('renders all 10 testimonials by default', () => {
+  it('renders all 9 testimonials by default', () => {
     render(<VideoTestimonials />);
     expect(screen.getByText('Tursunay Ziawudun')).toBeTruthy();
     expect(screen.getByText('Gulbahar Haitiwaji')).toBeTruthy();
     expect(screen.getByText('Sayragul Sauytbay')).toBeTruthy();
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Dolkun Isa')).toBeTruthy();
     expect(screen.getByText('Lobsang Sangay')).toBeTruthy();
     expect(screen.getByText('Jewher Ilham')).toBeTruthy();
@@ -52,15 +64,15 @@ describe('VideoTestimonials', () => {
     expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
   });
 
-  it('shows VERIFIED badge for each testimonial', () => {
+  it('says whether each entry is a video or a written report', () => {
     render(<VideoTestimonials />);
-    const badges = screen.getAllByText('VERIFIED');
-    expect(badges.length).toBe(10);
+    expect(screen.getAllByText('VIDEO')).toHaveLength(8);
+    expect(screen.getAllByText('WRITTEN REPORT')).toHaveLength(1);
   });
 
   it('shows result count', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText('Showing 10 of 10 testimonials')).toBeTruthy();
+    expect(screen.getByText('Showing 9 of 9 testimonials')).toBeTruthy();
   });
 
   // ── Category filters ──────────────────────────────────
@@ -88,7 +100,6 @@ describe('VideoTestimonials', () => {
     render(<VideoTestimonials />);
     fireEvent.click(screen.getByText('Political Persecution'));
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
@@ -99,7 +110,6 @@ describe('VideoTestimonials', () => {
     expect(screen.getByText('Dolkun Isa')).toBeTruthy();
     expect(screen.getByText('Lobsang Sangay')).toBeTruthy();
     expect(screen.getByText('Chen Guangcheng')).toBeTruthy();
-    expect(screen.queryByText('Glaciar Chow')).toBeFalsy();
   });
 
   it('filters by Family Members category', () => {
@@ -119,8 +129,8 @@ describe('VideoTestimonials', () => {
 
   it('shows category counts in filter buttons', () => {
     render(<VideoTestimonials />);
-    // Multiple (10) — one in categories, one in regions
-    expect(screen.getAllByText('(10)').length).toBeGreaterThanOrEqual(1);
+    // Multiple (9) — one in categories, one in regions
+    expect(screen.getAllByText('(9)').length).toBeGreaterThanOrEqual(1);
     // Detention survivors = 3
     expect(screen.getAllByText('(3)').length).toBeGreaterThanOrEqual(1);
   });
@@ -153,7 +163,6 @@ describe('VideoTestimonials', () => {
     const btn = regionBtns.find((el) => el.closest('button[aria-pressed]'));
     fireEvent.click(btn || regionBtns[0]);
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
@@ -175,7 +184,7 @@ describe('VideoTestimonials', () => {
     const input = screen.getByPlaceholderText('Search by name, region, source...');
     fireEvent.change(input, { target: { value: 'BBC' } });
     expect(screen.getByText('Tursunay Ziawudun')).toBeTruthy();
-    expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
+    expect(screen.queryByText('Jimmy Lai (Pre-detention)')).toBeFalsy();
     expect(screen.queryByText('Dolkun Isa')).toBeFalsy();
   });
 
@@ -195,93 +204,74 @@ describe('VideoTestimonials', () => {
 
   // ── Expand/collapse ────────────────────────────────────
 
-  it('cards start collapsed', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    expandBtns.forEach((btn) => {
-      expect(btn.getAttribute('aria-expanded')).toBe('false');
+  it('every testimony is a native disclosure, closed to start', () => {
+    const { container } = render(<VideoTestimonials />);
+    expect(container.querySelectorAll('[aria-expanded]')).toHaveLength(0);
+    const all = testimonies(container);
+    expect(all).toHaveLength(9);
+    all.forEach((c) => {
+      expect(c.firstElementChild?.tagName).toBe('SUMMARY');
+      expect(c.open).toBe(false);
     });
   });
 
-  it('clicking a card expands it', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    expect(expandBtns[0].getAttribute('aria-expanded')).toBe('true');
+  it('a testimony opens and closes natively', () => {
+    const { container } = render(<VideoTestimonials />);
+    const [first] = testimonies(container);
+    fireEvent.click(first.querySelector('summary')!);
+    expect(first.open).toBe(true);
+    fireEvent.click(first.querySelector('summary')!);
+    expect(first.open).toBe(false);
   });
 
-  it('clicking an expanded card collapses it', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    expect(expandBtns[0].getAttribute('aria-expanded')).toBe('true');
-    fireEvent.click(expandBtns[0]);
-    expect(expandBtns[0].getAttribute('aria-expanded')).toBe('false');
-  });
-
-  it('only one card can be expanded at a time', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    expect(expandBtns[0].getAttribute('aria-expanded')).toBe('true');
-    fireEvent.click(expandBtns[1]);
-    expect(expandBtns[1].getAttribute('aria-expanded')).toBe('true');
-    expect(expandBtns[0].getAttribute('aria-expanded')).toBe('false');
+  it('opening one testimony leaves the others as they were', () => {
+    // One-at-a-time was a JavaScript nicety; native disclosures open independently.
+    const { container } = render(<VideoTestimonials />);
+    const [first, second] = testimonies(container);
+    fireEvent.click(first.querySelector('summary')!);
+    fireEvent.click(second.querySelector('summary')!);
+    expect(first.open).toBe(true);
+    expect(second.open).toBe(true);
   });
 
   // ── Content warnings ───────────────────────────────────
 
-  it('shows content warning when card is expanded', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    expect(screen.getByText('Content Warning')).toBeTruthy();
-    expect(screen.getByText('I understand — show details')).toBeTruthy();
+  it('keeps the details of every testimony behind its content warning', () => {
+    const { container } = render(<VideoTestimonials />);
+    testimonies(container).forEach((card) => {
+      const gate = warningIn(card);
+      const warning = within(gate.querySelector('summary')!);
+      expect(warning.getByText('Content Warning')).toBeTruthy();
+      expect(warning.getByText('I understand — show details')).toBeTruthy();
+      expect(gate.open).toBe(false);
+      // The details are inside the warning's disclosure, not beside it.
+      expect(within(gate).getByText('Where they spoke')).toBeTruthy();
+      expect(within(card).getAllByText('Where they spoke')).toHaveLength(1);
+    });
   });
 
-  it('dismissing warning reveals details', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    fireEvent.click(screen.getByText('I understand — show details'));
-    expect(screen.getByText('Consent Verified')).toBeTruthy();
-    expect(screen.queryByText('I understand — show details')).toBeFalsy();
+  it('opening the warning shows the details', () => {
+    const { container } = render(<VideoTestimonials />);
+    const gate = warningIn(testimonies(container)[0]);
+    fireEvent.click(gate.querySelector('summary')!);
+    expect(gate.open).toBe(true);
   });
 
   // ── Source links ───────────────────────────────────────
 
-  it('shows source link after warning dismissed', () => {
-    render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    fireEvent.click(screen.getByText('I understand — show details'));
-    expect(screen.getByText(/Watch on/)).toBeTruthy();
+  it('every testimony links its source behind the warning', () => {
+    const { container } = render(<VideoTestimonials />);
+    testimonies(container).forEach(card => expect(within(warningIn(card)).getByText(/Watch on|Read at/)).toBeTruthy());
   });
 
   it('source links open in new tab', () => {
     render(<VideoTestimonials />);
-    const expandBtns = screen.getAllByRole('button').filter(
-      (b) => b.getAttribute('aria-expanded') !== null
-    );
-    fireEvent.click(expandBtns[0]);
-    fireEvent.click(screen.getByText('I understand — show details'));
-    const link = screen.getByText(/Watch on/).closest('a');
-    expect(link!.getAttribute('target')).toBe('_blank');
-    expect(link!.getAttribute('rel')).toContain('noopener');
+    const links = screen.getAllByText(/Watch on|Read at/).map(el => el.closest('a')!);
+    expect(links).toHaveLength(9);
+    links.forEach((link) => {
+      expect(link.getAttribute('target')).toBe('_blank');
+      expect(link.getAttribute('rel')).toContain('noopener');
+    });
   });
 
   // ── Copy to clipboard ─────────────────────────────────
@@ -324,10 +314,14 @@ describe('VideoTestimonials', () => {
     expect(screen.queryByText(/People's Daily/)).toBeFalsy();
   });
 
-  it('all testimonials have consent verified flag', () => {
+  it('links each entry to its own page and claims no consent checks', () => {
+    // Several entries once linked to a programme or section front page, and
+    // every card claimed "Consent Verified" with nothing behind it.
     render(<VideoTestimonials />);
-    // All 10 should have VERIFIED badge
-    expect(screen.getAllByText('VERIFIED').length).toBe(10);
+    const paths = screen.getAllByText(/Watch on|Read at/).map(el => new URL(el.closest('a')!.href).pathname);
+    expect(new Set(paths).size).toBe(9);
+    paths.forEach(p => expect(p.split('/').filter(Boolean).length).toBeGreaterThan(1));
+    expect(document.body.textContent).not.toMatch(/consent/i);
   });
 
   it('testimonials span multiple regions', () => {
@@ -348,7 +342,6 @@ describe('VideoTestimonials', () => {
     const input = screen.getByPlaceholderText('Search by name, region, source...');
     fireEvent.change(input, { target: { value: 'Wong' } });
     expect(screen.getByText('Joshua Wong')).toBeTruthy();
-    expect(screen.queryByText('Glaciar Chow')).toBeFalsy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
 

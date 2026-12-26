@@ -171,7 +171,7 @@ const HistoricalDocuments = () => {
       significance: 'Critical',
       pages: '500+',
       language: 'Chinese and English',
-      url: 'https://archive.org/details/tiananmenpapers00lian',
+      url: 'https://www.foreignaffairs.com/articles/asia/2001-01-01/tiananmen-papers',
       downloadable: true,
       verified: true,
       tags: ['Tiananmen', '1989', 'Massacre', 'Leaked']
@@ -211,11 +211,11 @@ const HistoricalDocuments = () => {
       category: 'Research Reports',
       date: 'September 2022',
       source: 'Safeguard Defenders',
-      description: 'Exposed China\'s network of 110 illegal overseas police stations used for transnational repression.',
+      description: 'Found at least 54 police-run "overseas police service centers" across five continents. The title comes from 110, China\'s police emergency number.',
       significance: 'Critical',
-      pages: '50',
+      pages: '21',
       language: 'English',
-      url: 'https://safeguarddefenders.com/en/blog/110-overseas-chinese-transnational-policing-gone-wild',
+      url: 'https://safeguarddefenders.com/sites/default/files/pdf/110%20Overseas%20%28v5%29.pdf',
       downloadable: true,
       verified: true,
       tags: ['Police Stations', 'Transnational Repression']
@@ -262,7 +262,7 @@ const HistoricalDocuments = () => {
         <div className="relative">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-slate-400" />
           <input
-            aria-label="Search"
+            aria-label="Search documents by title, description, or tags"
             type="text"
             placeholder="Search documents by title, description, or tags..."
             value={searchTerm}

@@ -105,6 +105,20 @@ describe('Data Freshness Validation', () => {
     });
   });
 
+  describe('Dashboard statistics freshness', () => {
+    it('no dashboard card is stale (> 180 days since last verification)', () => {
+      const cards: { id: string; trend: string; lastVerified: string }[] = JSON.parse(
+        readFileSync(resolve(DATA_DIR, 'live_statistics.json'), 'utf-8'),
+      );
+      for (const card of cards) {
+        const days = (Date.now() - new Date(card.lastVerified).getTime()) / 86_400_000;
+        expect(days, `${card.id} was last verified ${card.lastVerified}`).toBeLessThanOrEqual(180);
+        // Fixed text cannot stay true as "this month".
+        expect(card.trend, card.id).not.toMatch(/this (week|month|year)/i);
+      }
+    });
+  });
+
   describe('Sanctions tracker freshness', () => {
     let sanctionsData: SanctionsData;
 
@@ -226,6 +240,53 @@ describe('Data Freshness Validation', () => {
       for (const r of companies.results) {
         expect(r.output.company, 'Company entry missing name').toBeTruthy();
         expect(r.output.industry, `${r.output.company} missing industry`).toBeTruthy();
+      }
+    });
+  });
+
+  // --- Relocated from behaviour suites (Session 281) -------------------------
+  // These are content-freshness signals, not code-correctness checks, so they
+  // live here with the rest of the freshness guards and run via
+  // `npm run test:content` rather than gating every commit.
+
+  describe('Emergency alerts freshness', () => {
+    it('active critical alerts have lastVerified within 60 days', () => {
+      interface AlertEntry {
+        id: string;
+        active: boolean;
+        type: string;
+        lastVerified?: string;
+      }
+      const alerts: AlertEntry[] = JSON.parse(
+        readFileSync(resolve(DATA_DIR, 'emergency_alerts.json'), 'utf-8')
+      );
+      const now = new Date();
+
+      for (const alert of alerts.filter(a => a.active && a.type === 'critical')) {
+        if (alert.lastVerified) {
+          const verifiedDate = new Date(alert.lastVerified);
+          const daysSince = (now.getTime() - verifiedDate.getTime()) / (24 * 60 * 60 * 1000);
+          expect(
+            daysSince,
+            `Alert "${alert.id}" lastVerified is ${Math.round(daysSince)} days old (max 60)`
+          ).toBeLessThanOrEqual(60);
+        }
+      }
+    });
+  });
+
+  describe('Sitemap freshness', () => {
+    it('lastmod dates are not older than 30 days', () => {
+      const sitemapContent = readFileSync(
+        resolve(__dirname, '../../public/sitemap.xml'),
+        'utf-8'
+      );
+      const lastmods = [...sitemapContent.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(m => m[1]);
+      const now = new Date();
+      for (const dateStr of lastmods) {
+        const date = new Date(dateStr);
+        const daysDiff = Math.floor((now.getTime() - date.getTime()) / (1000 * 60 * 60 * 24));
+        expect(daysDiff, `Stale lastmod: ${dateStr} (${daysDiff} days old)`).toBeLessThanOrEqual(30);
       }
     });
   });

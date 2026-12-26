@@ -1,5 +1,83 @@
 # Next Agent Prompt — Global Anti-CCP Resistance Hub
 
+> ## ⚠️ READ FIRST — Session 281 (2026-09-19, site-quality sweep 2026-09-25)
+>
+> A six-month modernization sweep ran on 2026-09-19. **`docs/MODERNIZATION.md`
+> is the authoritative current state** — much of the detail further down this
+> file predates it. Start with these four:
+>
+> | File | What it holds |
+> |---|---|
+> | `docs/MODERNIZATION.md` | The audit. 20 sections, including dead ends. §17 corrects §15 and §16; §18 is the site-quality sweep; §20 the owner's decisions of 2026-10-22. |
+> | `_agents/PARKED_WORK.md` | P1-P10 and small items: scoped work not yet done (P1, P8, P9 and P10 are closed). **Pick from here.** |
+> | `_agents/QUESTIONS_FOR_HUMANS.md` | Answered 2026-10-22 (the owner took every recommendation). Open: Q15, Q24, Q25, Q28; Q12, Q14 and Q17 wait on owner actions. |
+> | `_agents/TODO.md` | Older task list; still useful, partly superseded. |
+>
+> **Corrections to claims below this banner:**
+> - "0 npm audit vulnerabilities" was true in March, decayed to 18 (1 critical,
+>   12 high), and is 0 again as of Session 281.
+> - "3714 tests across 201 files" is now **3,936 across 205** for `npm test`,
+>   plus the content-freshness tests run separately.
+> - "17 profile pages" — there are **16**.
+> - The quick-start path (`/home/runner/work/...`) is environment-specific.
+>
+> **Two test commands, different questions:**
+> - `npm test` — code correctness. Gates PRs. **Green.**
+> - `npm run test:content` — is the data still verified? **Failing on purpose**:
+>   content is ~195 days stale.
+>
+> **Never fix a `test:content` failure by editing a `last_verified` date.**
+> That fabricates provenance. Re-check against a Tier 1-2 source instead.
+>
+> **The site is pre-rendered now**, with nothing deferred and hydration clean.
+> Every route ships as static HTML readable without JavaScript — the
+> configuration this site tells readers in China to use.
+>
+> If you touch routing, lazy loading or Suspense, **verify in a real browser
+> with JavaScript disabled**, and serve `dist/` the way Workers does (folder
+> index per route): `vite preview` SPA-falls-back to `dist/index.html`, so
+> every route measures identically and the result looks fine when it is not.
+> Reasoning about React's behaviour got this wrong three times in Session 281;
+> measurement caught all three. `docs/MODERNIZATION.md` §17 has the mechanism —
+> React outlines any Suspense boundary over `progressiveChunkSize` bytes into
+> `<div hidden>`, suspension or not.
+>
+> **Deployment is automatic** via Cloudflare Workers Builds (Git integration).
+> There is no deploy workflow and none is wanted. CI and deploy are separate
+> systems, so red CI does not block a deploy.
+>
+> **Test the site the way its readers use it.** Every significant bug in the
+> site-quality sweep was invisible to a fresh browser profile with JavaScript
+> on. Browser checks must also cover JavaScript off, a returning visitor with
+> saved storage, and blocked site data. Nothing may be written to browser
+> storage until the reader acts: use `useStoredString` / `useStoredJson` /
+> `writeStoredValue` in `src/utils/ssr.ts`, never `localStorage` directly.
+>
+> **Suggested next:** P7 (content re-verification) resumed in October 2026,
+> after the site work; start with its "Waiting on a source" list in
+> `PARKED_WORK.md`, then work by time-sensitivity. Apart
+> from the live feed (P4), nothing on the site hides content from a reader
+> without JavaScript any more: the tabs and all the card expanders (P9) are
+> native `<details>`, and no text is cut off at phone width (P10). Before
+> adding a disclosure, read `STYLE_GUIDE.md` §4. When code compares a data
+> field against a string, use the data's own constants (`STATION_STATUS` in
+> `dataApi.ts`): a component checked stations for `'ACTIVE'`, which the data
+> never uses, and rated countries with operating CCP police stations LOW.
+> A number or a claim in page text is data: derive it, or test it against
+> what it describes. Hand-typed counts ("65 cases", "21 Books", "8 Courses")
+> were all wrong, and pages advertised courses, downloads and a "network"
+> that do not exist (`docs/MODERNIZATION.md` §18, "Things the site said").
+> When a prisoner record is re-verified, `data-profile-review.test.ts`
+> fails until the person's profile page has been read against it.
+> Five of P3's seven major upgrades are done (ESLint 10, Vite 8, Vitest 5,
+> jsdom 30, lucide-react 1); TypeScript 7 waits on typescript-eslint and
+> Tailwind 4 is optional: Q22 is settled (`docs/MODERNIZATION.md` §19). Never read the clock while
+> rendering: take `now` from `useClock()` in `src/utils/ssr.ts`, because a
+> pre-rendered page is read long after it is built. **Never cite a URL you
+> have not opened**: 161 of 919 cited links led nowhere, most of them
+> plausible slugs that were never published (P11). `npm run check:links`
+> lists them.
+
 **Copy-paste this entire prompt when starting a new agent session.**
 
 ---
@@ -22,7 +100,7 @@ This is not a neutral project. It exists because real people — journalists, la
 - Has a **terminal/ASCII aesthetic** — monospace headings, box-drawing borders (`──`, `╔═╗`), terminal green (`#4afa82`) accents, square corners, dark backgrounds (`#0a0e14`, `#111820`)
 - Contains 375+ source files (100% TypeScript), 110 active React components, 3714 passing Vitest tests across 201 test files
 - **Statistics**: 12 centralized statistics (incl HK NSL arrests 386/176 convicted, UFLPA entity list 144 companies)
-- **Data**: 64 political prisoners, 46 sanctioned entities, 34 officials, 30 forced labor companies, 166+ total entries, 23 JSON data files, 34 recent news items
+- **Data**: 65 political prisoners, 46 sanctioned entities, 34 officials, 30 forced labor companies, 166+ total entries, 23 JSON data files, 34 recent news items
 - **API**: REST API via Cloudflare Workers (`api/worker.js`) with 13 dataset endpoints, CORS, rate limiting
 - **Push**: Web Push service ready (`src/services/pushService.js`) — needs VAPID key setup
 
@@ -43,7 +121,7 @@ The following has been accomplished:
 13. **Proper flags**: SVG flag components for East Turkestan and Tibet (replaced generic Lucide icons)
 14. **Agent documentation**: Organized `_agents/` folder with research/, planning/, archive/, thoughts/ subdirectories
 15. **CCP influence detection**: Centralized system in sourceLinks.js — 21 state media names + 13 domains in never-cite, 15 elevated-risk entries, 4 utility functions, 37 dedicated tests
-16. **Timeline**: 69 events from 1989-2026, all chronological gaps filled with Tier 1-2 sourced entries (includes Joshua Wong HK47 appeal dismissed, Jimmy Lai fraud conviction overturned, and first Article 23 family prosecution)
+16. **Timeline**: 69 events from 1989-2026, all chronological gaps filled with Tier 1-2 sourced entries (includes the Hong Kong 47 appeals, Jimmy Lai fraud conviction overturned, and first Article 23 family prosecution)
 17. **Simulated data cleanup**: fetchStatistics and fetchPoliticalPrisoners now derive from real JSON data. Dead feedValidator code removed. Dashboard uses honest labels. ALL 5/5 data migrations complete: PoliticalPrisoners, ForcedLaborTracker, DetentionFacilities, CCPOfficials, Timeline all read entirely from JSON.
 18. **Supabase integration**: @supabase/supabase-js client + service layer with graceful fallback. All 4 forms wired: IncidentReportForm, VolunteerSignup, NewsDigest, ContactForm. 4 tables (incident_reports, volunteer_signups, newsletter_subscribers, contact_messages) + RLS policies documented in SUPABASE_SETUP.md.
 19. **Deployment**: CLOUDFLARE_DEPLOY.md step-by-step guide. Stale pnpm-lock.yaml removed (was breaking Cloudflare Pages builds). CSP updated for *.supabase.co.
@@ -143,7 +221,6 @@ These are directives from the human owner. Follow them:
 │   ├── contexts/               # ThemeContext, LanguageContext (8 languages)
 │   ├── locales/                # i18n: en, zh-CN, zh-TW, vi, ko, ja, ug, bo
 │   └── test/                   # 201 Vitest test files (.test.ts/.test.tsx), 3714 tests
-├── backend/                    # Node.js/Express backend (NOT deployed yet)
 ├── tailwind.config.js          # Terminal color palette, animations
 ├── vite.config.js              # Build config with lazy loading
 └── public/                     # Static assets, _redirects, _headers

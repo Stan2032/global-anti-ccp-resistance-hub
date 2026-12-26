@@ -7,10 +7,10 @@
         "industry": "Apparel",
         "connection_type": "Cotton supply chain and factory labor transfer",
         "evidence": "The Australian Strategic Policy Institute's (ASPI) 'Uyghurs for Sale' report identified Nike as a beneficiary of forced labor transfer programs. The report detailed that the Qingdao Taekwang Shoes Co. Ltd. factory, a major Nike supplier, employed Uyghur workers under coercive conditions.",
-        "company_response": "Nike has stated that it does not source products from the Xinjiang Uyghur Autonomous Region (XUAR) and has conducted diligence on its suppliers in China. The company has also lobbied against the Uyghur Forced Labor Prevention Act.",
+        "company_response": "Nike has stated that it does not source products from the Xinjiang Uyghur Autonomous Region (XUAR) and has conducted diligence on its suppliers in China. In 2020 it was reported to have lobbied to weaken the Uyghur Forced Labor Prevention Act; Nike said it did not lobby against the bill.",
         "uflpa_actions": "While no specific Withhold Release Orders against Nike have been publicly announced, the company has received letters from the House Select Committee on the CCP regarding concerns about forced labor in its supply chain.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -24,7 +24,7 @@
         "company_response": "Apple has stated that they have investigated the claims and found \"no evidence of any forced labour on Apple production lines.\" They claim to conduct surprise audits of their suppliers and have a \"zero tolerance\" policy for forced labor.",
         "uflpa_actions": "The UFLPA Entity List includes companies in Apple's supply chain. Complaints have been filed with U.S. Customs and Border Protection regarding Apple's potential violations of the act.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -38,7 +38,7 @@
         "company_response": "Samsung deferred to the Responsible Business Alliance (RBA) statement, which indicated that member companies are conducting due diligence and investigations into the allegations.",
         "uflpa_actions": "No specific UFLPA enforcement actions against Samsung were found in the search results.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -61,11 +61,12 @@
       "output": {
         "company": "Volkswagen AG",
         "industry": "Automotive",
-        "connection_type": "Supply chain links to forced labor in the Uyghur Region, including a joint venture plant in Xinjiang and parts from sub-suppliers.",
+        "connection_type": "Joint venture plant in Xinjiang until 2024, and parts from sub-suppliers",
         "evidence": "The ASPI \"Uyghurs for Sale\" report identified Volkswagen as a beneficiary of forced labor transfer programs. Human Rights Watch has reported on flawed audits and links to aluminum producers in Xinjiang using coercive labor. U.S. Customs and Border Protection impounded vehicles containing a part from a supplier on the UFLPA entity list.",
-        "company_response": "Volkswagen initially commissioned an audit that found no evidence of forced labor, but the audit was criticized for its limited scope. After a sub-supplier was linked to forced labor, the company stated it would replace the part in affected vehicles. In late 2024, Volkswagen announced it would sell its stake in the controversial Xinjiang plant.",
+        "company_response": "Volkswagen commissioned an audit in 2023 that reported no signs of forced labor at the plant. Human Rights Watch called it deeply flawed. Volkswagen said a part from a banned sub-supplier had been replaced in all cars for sale. In November 2024 it said it had sold its Xinjiang operations, giving economic reasons.",
         "uflpa_actions": "In February 2024, thousands of Volkswagen Group vehicles (including Porsche, Bentley, and Audi) were impounded by U.S. Customs and Border Protection (CBP) because they contained a component from a supplier on the UFLPA Entity List.",
         "status": "Concern",
+        "last_verified": "2026-12-26",
         "source_url": "https://www.hrw.org/news/2024/05/27/volkswagen-address-uyghur-forced-labor"
       },
       "error": ""
@@ -80,7 +81,7 @@
         "company_response": "Mercedes-Benz has a public policy on human rights, has appointed a Human Rights Officer, and has stated its commitment to supply chain transparency. The company has also announced a partnership with Yunnan Aluminum for \"low-carbon\" aluminum, which they claim will involve increased transparency. No specific public response to the ECCHR complaint has been found.",
         "uflpa_actions": "No specific UFLPA enforcement actions against Mercedes-Benz have been found. However, the Senate Finance Committee is investigating the auto industry's links to forced labor in Xinjiang.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -94,7 +95,7 @@
         "company_response": "In 2020, H&M expressed concern over reports of forced labor in Xinjiang, leading to a boycott in China. The company stated it prohibits forced labor and ended its relationship with a Chinese yarn producer accused of using forced labor. H&M maintains its commitment to China while working on supply chain transparency.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -122,7 +123,7 @@
         "company_response": "Uniqlo's CEO and official company statements assert that the company does not use cotton from Xinjiang and that no Uniqlo products are manufactured in the region. The company also stated it had no business relationship with the two factories linked to it in the ASPI report.",
         "uflpa_actions": "A shipment of Uniqlo shirts was seized by U.S. Customs and Border Protection (CBP) in 2021 under a Withhold Release Order (WRO) related to cotton from the Xinjiang Production and Construction Corps (XPCC), a precursor to the more comprehensive UFLPA.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -132,11 +133,11 @@
         "company": "Gap Inc.",
         "industry": "Apparel",
         "connection_type": "Cotton supply chain and factory labor transfer.",
-        "evidence": "Jewish World Watch and the ASPI \"Uyghurs for Sale\" report link Gap to Uyghur forced labor through suppliers such as Youngor Textile Holdings and Qingdao Jifa Group.",
+        "evidence": "ASPI's 'Uyghurs for Sale' report names Gap as one of 82 brands potentially linked to transferred Uyghur workers. It lists Gap as a reported customer of Youngor's Xinjiang company and of Qingdao Jifa.",
         "company_response": "Gap Inc. has stated that they do not source any garments from the XUAR region and have strict policies against the use of involuntary labor. They are taking steps to better understand how their global supply chain may be indirectly impacted.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://jww.org/uyghurs-china-forced-labor-companies/?companyname=Gap"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -150,7 +151,7 @@
         "company_response": "Adidas has stated it does not have a direct contractual relationship with any supplier in Xinjiang and had no active relationship with Hao Yuanpeng Clothing Co. Ltd. The company has published modern slavery statements and supplier lists to increase transparency.",
         "uflpa_actions": "The US House Select Committee on the CCP sent a letter to Adidas in May 2023 requesting information on their UFLPA compliance.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale/"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -164,7 +165,7 @@
         "company_response": "Puma denies direct or indirect relationships with Xinjiang manufacturers and states its supplier, Huafu, has assured them no forced labor is used in the facilities that supply Puma's suppliers.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -188,10 +189,11 @@
         "company": "Temu (Pinduoduo Inc.)",
         "industry": "Retail",
         "connection_type": "High risk of products made with forced labor in its supply chain due to a lack of audits and a business model that exploits the de minimis loophole to avoid UFLPA scrutiny.",
-        "evidence": "The U.S. House Select Committee on the CCP's interim report, 'Fast Fashion and the Uyghur Genocide,' states that Temu has no system to ensure UFLPA compliance and does not prohibit sales from the Xinjiang region. The ASPI 'Uyghurs for Sale' report, while not naming Temu, details the broader context of forced labor in Chinese supply chains.",
+        "evidence": "A 2023 interim report by the US House Select Committee on the CCP found that Temu had no system to ensure its goods comply with the UFLPA, conducted no audits, and did not expressly ban sellers from offering goods from Xinjiang.",
         "company_response": "According to the U.S. House Select Committee on the CCP, Temu claims the UFLPA does not directly apply to its activities as an online platform operator and relies on its suppliers' boilerplate terms and conditions that prohibit forced labor.",
         "uflpa_actions": "None",
         "status": "Concern",
+        "last_verified": "2026-12-26",
         "source_url": "https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/fast-fashion-and-the-uyghur-genocide-interim-findings.pdf"
       },
       "error": ""
@@ -203,7 +205,7 @@
         "industry": "Retail",
         "connection_type": "Supply chain links to factories using forced labor for private label products and Amazon devices.",
         "evidence": "Reports from the Tech Transparency Project and the Australian Strategic Policy Institute (ASPI) have identified several Amazon suppliers with links to Uyghur forced labor. These include Luxshare Precision Industry, AcBel Polytech, Lens Technology, GoerTek, and Hefei BOE Optoelectronics.",
-        "company_response": "Amazon has not issued a public statement in response to the specific allegations, and the Business & Human Rights Resource Centre notes that Amazon did not respond to their inquiries regarding the Uyghur Forced Labor Prevention Act (UFLPA).",
+        "company_response": "Amazon says it prohibits forced labor in its supply chain and does not tolerate suppliers that exploit workers.",
         "uflpa_actions": "No specific UFLPA enforcement actions taken directly against Amazon have been publicly disclosed.",
         "status": "Concern",
         "source_url": "https://www.techtransparencyproject.org/articles/amazon-suppliers-tied-forced-labor-xinjiang"
@@ -216,11 +218,12 @@
         "company": "Walmart Inc.",
         "industry": "Retail",
         "connection_type": "Supply chain links to Xinjiang, including apparel and seafood.",
-        "evidence": "Reports from the Business & Human Rights Resource Centre and an investigation by the Canadian Ombudsperson for Responsible Enterprise (CORE) allege connections to forced labor in Walmart's supply chain. While the ASPI 'Uyghurs for Sale' report does not explicitly name Walmart, it details the broader issue of forced labor in supply chains of major retailers.",
-        "company_response": "Walmart has stated that its investigation into Uyghur forced labor in its supply chain is ongoing. The company asserts a zero-tolerance policy for human rights abuses and expects its suppliers to adhere to the same standards, but has not provided a specific response to the allegations.",
+        "evidence": "ASPI's 'Uyghurs for Sale' report does not count Walmart among its 82 brands, but its appendix lists Walmart as a reported customer of two clothing groups with factories in Xinjiang, Jiangsu Guotai Guosheng and Qingdao Jifa. In 2023 the Outlaw Ocean Project named Walmart among retailers that received seafood from Chinese plants using Uyghur labor.",
+        "company_response": "Walmart's human rights statement says it expects suppliers, including seafood suppliers, to meet its standards on the ethical treatment of workers.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.business-humanrights.org/en/latest-news/walmart-response-to-uyghur-forced-labour-migrant-worker-abuse-in-seafood-supply-chains/"
+        "last_verified": "2026-12-26",
+        "source_url": "https://www.theoutlawocean.com/investigations/china-the-superpower-of-seafood/discussion/stakeholders/walmart"
       },
       "error": ""
     },
@@ -229,26 +232,27 @@
       "output": {
         "company": "Costco Wholesale Corporation",
         "industry": "Retail",
-        "connection_type": "Apparel and electronics supply chains",
-        "evidence": "Investigative journalism by NBC News revealed Costco sold baby pajamas made by Hetian Taida, a company sanctioned for using forced labor. A letter from the Congressional-Executive Commission on China (CECC) raised concerns about Costco selling products from Hikvision and Dahua, companies implicated in human rights abuses in Xinjiang. Reports from ASPI and the Helena Kennedy Centre also link Costco to forced labor in the region.",
+        "connection_type": "Apparel supply chain",
+        "evidence": "The Congressional-Executive Commission on China listed Costco as a customer of Hetian Taida Apparel, a Xinjiang company reported to use forced labor. ASPI's 'Uyghurs for Sale' report also lists Costco as a reported customer of Jiangsu Guotai Guosheng, a clothing group with a factory in Xinjiang.",
         "company_response": "Costco stated they believed the pajamas were made in a different factory from the one subject to a CBP detention order. The CEO did not explicitly deny forced labor accusations in a 2021 shareholder meeting.",
-        "uflpa_actions": "None",
+        "uflpa_actions": "Hetian Taida Apparel was put on the UFLPA Entity List in June 2022.",
         "status": "Concern",
-        "source_url": "https://www.nbcnews.com/news/world/company-making-costco-baby-pajamas-flagged-forced-labor-n1063626"
+        "source_url": "https://www.cecc.gov/sites/evo-subsites/www.cecc.gov/files/CBP%20Attachment.pdf"
       },
       "error": ""
     },
     {
       "input": "Target",
       "output": {
-        "company": "Target Corporation",
+        "company": "Target Australia",
         "industry": "Retail",
         "connection_type": "Cotton supply chain",
-        "evidence": "Target Australia sourced cotton from a mill owned by Huafu Fashion Co in Xinjiang. A worker at a Huafu mill reported being part of a secret training program to remove extremist thoughts. (Source: ABC News, Four Corners)",
-        "company_response": "Target Australia stated it was conducting a review of the situation and later stopped sourcing cotton from Xinjiang.",
-        "uflpa_actions": "None",
+        "evidence": "ABC Four Corners reported in 2019 that a direct supplier of Target Australia used cotton yarn from a Xinjiang mill owned by Huafu Fashion. Target Australia is a separate company from Target Corporation in the United States.",
+        "company_response": "Target Australia reviewed its supply chain and in October 2019 stopped buying cotton from Xinjiang.",
+        "uflpa_actions": "Huafu Fashion was added to the UFLPA Entity List in January 2025.",
         "status": "Improving",
-        "source_url": "https://www.abc.net.au/news/2019-07-15/uyghur-forced-labour-xinjiang-china/11298750"
+        "last_verified": "2026-12-26",
+        "source_url": "https://www.abc.net.au/news/target-cotton-on-drop-suppliers-after-four-corners-investigation/11607518"
       },
       "error": ""
     },
@@ -262,7 +266,7 @@
         "company_response": "Dell stated it would investigate the findings of the ASPI report and has referred to its Supplier Principles, which prohibit forced labor.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale/"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -276,7 +280,7 @@
         "company_response": "HP issued a statement in October 2022 to the Business & Human Rights Resource Centre, stating its commitment to respecting human rights and prohibiting involuntary labor. The statement did not directly address the specific allegations in the ASPI report.",
         "uflpa_actions": "Two alleged HP suppliers, Hefei Bitland Information Technology and Sichuan Jingweida Technology Group, are on the UFLPA Entity List, indicating they are entities the U.S. government has identified as being involved in forced labor.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -290,7 +294,7 @@
         "company_response": "Sony has issued a statement expressing its commitment to human rights and its supplier code of conduct, which prohibits forced labor. The company has stated that it will take countermeasures against suppliers found in major violation, including termination of business. Sony is also a member of the Responsible Business Alliance (RBA) and is working with stakeholders to address the issue.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale/"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -304,7 +308,7 @@
         "company_response": "Panasonic has stated it has no direct contractual relationship with the implicated suppliers but cannot rule out connections further down the supply chain. The company acknowledged its participation in \"poverty alleviation\" programs, framing it as a social contribution initiative.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -313,12 +317,13 @@
       "output": {
         "company": "Sharp Corporation",
         "industry": "Electronics",
-        "connection_type": "Supply chain connection to a supplier (O-Film) that has participated in Uyghur forced labor transfer programs.",
-        "evidence": "Sharp is listed as a customer of O-Film Technology Co. Ltd. in the Australian Strategic Policy Institute (ASPI) report \"Uyghurs for Sale.\" O-Film has been identified as a company that uses Uyghur forced labor.",
+        "connection_type": "Supply chain links to factories that took in transferred Uyghur workers",
+        "evidence": "ASPI's 'Uyghurs for Sale' report lists Sharp as a customer of Sichuan Mianyang Jingweida Technology and of Foxconn, both reported to have taken in workers transferred from Xinjiang.",
         "company_response": "No public response found",
-        "uflpa_actions": "None",
+        "uflpa_actions": "Sichuan Jingweida was added to the UFLPA Entity List in December 2023.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "last_verified": "2026-12-26",
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -332,7 +337,7 @@
         "company_response": "Huawei has a group-wide policy against modern slavery and states that it audits its suppliers. The company has also publicly stated that it does not condone the use of its technologies to discriminate against or oppress members of any community.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -342,11 +347,11 @@
         "company": "Xiaomi Corp.",
         "industry": "Electronics",
         "connection_type": "Supply chain links to factories using forced labor transfers of Uyghur workers.",
-        "evidence": "Listed in the Australian Strategic Policy Institute (ASPI) 'Uyghurs for Sale' report as one of 82 companies potentially benefiting from Uyghur forced labor. The report indicates that some brands are linked with multiple factories, but does not specify which factories are linked to Xiaomi.",
+        "evidence": "ASPI's 'Uyghurs for Sale' report names Xiaomi as one of 82 brands potentially linked to transferred Uyghur workers. It lists Xiaomi as a partner of O-Film Technology and a customer of Foxconn.",
         "company_response": "No public response found directly addressing the allegations in the ASPI report. The company's ESG and sustainability reports provide general statements on supply chain management and human rights but do not offer specific details regarding the forced labor accusations.",
         "uflpa_actions": "None. Xiaomi is not on the UFLPA Entity List as of the latest update.",
         "status": "Concern",
-        "source_url": "https://www.aspi.org.au/report/uyghurs-sale"
+        "source_url": "https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25"
       },
       "error": ""
     },
@@ -358,7 +363,7 @@
         "connection_type": "Factory labor transfer",
         "evidence": "The Intercept and the Australian Strategic Policy Institute (ASPI) reported that Lenovo is a customer of Hefei Bitland Information Technology, a manufacturer that has participated in a state-sponsored labor transfer program of Uyghur workers. The ASPI report, 'Uyghurs for Sale,' identified Lenovo as one of the companies benefiting from this program.",
         "company_response": "Lenovo has not made a specific public statement addressing the allegations concerning Hefei Bitland. The company has a general Anti-Slavery and Human Trafficking Statement that outlines its commitment to human rights and ethical sourcing, but it does not mention the specific issue of Uyghur forced labor.",
-        "uflpa_actions": "Hefei Bitland was added to the U.S. Commerce Department's Entity List in July 2020. No specific UFLPA enforcement actions against Lenovo itself have been publicly documented.",
+        "uflpa_actions": "Hefei Bitland was put on the US Commerce Department's Entity List in July 2020 and on the UFLPA Entity List in June 2022.",
         "status": "Concern",
         "source_url": "https://theintercept.com/2020/08/21/school-laptops-lenovo-chromebooks-china-uyghur/"
       },
@@ -372,7 +377,7 @@
         "connection_type": "Sugar supply chain",
         "evidence": "A report from the Congressional-Executive Commission on China (CECC) states that COFCO Tunhe, a company that has supplied sugar to Coca-Cola, has been linked to forced labor in Xinjiang. Multiple news outlets have also reported that Coca-Cola lobbied against the Uyghur Forced Labor Prevention Act.",
         "company_response": "Coca-Cola has stated that it \"strictly prohibits any type of forced labor in our supply chain\" and that its supplier, COFCO Tunhe, \"successfully completed an audit in 2019.\"",
-        "uflpa_actions": "None",
+        "uflpa_actions": "COFCO Sugar Holdings was added to the UFLPA Entity List in December 2023.",
         "status": "Concern",
         "source_url": "https://www.cecc.gov/sites/evo-subsites/www.cecc.gov/files/CBP%20Attachment.pdf"
       },
@@ -383,12 +388,13 @@
       "output": {
         "company": "PepsiCo, Inc.",
         "industry": "Food & Beverage",
-        "connection_type": "Supply chain links to Chenguang Biotech, a company sanctioned under the UFLPA for using forced labor.",
-        "evidence": "Jewish World Watch and Table.Media have reported on PepsiCo's supply chain links to Xinjiang. A key supplier, Chenguang Biotech, was added to the UFLPA Entity List by the U.S. Department of Homeland Security.",
-        "company_response": "No specific public response addressing the allegations was found. The company's 'Modern Slavery & Human Trafficking Statement' was inaccessible during the research.",
-        "uflpa_actions": "Chenguang Biotech Group Co., Ltd. and its subsidiary were added to the UFLPA Entity List on August 1, 2023, effectively banning the importation of their products into the United States.",
+        "connection_type": "Reported indirect links to farm products from Xinjiang",
+        "evidence": "A December 2024 report by researchers Adrian Zenz and I-Lin Lin named PepsiCo among Western companies whose supply chains connect to farm products from Xinjiang, often through intermediaries, Radio Free Asia reported.",
+        "company_response": "No public response found.",
+        "uflpa_actions": "Chenguang Biotech, a pepper and plant extract maker named in the same report, has been on the UFLPA Entity List since August 2023.",
         "status": "Concern",
-        "source_url": "https://www.dhs.gov/archive/news/2023/08/01/dhs-announces-two-additional-prc-based-companies-result-forced-labor-enforcement"
+        "last_verified": "2026-12-26",
+        "source_url": "https://rfa.org/english/uyghur/2024/12/19/uyghur-coerced-land-use-transfers-report/"
       },
       "error": ""
     },
@@ -397,12 +403,13 @@
       "output": {
         "company": "Nestlé S.A.",
         "industry": "Food & Beverage",
-        "connection_type": "Indirect supply chain links to agricultural products (tomatoes) from Xinjiang.",
-        "evidence": "The company is named in the Victims of Communism Memorial Foundation report, 'Forced Labor, Coercive Land-Use Transfers, and Forced Assimilation in Xinjiang’s Agricultural Production,' as having indirect supply chain links to Xinjiang. Radio Free Asia also reported on these findings.",
-        "company_response": "No public response found regarding the specific allegations in the Victims of Communism Memorial Foundation report.",
+        "connection_type": "Reported indirect links to farm products from Xinjiang",
+        "evidence": "A December 2024 report by researchers Adrian Zenz and I-Lin Lin named Nestlé among Western companies whose supply chains connect to farm products from Xinjiang, often through intermediaries, Radio Free Asia reported.",
+        "company_response": "No public response found.",
         "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://victimsofcommunism.org/forced-labor-coercive-land-use-transfers-and-forced-assimilation-in-xinjiangs-agricultural-production/"
+        "last_verified": "2026-12-26",
+        "source_url": "https://rfa.org/english/uyghur/2024/12/19/uyghur-coerced-land-use-transfers-report/"
       },
       "error": ""
     },
@@ -411,12 +418,13 @@
       "output": {
         "company": "General Motors Company",
         "industry": "Automotive",
-        "connection_type": "Supply chain links for steel, aluminum, and other automotive components from companies in the Uyghur Region and those participating in labor transfer programs.",
-        "evidence": "Evidence from Human Rights Watch, the Australian Strategic Policy Institute (ASPI), and Sheffield Hallam University implicates General Motors. The Sheffield Hallam University report specifically names suppliers like Baowu Steel, Xinjiang Nonferrous Metals Group, Jingwei Group, and CATL as having connections to both General Motors and forced labor in the Uyghur Region.",
-        "company_response": "General Motors has issued general statements about its commitment to a forced-labor-free supply chain and its due diligence processes. However, reports indicate that the company has not provided specific details about its supply chain mapping or its Chinese joint ventures in response to direct inquiries.",
-        "uflpa_actions": "No specific Withhold Release Orders or Findings from U.S. Customs and Border Protection directly name General Motors or its key suppliers. However, the company is at high risk of UFLPA violations due to its supply chain connections to the Uyghur Region.",
+        "connection_type": "Risk of forced labor in aluminum and other car parts",
+        "evidence": "Human Rights Watch's 2024 report on aluminum named General Motors among carmakers exposed to forced labor in Xinjiang. Sheffield Hallam University found every major car brand, including GM, at high risk. ASPI lists GM as a partner of O-Film Technology.",
+        "company_response": "GM told Human Rights Watch it is committed to due diligence on forced labor. It did not answer questions about its Chinese joint ventures, supply chain mapping or where its aluminum comes from.",
+        "uflpa_actions": "None",
         "status": "Concern",
-        "source_url": "https://www.shuforcedlabour.org/drivingforce"
+        "last_verified": "2026-12-26",
+        "source_url": "https://www.hrw.org/report/2024/02/01/asleep-wheel/car-companies-complicity-forced-labor-china"
       },
       "error": ""
     }

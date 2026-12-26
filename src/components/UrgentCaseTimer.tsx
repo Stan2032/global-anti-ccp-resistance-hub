@@ -9,6 +9,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { Clock, MapPin, Cake, Calendar } from 'lucide-react';
 import { calculateAge } from '../utils/dateUtils';
 import { logger } from '../utils/logger';
+import { useClock } from '../utils/ssr';
 
 const formatDetentionDate = (dateStr: string) => {
   const date = new Date(dateStr + 'T00:00:00');
@@ -16,6 +17,7 @@ const formatDetentionDate = (dateStr: string) => {
 };
 
 const UrgentCaseTimer = ({ compact = false }) => {
+  const { now } = useClock();
   const [timers, setTimers] = useState<Record<string, { years: number; days: number; hours: number; minutes: number; seconds: number; totalDays: number }>>({});
 
   const urgentCases = useMemo(() => [
@@ -25,7 +27,7 @@ const UrgentCaseTimer = ({ compact = false }) => {
       chinese: '黎智英',
       status: 'SENTENCED - 20 YEARS',
       statusColor: 'red',
-      detentionDate: '2020-12-03',
+      detentionDate: '2020-12-31', // on bail 23-31 December 2020; held continuously since
       birthDate: 'December 8, 1947',
       location: 'Stanley Prison, Hong Kong',
       description: 'Media tycoon and founder of Apple Daily. Convicted Dec 15, 2025. Sentenced to 20 years on Feb 9, 2026.',
@@ -51,10 +53,10 @@ const UrgentCaseTimer = ({ compact = false }) => {
       chinese: '邹幸彤',
       status: 'IMPRISONED',
       statusColor: 'red',
-      detentionDate: '2021-06-04',
-      birthDate: 'November 7, 1986',
+      detentionDate: '2021-09-08', // bailed on 2021-08-05; held continuously since this arrest
+      birthDate: '1985',
       location: 'Hong Kong',
-      description: 'Human rights lawyer and Tiananmen vigil organizer. Multiple sentences totaling over 6 years.',
+      description: 'Human rights lawyer and Tiananmen vigil organizer. Sentenced to 7 years 3 months on Sep 11, 2026.',
       image: 'user',
       actionUrl: '/prisoners'
     },
@@ -67,7 +69,7 @@ const UrgentCaseTimer = ({ compact = false }) => {
       detentionDate: '1995-05-17',
       birthDate: 'April 25, 1989',
       location: 'Unknown, China',
-      description: 'Recognized as 11th Panchen Lama by Dalai Lama at age 6. Disappeared 3 days later. Longest-held political prisoner.',
+      description: 'Recognized as 11th Panchen Lama by Dalai Lama at age 6. Disappeared 3 days later. One of the world\'s longest-held prisoners of conscience.',
       image: 'user',
       actionUrl: '/prisoners'
     }
@@ -112,8 +114,6 @@ const UrgentCaseTimer = ({ compact = false }) => {
         
         {urgentCases.slice(0, 3).map(prisoner => {
           const timer = timers[prisoner.id];
-          if (!timer) return null;
-          
           return (
             <div key={prisoner.id} className="bg-[#0a0e14]/50 p-3 border border-[#1c2a35]">
               <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
@@ -127,18 +127,25 @@ const UrgentCaseTimer = ({ compact = false }) => {
                   {prisoner.status}
                 </span>
               </div>
-              <div className="mt-2 font-mono text-lg" role="timer" aria-label={`${prisoner.name} detained ${timer.years} years, ${timer.days} days`}>
-                <span className="text-red-400">{timer.years}</span>
-                <span className="text-slate-500 text-sm">y </span>
-                <span className="text-red-400">{timer.days}</span>
-                <span className="text-slate-500 text-sm">d </span>
-                <span className="text-red-400">{timer.hours}</span>
-                <span className="text-slate-500 text-sm">h </span>
-                <span className="text-red-400">{timer.minutes}</span>
-                <span className="text-slate-500 text-sm">m </span>
-                <span className="text-red-400">{timer.seconds}</span>
-                <span className="text-slate-500 text-sm">s</span>
-              </div>
+              {/* The counter needs JavaScript. Until it runs, say when it started. */}
+              {timer ? (
+                <div className="mt-2 font-mono text-lg" role="timer" aria-label={`${prisoner.name} detained ${timer.years} years, ${timer.days} days`}>
+                  <span className="text-red-400">{timer.years}</span>
+                  <span className="text-slate-500 text-sm">y </span>
+                  <span className="text-red-400">{timer.days}</span>
+                  <span className="text-slate-500 text-sm">d </span>
+                  <span className="text-red-400">{timer.hours}</span>
+                  <span className="text-slate-500 text-sm">h </span>
+                  <span className="text-red-400">{timer.minutes}</span>
+                  <span className="text-slate-500 text-sm">m </span>
+                  <span className="text-red-400">{timer.seconds}</span>
+                  <span className="text-slate-500 text-sm">s</span>
+                </div>
+              ) : (
+                <p className="mt-2 text-sm text-slate-300">
+                  Detained since {formatDetentionDate(prisoner.detentionDate)}
+                </p>
+              )}
             </div>
           );
         })}
@@ -218,7 +225,7 @@ const UrgentCaseTimer = ({ compact = false }) => {
                 </div>
                 <div className="flex items-center gap-2 text-slate-400">
                   <Cake className="w-4 h-4" />
-                  <span>Age: {calculateAge(prisoner.birthDate)}</span>
+                  <span>Age: {calculateAge(prisoner.birthDate, undefined, now)}</span>
                 </div>
               </div>
 

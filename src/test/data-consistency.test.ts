@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeAll } from 'vitest';
-import { readFileSync } from 'fs';
+import { readFileSync, readdirSync } from 'fs';
 import { resolve } from 'path';
 
 /** Timeline event from timeline_events.json */
@@ -26,7 +26,6 @@ interface PrisonerOutput {
   health_status: string;
   location: string;
   confidence: string;
-  verification_note?: string;
   last_verified?: string;
   international_response?: string;
 }
@@ -40,6 +39,14 @@ interface PrisonerEntry {
 interface PrisonerData {
   results: PrisonerEntry[];
 }
+
+/**
+ * What each prisoner record was last checked against, by name. Kept out of
+ * src/data so that readers do not download it with the records.
+ */
+const verificationNotes = JSON.parse(
+  readFileSync(resolve(__dirname, '../../docs/prisoner-verification-notes.json'), 'utf-8'),
+) as Record<string, string>;
 
 /** Official output from sanctioned_officials_research.json */
 interface OfficialOutput {
@@ -259,7 +266,7 @@ describe('Critical date consistency across data files', () => {
       expect(tohti.output.sentence).toMatch(/September 23, 2014/);
     });
 
-    it('Gao Zhisheng last seen August 13, 2017', () => {
+    it('Gao Zhisheng disappeared on August 13, 2017', () => {
       const gao = prisoners.results.find((r: PrisonerEntry) => r.output.prisoner_name === 'Gao Zhisheng')!;
       expect(gao).toBeDefined();
       expect(gao.output.latest_news).toMatch(/August 13, 2017/);
@@ -304,15 +311,11 @@ describe('Critical date consistency across data files', () => {
       expect(ea.output.sentence).toMatch(/15 years/);
     });
 
-    it('all prisoners with verification_note also have last_verified dates', () => {
-      for (const r of prisoners.results) {
-        if (r.output.verification_note) {
-          expect(
-            r.output.last_verified,
-            `${r.output.prisoner_name} has verification_note but no last_verified`
-          ).toBeDefined();
-        }
-      }
+    it('every verification note belongs to a record with a last_verified date', () => {
+      const verified = prisoners.results
+        .filter((r: PrisonerEntry) => r.output.last_verified)
+        .map((r: PrisonerEntry) => r.output.prisoner_name);
+      expect(Object.keys(verificationNotes).filter(name => !verified.includes(name))).toEqual([]);
     });
 
     it('at least 24 prisoners have been verified', () => {
@@ -429,7 +432,13 @@ describe('Critical date consistency across data files', () => {
       expect(yw.output.sentence).toMatch(/First sentence/);
       expect(yw.output.sentence).toMatch(/Second sentence/);
       expect(yw.output.sentence).toMatch(/October 29, 2024/);
-      expect(yw.output.status).toBe('DETAINED');
+      // Released 13 April 2026 from Zhenjiang Prison after serving the second
+      // sentence in full — confirmed by Front Line Defenders and by Amnesty
+      // International (ASA 17/1264/2026). This assertion read DETAINED for five
+      // months after he walked out, which is why it is pinned to the release
+      // date now rather than to a status that keeps going stale.
+      expect(yw.output.status).toBe('RELEASED');
+      expect(yw.output.latest_news).toMatch(/April 13, 2026/);
     });
 
     it('Ding Jiaxi sentenced April 10, 2023, 12 years', () => {
@@ -568,18 +577,20 @@ describe('Critical date consistency across data files', () => {
       expect(eh.output.latest_news).toMatch(/Chinese Super League/);
     });
 
-    it('Xin Ruoyu disappeared Aug 23, 2024 for Christian worship app', () => {
+    // CECC, Hudson and Church in Chains date it to late July. August 23 was the
+    // day a source told ChinaAid, a month into the detention.
+    it('Xin Ruoyu disappeared late July 2024 for Christian worship app', () => {
       const xr = prisoners.results.find((r: PrisonerEntry) => r.output.prisoner_name === 'Xin Ruoyu')!;
       expect(xr).toBeDefined();
       expect(xr.output.status).toBe('DISAPPEARED');
-      expect(xr.output.sentence).toMatch(/August 23, 2024/);
+      expect(xr.output.sentence).toMatch(/late July 2024/);
       expect(xr.output.sentence).toMatch(/Song of Songs/);
-      expect(xr.output.verification_note).toMatch(/VERIFIED/);
+      expect(verificationNotes['Xin Ruoyu']).toMatch(/VERIFIED/);
     });
 
-    it('all prisoners with last_verified also have verification_note', () => {
+    it('prisoners with last_verified also have a verification note', () => {
       const withVerified = prisoners.results.filter((r: PrisonerEntry) => r.output.last_verified);
-      const withNote = withVerified.filter((r: PrisonerEntry) => r.output.verification_note);
+      const withNote = withVerified.filter((r: PrisonerEntry) => verificationNotes[r.output.prisoner_name]);
       expect(withNote.length).toBeGreaterThanOrEqual(55);
     });
   });
@@ -632,5 +643,55 @@ describe('Critical date consistency across data files', () => {
         }
       }
     });
+  });
+});
+
+/**
+ * Some components list prisoners by hand, with their own status label. The
+ * Tibet section called Rinchen Tsultrim imprisoned for almost three years
+ * after his release, while his record said RELEASED.
+ */
+const HELD = new Set(['DETAINED', 'IMPRISONED', 'SENTENCED', 'LIFE SENTENCE']);
+const sameThing = (a: string, b: string) => a === b || (HELD.has(a) && HELD.has(b));
+
+describe('Prisoner statuses written in components', () => {
+  it('agree with the prisoner records', () => {
+    const records = (JSON.parse(readFileSync(resolve(__dirname, '../data/political_prisoners_research.json'), 'utf-8')) as { results: PrisonerEntry[] }).results.map(r => r.output);
+    const dir = resolve(__dirname, '../components');
+    let checked = 0;
+    const wrong: string[] = [];
+    for (const file of readdirSync(dir).filter(f => f.endsWith('.tsx'))) {
+      for (const line of readFileSync(resolve(dir, file), 'utf-8').split('\n')) {
+        const entry = /name: '([^']+)', status: '([^']+)'/.exec(line);
+        const record = entry && records.find(r => r.prisoner_name === entry[1]);
+        if (!entry || !record) continue;
+        checked++;
+        if (!sameThing(entry[2], record.status)) {
+          wrong.push(`${file}: ${entry[1]} is "${entry[2]}", but the record says ${record.status}`);
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(3);
+    expect(wrong).toEqual([]);
+  });
+});
+
+/**
+ * The legal case tracker showed Zhang Zhan as "Released" for over a year
+ * after she was jailed again, because the case covered only her first
+ * sentence.
+ */
+describe('Legal cases marked as released', () => {
+  it('name nobody whose prisoner record says they are held', () => {
+    const load = (file: string) => JSON.parse(readFileSync(resolve(__dirname, '../data', file), 'utf-8'));
+    const held = (load('political_prisoners_research.json') as { results: PrisonerEntry[] }).results
+      .filter(r => HELD.has(r.output.status) || r.output.status === 'DISAPPEARED')
+      .map(r => r.output.prisoner_name);
+    expect(held).toContain('Zhang Zhan');
+    const cases = (load('legal_cases_research.json') as { results: { output: { defendant: string; status: string } }[] }).results;
+    const wrong = cases
+      .filter(c => c.output.status === 'RELEASED' && held.some(name => c.output.defendant.includes(name)))
+      .map(c => c.output.defendant);
+    expect(wrong).toEqual([]);
   });
 });

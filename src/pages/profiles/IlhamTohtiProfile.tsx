@@ -4,14 +4,27 @@
  *
  * @module IlhamTohtiProfile
  */
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { calculateAge } from '../../utils/dateUtils';
+import { calculateAge, daysSince } from '../../utils/dateUtils';
+import { useClock } from '../../utils/ssr';
 import GlobalDisclaimer from '../../components/ui/GlobalDisclaimer';
+import { DisclosureSection } from '../../components/DisclosureSection';
+import { ProfileTimeline } from '../../components/ProfileTimeline';
 import {
-  User, Calendar, MapPin, Scale, AlertTriangle, ExternalLink,
-  ChevronDown, ChevronUp, Globe, FileText, BookOpen, Clock,
-  ArrowLeft, Shield, Award, Heart, GraduationCap
+  MapPin,
+  Scale,
+  AlertTriangle,
+  ExternalLink,
+  ChevronDown,
+  Globe,
+  FileText,
+  Clock,
+  ArrowLeft,
+  Shield,
+  Award,
+  Heart,
+  GraduationCap,
 } from 'lucide-react';
 
 // ─── DATA ──────────────────────────────────────────────────────────
@@ -24,7 +37,6 @@ const PROFILE = {
   name: 'Ilham Tohti',
   chineseName: '伊力哈木·土赫提',
   birthDate: 'October 25, 1969',
-  birthPlace: 'Artush, Xinjiang, China',
   nationality: 'Chinese (Uyghur)',
   status: 'IMPRISONED',
   currentLocation: 'Urumqi No. 1 Prison, Xinjiang (reported)',
@@ -37,15 +49,17 @@ const TIMELINE = [
     date: '1969-10-25',
     year: '1969',
     title: 'Born in Artush, Xinjiang',
-    detail: 'Born into a Uyghur family in Artush (Atush), a city in the Kizilsu Kirghiz Autonomous Prefecture of Xinjiang. Grew up during the Cultural Revolution, which shaped his understanding of ethnic tensions in China.',
+    detail: 'Born into a Uyghur family in Artush (Atush), Xinjiang. His father died when he was two, and his mother raised four children while working several jobs.',
     category: 'life',
+    source: 'https://www.aljazeera.com/news/2019/12/18/jailed-uighur-economist-ilham-tohti-receives-sakharov-prize',
   },
   {
     date: '1985',
     year: '1985',
     title: 'Began university studies',
-    detail: 'Studied at Northeast Normal University in Changchun, Jilin province, earning a bachelor\'s degree. Later completed a master\'s degree at Minzu University of China (Central University for Nationalities) in Beijing.',
+    detail: 'Began university in northern China at 15, and later completed a master\'s degree at Minzu University of China (Central University for Nationalities) in Beijing.',
     category: 'academic',
+    source: 'https://www.aljazeera.com/news/2019/12/18/jailed-uighur-economist-ilham-tohti-receives-sakharov-prize',
   },
   {
     date: '1994',
@@ -67,31 +81,33 @@ const TIMELINE = [
     date: '2008',
     year: '2008',
     title: 'Uighurbiz.net shut down by authorities',
-    detail: 'Chinese authorities shut down the website. Tohti was briefly detained and questioned. The site was later allowed to reopen, but was repeatedly censored and disrupted.',
+    detail: 'Chinese authorities shut down the website. It returned, but was closed again several times and was finally forced offline around the time of his arrest in 2014.',
     category: 'legal',
+    source: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence',
   },
   {
     date: '2009-07',
     year: '2009',
     title: 'Detained after Ürümqi riots',
-    detail: 'Following the July 2009 Ürümqi riots that killed nearly 200 people, Tohti was detained for several weeks. He had actually warned beforehand that ethnic tensions could lead to violence if authorities didn\'t address Uyghur grievances. He was released after international pressure, but remained under constant surveillance.',
+    detail: 'After the July 2009 Ürümqi unrest, Tohti posted information about Uyghurs who had been arrested, killed, or disappeared. He was taken into custody for several weeks. In the following years he was periodically put under house arrest.',
+    category: 'legal',
+    source: 'https://www.martinennalsaward.org/hrd/ilham-tohti/',
+  },
+  {
+    date: '2013-02-02',
+    year: '2013',
+    title: 'Stopped at the airport, fellowship blocked',
+    detail: 'Security officials at Beijing Capital Airport stopped Tohti from flying to the United States, where he was due to spend a year at Indiana University. His daughter Jewher left without him. They have not met in person since.',
     category: 'legal',
     source: 'https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment',
   },
   {
-    date: '2013-02',
-    year: '2013',
-    title: 'Passport confiscated, fellowship blocked',
-    detail: 'Authorities confiscated Tohti\'s passport and prevented him from traveling to Indiana University for a visiting fellowship. He was detained at Beijing Capital Airport with his daughter Jewher, who was allowed to board the plane alone. It was the last time they saw each other.',
-    category: 'legal',
-    source: 'https://pen.org/10-years-of-injustice-ilham-tohtis-daughter-on-his-lifelong-advocacy/',
-  },
-  {
     date: '2013-11',
     year: '2013',
-    title: 'Placed under house arrest',
-    detail: 'Placed under de facto house arrest in Beijing. Police guards stationed outside his apartment. Students visiting him were questioned and intimidated. Despite this, he continued to write and teach.',
+    title: 'Surveillance and house arrest',
+    detail: 'Tohti lived under regular surveillance, questioning, and periods of house arrest in Beijing. He publicly questioned the official account of an October 2013 attack in Tiananmen Square that was blamed on Uyghurs.',
     category: 'legal',
+    source: 'https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment',
   },
   {
     date: '2014-01-15',
@@ -100,6 +116,14 @@ const TIMELINE = [
     detail: 'Police raided his home at dawn, taking Tohti away in front of his wife and young children. He was transported to Urumqi, over 2,500 km away, and held incommunicado for months. Authorities denied his family access and refused to confirm his location. Seven of his students were also arrested.',
     category: 'legal',
     source: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence',
+  },
+  {
+    date: '2014-03',
+    year: '2014',
+    title: 'PEN/Barbara Goldsmith Freedom to Write Award',
+    detail: 'PEN American Center gave Tohti its 2014 Freedom to Write Award while he was in detention awaiting trial.',
+    category: 'recognition',
+    source: 'https://rsf.org/en/news/china-rsf-demands-release-uyghur-citizen-journalist-2019-vaclav-havel-prize-laureate',
   },
   {
     date: '2014-07-30',
@@ -113,54 +137,49 @@ const TIMELINE = [
     date: '2014-09-17',
     year: '2014',
     title: 'Two-day trial begins',
-    detail: 'Trial held behind closed doors at Urumqi Intermediate People\'s Court over just two days. Foreign diplomats and journalists were denied access. Tohti\'s lawyer reported that he was brought to court in shackles, had lost significant weight, and appeared to have been mistreated in detention.',
+    detail: 'Held at the Urumqi Intermediate People\'s Court on September 17 and 18. Diplomats, journalists, and the public were barred, and the court refused to call any defense witnesses. He had been denied a lawyer for more than five months and shackled for 20 days in detention.',
     category: 'legal',
+    source: 'https://www.nchrd.org/2014/09/chrd-condemns-sentencing-of-uyghur-scholar-ilham-tohti/',
   },
   {
     date: '2014-09-23',
     year: '2014',
     title: 'Sentenced to LIFE IMPRISONMENT',
-    detail: 'Found guilty of "separatism" and sentenced to life imprisonment with confiscation of all personal assets. The verdict was universally condemned by the international community. The trial lasted only two days, no credible evidence of violence or separatist activity was presented, and Tohti was denied adequate legal representation.',
+    detail: 'Found guilty of "separatism" and sentenced to life imprisonment, with all his possessions confiscated. The European Union called the sentence "completely unjustified". A higher court upheld it in November 2014.',
     category: 'legal',
-    source: 'https://www.amnesty.org/en/latest/news/2024/09/china-world-leaders-must-act-to-end-decade-of-injustice-for-jailed-uyghur-academic/',
+    source: 'https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment',
   },
   {
-    date: '2014-11',
-    year: '2014',
-    title: 'PEN/Barbara Goldsmith Freedom to Write Award',
-    detail: 'PEN American Center awarded Tohti the PEN/Barbara Goldsmith Freedom to Write Award, recognizing his courage in writing about Uyghur rights. His daughter Jewher accepted on his behalf.',
-    category: 'recognition',
-    source: 'https://www.pen-international.org/cases/professor-ilham-tohti',
-  },
-  {
-    date: '2016',
+    date: '2016-10-11',
     year: '2016',
     title: 'Martin Ennals Award',
-    detail: 'Received the Martin Ennals Award for Human Rights Defenders, the most prestigious international human rights prize. The jury recognized Tohti\'s peaceful advocacy and described his life sentence as "the price of standing up for the rights of Uyghurs in China."',
+    detail: 'Received the Martin Ennals Award for Human Rights Defenders, chosen by a jury of ten human rights organizations. The foundation\'s chair said that by "eliminating the moderate voice of Ilham Tohti the Chinese Government is in fact laying the groundwork for the very extremism it says it wants to prevent".',
     category: 'recognition',
+    source: 'https://www.hrw.org/news/2016/10/11/ilham-tohti-2016-martin-ennals-award-laureate-human-rights-defenders',
   },
   {
     date: '2017',
     year: '2017',
     title: 'Family visits denied; mass internment begins',
-    detail: 'Chinese authorities denied all family contact. Around this time, the mass internment of Uyghurs began in Xinjiang — the very crisis Tohti had tried to prevent through dialogue. An estimated 1-1.8 million Uyghurs were eventually detained in what China called "vocational training centers."',
+    detail: 'His family\'s prison visits stopped in early 2017. Around this time, the mass internment of Uyghurs began in Xinjiang — the very crisis Tohti had tried to prevent through dialogue. An estimated 1-1.8 million Uyghurs were eventually detained in what China called "vocational training centers."',
     category: 'legal',
     source: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence',
   },
   {
-    date: '2019-10-07',
+    date: '2019-09-30',
     year: '2019',
     title: 'Václav Havel Human Rights Prize',
-    detail: 'Awarded the Council of Europe\'s Václav Havel Human Rights Prize. The Council described Tohti\'s conviction as "fundamentally unjust" and called for his release.',
+    detail: 'The Parliamentary Assembly of the Council of Europe awarded him the prize jointly with the Youth Initiative for Human Rights, a Balkan group. Enver Can of the Ilham Tohti Initiative accepted it for him.',
     category: 'recognition',
+    source: 'https://rfa.org/english/news/uyghur/award-09302019133018.html',
   },
   {
     date: '2019-10-24',
     year: '2019',
     title: 'Sakharov Prize for Freedom of Thought',
-    detail: 'The European Parliament awarded Tohti the Sakharov Prize for Freedom of Thought — the EU\'s highest human rights honor. Parliament President David Sassoli announced the award in Strasbourg. Jewher Ilham accepted the prize during the December 2019 plenary session.',
+    detail: 'The European Parliament awarded Tohti the Sakharov Prize, its top human rights award. His daughter Jewher Ilham accepted it in Strasbourg on December 18, 2019, and said the family had last received word about him in 2017.',
     category: 'recognition',
-    source: 'https://www.europarl.europa.eu/sakharovprize/en/ilham-tohti',
+    source: 'https://www.eeas.europa.eu/delegations/china/sakharov-prize-daughter-2019-laureate-ilham-tohti-receives-prize-his-behalf_en',
   },
   {
     date: '2024-09',
@@ -174,9 +193,17 @@ const TIMELINE = [
     date: '2026-01',
     year: '2026',
     title: '12 years since arrest — still imprisoned',
-    detail: 'Scholars at Risk issued a renewed call for Tohti\'s release on the 12th anniversary of his arrest. He has now been imprisoned for over 11 years, with no family contact since 2017. The mass internment campaign he tried to prevent through peaceful dialogue has been documented as one of the worst human rights crises of the 21st century.',
+    detail: 'Scholars at Risk issued a renewed call for Tohti\'s release on the 12th anniversary of his arrest. He had been imprisoned for 12 years, with no family contact since 2017. The mass internment campaign he tried to prevent through peaceful dialogue has been documented as one of the worst human rights crises of the 21st century.',
     category: 'legal',
     source: 'https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/',
+  },
+  {
+    date: '2026-12-10',
+    year: '2026',
+    title: 'Profiled by a US congressional commission',
+    detail: 'The Congressional-Executive Commission on China named Tohti among 12 cases in its report on political prisoners. It says he has been denied family visits since 2017.',
+    category: 'legal',
+    source: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf',
   },
 ];
 
@@ -193,18 +220,18 @@ const CHARGES = [
 const CCP_NARRATIVES = [
   {
     claim: '"Ilham Tohti is a separatist who incited ethnic hatred and sought to split China."',
-    reality: 'Tohti spent his entire career advocating for the opposite — Han-Uyghur dialogue and reconciliation within the Chinese constitutional framework. He explicitly rejected independence, writing: "I never challenged the Chinese system fundamentally, nor did I reject being Chinese. I wanted to improve the system." His website Uighurbiz.net was bilingual specifically to promote cross-ethnic understanding. Every major international human rights organization has confirmed he is a prisoner of conscience, not a separatist.',
+    reality: 'Tohti spent his entire career advocating for the opposite — Han-Uyghur dialogue and reconciliation within the Chinese constitutional framework. At his trial he said he had "always opposed separatism and terrorism", according to his lawyer Li Fangping. His website Uighurbiz.net was bilingual specifically to promote cross-ethnic understanding. Amnesty International considers him a prisoner of conscience.',
     sources: ['HRW', 'PEN International', 'Amnesty International', 'European Parliament', 'Scholars at Risk'],
   },
   {
     claim: '"The trial was conducted in accordance with Chinese law and was fair."',
-    reality: 'The two-day trial was closed to foreign observers and diplomats. Tohti appeared in shackles and had visibly lost weight. His lawyers reported he was denied adequate time to prepare a defense. He was held incommunicado for months before the trial. The UN Working Group on Arbitrary Detention found his detention to be arbitrary and in violation of international law. The International Bar Association and multiple legal experts have called the proceedings a sham.',
-    sources: ['UN Working Group on Arbitrary Detention', 'Front Line Defenders', 'Amnesty International'],
+    reality: 'The two-day trial was closed to the public, diplomats, and journalists, and the court refused to call any defense witnesses. He was denied a lawyer for more than five months. The UN Working Group on Arbitrary Detention had already found his detention arbitrary in March 2014. The European Union said due process was not respected.',
+    sources: ['Chinese Human Rights Defenders', 'Scholars at Risk', 'Front Line Defenders'],
   },
   {
     claim: '"Tohti\'s writings promoted terrorism and violence."',
-    reality: 'Not a single one of Tohti\'s writings advocates violence. His work consistently called for peaceful reform, dialogue, and the implementation of rights already guaranteed by China\'s own constitution. PEN International, which analyzed his writings in detail, found them to be entirely peaceful academic work. He warned that failing to address Uyghur grievances through dialogue would lead to radicalization — a prediction that proved tragically accurate when the mass internment campaign began in 2017.',
-    sources: ['PEN International', 'Scholars at Risk', 'USCIRF'],
+    reality: 'Amnesty International says he consistently opposed violence and separatism. His lawyers said his website had rules against supporting separatism, spreading ethnic hatred, or promoting violence. Human Rights Watch said the court\'s own verdict made clear that he did not incite violence.',
+    sources: ['Amnesty International', 'CECC', 'HRW'],
   },
   {
     claim: '"China\'s policies in Xinjiang are vocational training and poverty alleviation, not repression."',
@@ -216,37 +243,37 @@ const CCP_NARRATIVES = [
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'European Parliament',
-    response: 'Awarded Tohti the Sakharov Prize for Freedom of Thought (October 24, 2019) — the EU\'s highest human rights honor. Called for his immediate and unconditional release. Renewed calls on the 10th anniversary of his imprisonment in 2024.',
-    source: 'https://www.europarl.europa.eu/sakharovprize/en/ilham-tohti',
+    response: 'Awarded Tohti the Sakharov Prize for Freedom of Thought in October 2019. Presenting it that December, President David Sassoli called for his immediate and unconditional release.',
+    source: 'https://www.eeas.europa.eu/delegations/china/sakharov-prize-daughter-2019-laureate-ilham-tohti-receives-prize-his-behalf_en',
   },
   {
     entity: 'United States',
-    response: 'State Department has repeatedly called for Tohti\'s release. USCIRF lists him as a victim of religious freedom violations. Bipartisan Congressional members have spoken on his case. His daughter Jewher Ilham has testified before Congress.',
+    response: 'USCIRF lists Tohti in its database of religious freedom victims. President Trump met his daughter Jewher at the White House in July 2019.',
     source: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/ilham-tohti',
   },
   {
     entity: 'Council of Europe',
-    response: 'Awarded Tohti the Václav Havel Human Rights Prize (October 2019), describing his conviction as "fundamentally unjust."',
-    source: 'https://www.coe.int/en/web/human-rights-rule-of-law/vaclav-havel-human-rights-prize',
+    response: 'Its Parliamentary Assembly awarded Tohti the Václav Havel Human Rights Prize in September 2019, shared with the Youth Initiative for Human Rights.',
+    source: 'https://rfa.org/english/news/uyghur/award-09302019133018.html',
   },
   {
     entity: 'United Nations',
-    response: 'The UN Working Group on Arbitrary Detention found Tohti\'s detention to be arbitrary. Multiple UN Special Rapporteurs have called for his release. The 2022 UN OHCHR report on Xinjiang cited his case as emblematic of broader repression.',
-    source: 'https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region',
+    response: 'The UN Working Group on Arbitrary Detention found his detention to be arbitrary in March 2014.',
+    source: 'https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/',
   },
   {
     entity: 'PEN International',
-    response: 'Named Tohti an honorary member. Awarded PEN/Barbara Goldsmith Freedom to Write Award (2014). Continues to campaign for his release through the PEN International Writers in Prison Committee.',
+    response: 'Campaigns on his case. In July 2024 it called for his release during the UN Human Rights Council\'s review of China.',
     source: 'https://www.pen-international.org/cases/professor-ilham-tohti',
   },
   {
     entity: 'Amnesty International',
-    response: 'Declared Tohti a prisoner of conscience. Issued a Decade of Injustice report on the 10th anniversary of his sentencing (September 2024), calling on world leaders to demand his release.',
+    response: 'Considers Tohti a prisoner of conscience. In September 2024, ten years after his sentencing, it called on world leaders to press for his release.',
     source: 'https://www.amnesty.org/en/latest/news/2024/09/china-world-leaders-must-act-to-end-decade-of-injustice-for-jailed-uyghur-academic/',
   },
   {
     entity: 'Scholars at Risk',
-    response: 'Issued a renewed call for Tohti\'s release on the 12th anniversary of his arrest (January 2026), noting that his case represents a direct attack on academic freedom.',
+    response: 'Issued a renewed call for Tohti\'s release on the 12th anniversary of his arrest (January 2026).',
     source: 'https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/',
   },
 ];
@@ -254,10 +281,11 @@ const INTERNATIONAL_RESPONSES = [
 const SOURCES = [
   { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence', tier: 1 },
   { name: 'Amnesty International', url: 'https://www.amnesty.org/en/latest/news/2024/09/china-world-leaders-must-act-to-end-decade-of-injustice-for-jailed-uyghur-academic/', tier: 1 },
-  { name: 'European Parliament (Sakharov Prize)', url: 'https://www.europarl.europa.eu/sakharovprize/en/ilham-tohti', tier: 1 },
+  { name: 'European Union (Sakharov Prize)', url: 'https://www.eeas.europa.eu/delegations/china/sakharov-prize-daughter-2019-laureate-ilham-tohti-receives-prize-his-behalf_en', tier: 1 },
   { name: 'PEN International', url: 'https://www.pen-international.org/cases/professor-ilham-tohti', tier: 1 },
   { name: 'Front Line Defenders', url: 'https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment', tier: 1 },
   { name: 'Scholars at Risk', url: 'https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/', tier: 1 },
+  { name: 'Congressional-Executive Commission on China (2026 report)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
   { name: 'USCIRF', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/ilham-tohti', tier: 1 },
   { name: 'PEN America', url: 'https://pen.org/10-years-of-injustice-ilham-tohtis-daughter-on-his-lifelong-advocacy/', tier: 1 },
   { name: 'UN OHCHR (Xinjiang Report)', url: 'https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region', tier: 1 },
@@ -282,17 +310,7 @@ const categoryLabels = {
 };
 
 export default function IlhamTohtiProfile() {
-  const [expandedEvent, setExpandedEvent] = useState<number | null>(null);
-  const [showAllNarratives, setShowAllNarratives] = useState(false);
-  const [activeSection, setActiveSection] = useState('timeline');
-
-  const sections = [
-    { id: 'timeline', label: 'Timeline', icon: Clock },
-    { id: 'charges', label: 'Charges & Verdict', icon: Scale },
-    { id: 'narratives', label: 'CCP Narrative Analysis', icon: Shield },
-    { id: 'international', label: 'International Response', icon: Globe },
-    { id: 'sources', label: 'Sources', icon: FileText },
-  ];
+  const { now } = useClock();
 
   return (
     <div className="min-h-screen bg-[#0a0e14] text-white">
@@ -327,7 +345,7 @@ export default function IlhamTohtiProfile() {
                   <MapPin className="w-3 h-3 inline mr-1" />{PROFILE.currentLocation}
                 </span>
                 <span className="px-2 py-0.5 bg-[#111820] text-slate-300 rounded">
-                  Age {calculateAge(PROFILE.birthDate)} · {PROFILE.nationality}
+                  Age {calculateAge(PROFILE.birthDate, undefined, now)} · {PROFILE.nationality}
                 </span>
                 <span className="px-2 py-0.5 bg-amber-600/30 text-amber-300 rounded border border-amber-500/30">
                   <Award className="w-3 h-3 inline mr-1" />Sakharov Prize Laureate 2019
@@ -338,35 +356,12 @@ export default function IlhamTohtiProfile() {
         </div>
       </div>
 
-      {/* Section Navigation */}
-      <div className="sticky top-14 z-40 bg-[#111820]/95 backdrop-blur border-b border-[#1c2a35]">
-        <div className="max-w-5xl mx-auto px-4">
-          <nav className="flex overflow-x-auto gap-1 py-1" role="tablist" aria-label="Profile sections">
-            {sections.map(({ id, label, icon: Icon }) => (
-              <button
-                key={id}
-                onClick={() => setActiveSection(id)}
-                role="tab"
-                aria-selected={activeSection === id}
-                className={`flex items-center gap-1.5 px-3 py-2 rounded text-sm whitespace-nowrap transition-colors ${
-                  activeSection === id
-                    ? 'bg-[#22d3ee] text-[#0a0e14]'
-                    : 'text-slate-400 hover:text-white hover:bg-[#111820]'
-                }`}
-              >
-                <Icon className="w-4 h-4" />
-                {label}
-              </button>
-            ))}
-          </nav>
-        </div>
-      </div>
 
       {/* Content */}
       <div className="max-w-5xl mx-auto px-4 py-6">
 
         {/* Timeline Section */}
-        {activeSection === 'timeline' && (
+        <DisclosureSection title="Timeline" defaultOpen>
           <section aria-label="Timeline">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Clock className="w-5 h-5 text-[#22d3ee]" />
@@ -383,53 +378,17 @@ export default function IlhamTohtiProfile() {
             </div>
 
             <div className="space-y-3">
-              {TIMELINE.map((event, i) => (
-                <button
-                  type="button"
-                  key={i}
-                  className={`border-l-2 pl-4 py-2 cursor-pointer transition-colors rounded-r text-left w-full ${categoryColors[event.category]} hover:bg-[#111820]/50`}
-                  onClick={() => setExpandedEvent(expandedEvent === i ? null : i)}
-                  aria-expanded={expandedEvent === i}
-                  aria-label={`${event.year}: ${event.title}`}
-                >
-                  <div className="flex items-start justify-between">
-                    <div className="flex-1">
-                      <div className="flex items-center gap-2">
-                        <span className="text-xs text-slate-400 font-mono min-w-[60px]">{event.year}</span>
-                        <h3 className="font-medium text-sm">{event.title}</h3>
-                      </div>
-                      {expandedEvent === i && (
-                        <div className="mt-2 text-sm text-slate-300 leading-relaxed">
-                          <p>{event.detail}</p>
-                          {event.source && (
-                            <a
-                              href={event.source}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 mt-1 text-[#22d3ee] hover:text-white text-xs"
-                              onClick={(e) => e.stopPropagation()}
-                            >
-                              <ExternalLink className="w-3 h-3" />
-                              Source
-                            </a>
-                          )}
-                        </div>
-                      )}
-                    </div>
-                    {expandedEvent === i ? (
-                      <ChevronUp className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                    ) : (
-                      <ChevronDown className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                    )}
-                  </div>
-                </button>
-              ))}
+              <ProfileTimeline events={TIMELINE.map(event => ({
+                year: event.year, title: event.title, detail: event.detail, sourceUrl: event.source,
+                label: categoryLabels[event.category as keyof typeof categoryLabels],
+                tone: categoryColors[event.category],
+              }))} />
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* Charges & Verdict Section */}
-        {activeSection === 'charges' && (
+        <DisclosureSection title="Charges & Verdict">
           <section aria-label="Charges and verdict">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Scale className="w-5 h-5 text-red-400" />
@@ -445,7 +404,7 @@ export default function IlhamTohtiProfile() {
               <p className="text-sm text-slate-300">
                 On <strong>September 23, 2014</strong>, after a closed two-day trial, the Urumqi Intermediate People&apos;s Court found Tohti guilty
                 of &quot;separatism&quot; and sentenced him to <strong>life imprisonment</strong> with confiscation of all assets — the harshest
-                possible sentence short of death. He was 44 years old. He has now served over 11 years.
+                possible sentence short of death. He was 44 years old. He has now been held for more than 12 years.
               </p>
             </div>
 
@@ -473,7 +432,7 @@ export default function IlhamTohtiProfile() {
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
               {[
                 { label: 'Trial Length', value: '2 days' },
-                { label: 'Days Imprisoned', value: `${Math.floor((new Date('2014-01-15').getTime() - new Date('2014-01-15').getTime()) / (1000 * 60 * 60 * 24))}+` },
+                { label: 'Days Imprisoned', value: `${daysSince('2014-01-15', now).toLocaleString('en-US')}+` },
                 { label: 'Sentence', value: 'Life' },
                 { label: 'Family Contact', value: 'None since 2017' },
               ].map(({ label, value }) => (
@@ -491,17 +450,17 @@ export default function IlhamTohtiProfile() {
                 Students Also Persecuted
               </h3>
               <p className="text-sm text-slate-300">
-                Seven of Tohti&apos;s students were arrested alongside him or shortly after. Several were sentenced to
-                prison terms of 3-8 years for &quot;separatism&quot; based solely on their association with Tohti and
-                their participation in his website. This collective punishment of students for their professor&apos;s
-                peaceful advocacy represents a direct attack on academic freedom.
+                Seven of Tohti&apos;s students were sentenced to between three and eight years in prison for
+                &quot;separatism&quot; in December 2014, their lawyers told his defense team. Human Rights Watch could name
+                six of them from a leaked document, and said it was unclear whether they were released when their
+                sentences ended.
               </p>
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* CCP Narrative Analysis Section */}
-        {activeSection === 'narratives' && (
+        <DisclosureSection title="CCP Narrative Analysis">
           <section aria-label="CCP narrative analysis">
             <h2 className="text-xl font-bold mb-2 flex items-center gap-2">
               <Shield className="w-5 h-5 text-amber-400" />
@@ -513,7 +472,7 @@ export default function IlhamTohtiProfile() {
             </p>
 
             <div className="space-y-4">
-              {(showAllNarratives ? CCP_NARRATIVES : CCP_NARRATIVES.slice(0, 2)).map((item, i) => (
+              {CCP_NARRATIVES.slice(0, 2).map((item, i) => (
                 <div key={i} className="bg-[#111820] border border-[#1c2a35] overflow-hidden">
                   <div className="bg-red-900/20 px-4 py-2 border-b border-[#1c2a35]">
                     <span className="text-xs text-red-400 font-bold uppercase">CCP Claim</span>
@@ -535,22 +494,43 @@ export default function IlhamTohtiProfile() {
             </div>
 
             {CCP_NARRATIVES.length > 2 && (
-              <button
-                onClick={() => setShowAllNarratives(!showAllNarratives)}
-                className="mt-3 text-sm text-[#22d3ee] hover:text-white flex items-center gap-1"
-              >
-                {showAllNarratives ? (
-                  <>Show less <ChevronUp className="w-4 h-4" /></>
-                ) : (
-                  <>Show {CCP_NARRATIVES.length - 2} more narratives <ChevronDown className="w-4 h-4" /></>
-                )}
-              </button>
+              <details className="mt-3">
+                <summary
+                  className="inline-flex items-center gap-1 text-sm text-[#22d3ee] hover:text-white cursor-pointer
+                             list-none [&::-webkit-details-marker]:hidden"
+                >
+                  <span className="summary-open:hidden">Show {CCP_NARRATIVES.length - 2} more narratives</span>
+                  <span className="hidden summary-open:inline">Show fewer</span>
+                  <ChevronDown className="w-4 h-4 transition-transform summary-open:rotate-180" aria-hidden="true" />
+                </summary>
+                <div className="space-y-4 mt-3">
+                  {CCP_NARRATIVES.slice(2).map((item, i) => (
+                    <div key={i} className="bg-[#111820] border border-[#1c2a35] overflow-hidden">
+                      <div className="bg-red-900/20 px-4 py-2 border-b border-[#1c2a35]">
+                        <span className="text-xs text-red-400 font-bold uppercase">CCP Claim</span>
+                        <p className="text-sm text-red-300 mt-1">{item.claim}</p>
+                      </div>
+                      <div className="px-4 py-3">
+                        <span className="text-xs text-emerald-400 font-bold uppercase">Reality</span>
+                        <p className="text-sm text-slate-300 mt-1">{item.reality}</p>
+                        <div className="mt-2 flex flex-wrap gap-1">
+                          {item.sources.map((src) => (
+                            <span key={src} className="text-xs px-2 py-0.5 bg-[#111820] text-slate-400 rounded">
+                              {src}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </details>
             )}
           </section>
-        )}
+        </DisclosureSection>
 
         {/* International Response Section */}
-        {activeSection === 'international' && (
+        <DisclosureSection title="International Response">
           <section aria-label="International response">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Globe className="w-5 h-5 text-[#22d3ee]" />
@@ -630,10 +610,10 @@ export default function IlhamTohtiProfile() {
               </div>
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* Sources Section */}
-        {activeSection === 'sources' && (
+        <DisclosureSection title="Sources">
           <section aria-label="Sources">
             <h2 className="text-xl font-bold mb-2 flex items-center gap-2">
               <FileText className="w-5 h-5 text-emerald-400" />
@@ -662,7 +642,7 @@ export default function IlhamTohtiProfile() {
               ))}
             </div>
           </section>
-        )}
+        </DisclosureSection>
       </div>
     </div>
   );

@@ -6,9 +6,8 @@
  *
  * @module CaseStudies
  */
-import React, { useState, useEffect } from 'react';
-import GlobalDisclaimer from './ui/GlobalDisclaimer';
-import { User, Calendar, MapPin, Scale, AlertTriangle, ExternalLink, ChevronDown, ChevronUp, Heart, Share2, BookOpen, Clock, Globe, FileText } from 'lucide-react';
+import React from 'react';
+import { User, Scale, ExternalLink, Heart, BookOpen, Clock, Globe, FileText } from 'lucide-react';
 
 const caseStudies = [
   {
@@ -32,6 +31,8 @@ const caseStudies = [
       { date: '2019', event: 'Met with US officials including Mike Pompeo and Nancy Pelosi' },
       { date: '2020-08-10', event: 'Arrested under National Security Law' },
       { date: '2020-12-03', event: 'Denied bail, remanded in custody' },
+      { date: '2020-12-23', event: 'Released on bail to house arrest' },
+      { date: '2020-12-31', event: 'Bail revoked; held ever since' },
       { date: '2021-06-24', event: 'Apple Daily forced to close after asset freeze' },
       { date: '2021-12-13', event: 'NSL trial begins' },
       { date: '2023-12-18', event: 'Trial resumes after delays' },
@@ -56,26 +57,25 @@ const caseStudies = [
       'International diplomatic flashpoint',
     ],
     internationalResponse: [
-      { country: 'United Kingdom', response: 'Foreign Secretary condemned verdict, summoned Chinese ambassador' },
-      { country: 'United States', response: 'State Department called for immediate release' },
-      { country: 'European Union', response: 'High Representative issued statement of concern' },
-      { country: 'Canada', response: 'Foreign Minister called verdict "deeply troubling"' },
-      { country: 'Australia', response: 'Government expressed "grave concerns"' },
+      { country: 'United Kingdom', response: 'Summoned the Chinese ambassador on the day of the verdict, called the prosecution politically motivated and asked for his immediate release' },
+      { country: 'G7', response: 'The foreign ministers of Canada, France, Germany, Italy, Japan, the UK and the US, with the EU, condemned the prosecution and called for his immediate release' },
+      { country: 'European Union', response: 'Deplored the conviction and called for his immediate and unconditional release' },
+      { country: 'Australia', response: 'After the sentencing, Foreign Minister Penny Wong called for the National Security Law to be repealed' },
     ],
     howToHelp: [
-      { action: 'Sign petition', link: 'https://www.change.org/p/free-jimmy-lai', description: 'Join 500,000+ signatures calling for his release' },
+      { action: 'Join the campaign', link: 'https://supportjimmylai.com/', description: 'Support Jimmy Lai campaign, with case updates and messages to share' },
       { action: 'Contact representatives', description: 'Urge your government to raise his case' },
       { action: 'Share on social media', description: 'Raise awareness of his case with your network' },
       { action: 'Support HKDC', link: 'https://hongkongdc.org', description: 'Hong Kong Democracy Council advocacy' },
     ],
     sources: [
-      { name: 'BBC', url: 'https://www.bbc.com/news/world-asia-china-53742956' },
+      { name: 'CBC / AP', url: 'https://www.cbc.ca/lite/story/1.5680301' },
       { name: 'Hong Kong Free Press', url: 'https://hongkongfp.com/tag/jimmy-lai/' },
       { name: 'Committee to Protect Journalists', url: 'https://cpj.org/data/people/jimmy-lai/' },
-    ],
-    quotes: [
-      { text: 'I am prepared to pay any price for what I believe.', context: 'Interview before arrest' },
-      { text: 'Freedom is not free. We have to fight for it.', context: 'Apple Daily editorial' },
+      { name: 'UK government', url: 'https://www.gov.uk/government/news/statement-fcdo-summons-chinese-ambassador-15-december-2025' },
+      { name: 'G7 foreign ministers', url: 'https://www.gov.uk/government/news/g7-foreign-ministers-statement-on-the-jimmy-lai-verdict-in-hong-kong' },
+      { name: 'European Union', url: 'https://www.eeas.europa.eu/eeas/hong-kong-statement-spokesperson-verdict-jimmy-lai-case-15-december-2025_en' },
+      { name: 'PBS / AP', url: 'https://www.pbs.org/newshour/world/hong-kong-democracy-advocate-jimmy-lais-sentence-raises-international-outcry-as-china-defends-it' },
     ],
   },
   {
@@ -95,11 +95,11 @@ const caseStudies = [
       { date: '1994', event: 'Began teaching at Minzu University of China' },
       { date: '2006', event: 'Founded Uighurbiz.net website promoting dialogue' },
       { date: '2008', event: 'Website shut down by authorities' },
-      { date: '2013-11', event: 'Prevented from traveling to US for fellowship' },
+      { date: '2013-02', event: 'Prevented from traveling to US for fellowship' },
       { date: '2014-01-15', event: 'Arrested at home in Beijing' },
       { date: '2014-09-23', event: 'Sentenced to life imprisonment for "separatism"' },
+      { date: '2017', event: 'Family prison visits stopped' },
       { date: '2019-10-24', event: 'Awarded Sakharov Prize for Freedom of Thought' },
-      { date: '2022', event: 'Reported to be in poor health in prison' },
     ],
     charges: [
       { charge: 'Separatism', law: 'Criminal Law Article 103', maxSentence: 'Life imprisonment or death' },
@@ -118,9 +118,9 @@ const caseStudies = [
     ],
     internationalResponse: [
       { country: 'European Parliament', response: 'Awarded Sakharov Prize 2019' },
-      { country: 'United States', response: 'State Department called for release' },
-      { country: 'PEN International', response: 'Named honorary member' },
-      { country: 'United Nations', response: 'UN experts called trial unfair' },
+      { country: 'European Union', response: 'Called for immediate and unconditional release (2024)' },
+      { country: 'PEN International', response: 'Called for release during UN review of China (2024)' },
+      { country: 'United Nations', response: 'Working group found detention arbitrary (2014)' },
     ],
     howToHelp: [
       { action: 'Learn about his work', description: 'Read his writings on Uyghur-Han relations' },
@@ -128,13 +128,10 @@ const caseStudies = [
       { action: 'Contact representatives', description: 'Urge sanctions on officials responsible' },
     ],
     sources: [
-      { name: 'European Parliament', url: 'https://www.europarl.europa.eu/sakharovprize/en/ilham-tohti' },
-      { name: 'PEN International', url: 'https://pen-international.org/news/ilham-tohti' },
-      { name: 'Uyghur Human Rights Project', url: 'https://uhrp.org/ilham-tohti' },
-    ],
-    quotes: [
-      { text: 'I am not a separatist. I have consistently opposed separatism and terrorism.', context: 'Court statement' },
-      { text: 'Uyghurs and Han Chinese are not enemies. We must find a way to live together.', context: 'Lecture' },
+      { name: 'European Union (Sakharov Prize)', url: 'https://www.eeas.europa.eu/delegations/china/sakharov-prize-daughter-2019-laureate-ilham-tohti-receives-prize-his-behalf_en' },
+      { name: 'PEN International', url: 'https://www.pen-international.org/cases/professor-ilham-tohti' },
+      { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence' },
+      { name: 'Global Voices (trial statement)', url: 'https://globalvoices.org/2014/09/19/uyghur-scholar-ilham-tohti-denies-separatism-charges-at-trial/' },
     ],
   },
   {
@@ -148,7 +145,7 @@ const caseStudies = [
     birthYear: 1989,
     nationality: 'Tibetan',
     occupation: '11th Panchen Lama (recognized by Dalai Lama)',
-    summary: 'Abducted at age 6 after being recognized as the reincarnation of the Panchen Lama. Not seen publicly for 30 years.',
+    summary: 'Abducted at age 6 after being recognized as the reincarnation of the Panchen Lama. Not seen publicly since 1995.',
     timeline: [
       { date: '1989-04-25', event: 'Born in Lhari County, Tibet' },
       { date: '1995-05-14', event: 'Recognized as 11th Panchen Lama by Dalai Lama' },
@@ -168,14 +165,13 @@ const caseStudies = [
     },
     significance: [
       'World\'s youngest political prisoner when abducted',
-      'Longest-running enforced disappearance',
+      'One of the world\'s longest-held prisoners of conscience',
       'Symbol of Tibet\'s religious persecution',
       'Second-highest figure in Tibetan Buddhism',
     ],
     internationalResponse: [
-      { country: 'United Nations', response: 'Multiple calls for information on his whereabouts' },
-      { country: 'United States', response: 'Congress passed resolutions calling for release' },
-      { country: 'European Parliament', response: 'Repeated resolutions demanding proof of life' },
+      { country: 'United Nations', response: 'Five human rights mandates jointly condemned his continued enforced disappearance on its 25th anniversary' },
+      { country: 'European Parliament', response: 'Has called on China to provide information on his whereabouts' },
     ],
     howToHelp: [
       { action: 'Support ICT', link: 'https://savetibet.org', description: 'International Campaign for Tibet' },
@@ -183,88 +179,46 @@ const caseStudies = [
       { action: 'Raise awareness', description: 'Share information about the Panchen Lama with your network' },
     ],
     sources: [
-      { name: 'International Campaign for Tibet', url: 'https://savetibet.org/panchen-lama' },
-      { name: 'UN Human Rights', url: 'https://www.ohchr.org' },
+      { name: 'US Commission on International Religious Freedom', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima' },
+      { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years' },
       { name: 'Tibet Action Institute', url: 'https://tibetaction.net' },
-    ],
-    quotes: [
-      { text: 'The world has a responsibility to know what happened to this child.', context: 'Dalai Lama' },
     ],
   },
 ];
 
-export default function CaseStudies() {
-  const [selectedCase, setSelectedCase] = useState<string | null>(null);
-  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
+type CaseStudy = (typeof caseStudies)[number];
 
-  useEffect(() => {
-    const handleEscape = (e: KeyboardEvent): void => { if (e.key === 'Escape') setSelectedCase(null); };
-    if (selectedCase) document.addEventListener('keydown', handleEscape);
-    return () => document.removeEventListener('keydown', handleEscape);
-  }, [selectedCase]);
+const getStatusColor = (status: string): string => {
+  switch (status) {
+    case 'IMPRISONED': return 'bg-red-600';
+    case 'DISAPPEARED': return 'bg-yellow-600';
+    case 'RELEASED': return 'bg-green-600';
+    default: return 'bg-[#1c2a35]';
+  }
+};
 
-  const toggleSection = (section: string): void => {
-    setExpandedSections(prev => ({
-      ...prev,
-      [section]: !prev[section]
-    }));
-  };
+const getUrgencyColor = (urgency: string): string => {
+  switch (urgency) {
+    case 'CRITICAL': return 'text-red-400 bg-red-900/30 border-red-700';
+    case 'HIGH': return 'text-orange-400 bg-orange-900/30 border-orange-700';
+    default: return 'text-slate-400 bg-[#111820] border-[#1c2a35]';
+  }
+};
 
-  const getStatusColor = (status: string): string => {
-    switch (status) {
-      case 'IMPRISONED': return 'bg-red-600';
-      case 'DISAPPEARED': return 'bg-yellow-600';
-      case 'RELEASED': return 'bg-green-600';
-      default: return 'bg-[#1c2a35]';
-    }
-  };
-
-  const getUrgencyColor = (urgency: string): string => {
-    switch (urgency) {
-      case 'CRITICAL': return 'text-red-400 bg-red-900/30 border-red-700';
-      case 'HIGH': return 'text-orange-400 bg-orange-900/30 border-orange-700';
-      default: return 'text-slate-400 bg-[#111820] border-[#1c2a35]';
-    }
-  };
-
-  if (selectedCase) {
-    const caseData = caseStudies.find(c => c.id === selectedCase);
-    if (!caseData) return null;
-
-    return (
-      <div className="bg-[#111820]/50 border border-[#1c2a35]">
-        {/* Header */}
+/** The full case, rendered inside each case's <details>. */
+function CaseFile({ caseData }: { caseData: CaseStudy }) {
+  return (
+    <div className="border-t border-[#1c2a35]">
+        {/* Who, and what happened */}
         <div className="p-6 border-b border-[#1c2a35]">
-          <button
-            onClick={() => setSelectedCase(null)}
-            className="text-[#22d3ee] hover:text-white text-sm mb-4 flex items-center gap-1"
-          >
-            ← Back to all cases
-          </button>
-          
-          <div className="flex items-start gap-4">
-            <div className="w-20 h-20 bg-[#111820] flex items-center justify-center">
-              {caseData.photo ? <span className="text-4xl">{caseData.photo}</span> : <User className="w-10 h-10 text-slate-400" />}
-            </div>
-            <div className="flex-1">
-              <div className="flex items-center gap-2 mb-1">
-                <span className={`px-2 py-0.5 rounded text-xs font-medium text-white ${getStatusColor(caseData.status)}`}>
-                  {caseData.status}
-                </span>
-                <span className={`px-2 py-0.5 rounded text-xs font-medium border ${getUrgencyColor(caseData.urgency)}`}>
-                  {caseData.urgency}
-                </span>
-                <span className="px-2 py-0.5 rounded text-xs font-medium bg-[#111820] text-slate-300">
-                  {caseData.category}
-                </span>
-              </div>
-              <h2 className="text-2xl font-bold text-white">{caseData.name}</h2>
-              <p className="text-slate-400">{caseData.chineseName}</p>
-              <p className="text-sm text-slate-400 mt-1">{caseData.occupation}</p>
-            </div>
+          <div className="flex flex-wrap items-center gap-2 mb-2">
+            <span className={`px-2 py-0.5 rounded text-xs font-medium border ${getUrgencyColor(caseData.urgency)}`}>
+              {caseData.urgency}
+            </span>
+            <span className="text-slate-400 text-sm">{caseData.chineseName}</span>
+            <span className="text-slate-400 text-sm">· {caseData.occupation}</span>
           </div>
-          
-          <p className="mt-4 text-slate-300">{caseData.summary}</p>
+          <p className="text-slate-300">{caseData.summary}</p>
         </div>
 
         {/* Quick Facts */}
@@ -289,20 +243,11 @@ export default function CaseStudies() {
 
         {/* Timeline */}
         <div className="p-6 border-b border-[#1c2a35]">
-          <button
-            onClick={() => toggleSection('timeline')}
-            aria-expanded={!!expandedSections.timeline}
-            aria-label="Toggle timeline section"
-            className="w-full flex items-center justify-between text-left"
-          >
             <h3 className="text-lg font-semibold text-white flex items-center gap-2">
               <Clock className="w-5 h-5 text-[#22d3ee]" />
               Timeline
             </h3>
-            {expandedSections.timeline ? <ChevronUp className="w-5 h-5 text-slate-400" /> : <ChevronDown className="w-5 h-5 text-slate-400" />}
-          </button>
           
-          {expandedSections.timeline && (
             <div className="mt-4 space-y-3">
               {caseData.timeline.map((item, i) => (
                 <div key={i} className="flex gap-4">
@@ -314,25 +259,15 @@ export default function CaseStudies() {
                 </div>
               ))}
             </div>
-          )}
         </div>
 
         {/* Charges & Verdict */}
         <div className="p-6 border-b border-[#1c2a35]">
-          <button
-            onClick={() => toggleSection('legal')}
-            aria-expanded={!!expandedSections.legal}
-            aria-label="Toggle charges and verdict section"
-            className="w-full flex items-center justify-between text-left"
-          >
             <h3 className="text-lg font-semibold text-white flex items-center gap-2">
               <Scale className="w-5 h-5 text-red-400" />
               Charges & Verdict
             </h3>
-            {expandedSections.legal ? <ChevronUp className="w-5 h-5 text-slate-400" /> : <ChevronDown className="w-5 h-5 text-slate-400" />}
-          </button>
           
-          {expandedSections.legal && (
             <div className="mt-4 space-y-4">
               <div>
                 <h4 className="text-sm font-semibold text-slate-400 mb-2">Charges</h4>
@@ -369,25 +304,15 @@ export default function CaseStudies() {
                 </div>
               </div>
             </div>
-          )}
         </div>
 
         {/* International Response */}
         <div className="p-6 border-b border-[#1c2a35]">
-          <button
-            onClick={() => toggleSection('international')}
-            aria-expanded={!!expandedSections.international}
-            aria-label="Toggle international response section"
-            className="w-full flex items-center justify-between text-left"
-          >
             <h3 className="text-lg font-semibold text-white flex items-center gap-2">
               <Globe className="w-5 h-5 text-green-400" />
               International Response
             </h3>
-            {expandedSections.international ? <ChevronUp className="w-5 h-5 text-slate-400" /> : <ChevronDown className="w-5 h-5 text-slate-400" />}
-          </button>
           
-          {expandedSections.international && (
             <div className="mt-4 space-y-2">
               {caseData.internationalResponse.map((response, i) => (
                 <div key={i} className="flex items-start gap-3 bg-[#0a0e14]/50 p-3">
@@ -399,7 +324,6 @@ export default function CaseStudies() {
                 </div>
               ))}
             </div>
-          )}
         </div>
 
         {/* How to Help */}
@@ -443,10 +367,11 @@ export default function CaseStudies() {
             ))}
           </div>
         </div>
-      </div>
-    );
-  }
+    </div>
+  );
+}
 
+export default function CaseStudies() {
   return (
     <div className="bg-[#111820]/50 p-6 border border-[#1c2a35]">
       <div className="flex items-center gap-3 mb-6">
@@ -457,35 +382,35 @@ export default function CaseStudies() {
         </div>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-4">
+      {/* One native <details> per case: the card is the summary, the full case
+          file is the body. The deep dives used to open only through a
+          JavaScript click, so a reader without it got the cards and no case. */}
+      <div className="space-y-3">
         {caseStudies.map(caseData => (
-          <button
-            key={caseData.id}
-            onClick={() => {
-              setSelectedCase(caseData.id);
-              setExpandedSections({ timeline: true, legal: true, international: true });
-            }}
-            className="bg-[#0a0e14]/50 p-4 text-left hover:bg-[#0a0e14]/70 transition-colors border border-[#1c2a35] hover:border-[#2a9a52]"
-          >
-            <div className="flex items-center gap-3 mb-3">
-              <div className="w-12 h-12 bg-[#111820] flex items-center justify-center">
-                {caseData.photo ? <span className="text-2xl">{caseData.photo}</span> : <User className="w-6 h-6 text-slate-400" />}
-              </div>
-              <div>
-                <div className="flex items-center gap-2">
+          <details key={caseData.id} className="bg-[#0a0e14]/50 border border-[#1c2a35] open:border-[#2a9a52]">
+            <summary className="block p-4 cursor-pointer list-none hover:bg-[#0a0e14]/70 transition-colors [&::-webkit-details-marker]:hidden">
+              <span className="flex items-center gap-3 mb-3">
+                <span className="w-12 h-12 bg-[#111820] flex items-center justify-center flex-shrink-0">
+                  {caseData.photo ? <span className="text-2xl">{caseData.photo}</span> : <User className="w-6 h-6 text-slate-400" />}
+                </span>
+                <span className="block">
                   <span className={`px-1.5 py-0.5 rounded text-xs font-medium text-white ${getStatusColor(caseData.status)}`}>
                     {caseData.status}
                   </span>
-                </div>
-                <h3 className="text-white font-semibold">{caseData.name}</h3>
-              </div>
-            </div>
-            <p className="text-sm text-slate-400 line-clamp-2">{caseData.summary}</p>
-            <div className="mt-3 flex items-center justify-between">
-              <span className="text-xs text-slate-400">{caseData.category}</span>
-              <span className="text-[#22d3ee] text-sm">Read more →</span>
-            </div>
-          </button>
+                  <span className="block text-white font-semibold mt-1">{caseData.name}</span>
+                </span>
+              </span>
+              <span className="block text-sm text-slate-400 line-clamp-2 summary-open:hidden">{caseData.summary}</span>
+              <span className="mt-3 flex items-center justify-between">
+                <span className="text-xs text-slate-400">{caseData.category}</span>
+                <span className="text-[#22d3ee] text-sm">
+                  <span className="summary-open:hidden">Read the case →</span>
+                  <span className="hidden summary-open:inline">Close the case ↑</span>
+                </span>
+              </span>
+            </summary>
+            <CaseFile caseData={caseData} />
+          </details>
         ))}
       </div>
 

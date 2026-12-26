@@ -100,14 +100,14 @@ const SanctionsTracker = () => {
       {/* Filters */}
       <div className="flex flex-wrap gap-4">
         <div>
-          <label className="block text-xs text-slate-400 mb-1">Country</label>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Sanctions by country">
+          <p className="text-xs text-slate-400 mb-1">Country</p>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter sanctions by country">
             {countries.map(country => (
               <button
                 key={country.id}
+                type="button"
                 onClick={() => setActiveCountry(country.id)}
-                role="tab"
-                aria-selected={activeCountry === country.id}
+                aria-pressed={activeCountry === country.id}
                 className={`flex items-center space-x-1 px-3 py-1.5 text-sm font-medium transition-colors ${
                   activeCountry === country.id
                     ? 'bg-[#22d3ee] text-[#0a0e14]'
@@ -121,14 +121,14 @@ const SanctionsTracker = () => {
           </div>
         </div>
         <div>
-          <label className="block text-xs text-slate-400 mb-1">Type</label>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Sanctions by type">
+          <p className="text-xs text-slate-400 mb-1">Type</p>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter sanctions by type">
             {sanctionTypes.map(type => (
               <button
                 key={type.id}
+                type="button"
                 onClick={() => setActiveType(type.id)}
-                role="tab"
-                aria-selected={activeType === type.id}
+                aria-pressed={activeType === type.id}
                 className={`px-3 py-1.5 text-sm font-medium transition-colors ${
                   activeType === type.id
                     ? 'bg-[#22d3ee] text-[#0a0e14]'
@@ -144,6 +144,13 @@ const SanctionsTracker = () => {
 
       {/* Sanctions List */}
       <div className="space-y-3">
+        {filteredSanctions.length === 0 && (
+          <p className="border border-[#1c2a35] p-4 text-sm text-slate-300">
+            {activeCountry === 'australia'
+              ? 'Australia has not sanctioned any Chinese officials over human rights abuses, according to its own list (December 2026).'
+              : 'No sanctions match these filters.'}
+          </p>
+        )}
         {filteredSanctions.map(sanction => {
           const countryInfo = getCountryInfo(sanction.country);
           
@@ -210,12 +217,12 @@ const SanctionsTracker = () => {
             Contact Representatives
           </a>
           <a 
-            href="https://www.cecc.gov/victims-database" 
+            href="https://www.cecc.gov/resources/political-prisoner-database" 
             target="_blank" 
             rel="noopener noreferrer"
             className="px-4 py-2 bg-[#111820] hover:bg-[#1c2a35] text-white text-sm font-medium transition-colors"
           >
-            CECC Victims Database
+            CECC Political Prisoner Database
           </a>
         </div>
       </div>

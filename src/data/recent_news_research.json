@@ -17,18 +17,18 @@
       "error": ""
     },
     {
-      "input": "Joshua Wong foreign collusion hearing March 6 2026 High Court transfer outcome",
+      "input": "Joshua Wong foreign collusion sentence November 5 2026",
       "output": {
-        "topic": "Joshua Wong collusion case transferred to High Court \u2014 next hearing September 5",
-        "headline": "Joshua Wong Foreign Collusion Case Transferred to High Court, Next Hearing September 5, 2026",
-        "summary": "Joshua Wong's foreign collusion hearing on March 6, 2026 resulted in the case being formally transferred to the High Court for trial. No verdict or plea was entered. Wong remains in custody without bail. The next hearing is scheduled for September 5, 2026. The charge \u2014 conspiring with Nathan Law and others to encourage foreign sanctions \u2014 carries a maximum sentence of life imprisonment, separate from his existing 4yr 8mo HK47 subversion sentence.",
-        "date": "2026-03-06",
-        "source": "VOA Chinese / Amnesty International",
-        "source_url": "https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/",
+        "topic": "Joshua Wong sentenced to 10 years for foreign collusion",
+        "headline": "Hong Kong: Joshua Wong Gets Nearly 10 More Years in Prison",
+        "summary": "Hong Kong's High Court sentenced Joshua Wong to 10 years on November 5, 2026 for conspiracy to collude with foreign forces, two months before he was due for release. About two months run concurrently with his Hong Kong 47 sentence, and Human Rights Watch says he faces imprisonment until late 2036. He filed an appeal on December 3, 2026.",
+        "date": "2026-11-05",
+        "source": "Human Rights Watch",
+        "source_url": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
         "significance": "CRITICAL",
         "related_prisoners": "Joshua Wong, Nathan Law (in exile)",
-        "international_response": "Amnesty International called the charges 'designed to prolong his stay behind bars' and prevent his January 2027 release. The transfer to High Court signals the prosecution expects a lengthy trial with severe sentencing.",
-        "action_needed": "Monitor next hearing date (September 5, 2026); contact representatives; support Hong Kong Watch and Amnesty International campaigns."
+        "international_response": "Human Rights Watch called the sentence 'cruel and unjust'. The US, UK and eight other countries criticised it in a joint statement.",
+        "action_needed": "Contact representatives to call for his release ahead of the appeal; support Hong Kong Watch and Amnesty International campaigns."
       },
       "error": ""
     },
@@ -72,7 +72,7 @@
         "summary": "March 10, 2026 marks the 67th anniversary of the 1959 Tibetan National Uprising against Chinese occupation. Protests were held in dozens of countries, with over 400 German municipalities raising the Tibetan Snow Lion flag in solidarity. Human rights organizations highlighted China's intensifying 'sinicization' campaigns, including the forced separation of over one million Tibetan children into colonial-style boarding schools, the imprisonment of monks for teaching Tibetan language, and the banning of celebrations for the Dalai Lama's 90th birthday.",
         "date": "2026-03-10",
         "source": "Tibet Post International",
-        "source_url": "https://www.thetibetpost.com/news/exile/tibetans-and-tibet-supporters-across-the-world-hold-protests-against-china-s-illegal-occupation-of-tibet",
+        "source_url": "https://thetibetpost.com/news/exile/tibetans-and-tibet-supporters-across-the-world-hold-protests-against-china-s-illegal-invasion-of-tibet",
         "significance": "HIGH",
         "related_prisoners": "All Tibetan political prisoners",
         "international_response": "Over 400 German municipalities raised the Tibetan flag. Human Rights Watch, International Campaign for Tibet, and Free Tibet demanded renewed international support for Tibetan rights. The Dalai Lama's 90th birthday (July 6, 2025) was banned from celebration inside Tibet.",
@@ -440,7 +440,7 @@
       "output": {
         "topic": "Hong Kong Court of Appeal upholds HK47 convictions",
         "headline": "Hong Kong appeals court upholds jailing of 12 activists in 'Hong Kong 47' subversion case",
-        "summary": "On February 23, 2026, Hong Kong's Court of Appeal dismissed appeals from 12 of the 'Hong Kong 47' pro-democracy activists convicted of conspiracy to commit subversion. The sentences \u2014 ranging from 4 to 10 years \u2014 were upheld in full. Amnesty International called the ruling 'a missed opportunity to start restoring justice' and further evidence of the erosion of human rights in Hong Kong.",
+        "summary": "On February 23, 2026, Hong Kong's Court of Appeal dismissed appeals from 12 of the 'Hong Kong 47' pro-democracy activists convicted of conspiracy to commit subversion. Their sentences were upheld in full. Amnesty International called the ruling 'a missed opportunity to start restoring justice' and further evidence of the erosion of human rights in Hong Kong.",
         "date": "2026-02-23",
         "source": "Amnesty International",
         "source_url": "https://www.amnesty.org/en/latest/news/2026/02/hong-kong-rejected-appeals-in-hk-47-case-a-missed-opportunity-to-start-restoring-justice/",
@@ -455,18 +455,18 @@
       "error": null
     },
     {
-      "input": "Joshua Wong foreign collusion case transferred to High Court March 2026",
+      "input": "Hong Kong 47 Court of Final Appeal leave to appeal December 24 2026",
       "output": {
-        "topic": "Joshua Wong foreign collusion case transferred to High Court March 2026",
-        "headline": "Joshua Wong foreign collusion case heading to High Court \u2014 next hearing March 6, 2026",
-        "summary": "Joshua Wong's foreign collusion case under Hong Kong's National Security Law has been transferred to the High Court, where life imprisonment can be imposed. The case, adjourned from earlier proceedings, is scheduled for its next hearing on March 6, 2026. Wong has not entered a plea. He was charged in June 2025 with conspiring with exiled activist Nathan Law to encourage foreign sanctions against Hong Kong/China.",
-        "date": "2026-03-02",
-        "source": "The Standard (Hong Kong)",
-        "source_url": "https://www.thestandard.com.hk/hong-kong-news/article/317446/Joshua-Wongs-foreign-collusion-case-adjourned-to-March-next-year",
+        "topic": "Hong Kong 47: top court allows final appeal",
+        "headline": "Top Court Grants Permission for 11 Jailed Democrats in Hong Kong 47 Case to Appeal Conviction",
+        "summary": "On December 24, 2026 the Court of Final Appeal gave 11 of the Hong Kong 47 permission to appeal against their subversion convictions, on four of five legal questions including the meaning of \"unlawful means\" under the National Security Law. The hearing is set for April 7, 2027. The 11, among them Gwyneth Ho and Leung Kwok-hung, remain in prison.",
+        "date": "2026-12-24",
+        "source": "Hong Kong Free Press",
+        "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
         "significance": "HIGH",
-        "related_prisoners": "Joshua Wong, Nathan Law (in exile)",
-        "international_response": "Amnesty International condemned the charges as designed to prolong imprisonment. The UK, US, and Australia have called for his release.",
-        "action_needed": "Monitor the March 6, 2026 High Court hearing for developments. Support international campaigns calling for Wong's release and the repeal of Hong Kong's National Security Law."
+        "related_prisoners": "Gwyneth Ho, Leung Kwok-hung",
+        "international_response": "Consuls general from several countries went to the court to learn more about the ruling (TVB News).",
+        "action_needed": "Follow the Court of Final Appeal hearing on April 7, 2027 and keep the 11 appellants in public view."
       },
       "error": ""
     },
@@ -493,8 +493,8 @@
         "headline": "Father of US-based activist Anna Kwok sentenced to 8 months under national security law",
         "summary": "Kwok Yin-sang, father of Hong Kong Democracy Council executive director Anna Kwok, sentenced to 8 months for handling financial assets of his daughter, a designated absconder. First known prosecution of a family member under Article 23 national security provisions. Anna Kwok stated: Hong Kong jailed my dad to stop me from speaking out.",
         "date": "2026-02-26",
-        "source": "Multiple international outlets (AP, BBC, WTOP)",
-        "source_url": "https://wtop.com/world/2026/02/the-father-of-a-us-based-hong-kong-activist-is-sentenced-to-8-months-under-national-security-law/",
+        "source": "NPR / KPBS",
+        "source_url": "https://www.kpbs.org/news/international/2026/02/26/father-of-u-s-based-activist-sentenced-in-hong-kong-under-national-security-law",
         "significance": "HIGH",
         "related_prisoners": "Kwok Yin-sang, Anna Kwok (in exile)",
         "international_response": "Human rights organizations expressed alarm at the precedent of targeting family members as a form of transnational repression.",
@@ -542,7 +542,7 @@
         "summary": "The Hong Kong Centre for Human Rights called for an end to the prolonged pretrial detention and solitary confinement of activist Chow Hang-Tung, who has been held for over 50 months awaiting trial. Chow, former leader of the group that organized the annual Tiananmen Square vigil, has been subjected to solitary confinement as punishment for public expression, raising concerns about treatment that may breach international torture conventions.",
         "date": "2026-03-05",
         "source": "Hong Kong Centre for Human Rights",
-        "source_url": "https://hkchr.org/en/archives/4201",
+        "source_url": "https://hkchr.org/en/archives/4214",
         "significance": "HIGH",
         "related_prisoners": "Chow Hang-Tung, Lee Cheuk-Yan",
         "international_response": "UN experts have raised concerns about the conditions of Chow's detention, noting that prolonged solitary confinement may constitute cruel, inhuman, or degrading treatment under international law.",

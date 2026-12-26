@@ -141,7 +141,7 @@
       "id": 2,
       "name": "Amnesty International",
       "type": "Human Rights Reporting",
-      "contact": "https://www.amnesty.org/en/contact-us/",
+      "contact": "https://www.amnesty.org/en/about-us/contact/",
       "description": "Report human rights violations"
     },
     {
@@ -150,13 +150,6 @@
       "type": "Evidence Submission",
       "contact": "https://www.hrw.org/about/contact",
       "description": "Submit evidence of human rights abuses"
-    },
-    {
-      "id": 4,
-      "name": "Freedom House",
-      "type": "Urgent Assistance",
-      "contact": "https://freedomhouse.org/contact",
-      "description": "Emergency support for activists at risk"
     },
     {
       "id": 5,

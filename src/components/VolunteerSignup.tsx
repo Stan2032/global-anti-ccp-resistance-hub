@@ -99,7 +99,7 @@ const VolunteerSignup = () => {
           <div className="bg-[#111820]/50 p-4 text-left max-w-md mx-auto">
             <h3 className="font-medium text-white mb-2">Volunteer Directly With:</h3>
             <ul className="text-sm text-slate-400 space-y-1">
-              <li>→ <a href="https://www.uhrp.org/get-involved/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Uyghur Human Rights Project</a></li>
+              <li>→ <a href="https://uhrp.org/interns-and-volunteers/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Uyghur Human Rights Project</a></li>
               <li>→ <a href="https://www.hongkongwatch.org/volunteer" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Hong Kong Watch</a></li>
               <li>→ <a href="https://tibetaction.net/get-involved/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Tibet Action Institute</a></li>
               <li>→ <a href="https://www.amnesty.org/en/get-involved/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Amnesty International</a></li>
@@ -285,7 +285,7 @@ const VolunteerSignup = () => {
       <div className="bg-[#111820]/50 border border-[#1c2a35] p-4">
         <h3 className="font-medium text-white mb-2"><Handshake className="w-4 h-4 inline mr-1" /> Partner Organizations Also Seeking Volunteers</h3>
         <div className="grid md:grid-cols-2 gap-2 text-sm">
-          <a href="https://www.uhrp.org/get-involved/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+          <a href="https://uhrp.org/interns-and-volunteers/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             Uyghur Human Rights Project
           </a>
           <a href="https://www.hongkongwatch.org/volunteer" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">

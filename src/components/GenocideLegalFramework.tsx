@@ -17,7 +17,8 @@ import {
   type LegalCase,
   type Sanction,
 } from '../services/dataApi';
-import { Scale, Search, ChevronDown, ChevronUp, ExternalLink, Copy, Check, AlertTriangle, Shield, Globe, FileText, Flag } from 'lucide-react';
+import { Scale, Search, ChevronDown, ExternalLink, Copy, Check, AlertTriangle, Shield, FileText, Flag } from 'lucide-react';
+import { DisclosureSection } from './DisclosureSection';
 
 interface LegalViolation {
   id: string;
@@ -170,7 +171,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     ],
     sources: [
       { name: 'UN Committee against Torture — China review', url: 'https://www.ohchr.org/en/treaty-bodies/cat' },
-      { name: 'Amnesty: Torture in China', url: 'https://www.amnesty.org/en/latest/news/2015/11/china-no-end-in-sight-torture-and-forced-confessions-in-china/' },
+      { name: 'Amnesty: Torture in China', url: 'https://www.amnesty.org/en/latest/press-release/2015/11/china-torture-forced-confession/' },
     ],
   },
   {
@@ -179,13 +180,13 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'Article 3',
     title: 'Non-refoulement — prohibition of transfer to states where torture is likely',
     legalText: 'No State Party shall expel, return or extradite a person to another State where there are substantial grounds for believing that they would be in danger of being subjected to torture.',
-    documentedActions: 'CCP overseas police stations in 50+ countries facilitate involuntary returns ("persuade to return" operations). Safeguard Defenders documented 100+ CCP "110 Overseas" police service stations. Interpol Red Notices misused to target political dissidents abroad. Family members in China threatened to coerce overseas dissidents into returning.',
+    documentedActions: 'CCP overseas police stations facilitate involuntary returns ("persuade to return" operations). Safeguard Defenders documented 102 stations in 53 countries in 2022, and in 2026 counted 1,247 liaison points for Chinese police in at least 91 countries. Interpol Red Notices misused to target political dissidents abroad. Family members in China threatened to coerce overseas dissidents into returning.',
     evidenceType: ['police_stations', 'legal_cases', 'international_responses'],
     evidenceKeywords: { cases: 'extradition', responses: 'police' },
     severity: 'high',
     recognitions: 15,
     keyFindings: [
-      'Safeguard Defenders: 100+ CCP overseas police stations in 50+ countries',
+      'Safeguard Defenders (2026): 1,247 liaison points for Chinese police in at least 91 countries',
       'Multiple countries (Netherlands, UK, Ireland, Canada) have investigated/closed stations',
       'Interpol Red Notice abuse documented by multiple human rights organizations',
     ],
@@ -200,7 +201,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'Article 9',
     title: 'Right to liberty — prohibition of arbitrary detention',
     legalText: 'Everyone has the right to liberty and security of person. No one shall be subjected to arbitrary arrest or detention.',
-    documentedActions: 'Mass arbitrary detention of 1-1.8 million Uyghurs without charge or trial. Political prisoners held in "residential surveillance at a designated location" (RSDL) — effectively enforced disappearance. Hong Kong NSL used to detain journalists, legislators, and activists. Over 260 people arrested under the NSL.',
+    documentedActions: 'Mass arbitrary detention of 1-1.8 million Uyghurs without charge or trial. Political prisoners held in "residential surveillance at a designated location" (RSDL) — effectively enforced disappearance. Hong Kong NSL used to detain journalists, legislators, and activists. By June 2026, 401 people had been arrested for alleged national security offenses.',
     evidenceType: ['detention_facilities', 'political_prisoners', 'legal_cases'],
     evidenceKeywords: { facilities: '', prisoners: '', cases: 'NSL' },
     severity: 'critical',
@@ -208,11 +209,12 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     keyFindings: [
       'Estimated 1-1.8 million Uyghurs detained without charge in "re-education" camps',
       'RSDL system used to disappear human rights lawyers and activists for up to 6 months',
-      '386 people arrested under Hong Kong NSL, 176 convicted',
+      '401 people arrested for alleged national security offenses in Hong Kong, 182 convicted (government figures, June 2026)',
     ],
     sources: [
       { name: 'UN Working Group on Arbitrary Detention', url: 'https://www.ohchr.org/en/special-procedures/wg-arbitrary-detention' },
-      { name: 'Safeguard Defenders: RSDL', url: 'https://safeguarddefenders.com/en/blog/rsdl-chinas-unique-system-disappearance' },
+      { name: 'Human Rights Watch: Hong Kong (June 2026)', url: 'https://www.hrw.org/news/2026/06/29/hong-kong-beijing-tightens-social-control' },
+      { name: 'Safeguard Defenders: RSDL', url: 'https://safeguarddefenders.com/en/blog/rampant-repression-30000-disappeared-chinas-rsdl-jails-2013' },
     ],
   },
   {
@@ -221,7 +223,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'Article 18',
     title: 'Freedom of thought, conscience, and religion',
     legalText: 'Everyone shall have the right to freedom of thought, conscience and religion, including freedom to have or adopt a religion of their choice.',
-    documentedActions: 'Systematic persecution of religious groups: Uyghur Muslims (mosque demolitions, Quran confiscation, fasting bans), Tibetan Buddhists (monastery closures, political education requirements, ban on Dalai Lama imagery), Christians (cross removals, church demolitions), Falun Gong (imprisonment, torture, organ harvesting). Cardinal Zen arrested in Hong Kong for supporting pro-democracy protesters.',
+    documentedActions: 'Systematic persecution of religious groups: Uyghur Muslims (mosque demolitions, Quran confiscation, fasting bans), Tibetan Buddhists (monastery closures, political education requirements, ban on Dalai Lama imagery), Christians (cross removals, church demolitions), Falun Gong (imprisonment, torture, organ harvesting).',
     evidenceType: ['political_prisoners', 'detention_facilities', 'international_responses'],
     evidenceKeywords: { prisoners: 'religion', facilities: '', responses: '' },
     severity: 'critical',
@@ -229,7 +231,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     keyFindings: [
       'USCIRF: China designated "Country of Particular Concern" for religious freedom annually',
       '16,000+ mosques damaged or destroyed in Xinjiang (ASPI)',
-      'Panchen Lama forcibly disappeared since age 6 (1995) — longest political prisoner',
+      'Panchen Lama forcibly disappeared since age 6 (1995), one of the world\'s longest-held prisoners of conscience',
     ],
     sources: [
       { name: 'USCIRF Annual Report — China', url: 'https://www.uscirf.gov/countries/china' },
@@ -248,12 +250,12 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     severity: 'critical',
     recognitions: 25,
     keyFindings: [
-      'CPJ: China is the world\'s worst jailer of journalists (2023, 2024, 2025)',
+      'CPJ: China is the world\'s worst jailer of journalists (2023 to 2026), with 45 behind bars in December 2026',
       'Jimmy Lai sentenced to 20 years — harshest NSL sentence for press freedom',
-      'RSF Press Freedom Index: China ranked 172nd of 180 countries',
+      'RSF Press Freedom Index: China ranked 178th of 180 countries (2026)',
     ],
     sources: [
-      { name: 'CPJ: Imprisoned Journalists — China', url: 'https://cpj.org/data/imprisoned/?cc_fips%5B%5D=CH' },
+      { name: 'CPJ: 2026 prison census', url: 'https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/' },
       { name: 'RSF: China', url: 'https://rsf.org/en/country/china' },
     ],
   },
@@ -263,19 +265,19 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'ILO Convention No. 29, Article 1',
     title: 'Suppression of forced or compulsory labor',
     legalText: 'Each Member of the International Labour Organisation which ratifies this Convention undertakes to suppress the use of forced or compulsory labour in all its forms.',
-    documentedActions: 'State-imposed forced labor programs in Xinjiang transferring Uyghur workers to factories across China. Cotton-picking by detained populations. UFLPA entity list identifies 144 companies linked to Xinjiang forced labor. 30+ global brands identified in ASPI "Uyghurs for Sale" investigation.',
+    documentedActions: 'State-imposed forced labor programs in Xinjiang transferring Uyghur workers to factories across China. Cotton-picking by detained populations. UFLPA entity list identifies 190 companies linked to Xinjiang forced labor. ASPI\'s "Uyghurs for Sale" report links 82 brands to factories using transferred Uyghur workers.',
     evidenceType: ['forced_labor', 'sanctions', 'international_responses'],
     evidenceKeywords: { companies: '', responses: 'forced labor' },
     severity: 'critical',
     recognitions: 20,
     keyFindings: [
       'ASPI "Uyghurs for Sale": 80,000+ Uyghurs transferred to factories across China',
-      'US UFLPA Entity List: 144 companies banned from importing to US',
+      'US UFLPA Entity List: 190 companies whose goods are barred from the US',
       'EU Corporate Sustainability Due Diligence Directive addresses supply chain forced labor',
     ],
     sources: [
-      { name: 'ASPI: Uyghurs for Sale', url: 'https://www.aspi.org.au/report/uyghurs-sale' },
-      { name: 'US Customs: UFLPA Entity List', url: 'https://www.cbp.gov/trade/forced-labor/UFLPA/entity-list' },
+      { name: 'ASPI: Uyghurs for Sale', url: 'https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25' },
+      { name: 'US Homeland Security: UFLPA Entity List', url: 'https://www.dhs.gov/uflpa-entity-list' },
     ],
   },
   {
@@ -350,8 +352,6 @@ function getEvidenceCounts(violation: LegalViolation, allData: AllData): Record<
 const GenocideLegalFramework = () => {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
-  const [expandedViolation, setExpandedViolation] = useState<string | null>(null);
-  const [activeView, setActiveView] = useState('violations');
   const [copied, setCopied] = useState(false);
   const prisoners = dataApi.getPoliticalPrisoners();
   const facilities = dataApi.getDetentionFacilities();
@@ -451,66 +451,54 @@ const GenocideLegalFramework = () => {
       </div>
 
       {/* View Toggle */}
-      <div className="flex gap-2">
-        {[
-          { id: 'violations', label: 'Legal Violations' },
-          { id: 'recognitions', label: 'Genocide Recognitions' },
-        ].map(view => (
-          <button key={view.id} onClick={() => setActiveView(view.id)} className={`px-4 py-2 text-xs font-mono border transition-colors ${activeView === view.id ? 'text-[#4afa82] border-[#4afa82] bg-[#4afa82]/10' : 'text-slate-400 border-[#1c2a35] hover:border-slate-400'}`} aria-label={`View ${view.label}`} aria-pressed={activeView === view.id}>
-            {view.label}
-          </button>
-        ))}
-      </div>
 
-      {activeView === 'violations' && (
-        <>
-          {/* Filters */}
-          <div className="flex flex-col sm:flex-row gap-3">
-            <div className="relative flex-1">
-              <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" aria-hidden="true" />
-              <input type="text" value={searchQuery} onChange={e => setSearchQuery(e.target.value)} placeholder="Search legal violations..." className="w-full bg-[#111820] border border-[#1c2a35] text-slate-300 text-sm pl-9 pr-3 py-2 font-mono placeholder:text-slate-400 focus:border-[#22d3ee] focus:outline-none" aria-label="Search legal violations" />
+      <DisclosureSection title="Legal Violations">
+          <>
+            {/* Filters */}
+            <div className="flex flex-col sm:flex-row gap-3">
+              <div className="relative flex-1">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" aria-hidden="true" />
+                <input type="text" value={searchQuery} onChange={e => setSearchQuery(e.target.value)} placeholder="Search legal violations..." className="w-full bg-[#111820] border border-[#1c2a35] text-slate-300 text-sm pl-9 pr-3 py-2 font-mono placeholder:text-slate-400 focus:border-[#22d3ee] focus:outline-none" aria-label="Search legal violations" />
+              </div>
+              <select value={selectedCategory} onChange={e => setSelectedCategory(e.target.value)} className="bg-[#111820] border border-[#1c2a35] text-slate-300 text-sm px-3 py-2 font-mono focus:border-[#22d3ee] focus:outline-none" aria-label="Filter by legal instrument">
+                {LEGAL_CATEGORIES.map(c => (
+                  <option key={c.id} value={c.id}>{c.label}</option>
+                ))}
+              </select>
             </div>
-            <select value={selectedCategory} onChange={e => setSelectedCategory(e.target.value)} className="bg-[#111820] border border-[#1c2a35] text-slate-300 text-sm px-3 py-2 font-mono focus:border-[#22d3ee] focus:outline-none" aria-label="Filter by legal instrument">
-              {LEGAL_CATEGORIES.map(c => (
-                <option key={c.id} value={c.id}>{c.label}</option>
-              ))}
-            </select>
-          </div>
 
-          {/* Category buttons */}
-          <div className="flex flex-wrap gap-2">
-            {LEGAL_CATEGORIES.filter(c => c.id !== 'all').map(cat => {
-              const count = LEGAL_VIOLATIONS.filter(v => v.category === cat.id).length;
-              return (
-                <button key={cat.id} onClick={() => setSelectedCategory(selectedCategory === cat.id ? 'all' : cat.id)} className={`px-3 py-1.5 text-xs font-mono border transition-colors ${selectedCategory === cat.id ? `${cat.color} border-current bg-current/10` : 'text-slate-400 border-[#1c2a35] hover:border-slate-400'}`} aria-label={`Filter ${cat.label}`}>
-                  {cat.label} ({count})
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Violation Cards */}
-          <div className="space-y-3">
-            <p className="text-xs text-slate-400 font-mono">{filtered.length} of {stats.total} violations shown</p>
-            {filtered.map(v => {
-              const cat = getCategoryStyle(v.category);
-              const isExpanded = expandedViolation === v.id;
-              const totalEvidence = Object.values(v.evidenceCounts).reduce((s, val) => s + val, 0);
-              return (
-                <div key={v.id} className="border border-[#1c2a35] bg-[#111820]/50">
-                  <button onClick={() => setExpandedViolation(isExpanded ? null : v.id)} className="w-full text-left p-4 flex items-start justify-between gap-3" aria-expanded={isExpanded} aria-label={`${v.article}: ${v.title} — ${cat.label}`}>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center gap-2 mb-1.5">
-                        <span className={`text-xs font-mono px-2 py-0.5 whitespace-nowrap ${cat.color} bg-current/10`}>{cat.label?.toUpperCase()}</span>
-                        <span className={`text-xs font-mono px-2 py-0.5 whitespace-nowrap ${v.severity === 'critical' ? 'text-red-400 bg-red-400/10' : 'text-yellow-400 bg-yellow-400/10'}`}>{v.severity}</span>
-                      </div>
-                      <p className="text-sm text-[#22d3ee] font-mono">{v.article}</p>
-                      <p className="text-sm text-white font-mono leading-relaxed mt-0.5">{v.title}</p>
-                      <p className="text-xs text-slate-400 mt-1">{totalEvidence} evidence points • {v.recognitions} recognitions</p>
-                    </div>
-                    <span className="text-slate-500 flex-shrink-0 mt-1">{isExpanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}</span>
+            {/* Category buttons */}
+            <div className="flex flex-wrap gap-2">
+              {LEGAL_CATEGORIES.filter(c => c.id !== 'all').map(cat => {
+                const count = LEGAL_VIOLATIONS.filter(v => v.category === cat.id).length;
+                return (
+                  <button key={cat.id} onClick={() => setSelectedCategory(selectedCategory === cat.id ? 'all' : cat.id)} className={`px-3 py-1.5 text-xs font-mono border transition-colors ${selectedCategory === cat.id ? `${cat.color} border-current bg-current/10` : 'text-slate-400 border-[#1c2a35] hover:border-slate-400'}`} aria-label={`Filter ${cat.label}`}>
+                    {cat.label} ({count})
                   </button>
-                  {isExpanded && (
+                );
+              })}
+            </div>
+
+            {/* Violation Cards */}
+            <div className="space-y-3">
+              <p className="text-xs text-slate-400 font-mono">{filtered.length} of {stats.total} violations shown</p>
+              {filtered.map(v => {
+                const cat = getCategoryStyle(v.category);
+                const totalEvidence = Object.values(v.evidenceCounts).reduce((s, val) => s + val, 0);
+                return (
+                  <details key={v.id} className="border border-[#1c2a35] bg-[#111820]/50">
+                    <summary className="w-full text-left p-4 flex items-start justify-between gap-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                      <span className="block min-w-0 flex-1">
+                        <span className="flex flex-wrap items-center gap-2 mb-1.5">
+                          <span className={`text-xs font-mono px-2 py-0.5 ${cat.color} bg-current/10`}>{cat.label?.toUpperCase()}</span>
+                          <span className={`text-xs font-mono px-2 py-0.5 whitespace-nowrap ${v.severity === 'critical' ? 'text-red-400 bg-red-400/10' : 'text-yellow-400 bg-yellow-400/10'}`}>{v.severity}</span>
+                        </span>
+                        <span className="block text-sm text-[#22d3ee] font-mono">{v.article}</span>
+                        <span className="block text-sm text-white font-mono leading-relaxed mt-0.5">{v.title}</span>
+                        <span className="block text-xs text-slate-400 mt-1">{totalEvidence} evidence points • {v.recognitions} recognitions</span>
+                      </span>
+                      <span className="text-slate-500 flex-shrink-0 mt-1"><ChevronDown className="w-4 h-4 transition-transform summary-open:rotate-180" aria-hidden="true" /></span>
+                    </summary>
                     <div className="px-4 pb-4 space-y-4 border-t border-[#1c2a35]">
                       {/* Legal Text */}
                       <div className="mt-3 space-y-2">
@@ -569,37 +557,36 @@ const GenocideLegalFramework = () => {
                         </div>
                       )}
                     </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
-        </>
-      )}
+                  </details>
+                );
+              })}
+            </div>
+          </>
+      </DisclosureSection>
 
-      {activeView === 'recognitions' && (
-        <div className="space-y-4">
-          <p className="text-xs text-slate-400 font-mono">{RECOGNITION_COUNTRIES.length} formal genocide recognitions and tribunal findings</p>
-          <div className="space-y-2">
-            {RECOGNITION_COUNTRIES.map((rec, i) => (
-              <div key={i} className="bg-[#111820] border border-[#1c2a35] p-3 flex items-start gap-3">
-                <div className="flex-shrink-0">
-                  <Flag className="w-4 h-4 text-[#a78bfa]" aria-hidden="true" />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-2 mb-1">
-                    <span className="text-sm text-white font-mono">{rec.country}</span>
-                    <span className="text-xs font-mono text-[#22d3ee]">{rec.year}</span>
-                    <span className="text-xs font-mono px-2 py-0.5 text-[#a78bfa] bg-[#a78bfa]/10">{rec.type}</span>
+      <DisclosureSection title="Genocide Recognitions">
+          <div className="space-y-4">
+            <p className="text-xs text-slate-400 font-mono">{RECOGNITION_COUNTRIES.length} formal genocide recognitions and tribunal findings</p>
+            <div className="space-y-2">
+              {RECOGNITION_COUNTRIES.map((rec, i) => (
+                <div key={i} className="bg-[#111820] border border-[#1c2a35] p-3 flex items-start gap-3">
+                  <div className="flex-shrink-0">
+                    <Flag className="w-4 h-4 text-[#a78bfa]" aria-hidden="true" />
                   </div>
-                  <p className="text-xs text-slate-400">{rec.body}</p>
-                  <p className="text-sm text-slate-300 mt-1">{rec.details}</p>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
+                      <span className="text-sm text-white font-mono">{rec.country}</span>
+                      <span className="text-xs font-mono text-[#22d3ee]">{rec.year}</span>
+                      <span className="text-xs font-mono px-2 py-0.5 text-[#a78bfa] bg-[#a78bfa]/10">{rec.type}</span>
+                    </div>
+                    <p className="text-xs text-slate-400">{rec.body}</p>
+                    <p className="text-sm text-slate-300 mt-1">{rec.details}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
-      )}
+      </DisclosureSection>
 
       {/* Footer */}
       <div className="text-xs text-slate-400 border-t border-[#1c2a35] pt-4 space-y-1">

@@ -8,7 +8,7 @@
     "links": [
       { "name": "Uyghur Human Rights Project", "url": "https://uhrp.org/donate/" },
       { "name": "Hong Kong Watch", "url": "https://www.hongkongwatch.org/donate" },
-      { "name": "International Campaign for Tibet", "url": "https://savetibet.org/donate/" },
+      { "name": "International Campaign for Tibet", "url": "https://savetibet.org/ways-to-give/" },
       { "name": "Safeguard Defenders", "url": "https://safeguarddefenders.com/en/donate" }
     ],
     "stats": "29 in-depth reports published since 2021 by UHRP alone"
@@ -34,7 +34,7 @@
     "color": "green",
     "description": "Add your name to campaigns demanding action and avoid products made with forced labor. Petitions with large signatures get attention, and your purchasing power sends a message.",
     "links": [
-      { "name": "Free Jimmy Lai - Change.org", "url": "https://www.change.org/p/free-jimmy-lai" },
+      { "name": "Support Jimmy Lai campaign", "url": "https://supportjimmylai.com/" },
       { "name": "End Uyghur Forced Labor - Freedom United", "url": "https://www.freedomunited.org/advocate/uyghur-forced-labor/" },
       { "name": "UFLPA Enforcement Database (CBP)", "url": "https://www.cbp.gov/trade/forced-labor/UFLPA" },
       { "name": "Coalition to End Forced Labour", "url": "https://enduyghurforcedlabour.org/" }
@@ -68,6 +68,6 @@
       { "name": "FBI Tips (US)", "url": "https://tips.fbi.gov/" }
     ],
     "tools": ["Signal", "Tor Browser", "ProtonMail", "VPN"],
-    "stats": "Over 100 CCP \"overseas police stations\" documented in 53 countries"
+    "stats": "1,247 liaison points for Chinese police documented in 91 countries"
   }
 ]

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { render, screen, fireEvent } from '@testing-library/react';
+import { render, screen, fireEvent, within } from '@testing-library/react';
 import React from 'react';
 
 import SurvivorStories from '../components/SurvivorStories';
@@ -30,7 +30,6 @@ describe('SurvivorStories', () => {
     expect(screen.getByText('Tursunay Ziawudun')).toBeTruthy();
     expect(screen.getByText('Gulbahar Haitiwaji')).toBeTruthy();
     expect(screen.getByText('Nathan Law')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.getByText('Lobsang Sangay')).toBeTruthy();
     expect(screen.getByText('Ai Weiwei')).toBeTruthy();
     expect(screen.getByText('Chen Guangcheng')).toBeTruthy();
@@ -50,7 +49,6 @@ describe('SurvivorStories', () => {
     render(<SurvivorStories />);
     fireEvent.click(screen.getAllByText('Hong Kong')[0]);
     expect(screen.getByText('Nathan Law')).toBeTruthy();
-    expect(screen.getByText('Glaciar Chow')).toBeTruthy();
     expect(screen.queryByText('Tursunay Ziawudun')).toBeFalsy();
   });
 
@@ -62,36 +60,71 @@ describe('SurvivorStories', () => {
     expect(screen.queryByText('Nathan Law')).toBeFalsy();
   });
 
-  it('expands a story when Read full story is clicked', () => {
-    render(<SurvivorStories />);
-    const readMoreButtons = screen.getAllByText('Read full story →');
-    fireEvent.click(readMoreButtons[0]);
-    expect(screen.getByText('Show less ↑')).toBeTruthy();
-    expect(screen.getByText(/Sources:/)).toBeTruthy();
+  it('every story is in the page with its sources, folded until opened', () => {
+    const { container } = render(<SurvivorStories />);
+    expect(container.querySelectorAll('[aria-expanded]')).toHaveLength(0);
+    const stories = [...container.querySelectorAll('details')];
+    expect(stories).toHaveLength(7);
+    stories.forEach(d => {
+      expect(d.open).toBe(false);
+      expect(within(d).getByText('Sources:')).toBeTruthy();
+    });
+  });
+
+  it('Read full story opens a story and Show less folds it, natively', () => {
+    const { container } = render(<SurvivorStories />);
+    const first = container.querySelector('details')!;
+    fireEvent.click(within(first).getByText('Read full story →'));
+    expect(first.open).toBe(true);
+    fireEvent.click(within(first).getByText('Show less ↑'));
+    expect(first.open).toBe(false);
+  });
+
+  it('names each toggle after its story, for screen readers', () => {
+    const { container } = render(<SurvivorStories />);
+    const toggles = [...container.querySelectorAll('summary')].map(s => s.textContent);
+    expect(toggles).toHaveLength(7);
+    expect(new Set(toggles).size).toBe(toggles.length);
+    toggles.forEach(t => expect(t).toMatch(/Read full story from \S.* →/));
+  });
+
+  it('shows a quote box only where there is a quote', () => {
+    // Tursunay Ziawudun's quotes were once garbled by a word filter; they are
+    // restored from the BBC report (Q19). No card may show an empty box.
+    const { container } = render(<SurvivorStories />);
+    const quotes = [...container.querySelectorAll('blockquote')];
+    expect(quotes.length).toBeGreaterThan(0);
+    quotes.forEach(q => expect(q.textContent!.trim()).not.toBe(''));
   });
 
   it('renders quotes for stories', () => {
     render(<SurvivorStories />);
-    expect(screen.getByText(/They wanted to erase everything/)).toBeTruthy();
-    expect(screen.getByText(/Exile is not a choice/)).toBeTruthy();
+    expect(screen.getByText(/get the impression they won/)).toBeTruthy();
+    expect(screen.getByText(/political refugee in the UK/)).toBeTruthy();
+    expect(screen.getByText(/Their goal is to destroy everyone/)).toBeTruthy();
+    expect(document.body.textContent).not.toMatch(/what it was, and China|used it to China/);
   });
 
-  it('renders Share Their Stories section', () => {
+  it('shares the testimonies section with working links', () => {
+    // These were two buttons with no handler: "Share on Twitter" and
+    // "Copy Link" did nothing for anyone.
     render(<SurvivorStories />);
     expect(screen.getByText('Share Their Stories')).toBeTruthy();
-    expect(screen.getByText('Share on Twitter')).toBeTruthy();
+    const share = screen.getByTitle('Share on Twitter/X').closest('a')!;
+    expect(decodeURIComponent(share.getAttribute('href')!))
+      .toContain('https://global-anti-ccp-resistance-hub.stane203.workers.dev/education#survivor-testimonies');
   });
 
   it('renders More Testimonies resources section', () => {
     render(<SurvivorStories />);
-    expect(screen.getByText('More Testimonies')).toBeTruthy();
-    expect(screen.getByText('Xinjiang Victims Database')).toBeTruthy();
-    expect(screen.getByText('Uyghur Tribunal')).toBeTruthy();
+    const more = within(screen.getByText('More Testimonies').parentElement!);
+    expect(more.getByText('Xinjiang Victims Database')).toBeTruthy();
+    expect(more.getByText('Uyghur Tribunal')).toBeTruthy();
   });
 
   it('renders verified badges for all stories', () => {
     render(<SurvivorStories />);
     const badges = screen.getAllByText('✓');
-    expect(badges.length).toBe(8);
+    expect(badges.length).toBe(7);
   });
 });

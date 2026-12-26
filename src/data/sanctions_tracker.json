@@ -2,7 +2,7 @@
   "metadata": {
     "title": "Global Sanctions Tracker",
     "description": "International sanctions on CCP officials and entities for human rights abuses",
-    "last_verified": "2026-03-08",
+    "last_verified": "2026-12-26",
     "sources": [
       "US Treasury OFAC Sanctions List",
       "UK Sanctions List (Office of Financial Sanctions Implementation)",
@@ -10,7 +10,7 @@
       "Canada Special Economic Measures Act Regulations (including December 2024 update)",
       "Australia Autonomous Sanctions Regulations"
     ],
-    "note": "All sanctions entries verified against official government sanctions registries. Dates reflect the date of designation."
+    "note": "Checked against each government's published list on December 26, 2026. Dates are when the sanctions were announced. Australia's list names no Chinese officials over human rights abuses."
   },
   "law_links": {
     "Global Magnitsky Act": "https://www.congress.gov/bill/114th-congress/senate-bill/284",
@@ -53,7 +53,7 @@
       "country": "us",
       "type": "individual",
       "target": "Wang Junzheng",
-      "role": "Xinjiang Party Secretary",
+      "role": "Deputy Party Secretary of Xinjiang",
       "reason": "Human rights abuses against Uyghurs",
       "date": "2021-03-22",
       "law": "Global Magnitsky Act",
@@ -68,7 +68,7 @@
       "role": "Paramilitary organization",
       "reason": "Forced labor and human rights abuses",
       "date": "2020-07-31",
-      "law": "Executive Order 13936",
+      "law": "Global Magnitsky Act",
       "status": "active",
       "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
     },
@@ -106,7 +106,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 8,
@@ -118,19 +118,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
-    },
-    {
-      "id": 9,
-      "country": "uk",
-      "type": "individual",
-      "target": "Chen Quanguo",
-      "role": "Former Xinjiang Party Secretary",
-      "reason": "Serious human rights violations",
-      "date": "2021-03-22",
-      "law": "UK Magnitsky Sanctions",
-      "status": "active",
-      "source_url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 10,
@@ -148,8 +136,8 @@
       "id": 11,
       "country": "uk",
       "type": "entity",
-      "target": "Xinjiang Public Security Bureau",
-      "role": "Government agency",
+      "target": "Xinjiang Production and Construction Corps Public Security Bureau (XPCC PSB)",
+      "role": "Public security apparatus of the paramilitary XPCC",
       "reason": "Operating detention facilities",
       "date": "2021-03-22",
       "law": "UK Magnitsky Sanctions",
@@ -187,7 +175,7 @@
       "target": "Chen Quanguo",
       "role": "Former Xinjiang Party Secretary",
       "reason": "Gross human rights violations",
-      "date": "2021-03-22",
+      "date": "2024-12-10",
       "law": "Special Economic Measures Act",
       "status": "active",
       "source_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
@@ -197,36 +185,12 @@
       "country": "canada",
       "type": "individual",
       "target": "Wang Junzheng",
-      "role": "Xinjiang Party Secretary",
+      "role": "Deputy Party Secretary of Xinjiang",
       "reason": "Gross human rights violations",
       "date": "2021-03-22",
       "law": "Special Economic Measures Act",
       "status": "active",
       "source_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
-    },
-    {
-      "id": 17,
-      "country": "australia",
-      "type": "individual",
-      "target": "Chen Quanguo",
-      "role": "Former Xinjiang Party Secretary",
-      "reason": "Serious human rights abuses",
-      "date": "2021-03-22",
-      "law": "Autonomous Sanctions Act",
-      "status": "active",
-      "source_url": "https://www.dfat.gov.au/international-relations/security/sanctions/sanctions-regimes"
-    },
-    {
-      "id": 18,
-      "country": "australia",
-      "type": "individual",
-      "target": "Wang Junzheng",
-      "role": "Xinjiang Party Secretary",
-      "reason": "Serious human rights abuses",
-      "date": "2021-03-22",
-      "law": "Autonomous Sanctions Act",
-      "status": "active",
-      "source_url": "https://www.dfat.gov.au/international-relations/security/sanctions/sanctions-regimes"
     },
     {
       "id": 19,
@@ -262,7 +226,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 22,
@@ -274,7 +238,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 23,
@@ -286,7 +250,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 24,
@@ -298,7 +262,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 25,
@@ -310,7 +274,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 26,
@@ -322,7 +286,7 @@
       "date": "2020-08-07",
       "law": "Hong Kong Autonomy Act",
       "status": "active",
-      "source_url": "https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 27,
@@ -510,11 +474,11 @@
       "type": "individual",
       "target": "Dong Jingwei",
       "role": "Director of Office for Safeguarding National Security in HKSAR",
-      "reason": "Undermining Hong Kong autonomy and transnational repression of pro-democracy activists",
+      "reason": "Undermining Hong Kong autonomy and transnational repression of pro-democracy activists. Removed from the US sanctions list in July 2026, when the US let its Hong Kong emergency expire",
       "date": "2025-03-31",
       "law": "Executive Order 13936",
-      "status": "active",
-      "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/"
+      "status": "delisted",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 43,
@@ -522,11 +486,11 @@
       "type": "individual",
       "target": "Paul Lam Ting Kwok",
       "role": "Secretary for Justice of Hong Kong",
-      "reason": "Enforcing National Security Law against peaceful protesters and overseas activists",
+      "reason": "Enforcing National Security Law against peaceful protesters and overseas activists. Removed from the US sanctions list in July 2026, when the US let its Hong Kong emergency expire",
       "date": "2025-03-31",
       "law": "Executive Order 13936",
-      "status": "active",
-      "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/"
+      "status": "delisted",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 44,
@@ -534,11 +498,11 @@
       "type": "individual",
       "target": "Raymond Siu Chak Yee",
       "role": "Commissioner of Hong Kong Police Force",
-      "reason": "Coercion arrest and imprisonment of individuals under National Security Law",
+      "reason": "Coercion arrest and imprisonment of individuals under National Security Law. Removed from the US sanctions list in July 2026, when the US let its Hong Kong emergency expire",
       "date": "2025-03-31",
       "law": "Executive Order 13936",
-      "status": "active",
-      "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/"
+      "status": "delisted",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 45,
@@ -546,11 +510,11 @@
       "type": "individual",
       "target": "Sonny Au Chi Kwong",
       "role": "Secretary-General of Committee for Safeguarding National Security",
-      "reason": "Undermining Hong Kong autonomy through national security apparatus",
+      "reason": "Undermining Hong Kong autonomy through national security apparatus. Removed from the US sanctions list in July 2026, when the US let its Hong Kong emergency expire",
       "date": "2025-03-31",
       "law": "Executive Order 13936",
-      "status": "active",
-      "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/"
+      "status": "delisted",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 46,
@@ -558,11 +522,11 @@
       "type": "individual",
       "target": "Dick Wong Chung Chun",
       "role": "Assistant Commissioner of Police (National Security)",
-      "reason": "Transnational repression targeting overseas pro-democracy activists",
+      "reason": "Transnational repression targeting overseas pro-democracy activists. Removed from the US sanctions list in July 2026, when the US let its Hong Kong emergency expire",
       "date": "2025-03-31",
       "law": "Executive Order 13936",
-      "status": "active",
-      "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/"
+      "status": "delisted",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
     },
     {
       "id": 47,
@@ -570,11 +534,167 @@
       "type": "individual",
       "target": "Margaret Chiu Wing Lan",
       "role": "Assistant Commissioner of Police (National Security)",
-      "reason": "Transnational repression targeting overseas pro-democracy activists",
+      "reason": "Transnational repression targeting overseas pro-democracy activists. Removed from the US sanctions list in July 2026, when the US let its Hong Kong emergency expire",
       "date": "2025-03-31",
       "law": "Executive Order 13936",
+      "status": "delisted",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
+    },
+    {
+      "id": 48,
+      "country": "canada",
+      "type": "individual",
+      "target": "Zhu Hailun",
+      "role": "Former Deputy Secretary, Xinjiang Political and Legal Affairs Commission",
+      "reason": "Gross human rights violations",
+      "date": "2021-03-22",
+      "law": "Special Economic Measures Act",
       "status": "active",
-      "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/"
+      "source_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+    },
+    {
+      "id": 49,
+      "country": "canada",
+      "type": "individual",
+      "target": "Wang Mingshan",
+      "role": "Former Director, Xinjiang Public Security Bureau",
+      "reason": "Gross human rights violations",
+      "date": "2021-03-22",
+      "law": "Special Economic Measures Act",
+      "status": "active",
+      "source_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+    },
+    {
+      "id": 50,
+      "country": "canada",
+      "type": "entity",
+      "target": "Xinjiang Production and Construction Corps Public Security Bureau (XPCC PSB)",
+      "role": "Public security apparatus of the paramilitary XPCC",
+      "reason": "Gross human rights violations",
+      "date": "2021-03-22",
+      "law": "Special Economic Measures Act",
+      "status": "active",
+      "source_url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx"
+    },
+    {
+      "id": 51,
+      "country": "us",
+      "type": "entity",
+      "target": "Xinjiang Public Security Bureau",
+      "role": "Regional police force",
+      "reason": "Mass surveillance and detention of Uyghurs",
+      "date": "2020-07-09",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1055"
+    },
+    {
+      "id": 52,
+      "country": "us",
+      "type": "individual",
+      "target": "Huo Liujun",
+      "role": "Former head of the Xinjiang Public Security Bureau",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2020-07-09",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1055"
+    },
+    {
+      "id": 53,
+      "country": "us",
+      "type": "individual",
+      "target": "Sun Jinlong",
+      "role": "Former Political Commissar of the XPCC",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2020-07-31",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1073"
+    },
+    {
+      "id": 54,
+      "country": "us",
+      "type": "individual",
+      "target": "Peng Jiarui",
+      "role": "Deputy Party Secretary and Commander of the XPCC",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2020-07-31",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/sm1073"
+    },
+    {
+      "id": 55,
+      "country": "us",
+      "type": "individual",
+      "target": "You Quan",
+      "role": "Former Director of United Front Work Department",
+      "reason": "Undermining Hong Kong autonomy",
+      "date": "2021-01-15",
+      "law": "Hong Kong Autonomy Act",
+      "status": "active",
+      "source_url": "https://ofac.treasury.gov/recent-actions/20260717"
+    },
+    {
+      "id": 56,
+      "country": "us",
+      "type": "individual",
+      "target": "Shohrat Zakir",
+      "role": "Former Chairman of Xinjiang (2018 to 2021)",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2021-12-10",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy0526"
+    },
+    {
+      "id": 57,
+      "country": "us",
+      "type": "individual",
+      "target": "Erkin Tuniyaz",
+      "role": "Chairman of Xinjiang when sanctioned",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2021-12-10",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy0526"
+    },
+    {
+      "id": 58,
+      "country": "us",
+      "type": "individual",
+      "target": "Zhang Hongbo",
+      "role": "Director of the Tibetan Public Security Bureau",
+      "reason": "Serious human rights abuses in Tibet",
+      "date": "2022-12-09",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy1155"
+    },
+    {
+      "id": 59,
+      "country": "us",
+      "type": "individual",
+      "target": "Gao Qi",
+      "role": "Former head of the Yili Prefecture Public Security Bureau",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2023-12-08",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy1972"
+    },
+    {
+      "id": 60,
+      "country": "us",
+      "type": "individual",
+      "target": "Hu Lianhe",
+      "role": "Deputy Office Director, Communist Party group coordinating Xinjiang policy",
+      "reason": "Serious human rights abuses against Uyghurs and other minorities in Xinjiang",
+      "date": "2023-12-08",
+      "law": "Global Magnitsky Act",
+      "status": "active",
+      "source_url": "https://home.treasury.gov/news/press-releases/jy1972"
     }
   ]
 }

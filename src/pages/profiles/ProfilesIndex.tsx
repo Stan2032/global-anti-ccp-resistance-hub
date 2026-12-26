@@ -8,8 +8,11 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  User, Clock, Scale, AlertTriangle, ExternalLink,
-  ArrowRight, Heart, MapPin, Calendar, Filter
+  User,
+  Clock,
+  Scale,
+  ArrowRight,
+  MapPin,
 } from 'lucide-react';
 
 const PROFILES = [
@@ -55,7 +58,7 @@ const PROFILES = [
     path: '/profiles/panchen-lama',
     status: 'DISAPPEARED',
     statusColor: 'cyan',
-    sentence: '30 years missing',
+    sentence: 'Missing since 1995',
     birthDate: 'April 25, 1989',
     role: '11th Panchen Lama',
     summary: 'Second-highest Tibetan Buddhist leader. Abducted by the CCP at age 6, the world\'s youngest political prisoner.',
@@ -92,10 +95,10 @@ const PROFILES = [
     path: '/profiles/joshua-wong',
     status: 'IMPRISONED',
     statusColor: 'red',
-    sentence: '4y 8m + faces life',
+    sentence: '4y 8m + 10y',
     birthDate: 'October 13, 1996',
     role: 'Pro-Democracy Activist',
-    summary: 'Founded Scholarism at 14. Sentenced in the Hong Kong 47 case, now facing life on new NSL charge.',
+    summary: 'Founded Scholarism at 14. Sentenced in the Hong Kong 47 case, then to 10 more years for foreign collusion.',
     location: 'Prison, Hong Kong',
     region: 'hong-kong',
     themeGradient: '',
@@ -129,10 +132,10 @@ const PROFILES = [
     status: 'IMPRISONED',
     statusColor: 'red',
     sentence: '4 years (second sentence)',
-    birthDate: 'September 1, 1983',
+    birthDate: 'September 2, 1983',
     role: 'Citizen Journalist',
     summary: 'Jailed for reporting on COVID-19 outbreak in Wuhan. Sentenced again in 2025 after initial release.',
-    location: 'Prison, China',
+    location: 'Shanghai, China',
     region: 'mainland',
     themeGradient: '',
     themeBorder: 'border-[#1c2a35]',
@@ -185,7 +188,7 @@ const PROFILES = [
     sentence: 'Fined HK$4,000 (Nov 2022)',
     birthDate: 'January 13, 1932',
     role: 'Bishop Emeritus of Hong Kong, Cardinal',
-    summary: 'Arrested at age 90 under the NSL alongside 612 Fund trustees. Convicted under the Societies Ordinance. NSL charge remains under review.',
+    summary: 'Arrested at age 90 under the NSL alongside 612 Fund trustees, but never charged under it. Convicted under the Societies Ordinance; conviction upheld on appeal in September 2026.',
     location: 'Hong Kong',
     region: 'hong-kong',
     themeGradient: 'from-amber-900/30 to-[#0a0e14]',
@@ -203,7 +206,7 @@ const PROFILES = [
     sentence: '10 years (HK47 — longest)',
     birthDate: '1964',
     role: 'Law Professor & Democracy Advocate',
-    summary: 'Associate Professor at HKU for 30 years. Organized pro-democracy primary elections. Received the longest sentence in the Hong Kong 47 case.',
+    summary: 'Taught law at HKU from 1991 until being dismissed in 2020. Organized pro-democracy primary elections. Received the longest sentence in the Hong Kong 47 case.',
     location: 'Prison, Hong Kong',
     region: 'hong-kong',
     themeGradient: '',
@@ -221,7 +224,7 @@ const PROFILES = [
     sentence: 'Released, fled to Canada',
     birthDate: 'December 3, 1996',
     role: 'Pro-Democracy Activist',
-    summary: 'Former Demosistō member. Served prison sentence, then fled to Canada in December 2023 rather than comply with NSL bail conditions.',
+    summary: 'Former Demosistō member. Served prison sentence, then left for Canada in September 2023 and announced that December that she would not return to report to police.',
     location: 'Toronto, Canada (exile)',
     region: 'hong-kong',
     themeGradient: '',
@@ -234,12 +237,12 @@ const PROFILES = [
     name: 'Tashi Wangchuk',
     chineseName: '扎西文色',
     path: '/profiles/tashi-wangchuk',
-    status: 'RELEASED — SURVEILLANCE',
+    status: 'RELEASED — UNCLEAR',
     statusColor: 'yellow',
     sentence: '5 years (served in full)',
     birthDate: '1985',
     role: 'Tibetan Language Rights Advocate',
-    summary: 'Imprisoned for 5 years for advocating Tibetan language education through legal channels. Featured in a NYT documentary. Released 2021, under surveillance.',
+    summary: 'Imprisoned for 5 years for advocating Tibetan language education through legal channels. Featured in a NYT documentary. Released in 2021, then detained again in 2023 and 2024. Whether he is free now is not clear.',
     location: 'Yushu, Qinghai Province, China',
     region: 'uyghur-tibet',
     themeGradient: '',
@@ -290,10 +293,10 @@ const PROFILES = [
     path: '/profiles/chow-hang-tung',
     status: 'DETAINED',
     statusColor: 'red',
-    sentence: 'On trial (max 10 years)',
+    sentence: '7 years 3 months (appeal filed)',
     birthDate: '1985',
     role: 'Human Rights Lawyer & Tiananmen Vigil Organizer',
-    summary: 'Vice-chair of Hong Kong Alliance. On trial for "inciting subversion" for organizing Tiananmen vigils. Over 4 years pre-trial detention. UN ruled detention arbitrary. Amnesty prisoner of conscience.',
+    summary: 'Former vice-chair of the Hong Kong Alliance, which organized the Tiananmen vigils. Convicted of "inciting subversion" in August 2026 after nearly five years in detention, and has appealed. UN ruled her detention arbitrary. Amnesty prisoner of conscience.',
     location: 'Prison, Hong Kong',
     region: 'hong-kong',
     themeGradient: '',
@@ -421,8 +424,8 @@ const ProfilesIndex = () => {
         </div>
       </div>
 
-      {/* Region Filter Tabs */}
-      <div className="mb-6" role="tablist" aria-label="Filter profiles by region">
+      {/* Region Filter */}
+      <div className="mb-6" role="group" aria-label="Filter profiles by region">
         <div className="flex flex-wrap gap-2">
           {REGION_FILTERS.map((filter) => {
             const count = filter.id === 'all'
@@ -432,8 +435,8 @@ const ProfilesIndex = () => {
             return (
               <button
                 key={filter.id}
-                role="tab"
-                aria-selected={isActive}
+                type="button"
+                aria-pressed={isActive}
                 aria-controls="profiles-grid"
                 onClick={() => setActiveRegion(filter.id)}
                 className={`px-3 py-1.5 text-sm font-mono transition-colors ${
@@ -450,7 +453,7 @@ const ProfilesIndex = () => {
       </div>
 
       {/* Built Profiles */}
-      <section className="mb-10" aria-label="Available profiles" id="profiles-grid" role="tabpanel">
+      <section className="mb-10" aria-label="Available profiles" id="profiles-grid">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredProfiles.map((profile) => (
             <ProfileCard key={profile.name} profile={profile} />

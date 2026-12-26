@@ -144,8 +144,8 @@ const SOURCE_REGISTRY: Record<string, SourceRegistryEntry> = {
     biasRisk: 'none'
   },
   'Tiananmen Papers': {
-    url: 'https://nsarchive.gwu.edu/project/tiananmen-square-project',
-    type: 'Government',
+    url: 'https://www.foreignaffairs.com/articles/asia/2001-01-01/tiananmen-papers',
+    type: 'Academic Research',
     verified: true,
     biasRisk: 'none',
     notes: 'Leaked CCP internal documents; reviewed and authenticated by multiple international scholars.'
@@ -340,7 +340,7 @@ const SOURCE_REGISTRY: Record<string, SourceRegistryEntry> = {
     biasRisk: 'none'
   },
   'UK Sanctions List': {
-    url: 'https://www.gov.uk/government/collections/uk-sanctions-list',
+    url: 'https://www.gov.uk/government/publications/the-uk-sanctions-list',
     type: 'Government',
     verified: true,
     biasRisk: 'none'

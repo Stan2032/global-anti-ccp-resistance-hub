@@ -31,7 +31,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   '/community': {
     title: 'Community Support',
-    description: 'Connect with diaspora communities, find support resources, and join solidarity efforts against CCP repression.',
+    description: 'Where to find emergency, legal and mental-health help if the CCP is targeting you, and ways to help others.',
   },
   '/communications': {
     title: 'Secure Communications',
@@ -39,7 +39,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   '/education': {
     title: 'Education Center',
-    description: 'Educational resources about CCP human rights abuses including documentaries, books, research papers, and interactive courses.',
+    description: 'History, survivor testimony, books, documentaries and research papers on CCP human rights abuses.',
   },
   '/security': {
     title: 'Security Center',
@@ -79,7 +79,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   '/profiles/panchen-lama': {
     title: 'Gedhun Choekyi Nyima — 11th Panchen Lama Profile',
-    description: 'Detailed profile of Gedhun Choekyi Nyima (根敦确吉尼玛): 11th Panchen Lama, abducted at age 6 in 1995, disappeared for 30+ years. World\'s longest-running child enforced disappearance. Timeline, CCP narrative analysis, and sources.',
+    description: 'Detailed profile of Gedhun Choekyi Nyima (根敦确吉尼玛): 11th Panchen Lama, abducted at age 6 in 1995, disappeared for 30+ years. One of the world\'s longest-held prisoners of conscience. Timeline, CCP narrative analysis, and sources.',
   },
   '/profiles/liu-xiaobo': {
     title: 'Liu Xiaobo — Memorial Profile',
@@ -87,7 +87,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   '/profiles/joshua-wong': {
     title: 'Joshua Wong — Profile',
-    description: 'Detailed profile of Joshua Wong (黃之鋒): Hong Kong pro-democracy activist, Scholarism founder, Demosistō co-founder. Sentenced to 4 years 8 months in Hong Kong 47 subversion trial. Faces new NSL collusion charges carrying life imprisonment. Timeline, charges, CCP narrative analysis, and verified sources.',
+    description: 'Detailed profile of Joshua Wong (黃之鋒): Hong Kong pro-democracy activist, Scholarism founder, Demosistō co-founder. Sentenced to 4 years 8 months in Hong Kong 47 subversion trial. Sentenced to 10 more years for collusion in November 2026. Timeline, charges, CCP narrative analysis, and verified sources.',
   },
   '/profiles': {
     title: 'Profiles — Targeted by the CCP',

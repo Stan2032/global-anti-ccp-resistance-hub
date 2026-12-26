@@ -100,6 +100,16 @@ describe('Recent Updates Data', () => {
     expect(violations, `Short descriptions:\n${violations.join('\n')}`).toEqual([]);
   });
 
+  it('entries are written for readers, not developers', () => {
+    // The feed is on the home page. Test counts, component names and session
+    // logs belong in docs/MODERNIZATION.md.
+    const internal = /\b(components?|tests?|sessions?|refactor\w*|dataApi|agents?|audit|datasets? validation|src\/)\b|\.(tsx?|jsx?|json|md)\b/i;
+    const violations = updates
+      .filter((u) => internal.test(`${u.title} ${u.description}`))
+      .map((u) => `${u.id}: ${u.title}`);
+    expect(violations, `Internal wording:\n${violations.join('\n')}`).toEqual([]);
+  });
+
   it('titles are concise (<200 chars)', () => {
     const violations: string[] = [];
     for (const u of updates) {

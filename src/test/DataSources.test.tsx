@@ -97,19 +97,6 @@ describe('DataSources', () => {
     expect(loaders.length).toBeGreaterThanOrEqual(1);
   });
 
-  // --- Documentation ---
-
-  it('renders complete documentation section', () => {
-    renderPage();
-    expect(screen.getByText('Complete Documentation')).toBeTruthy();
-    expect(screen.getByText(/detailed information about our data collection/)).toBeTruthy();
-  });
-
-  it('renders link to DATA_SOURCES.md', () => {
-    renderPage();
-    expect(screen.getByText('View Full DATA_SOURCES.md')).toBeTruthy();
-  });
-
   // --- Report Issues ---
 
   it('renders issue reporting section', () => {

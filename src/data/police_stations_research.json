@@ -46,7 +46,7 @@
         "arrest_details": "N/A",
         "government_response": "The Royal Canadian Mounted Police (RCMP) has launched an investigation into the alleged police stations. The Canadian government has expressed deep concerns about the matter.",
         "linked_to": "Fuzhou",
-        "latest_news": "As of September 2025, the RCMP has closed its investigation into two alleged Chinese police stations in Montreal without laying charges. The status of the investigation in Toronto is not explicitly stated in the provided sources, but it is part of the broader national investigation.",
+        "latest_news": "As of September 2025, the RCMP has closed its investigation into two alleged Chinese police stations in Montreal without laying charges. The outcome of the Toronto investigation has not been confirmed here.",
         "source_url": "https://www.cbc.ca/news/canada/rcmp-investigating-chinese-police-stations-canada-1.6627166"
       },
       "error": ""
@@ -77,10 +77,10 @@
         "status": "CLOSED",
         "closure_date": "2022-10-01",
         "arrests_made": "Yes",
-        "arrest_details": "Two American citizens, Lu Jianwang and Chen Jinping, were arrested. Chen Jinping pleaded guilty to conspiring to act as an illegal agent of the Chinese government.",
+        "arrest_details": "Two American citizens, Lu Jianwang and Chen Jinping, were arrested. Chen pleaded guilty to conspiring to act as an illegal agent of the Chinese government, and a jury later convicted Lu.",
         "government_response": "The FBI investigated and raided the station. The Department of Justice charged the operators and 34 Ministry of Public Security officers in China.",
         "linked_to": "Fuzhou",
-        "latest_news": "On December 18, 2024, Chen Jinping pleaded guilty to conspiring to act as an illegal agent of the Chinese government.",
+        "latest_news": "On May 13, 2026, a federal jury convicted Lu Jianwang of acting as an illegal agent of China and of obstructing justice, and acquitted him of conspiracy. Chen Jinping pleaded guilty in December 2024.",
         "source_url": "https://www.justice.gov/archives/opa/pr/new-york-resident-pleads-guilty-operating-secret-police-station-chinese-government-lower"
       },
       "error": ""

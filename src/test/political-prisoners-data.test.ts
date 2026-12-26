@@ -17,7 +17,6 @@ interface PrisonerOutput {
   source_url: string;
   confidence: string;
   last_verified?: string;
-  verification_note?: string;
 }
 
 /** A single entry in the results array. */

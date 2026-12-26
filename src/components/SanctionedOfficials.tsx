@@ -37,6 +37,7 @@ interface ResearchOutput {
   canada_sanctions: string;
   australia_sanctions: string;
   key_abuses: string;
+  chinese_name?: string;
   current_status: string;
   source_url: string;
   [key: string]: unknown;
@@ -136,7 +137,8 @@ function inferSourceType(url: string | null): string {
       || hostname.endsWith('.federalregister.gov'))
       return 'Government';
     if (hostname === 'www.opensanctions.org' || hostname === 'opensanctions.org'
-      || hostname === 'safeguarddefenders.com' || hostname === 'www.safeguarddefenders.com')
+      || hostname === 'safeguarddefenders.com' || hostname === 'www.safeguarddefenders.com'
+      || hostname === 'savetibet.org' || hostname === 'www.hrw.org')
       return 'NGO Report';
     if (hostname === 'bitterwinter.org' || hostname === 'www.bitterwinter.org')
       return 'News Report';
@@ -161,7 +163,7 @@ function transformResearchEntry(entry: ResearchEntry): Official {
 
   return {
     name: output.name,
-    chinese: CHINESE_NAMES[output.name] || '',
+    chinese: CHINESE_NAMES[output.name] || output.chinese_name || '',
     position: output.position,
     category: AREA_TO_CATEGORY[output.responsibility_area] || 'central',
     sanctionedBy,
@@ -272,9 +274,9 @@ const SanctionedOfficials = () => {
       {/* Search */}
       <div className="relative">
         <input
-          aria-label="Search"
+          aria-label="Search sanctioned officials by name, position, or Chinese characters"
           type="text"
-          placeholder="Search by name, position, or Chinese characters..."
+          placeholder="Search sanctioned officials by name, position, or Chinese characters..."
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           className="w-full bg-[#111820] border border-[#1c2a35] px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-red-500"
@@ -386,12 +388,12 @@ const SanctionedOfficials = () => {
         </p>
         <div className="flex flex-wrap gap-2">
           <a
-            href="https://www.cecc.gov/resources/executive-branch-tools-to-address-human-rights-abuses-in-china"
+            href="https://www.cecc.gov/resources"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded text-sm transition-colors"
           >
-            CECC Sanctions Resources →
+            CECC Resources →
           </a>
           <a
             href="https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"

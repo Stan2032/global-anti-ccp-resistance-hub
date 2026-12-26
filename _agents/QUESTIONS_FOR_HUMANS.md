@@ -21,37 +21,79 @@ These are permanent directives that apply to all agents:
 
 ## 🔴 OPEN QUESTIONS (Awaiting Human Decision)
 
-### Q12: Custom Domain for Cloudflare Onion Routing (Session 155)
+On 2026-10-22 the owner said to take the agent's recommendation on every question. Most are done; see Answered below. These still need the owner:
 
-**Context:** Cloudflare Onion Routing requires a custom domain — it's not available for `workers.dev` subdomains. You reported that the onion routing toggle doesn't appear in your dashboard, which confirms this limitation.
+### Q15: No Supabase project exists — four forms are inert (Session 281)
 
-**Question:** Do you plan to register/add a custom domain for the site? (This would also enable onion routing.)
+**Context:** The Supabase integration is complete in code and has been since Session 157: `supabaseClient.ts`, `supabaseService.ts`, `AuthContext`, `ProtectedRoute`, `AdminLogin`, `AdminDashboard`, and all four forms (IncidentReport, VolunteerSignup, NewsDigest, ContactForm). Setup guides exist.
+
+But the only Supabase project on the account is "kTasks", which is unrelated. **There is no project for this site.** Every form therefore falls back to its "Coming Soon" state. The fallback is honest and degrades gracefully — but the feature has never once worked in production. Until it does, the site search no longer offers "Contact Us — Send a message to the Resistance Hub team" (Session 281): there is no working way to send one. If you choose (A), note that the footer and the FAQ tell every reader "This platform does not collect personal data". Incident reports and volunteer sign-ups collect names and contact details, so that wording must change when the forms go live.
+
+**Question:** Create the Supabase project?
 
 **Options:**
-- **A)** Yes, I'll register a custom domain (e.g., `resistancehub.org`) — Agent will update deployment docs when ready
-- **B)** Not now, defer onion routing indefinitely — Agent will remove it from short-term TODO
-- **C)** I already have a domain I want to use — Tell us the domain and we'll update the deployment config
+- **A)** Yes — create it, run the SQL in `SUPABASE_SETUP.md` steps 2–4, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. About 20 minutes, turns four dead forms live.
+- **B)** Not yet — leave the forms showing "Coming Soon".
+- **C)** Drop it — remove the Supabase code rather than carry unused integration.
 
-**Agent recommendation:** A custom domain would benefit the project beyond just onion routing (better SEO, professional appearance, easier sharing). Domains are ~$10/year. However, this is entirely the owner's decision.
+**Agent recommendation:** (A) if you want incident reports and volunteer signups at all; (B) is perfectly reasonable if you do not. (C) only if you are confident the feature is not wanted, since the code is written and working. An agent did not create the project because it bills to your account.
 
-### Q13: Add Chow Hang-Tung, Lee Cheuk-yan, Albert Ho to Political Prisoners Database? (Session 264)
+**Status (2026-10-22):** the recommendation depends on whether you want the forms, so it stays (B) until you say. If yes, creating the project is yours to do (it bills your account); an agent will then change the "does not collect personal data" wording and test the forms.
 
-**RESOLVED by agent — Session 267** (per standing instruction: "agents may add individuals without asking if well-researched with verified sources")
+### Q24: Content held in components, outside the data files (2026-10-22)
 
-**Resolution:**
-- ✅ **Albert Ho** — Added Session 265 (pleaded guilty)
-- ✅ **Lee Cheuk-yan** — Already in database (entry at line ~864, added pre-Session 264)
-- ✅ **Chow Hang-Tung** — Added Session 267 with full **dedicated profile page** (17th profile page)
-  - 16 timeline events, 2 charges, 4 CCP narrative rebuttals, 6 international responses, 10 Tier 1-2 sources
-  - Sources: Amnesty International, NCHRD, HKFP, UN WGAD, Lawyers for Lawyers, Hong Kong Watch, HK Labour Rights Monitor
+**Context:** 38 components hold about 14,081 lines of content outside `src/data`: no sources, no verification dates, outside every freshness check (PARKED_WORK P2). You deferred this on 2026-09-19.
 
-**Agent chose Option A** — Chow Hang-Tung's case is a landmark: first prosecution criminalizing historical memory (Tiananmen commemoration) as "subversion." UN ruled detention arbitrary. Amnesty prisoner of conscience.
+**Question:** Start on it now? The first step would be an audit that classifies each component's content as sourced, unsourced or aspirational, which sizes the work before any of it is moved.
 
-*When you encounter a decision that requires human input, add it here starting with Q14.*
+**Agent recommendation:** Yes, the audit first; it changes no content.
+
+### Q25: `/prisoners` lists every prisoner twice (2026-10-22)
+
+**Context:** The card grid (15 open, the rest folded) and the status dashboard below it both list all 64 records.
+
+**Question:** Keep both, keep one, or split them (for example, the grid for profiles and the dashboard for status)?
+
+**Agent recommendation:** None yet; it is an editorial call. Splitting by purpose would keep both useful.
+
+### Q28: Five panel headings are written like `recent_updates` (2026-10-22)
+
+**Context:** `intelligence_overview`, `compare_regions`, `influence_network`, `essential_tools` and similar are the terminal look, but screen readers may read the underscores aloud.
+
+**Question:** Keep the style, or write them as words ("Influence network")?
+
+**Agent recommendation:** None; it is a design call. The Dashboard's no longer appear, since its sections were folded (Q27).
+
+*When you encounter a decision that requires human input, add it here starting with Q29.*
 
 ---
 
 ## ✅ ANSWERED QUESTIONS
+
+### Q12–Q23, Q26, Q27: answered 2026-10-22 ("take your recommendation on all the questions")
+
+The questions as asked are in `_agents/archive/QUESTIONS_FOR_HUMANS_Q12_Q23.md`.
+
+| Q | Decision | Done | Still needs the owner |
+|---|---|---|---|
+| Q12 Custom domain | (A) Register one | Nothing yet | Register a domain and add it to the Worker in Cloudflare; then an agent updates the deployment docs and onion-routing setup |
+| Q13 HK Alliance prisoners | Resolved earlier by an agent (Session 267) | Added | — |
+| Q14 github.io mirror | (A) Retire it | Nothing an agent can do: Pages is a repository setting | Settings → Pages → disable |
+| Q15 Supabase | Depends on whether you want the forms | Stays (B), "Coming Soon" | See Open, above |
+| Q16 `backend/` | (B) Archive | Moved to the `archive/backend` branch and removed from the tree (`0b98814`) | — |
+| Q17 Dependabot PRs | (A) Close all 15 once PR #74 merges | Waiting on the merge | Merge PR #74; an agent then closes them |
+| Q18 Re-verification | (A) Agents re-verify autonomously, with (B) where sources disagree | Under way since October; 11 of 64 prisoner records and 8 of 25 legal cases current on 2026-12-24 | — |
+| Q19 Ziawudun's quotes | Restore from the BBC report | Blocked: the BBC cannot be read from the agent environment | See Open, above |
+| Q20 Toolkit downloads | Trim to what exists, letters first | The toolkit offers the seven letter templates as plain-text downloads (`9377cb3`) | — |
+| Q21 `/education` courses | Drop them | Outlines and `educational_modules.json` removed (`6c7fb71`) | — |
+| Q22 Red audit job | (a) Wait for a patched `braces` for a few weeks, then (c) gate on what ships | Settled on 2026-12-24: the `braces` advisory no longer appears, 17 other packages were updated (`cc74552`), and the audit job is green | — |
+| Q23 Uyghur detention figure | Change it | "More than a million, possibly up to 1.8 million, detained since 2017", present-tense uses fixed (`5096587`) | — |
+| Q26 Recent updates feed | Reader-facing changes only | 24 internal, superseded or wrong entries removed, 8 verified updates added (`44ab73f`) | — |
+| Q27 Dashboard length | Alerts, figures and one call to action in view; the rest folded | 9,506 px → 3,249 px on desktop (`edbcd66`) | — |
+
+### Q19: Tursunay Ziawudun's quotes: restored 2026-12-26
+
+The recommendation (restore word for word from the BBC report of 2 February 2021) was accepted on 2026-10-22, but the page could not be read from the agent environment then. It could on 2026-12-26. The garbled quote is restored exactly; the second one ("I still have nightmares every night") is not in the report and stays out.
 
 ### Q6-Q11: Answered Session 153 (Mar 2, 2026)
 See `_agents/archive/QUESTIONS_FOR_HUMANS_Q6_Q11.md` for full details.

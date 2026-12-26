@@ -224,7 +224,7 @@ describe('CaseTimelineViewer', () => {
     fireEvent.change(input, { target: { value: 'Joshua Wong' } });
     const option = screen.getAllByRole('option').find(o => o.textContent.includes('Joshua Wong'));
     fireEvent.click(option!);
-    expect(screen.getByText('Joshua Wong HK47 Appeal Dismissed')).toBeTruthy();
+    expect(screen.getByText('Joshua Wong Sentenced to 10 More Years')).toBeTruthy();
   });
 
   // --- Panchen Lama ---

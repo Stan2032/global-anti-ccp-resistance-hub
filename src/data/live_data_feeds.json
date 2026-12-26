@@ -21,7 +21,8 @@
     {
       "id": "rfa_china",
       "name": "Radio Free Asia - China",
-      "url": "https://www.rfa.org/english/news/china/rss.xml",
+      "url": "https://www.rfa.org/arc/outboundfeeds/english/rss/",
+      "linkPattern": "/english/china/(?!.*(uyghur|xinjiang))",
       "description": "US government-funded news service covering China",
       "category": "news",
       "region": "China",
@@ -39,7 +40,7 @@
     {
       "id": "scmp_china",
       "name": "South China Morning Post",
-      "url": "https://www.scmp.com/rss/91/china",
+      "url": "https://www.scmp.com/rss/4/feed/",
       "description": "Hong Kong-based English-language newspaper",
       "category": "news",
       "region": "China/Hong Kong",
@@ -58,7 +59,8 @@
     {
       "id": "rfa_uyghur",
       "name": "Radio Free Asia - Uyghur",
-      "url": "https://www.rfa.org/english/news/uyghur/rss.xml",
+      "url": "https://www.rfa.org/arc/outboundfeeds/english/rss/",
+      "linkPattern": "uyghur|xinjiang",
       "description": "News coverage of Uyghur issues and Xinjiang",
       "category": "news",
       "region": "Xinjiang",
@@ -67,7 +69,7 @@
       "sources": [
         {
           "title": "RFA Uyghur Service",
-          "url": "https://www.rfa.org/english/news/uyghur",
+          "url": "https://www.rfa.org/english/uyghur/",
           "type": "Primary Source",
           "description": "Dedicated coverage of Uyghur human rights"
         }
@@ -76,7 +78,8 @@
     {
       "id": "rfa_tibet",
       "name": "Radio Free Asia - Tibet",
-      "url": "https://www.rfa.org/english/news/tibet/rss.xml",
+      "url": "https://www.rfa.org/arc/outboundfeeds/english/rss/",
+      "linkPattern": "/english/tibet/",
       "description": "News coverage of Tibet and Tibetan issues",
       "category": "news",
       "region": "Tibet",
@@ -85,7 +88,7 @@
       "sources": [
         {
           "title": "RFA Tibet Service",
-          "url": "https://www.rfa.org/english/news/tibet",
+          "url": "https://www.rfa.org/english/tibet/",
           "type": "Primary Source",
           "description": "Dedicated coverage of Tibet"
         }
@@ -114,7 +117,8 @@
     {
       "id": "hrw_china",
       "name": "Human Rights Watch - China",
-      "url": "https://www.hrw.org/news/china/rss",
+      "url": "https://www.hrw.org/rss/news",
+      "linkPattern": "china|chinese|tibet|uyghur|xinjiang|hong-kong",
       "description": "Human rights violations documentation",
       "category": "human_rights",
       "region": "China",
@@ -123,7 +127,7 @@
       "sources": [
         {
           "title": "HRW China Reports",
-          "url": "https://www.hrw.org/news/china",
+          "url": "https://www.hrw.org/asia/china-and-tibet",
           "type": "NGO Report",
           "organization": "Human Rights Watch"
         }
@@ -132,7 +136,7 @@
     {
       "id": "amnesty_china",
       "name": "Amnesty International - China",
-      "url": "https://www.amnesty.org/en/location/asia-and-the-pacific/east-asia/china/rss/",
+      "url": "https://www.amnesty.org/en/location/asia-and-the-pacific/east-asia/china/feed/",
       "description": "Human rights monitoring and advocacy",
       "category": "human_rights",
       "region": "China",
