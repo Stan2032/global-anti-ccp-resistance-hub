@@ -300,9 +300,13 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
 **Quotes (2026-12-26):** most quotes in `SurvivorStories` and `VictimStories`
 could not be traced and were replaced with ones read at source. "Glaciar
 Chow" was removed there and from `VideoTestimonials`: no source knows the
-name, and the two entries contradicted each other. Still to check:
-`VideoTestimonials` (generic links, durations, one dead PBS link) and the
-Joshua Wong and Jimmy Lai quotes in `CaseStudies`.
+name, and the two entries contradicted each other.
+`VideoTestimonials` was rebuilt the same day: most of its links were dead,
+generic or to an unrelated programme, and its durations and "Consent
+Verified" labels had nothing behind them. The unsourced Jimmy Lai and Panchen
+Lama quotes in `CaseStudies` were never displayed and are removed, and the
+reactions to the Lai verdict there and on the Lai profile are re-sourced. Still
+to check: the reactions and quotes on the other profile pages.
 
 **How to fix each one:** find the real page for the same claim, read it,
 and replace the link only if it says what the site says. If it doesn't,

@@ -244,28 +244,23 @@ const INTERNATIONAL_RESPONSES = [
     source: 'https://www.gov.uk/government/news/statement-fcdo-summons-chinese-ambassador-15-december-2025',
   },
   {
-    entity: 'United States',
-    response: 'State Department spokesperson called for Lai\'s "immediate and unconditional release." Bipartisan Congressional statements condemned the sentencing.',
-    source: 'https://www.state.gov/press-releases/',
+    entity: 'G7 foreign ministers',
+    response: 'The foreign ministers of Canada, France, Germany, Italy, Japan, the UK and the US, with the EU, condemned the prosecution and called on Hong Kong to "release Jimmy Lai immediately".',
+    source: 'https://www.gov.uk/government/news/g7-foreign-ministers-statement-on-the-jimmy-lai-verdict-in-hong-kong',
   },
   {
     entity: 'European Union',
-    response: 'EU High Representative issued statement expressing "grave concern" and calling the verdict "incompatible with international human rights obligations."',
-    source: 'https://www.eeas.europa.eu/',
-  },
-  {
-    entity: 'Canada',
-    response: 'Foreign Minister called verdict "deeply troubling" and reaffirmed Canada\'s commitment to press freedom.',
-    source: 'https://www.canada.ca/en/global-affairs.html',
+    response: 'Deplored the conviction as "politically motivated and emblematic of the erosion of democracy and fundamental freedoms in Hong Kong", and called for his immediate and unconditional release.',
+    source: 'https://www.eeas.europa.eu/eeas/hong-kong-statement-spokesperson-verdict-jimmy-lai-case-15-december-2025_en',
   },
   {
     entity: 'Committee to Protect Journalists',
-    response: 'Named Lai one of the world\'s most urgent press freedom cases. Called his prosecution "the clearest example of how the NSL is used to silence independent media."',
-    source: 'https://cpj.org/data/people/jimmy-lai/',
+    response: 'Called the verdict a "sham conviction" and "a disgraceful act of persecution", and said he must be reunited with his family immediately.',
+    source: 'https://cpj.org/2025/12/cpj-condemns-hong-kongs-conviction-of-jimmy-lai-in-national-security-case/',
   },
   {
     entity: 'Reporters Without Borders',
-    response: 'Condemned the sentencing and called on all democratic governments to exert pressure for Lai\'s release.',
+    response: 'Marked his 2,000th day in detention in June 2026 by urging democratic leaders, naming the UK Prime Minister and the US President, to secure his release.',
     source: 'https://rsf.org/en/2000-days-behind-bars-time-running-out-jimmy-lai',
   },
 ];

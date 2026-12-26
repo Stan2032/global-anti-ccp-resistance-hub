@@ -36,7 +36,7 @@ describe('VideoTestimonials', () => {
 
   it('renders description with total count', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText(/9 verified testimonies/)).toBeTruthy();
+    expect(screen.getByText(/9 testimonies from survivors/)).toBeTruthy();
   });
 
   it('renders content advisory banner', () => {
@@ -44,9 +44,9 @@ describe('VideoTestimonials', () => {
     expect(screen.getByText('Content Advisory')).toBeTruthy();
   });
 
-  it('renders consent verification badge', () => {
+  it('says where the links go', () => {
     render(<VideoTestimonials />);
-    expect(screen.getByText(/All testimonials verified/)).toBeTruthy();
+    expect(screen.getByText(/Links go to the original source\. No CCP state media/)).toBeTruthy();
   });
 
   // ── Testimonial data ──────────────────────────────────
@@ -64,10 +64,10 @@ describe('VideoTestimonials', () => {
     expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
   });
 
-  it('shows VERIFIED badge for each testimonial', () => {
+  it('says whether each entry is a video or a written report', () => {
     render(<VideoTestimonials />);
-    const badges = screen.getAllByText('VERIFIED');
-    expect(badges.length).toBe(9);
+    expect(screen.getAllByText('VIDEO')).toHaveLength(8);
+    expect(screen.getAllByText('WRITTEN REPORT')).toHaveLength(1);
   });
 
   it('shows result count', () => {
@@ -184,7 +184,7 @@ describe('VideoTestimonials', () => {
     const input = screen.getByPlaceholderText('Search by name, region, source...');
     fireEvent.change(input, { target: { value: 'BBC' } });
     expect(screen.getByText('Tursunay Ziawudun')).toBeTruthy();
-    expect(screen.getByText('Jimmy Lai (Pre-detention)')).toBeTruthy();
+    expect(screen.queryByText('Jimmy Lai (Pre-detention)')).toBeFalsy();
     expect(screen.queryByText('Dolkun Isa')).toBeFalsy();
   });
 
@@ -245,8 +245,8 @@ describe('VideoTestimonials', () => {
       expect(warning.getByText('I understand — show details')).toBeTruthy();
       expect(gate.open).toBe(false);
       // The details are inside the warning's disclosure, not beside it.
-      expect(within(gate).getByText('Consent Verified')).toBeTruthy();
-      expect(within(card).getAllByText('Consent Verified')).toHaveLength(1);
+      expect(within(gate).getByText('Where they spoke')).toBeTruthy();
+      expect(within(card).getAllByText('Where they spoke')).toHaveLength(1);
     });
   });
 
@@ -261,12 +261,12 @@ describe('VideoTestimonials', () => {
 
   it('every testimony links its source behind the warning', () => {
     const { container } = render(<VideoTestimonials />);
-    testimonies(container).forEach(card => expect(within(warningIn(card)).getByText(/Watch on/)).toBeTruthy());
+    testimonies(container).forEach(card => expect(within(warningIn(card)).getByText(/Watch on|Read at/)).toBeTruthy());
   });
 
   it('source links open in new tab', () => {
     render(<VideoTestimonials />);
-    const links = screen.getAllByText(/Watch on/).map(el => el.closest('a')!);
+    const links = screen.getAllByText(/Watch on|Read at/).map(el => el.closest('a')!);
     expect(links).toHaveLength(9);
     links.forEach((link) => {
       expect(link.getAttribute('target')).toBe('_blank');
@@ -314,10 +314,14 @@ describe('VideoTestimonials', () => {
     expect(screen.queryByText(/People's Daily/)).toBeFalsy();
   });
 
-  it('all testimonials have consent verified flag', () => {
+  it('links each entry to its own page and claims no consent checks', () => {
+    // Several entries once linked to a programme or section front page, and
+    // every card claimed "Consent Verified" with nothing behind it.
     render(<VideoTestimonials />);
-    // All 9 should have VERIFIED badge
-    expect(screen.getAllByText('VERIFIED').length).toBe(9);
+    const paths = screen.getAllByText(/Watch on|Read at/).map(el => new URL(el.closest('a')!.href).pathname);
+    expect(new Set(paths).size).toBe(9);
+    paths.forEach(p => expect(p.split('/').filter(Boolean).length).toBeGreaterThan(1));
+    expect(document.body.textContent).not.toMatch(/consent/i);
   });
 
   it('testimonials span multiple regions', () => {

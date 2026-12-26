@@ -89,8 +89,8 @@ describe('SurvivorStories', () => {
   });
 
   it('shows a quote box only where there is a quote', () => {
-    // Tursunay Ziawudun's quotes were garbled and are removed until they can
-    // be restored from source (Q19); her card must not show an empty box.
+    // Tursunay Ziawudun's quotes were once garbled by a word filter; they are
+    // restored from the BBC report (Q19). No card may show an empty box.
     const { container } = render(<SurvivorStories />);
     const quotes = [...container.querySelectorAll('blockquote')];
     expect(quotes.length).toBeGreaterThan(0);
@@ -101,6 +101,8 @@ describe('SurvivorStories', () => {
     render(<SurvivorStories />);
     expect(screen.getByText(/get the impression they won/)).toBeTruthy();
     expect(screen.getByText(/political refugee in the UK/)).toBeTruthy();
+    expect(screen.getByText(/Their goal is to destroy everyone/)).toBeTruthy();
+    expect(document.body.textContent).not.toMatch(/what it was, and China|used it to China/);
   });
 
   it('shares the testimonies section with working links', () => {

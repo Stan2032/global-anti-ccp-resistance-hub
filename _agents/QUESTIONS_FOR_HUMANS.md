@@ -40,18 +40,6 @@ But the only Supabase project on the account is "kTasks", which is unrelated. **
 
 **Status (2026-10-22):** the recommendation depends on whether you want the forms, so it stays (B) until you say. If yes, creating the project is yours to do (it bills your account); an agent will then change the "does not collect personal data" wording and test the forms.
 
-### Q19: Tursunay Ziawudun's quotes were garbled; they have been removed (Session 281)
-
-**Context:** In `SurvivorStories`, both quotes attributed to Tursunay Ziawudun had her words about sexual violence replaced with "China", e.g. *"They had an electric stick, I didn't know what it was, and China. They used it to China. And China."* The entry is marked `verified: true` and cites the BBC. The text was already like this when the file entered this repository (`f24d099`, March 2026). It looks like a word filter, not a typo. No other quote on the site shows the pattern.
-
-Both quotes are removed, not paraphrased. Her story keeps its narrative and sources, and her card shows no quote. The primary sources could not be read from the agent environment (bbc.co.uk, the Internet Archive and Hansard were all blocked), and a search engine's summary is not the source.
-
-**Question:** Restore the quotes word for word from the BBC report of 2 February 2021 (*"'Their goal is to destroy everyone': Uighur camp detainees allege systematic rape"*) or from Hansard, 4 February 2021 (*Treatment of Uyghur Women: Xinjiang Detention Camps*)? Or leave her card without a quote?
-
-**Agent recommendation:** Restore from the BBC report, copying the text exactly, and add a `quote` only for words that appear there. The card renders nothing in place of a missing quote.
-
-**Status (2026-10-22):** recommendation taken, but the BBC report cannot be read from the agent environment. Paste the two passages from it (or from Hansard) into an issue or a message and an agent will restore them word for word.
-
 ### Q24: Content held in components, outside the data files (2026-10-22)
 
 **Context:** 38 components hold about 14,081 lines of content outside `src/data`: no sources, no verification dates, outside every freshness check (PARKED_WORK P2). You deferred this on 2026-09-19.
@@ -102,6 +90,10 @@ The questions as asked are in `_agents/archive/QUESTIONS_FOR_HUMANS_Q12_Q23.md`.
 | Q23 Uyghur detention figure | Change it | "More than a million, possibly up to 1.8 million, detained since 2017", present-tense uses fixed (`5096587`) | — |
 | Q26 Recent updates feed | Reader-facing changes only | 24 internal, superseded or wrong entries removed, 8 verified updates added (`44ab73f`) | — |
 | Q27 Dashboard length | Alerts, figures and one call to action in view; the rest folded | 9,506 px → 3,249 px on desktop (`edbcd66`) | — |
+
+### Q19: Tursunay Ziawudun's quotes: restored 2026-12-26
+
+The recommendation (restore word for word from the BBC report of 2 February 2021) was accepted on 2026-10-22, but the page could not be read from the agent environment then. It could on 2026-12-26. The garbled quote is restored exactly; the second one ("I still have nightmares every night") is not in the report and stays out.
 
 ### Q6-Q11: Answered Session 153 (Mar 2, 2026)
 See `_agents/archive/QUESTIONS_FOR_HUMANS_Q6_Q11.md` for full details.

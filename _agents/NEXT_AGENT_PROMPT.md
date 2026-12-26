@@ -10,7 +10,7 @@
 > |---|---|
 > | `docs/MODERNIZATION.md` | The audit. 20 sections, including dead ends. §17 corrects §15 and §16; §18 is the site-quality sweep; §20 the owner's decisions of 2026-10-22. |
 > | `_agents/PARKED_WORK.md` | P1-P10 and small items: scoped work not yet done (P1, P8, P9 and P10 are closed). **Pick from here.** |
-> | `_agents/QUESTIONS_FOR_HUMANS.md` | Answered 2026-10-22 (the owner took every recommendation). Open: Q15, Q19, Q24, Q25, Q28; Q12, Q14 and Q17 wait on owner actions. |
+> | `_agents/QUESTIONS_FOR_HUMANS.md` | Answered 2026-10-22 (the owner took every recommendation). Open: Q15, Q24, Q25, Q28; Q12, Q14 and Q17 wait on owner actions. |
 > | `_agents/TODO.md` | Older task list; still useful, partly superseded. |
 >
 > **Corrections to claims below this banner:**

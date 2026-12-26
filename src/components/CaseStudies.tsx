@@ -57,11 +57,10 @@ const caseStudies = [
       'International diplomatic flashpoint',
     ],
     internationalResponse: [
-      { country: 'United Kingdom', response: 'Foreign Secretary condemned verdict, summoned Chinese ambassador' },
-      { country: 'United States', response: 'State Department called for immediate release' },
-      { country: 'European Union', response: 'High Representative issued statement of concern' },
-      { country: 'Canada', response: 'Foreign Minister called verdict "deeply troubling"' },
-      { country: 'Australia', response: 'Government expressed "grave concerns"' },
+      { country: 'United Kingdom', response: 'Summoned the Chinese ambassador on the day of the verdict, called the prosecution politically motivated and asked for his immediate release' },
+      { country: 'G7', response: 'The foreign ministers of Canada, France, Germany, Italy, Japan, the UK and the US, with the EU, condemned the prosecution and called for his immediate release' },
+      { country: 'European Union', response: 'Deplored the conviction and called for his immediate and unconditional release' },
+      { country: 'Australia', response: 'After the sentencing, Foreign Minister Penny Wong called for the National Security Law to be repealed' },
     ],
     howToHelp: [
       { action: 'Join the campaign', link: 'https://supportjimmylai.com/', description: 'Support Jimmy Lai campaign, with case updates and messages to share' },
@@ -73,10 +72,10 @@ const caseStudies = [
       { name: 'CBC / AP', url: 'https://www.cbc.ca/lite/story/1.5680301' },
       { name: 'Hong Kong Free Press', url: 'https://hongkongfp.com/tag/jimmy-lai/' },
       { name: 'Committee to Protect Journalists', url: 'https://cpj.org/data/people/jimmy-lai/' },
-    ],
-    quotes: [
-      { text: 'I am prepared to pay any price for what I believe.', context: 'Interview before arrest' },
-      { text: 'Freedom is not free. We have to fight for it.', context: 'Apple Daily editorial' },
+      { name: 'UK government', url: 'https://www.gov.uk/government/news/statement-fcdo-summons-chinese-ambassador-15-december-2025' },
+      { name: 'G7 foreign ministers', url: 'https://www.gov.uk/government/news/g7-foreign-ministers-statement-on-the-jimmy-lai-verdict-in-hong-kong' },
+      { name: 'European Union', url: 'https://www.eeas.europa.eu/eeas/hong-kong-statement-spokesperson-verdict-jimmy-lai-case-15-december-2025_en' },
+      { name: 'PBS / AP', url: 'https://www.pbs.org/newshour/world/hong-kong-democracy-advocate-jimmy-lais-sentence-raises-international-outcry-as-china-defends-it' },
     ],
   },
   {
@@ -134,9 +133,6 @@ const caseStudies = [
       { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence' },
       { name: 'Global Voices (trial statement)', url: 'https://globalvoices.org/2014/09/19/uyghur-scholar-ilham-tohti-denies-separatism-charges-at-trial/' },
     ],
-    quotes: [
-      { text: 'I support the unity of the country and oppose separatism. The idea of separating the country has never occurred to me and I have never been involved in any separatist activities.', context: 'At his trial, September 2014, as relayed by his lawyer Liu Xiaoyuan (translated)' },
-    ],
   },
   {
     id: 'panchen-lama',
@@ -174,9 +170,8 @@ const caseStudies = [
       'Second-highest figure in Tibetan Buddhism',
     ],
     internationalResponse: [
-      { country: 'United Nations', response: 'Multiple calls for information on his whereabouts' },
-      { country: 'United States', response: 'Congress passed resolutions calling for release' },
-      { country: 'European Parliament', response: 'Repeated resolutions demanding proof of life' },
+      { country: 'United Nations', response: 'Five human rights mandates jointly condemned his continued enforced disappearance on its 25th anniversary' },
+      { country: 'European Parliament', response: 'Has called on China to provide information on his whereabouts' },
     ],
     howToHelp: [
       { action: 'Support ICT', link: 'https://savetibet.org', description: 'International Campaign for Tibet' },
@@ -185,11 +180,8 @@ const caseStudies = [
     ],
     sources: [
       { name: 'US Commission on International Religious Freedom', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima' },
-      { name: 'UN Human Rights', url: 'https://www.ohchr.org' },
+      { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years' },
       { name: 'Tibet Action Institute', url: 'https://tibetaction.net' },
-    ],
-    quotes: [
-      { text: 'The world has a responsibility to know what happened to this child.', context: 'Dalai Lama' },
     ],
   },
 ];

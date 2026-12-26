@@ -27,18 +27,18 @@ const SurvivorStories = () => {
       name: 'Tursunay Ziawudun',
       category: 'uyghur',
       location: 'Xinjiang → United States',
-      year: '2018-2019',
+      year: '2017-2018',
       ImageIcon: User,
-      summary: 'Survived 9 months in Xinjiang detention camps',
-      // Her quotes are omitted, not paraphrased. The two this entry carried had
-      // had their words about sexual violence replaced with "China" before the
-      // file entered this repository. Restore them word for word from the BBC
-      // report (2 Feb 2021) or Hansard (4 Feb 2021): Q19 in
-      // _agents/QUESTIONS_FOR_HUMANS.md.
-      fullStory: `Tursunay Ziawudun was detained in Xinjiang's internment camps for nine months in 2018. She testified before the UK Parliament and US Congress about systematic rape and torture in the camps. Her testimony was crucial in documenting the sexual violence faced by Uyghur women.
+      summary: 'Survived nine months in a Xinjiang internment camp',
+      // Quotes copied word for word from the BBC report of 2 February 2021
+      // (https://www.bbc.co.uk/news/world-asia-china-55794071), read 2026-12-26.
+      fullStory: `Tursunay Ziawudun and her husband returned to Xinjiang in late 2016 after five years in Kazakhstan. She was first detained for about a month, then sent back to a camp in Kunes county in March 2018 and held until December that year.
 
-She now lives in the United States and continues to advocate for Uyghur rights, despite threats to her family still in China.`,
-      sources: ['BBC', 'US Congressional Testimony', 'Uyghur Tribunal'],
+She told the BBC that she was tortured, and gang-raped on three occasions. Of one night she said: "They had an electric stick, I didn't know what it was, and it was pushed inside my genital tract, torturing me with an electric shock."
+
+The BBC could not verify her whole account, but her travel documents, satellite images and other former detainees' accounts matched it. China says the camps were vocational training centres. After her release she fled to Kazakhstan and then to the United States.`,
+      sources: ['BBC News'],
+      quote: '"Their goal is to destroy everyone. And everybody knows it."',
       verified: true,
     },
     {

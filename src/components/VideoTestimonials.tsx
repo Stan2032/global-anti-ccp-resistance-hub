@@ -6,12 +6,13 @@
  * @module VideoTestimonials
  */
 import React, { useState, useMemo } from 'react';
-import { Video, Play, Shield, AlertTriangle, ExternalLink, ChevronDown, Copy, Check, Search, Clock, MapPin, Globe, Eye, FileText } from 'lucide-react';
+import { Video, Play, Shield, AlertTriangle, ExternalLink, ChevronDown, Copy, Check, Search, MapPin, Globe, Eye, FileText } from 'lucide-react';
 
 // ── Curated video testimonials ──────────────────────────
-// All videos are publicly available from Tier 1-2 sources (BBC, PBS, Al Jazeera,
-// congressional testimony, Uyghur Tribunal, Hong Kong Watch). NO CCP state media.
-// Each entry includes verified consent status and content warnings.
+// Every link was opened and checked on 2026-12-26. "video" pages carry the
+// recording; "report" pages are written interviews. NO CCP state media.
+// `setting` says where the person spoke. Do not add durations or claims about
+// consent that the source does not state.
 
 const TESTIMONIALS = [
   {
@@ -20,152 +21,125 @@ const TESTIMONIALS = [
     region: 'East Turkestan',
     category: 'detention',
     year: 2021,
-    duration: '6:42',
     source: 'BBC News',
     sourceUrl: 'https://www.bbc.co.uk/news/world-asia-china-55794071',
-    description: 'Former detainee describes systematic sexual violence and torture in Xinjiang internment camps. Her testimony helped trigger the UK parliamentary genocide vote.',
-    consentVerified: true,
-    consentNote: 'Testified voluntarily before BBC; repeated testimony to US Congress and Uyghur Tribunal',
-    contentWarning: 'Descriptions of sexual violence, torture, and forced sterilization',
-    hasTranscript: true,
-    language: 'Uyghur (English subtitles)',
-    verified: true,
+    format: 'report',
+    description: 'Told the BBC about nine months in an internment camp in Kunes county in 2018, including rape and torture. The BBC could not verify her whole account, but her travel documents and satellite images matched it.',
+    setting: 'Interviewed by the BBC in the United States',
+    contentWarning: 'Descriptions of rape, torture and forced sterilisation',
+    hasTranscript: false,
   },
   {
-    id: 'haitiwaji-france24',
+    id: 'haitiwaji-congress',
     name: 'Gulbahar Haitiwaji',
     region: 'East Turkestan',
     category: 'detention',
-    year: 2020,
-    duration: '12:18',
-    source: 'France 24',
-    sourceUrl: 'https://www.france24.com/en/asia-pacific/20210111-how-i-survived-a-chinese-re-education-camp-a-uyghur-woman-s-story',
-    description: 'Uyghur resident of France recounts her two-year detention in Xinjiang camps after being lured back to China under false pretenses. Published book documenting experience.',
-    consentVerified: true,
-    consentNote: 'Published memoir "How I Survived a Chinese Re-education Camp"; multiple voluntary media appearances',
-    contentWarning: 'Forced indoctrination, psychological abuse, family separation',
+    year: 2023,
+    source: 'US House Select Committee',
+    sourceUrl: 'https://chinaselectcommittee.house.gov/committee-activity/hearings/hearing-notice-chinese-communist-partys-ongoing-uyghur-genocide',
+    format: 'video',
+    description: 'A Uyghur living in France, she was lured back to China in 2016 and detained until 2019. She describes being chained to a bed for 20 days and 11 hours of indoctrination a day.',
+    setting: 'Public testimony to a US House committee, 23 March 2023, through an interpreter',
+    contentWarning: 'Torture, shackling, forced medication, indoctrination',
     hasTranscript: true,
-    language: 'French (English subtitles)',
-    verified: true,
   },
   {
-    id: 'sauytbay-tribunal',
+    id: 'sauytbay-rferl',
     name: 'Sayragul Sauytbay',
     region: 'East Turkestan',
     category: 'detention',
     year: 2021,
-    duration: '45:00',
-    source: 'Uyghur Tribunal',
-    sourceUrl: 'https://uyghurtribunal.com/statements/',
-    description: 'Ethnic Kazakh teacher forced to work inside internment camp system. First person to publicly describe conditions inside the camps. Testified before the Uyghur Tribunal in London.',
-    consentVerified: true,
-    consentNote: 'Voluntary testimony before Uyghur Tribunal (June 2021); authored public memoir',
-    contentWarning: 'Forced labor, medical experimentation, mass surveillance',
-    hasTranscript: true,
-    language: 'Kazakh (English translation)',
-    verified: true,
+    source: 'Radio Free Europe/Radio Liberty',
+    sourceUrl: 'https://www.rferl.org/a/kazakhstan-china-xinjiang-reeducation-camp-uyghur-sairagul-sauytbay/31067541.html',
+    format: 'video',
+    description: 'An ethnic Kazakh from China who was sent to work as a teacher in one of the camps. She escaped to Kazakhstan in 2018 and later went to Sweden.',
+    setting: 'Video report by RFE/RL, January 2021',
+    contentWarning: 'Detention camps and political persecution',
+    hasTranscript: false,
   },
   {
     id: 'wong-pbs',
     name: 'Joshua Wong',
     region: 'Hong Kong',
     category: 'political',
-    year: 2020,
-    duration: '8:15',
-    source: 'PBS Frontline',
-    sourceUrl: 'https://www.pbs.org/wgbh/frontline/documentary/hong-kongs-fight-for-freedom/',
-    description: 'Pro-democracy activist speaks about the erosion of Hong Kong freedoms before his imprisonment. He has been jailed for 4 years 8 months for subversion and, in November 2026, for a further 10 years for foreign collusion.',
-    consentVerified: true,
-    consentNote: 'Interview conducted before imprisonment; part of PBS Frontline documentary',
-    contentWarning: 'Political persecution, imprisonment of activists',
+    year: 2019,
+    source: 'PBS (Amanpour and Company)',
+    sourceUrl: 'https://www.pbs.org/wnet/amanpour-and-company/video/joshua-wong-on-pro-democracy-protests-in-hong-kong',
+    format: 'video',
+    description: 'Speaks to Christiane Amanpour during the 2019 protests about free elections and the risk of a military crackdown. He has since been jailed for 4 years 8 months for subversion and, in November 2026, for a further 10 years for foreign collusion.',
+    setting: 'Television interview, 12 August 2019, before his imprisonment under the National Security Law',
+    contentWarning: 'Political persecution, police violence',
     hasTranscript: true,
-    language: 'English / Cantonese',
-    verified: true,
   },
   {
-    id: 'dolkun-congress',
+    id: 'isa-geneva',
     name: 'Dolkun Isa',
     region: 'East Turkestan',
     category: 'advocacy',
     year: 2023,
-    duration: '15:20',
-    source: 'US Congressional Hearing',
-    sourceUrl: 'https://www.cecc.gov/events/hearings',
-    description: 'World Uyghur Congress president testifies before the Congressional-Executive Commission on China about ongoing genocide, forced labor, and transnational repression.',
-    consentVerified: true,
-    consentNote: 'Official congressional testimony (public record)',
-    contentWarning: 'Genocide, forced labor, transnational repression',
+    source: 'Geneva Summit for Human Rights',
+    sourceUrl: 'https://genevasummit.org/speech/the-uyghur-human-rights-crisis/',
+    format: 'video',
+    description: 'Then president of the World Uyghur Congress, he describes student activism in the 1980s, leaving China, and the Interpol notice that had him detained in several countries until it was lifted in 2018.',
+    setting: 'Public speech at the 15th Geneva Summit, 2023',
+    contentWarning: 'Genocide, forced labor, persecution abroad',
     hasTranscript: true,
-    language: 'English',
-    verified: true,
   },
   {
-    id: 'sangay-aljazeera',
+    id: 'sangay-hoover',
     name: 'Lobsang Sangay',
     region: 'Tibet',
     category: 'advocacy',
-    year: 2022,
-    duration: '22:10',
-    source: 'Al Jazeera',
-    sourceUrl: 'https://www.aljazeera.com/program/talk-to-al-jazeera/',
-    description: 'Former Tibetan government-in-exile president discusses seven decades of CCP occupation, cultural erasure, forced boarding schools, and environmental destruction in Tibet.',
-    consentVerified: true,
-    consentNote: 'Voluntary interview with Al Jazeera; public figure advocacy',
-    contentWarning: 'Cultural destruction, religious persecution, forced assimilation',
+    year: 2024,
+    source: 'Hoover Institution',
+    sourceUrl: 'https://www.hoover.org/research/tibet-view-top-world-lobsang-sangay',
+    format: 'video',
+    description: 'The former head of the Tibetan government-in-exile (2011–2021) talks to H.R. McMaster about repression in Tibet and the effort to win freedom and the rule of law.',
+    setting: 'Recorded interview for the "Battlegrounds" series, 31 July 2024',
+    contentWarning: 'Religious persecution, repression',
     hasTranscript: true,
-    language: 'English',
-    verified: true,
   },
   {
-    id: 'ilham-nyt',
+    id: 'ilham-geneva',
     name: 'Jewher Ilham',
     region: 'East Turkestan',
     category: 'family',
-    year: 2022,
-    duration: '9:45',
-    source: 'The New York Times',
-    sourceUrl: 'https://www.nytimes.com/2022/02/04/opinion/uyghur-ilham-tohti.html',
-    description: 'Daughter of imprisoned Uyghur economist Ilham Tohti (serving life sentence) speaks about growing up without her father and continuing his work for Uyghur rights.',
-    consentVerified: true,
-    consentNote: 'Published opinion pieces; regular public advocacy appearances',
-    contentWarning: 'Wrongful imprisonment, family separation, life sentence',
+    year: 2020,
+    source: 'Geneva Summit for Human Rights',
+    sourceUrl: 'https://genevasummit.org/speech/jewher-ilham-speaks-at-2020-geneva-summit/',
+    format: 'video',
+    description: 'The daughter of Ilham Tohti, the Uyghur economist serving a life sentence, describes their parting at Beijing airport in 2013 and having no word of her father since 2017.',
+    setting: 'Public speech at the 12th Geneva Summit, 2020',
+    contentWarning: 'Wrongful imprisonment, family separation',
     hasTranscript: true,
-    language: 'English',
-    verified: true,
   },
   {
-    id: 'guangcheng-cnn',
+    id: 'guangcheng-pbs',
     name: 'Chen Guangcheng',
     region: 'Mainland China',
     category: 'advocacy',
-    year: 2021,
-    duration: '11:30',
-    source: 'CNN',
-    sourceUrl: 'https://edition.cnn.com/videos/',
-    description: 'Blind self-taught lawyer who exposed forced abortions under one-child policy. Escaped house arrest in 2012 to US Embassy. Advocates for rule of law and human rights.',
-    consentVerified: true,
-    consentNote: 'Regular media appearances; published autobiography; Witherspoon Fellow',
-    contentWarning: 'Forced abortions, house arrest, persecution of activists',
+    year: 2013,
+    source: 'PBS NewsHour',
+    sourceUrl: 'https://www.pbs.org/newshour/show/blind-activist-fled-china-after-two-years-of-house-arrest',
+    format: 'video',
+    description: 'The blind lawyer, held under house arrest for two years after denouncing forced abortions, talks to Ray Suarez after escaping to the US Embassy in Beijing in 2012.',
+    setting: 'Television interview, 30 January 2013',
+    contentWarning: 'Forced abortions, house arrest, threats to family',
     hasTranscript: true,
-    language: 'Mandarin (English subtitles)',
-    verified: true,
   },
   {
-    id: 'lai-bbc-doc',
+    id: 'lai-hoover',
     name: 'Jimmy Lai (Pre-detention)',
     region: 'Hong Kong',
     category: 'political',
     year: 2020,
-    duration: '14:50',
-    source: 'BBC HARDtalk',
-    sourceUrl: 'https://www.bbc.co.uk/programmes/m000ldy3',
-    description: 'Apple Daily founder speaks about press freedom in Hong Kong before his arrest. Now sentenced to 20 years under the National Security Law — the harshest NSL sentence to date.',
-    consentVerified: true,
-    consentNote: 'BBC interview conducted before detention; Jimmy Lai is currently imprisoned',
-    contentWarning: 'Press freedom suppression, political imprisonment',
+    source: 'Hoover Institution',
+    sourceUrl: 'https://www.hoover.org/research/jimmy-lai-last-best-hope-saving-democracy-hong-kong',
+    format: 'video',
+    description: 'The Apple Daily founder explains the crackdown on Hong Kong, weeks before the National Security Law took effect. He is now serving 20 years under that law.',
+    setting: 'Recorded interview for "Uncommon Knowledge", 8 June 2020, before his detention',
+    contentWarning: 'Suppression of the press, political imprisonment',
     hasTranscript: true,
-    language: 'English',
-    verified: true,
   },
 ];
 
@@ -181,7 +155,7 @@ const REGIONS = ['All Regions', 'East Turkestan', 'Hong Kong', 'Tibet', 'Mainlan
 
 // ── Component ───────────────────────────────────────────
 
-/** A testimony's details: full description, consent, language and source. */
+/** A testimony's details: full description, where they spoke, and source. */
 function TestimonialDetails({ t }: { t: (typeof TESTIMONIALS)[number] }) {
   return (
     <>
@@ -191,21 +165,10 @@ function TestimonialDetails({ t }: { t: (typeof TESTIMONIALS)[number] }) {
         <p className="text-sm text-slate-400 leading-relaxed">{t.description}</p>
       </div>
 
-      {/* Consent verification */}
-      <div className="bg-[#4afa82]/5 border border-[#4afa82]/20 p-3">
-        <div className="flex items-start gap-2">
-          <Shield className="w-4 h-4 text-[#4afa82] flex-shrink-0 mt-0.5" aria-hidden="true" />
-          <div>
-            <p className="text-[#4afa82] text-xs font-mono font-semibold">Consent Verified</p>
-            <p className="text-slate-300 text-xs mt-1">{t.consentNote}</p>
-          </div>
-        </div>
-      </div>
-
-      {/* Language */}
-      <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
-        <Globe className="w-3.5 h-3.5" aria-hidden="true" />
-        Language: <span className="text-slate-300">{t.language}</span>
+      {/* Where the person spoke */}
+      <div className="bg-[#111820] border border-[#1c2a35] p-3">
+        <p className="text-slate-300 text-xs font-mono font-semibold">Where they spoke</p>
+        <p className="text-slate-300 text-xs mt-1">{t.setting}</p>
       </div>
 
       {/* Source link */}
@@ -216,7 +179,7 @@ function TestimonialDetails({ t }: { t: (typeof TESTIMONIALS)[number] }) {
         className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-mono border border-[#22d3ee]/30 text-[#22d3ee] hover:bg-[#22d3ee]/10 transition-colors"
       >
         <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-        Watch on {t.source}
+        {t.format === 'video' ? 'Watch on' : 'Read at'} {t.source}
       </a>
     </>
   );
@@ -262,7 +225,7 @@ export default function VideoTestimonials() {
         `• ${t.name} (${t.region}, ${t.year}) — ${t.source}\n  ${t.description}\n  Source: ${t.sourceUrl}`
       ),
       '',
-      'All testimonials verified with consent. Tier 1-2 sources only.',
+      'All were given publicly or to a news organization. Each link goes to the original source.',
       'License: CC BY 4.0 — Attribution required',
     ].join('\n');
     navigator.clipboard.writeText(text).then(() => {
@@ -281,7 +244,7 @@ export default function VideoTestimonials() {
             Video Testimonials
           </h2>
           <p className="text-slate-400 text-sm mt-1">
-            {TESTIMONIALS.length} verified testimonies from survivors, advocates, and families — all with documented consent
+            {TESTIMONIALS.length} testimonies from survivors, advocates, and families, given publicly or to news organizations
           </p>
         </div>
         <button
@@ -301,15 +264,15 @@ export default function VideoTestimonials() {
           <p className="text-[#fbbf24] text-sm font-mono font-semibold">Content Advisory</p>
           <p className="text-slate-300 text-sm mt-1">
             These testimonials contain descriptions of torture, sexual violence, forced labor, and political persecution.
-            Each video has specific content warnings. Viewer discretion is advised.
+            Each entry has specific content warnings. Viewer discretion is advised.
           </p>
         </div>
       </div>
 
-      {/* ── Consent verification badge ─────────────── */}
+      {/* ── Source note ────────────────────────────── */}
       <div className="flex items-center gap-2 px-3 py-2 bg-[#4afa82]/5 border border-[#4afa82]/20">
         <Shield className="w-4 h-4 text-[#4afa82]" aria-hidden="true" />
-        <span className="text-[#4afa82] text-xs font-mono">All testimonials verified: consent documented, Tier 1-2 sources only, no CCP state media</span>
+        <span className="text-[#4afa82] text-xs font-mono">Links go to the original source. No CCP state media.</span>
       </div>
 
       {/* ── Search ──────────────────────────────────── */}
@@ -399,9 +362,7 @@ export default function VideoTestimonials() {
                 <span className="block flex-1 min-w-0">
                   <span className="flex items-center gap-2 flex-wrap">
                     <span className="block text-white font-mono font-semibold text-sm">{t.name}</span>
-                    {t.verified && (
-                      <span className="px-1.5 py-0.5 text-[10px] font-mono bg-[#4afa82]/10 text-[#4afa82] border border-[#4afa82]/30">VERIFIED</span>
-                    )}
+                    <span className="px-1.5 py-0.5 text-[10px] font-mono bg-[#22d3ee]/10 text-[#22d3ee] border border-[#22d3ee]/30">{t.format === 'video' ? 'VIDEO' : 'WRITTEN REPORT'}</span>
                   </span>
 
                   <span className="block text-slate-400 text-xs mt-1 line-clamp-2 summary-open:line-clamp-none">{t.description}</span>
@@ -410,10 +371,6 @@ export default function VideoTestimonials() {
                     <span className="flex items-center gap-1">
                       <MapPin className="w-3 h-3" aria-hidden="true" />
                       {t.region}
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <Clock className="w-3 h-3" aria-hidden="true" />
-                      {t.duration}
                     </span>
                     <span className="flex items-center gap-1">
                       <Globe className="w-3 h-3" aria-hidden="true" />
@@ -470,10 +427,10 @@ export default function VideoTestimonials() {
       <div className="border-t border-[#1c2a35] pt-4 space-y-2">
         <p className="text-xs font-mono text-slate-400">
           <Shield className="w-3 h-3 inline mr-1" aria-hidden="true" />
-          Privacy-first: Videos link to original sources only. No embedded players, no tracking cookies, no analytics.
+          Privacy-first: Entries link to original sources only. No embedded players, no tracking cookies, no analytics.
         </p>
         <p className="text-xs font-mono text-slate-400">
-          All testimonials from Tier 1-2 sources. Consent documented for each entry. CC BY 4.0 — Attribution required.
+          Every person here spoke publicly or to a news organization. CC BY 4.0 — Attribution required.
         </p>
       </div>
     </section>
