@@ -1152,18 +1152,22 @@
       "error": ""
     },
     {
-      "input": "Du Bin - Journalist and author, arrested October 2025",
+      "input": "Du Bin - Journalist and author, 18 months",
       "output": {
         "prisoner_name": "Du Bin",
         "status": "DETAINED",
-        "location": "Shunyi Detention Center, Beijing",
-        "sentence": "Not yet tried. Charged with 'picking quarrels and provoking trouble' \u2014 faces up to 5 years, or up to 10 if found to have 'seriously disrupted public order'.",
-        "latest_news": "Held at Beijing's Shunyi Detention Center since October 15, 2025, his third detention on the same accusation. Human Rights Watch reported on December 12, 2025 that he had been formally charged with 'picking quarrels and provoking trouble'; his family says it has received no formal notice of arrest or charge.",
+        "location": "Beijing",
+        "sentence": "18 months for 'picking quarrels and provoking trouble' (August 28, 2026). Due to end on April 14, 2027.",
+        "latest_news": "Tried on June 24, 2026, reportedly over about 40 social media posts. The court refused to let him see his mother, who was critically ill and died four days before the verdict. His family learned of the sentence from a friend and had received no court documents. He has been held since October 15, 2025, his third detention.",
         "health_status": "Unknown",
         "international_response": "Human Rights Watch called for his immediate and unconditional release. UN High Commissioner for Human Rights has previously criticized the 'picking quarrels' charge as incompatible with international human rights obligations.",
-        "source_url": "https://www.hrw.org/news/2025/12/12/china-veteran-journalist-charged-with-picking-quarrels",
+        "source_url": "https://www.rfa.org/mandarin/zhengzhi/renquan/2026/09/08/china-journalist-du-bin-provoking-trouble-documentary-producer/",
         "confidence": "HIGH",
-        "last_verified": "2026-10-13"
+        "last_verified": "2026-12-26",
+        "additional_sources": [
+          "https://duihua.org/prisoner-updates-8/",
+          "https://www.hrw.org/news/2025/12/12/china-veteran-journalist-charged-with-picking-quarrels"
+        ]
       },
       "error": ""
     },

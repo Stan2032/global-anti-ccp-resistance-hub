@@ -309,6 +309,11 @@ re-checked in full carry `last_verified`. Still without a readable source for
 the company's response: Samsung, Dell, HP, Huawei and Xiaomi. "Target Corporation" was
 really Target Australia and is renamed.
 
+**Recent news (2026-12-26):** seven repeated items were removed from
+`recent_news_research.json` (34 to 27) and six corrected. Items are shown
+newest first. Not every remaining item was re-read. Prisoner records can miss
+Chinese-language reports: Du Bin's August sentence was missed in October.
+
 **Officials' posts (2026-12-26):** 19 of the 37 records in
 `sanctioned_officials_research.json` were updated, most because the post or
 status was out of date (Raymond Siu, Erick Tsang, Luo Huining, Liu Jianchao, Pema

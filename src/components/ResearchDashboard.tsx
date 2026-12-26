@@ -36,6 +36,7 @@ const StatusBadge = ({ status }: { status: string }) => {
     'UNDER INVESTIGATION': 'bg-yellow-500/20 text-yellow-400 border-yellow-500/30',
     'OPERATING': 'bg-red-500/20 text-red-400 border-red-500/30',
     'UNKNOWN': 'bg-gray-500/20 text-slate-400 border-gray-500/30',
+    'CRITICAL': 'bg-red-500/20 text-red-400 border-red-500/30',
     'HIGH': 'bg-red-500/20 text-red-400 border-red-500/30',
     'MEDIUM': 'bg-yellow-500/20 text-yellow-400 border-yellow-500/30',
     'LOW': 'bg-[#22d3ee]/20 text-[#22d3ee] border-[#1c2a35]'
@@ -171,14 +172,14 @@ const ResearchDashboard = () => {
               <div>
                 <h3 className="text-lg font-semibold text-white mb-3">High Priority News</h3>
                 <div className="space-y-2">
-                  {recentNews.filter(n => n.significance === 'HIGH').slice(0, 5).map((news, idx) => (
+                  {recentNews.filter(n => ['CRITICAL', 'HIGH'].includes(n.significance)).slice(0, 5).map((news, idx) => (
                     <div key={idx} className="bg-[#111820]/30 p-3">
                       <div className="flex items-start justify-between gap-2">
                         <div>
                           <h4 className="text-white font-medium">{news.headline}</h4>
                           <p className="text-slate-400 text-sm mt-1">{news.summary}</p>
                         </div>
-                        <StatusBadge status="HIGH" />
+                        <StatusBadge status={news.significance} />
                       </div>
                       <div className="flex items-center gap-4 mt-2 text-xs text-slate-400">
                         <span>{news.date}</span>
