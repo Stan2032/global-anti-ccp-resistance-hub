@@ -55,7 +55,7 @@ const PROPAGANDA_NARRATIVES = [
     evidenceKeywords: { prisoners: 'Hong Kong', cases: 'Hong Kong' },
     counterSources: [
       { name: 'Hong Kong Free Press', url: 'https://hongkongfp.com/' },
-      { name: 'Human Rights Watch', url: 'https://www.hrw.org/asia/china-and-tibet/hong-kong' },
+      { name: 'Human Rights Watch', url: 'https://www.hrw.org/asia/china-and-tibet' },
     ],
   },
   {
@@ -98,12 +98,13 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2020-03',
     lastUsed: '2026-02',
     frequency: 'persistent',
-    debunkSummary: 'Government documents, corporate audits, investigative journalism, and the UFLPA enforcement data reveal systematic coerced labor transfers. Over 10,000 shipments blocked under UFLPA. Major brands have been implicated through supply chain investigations.',
+    debunkSummary: 'Government documents, corporate audits, investigative journalism, and the UFLPA enforcement data reveal systematic coerced labor transfers. US customs has detained thousands of shipments, worth nearly $4 billion, under the UFLPA. Major brands have been implicated through supply chain investigations.',
     evidenceType: ['forced_labor', 'international_responses'],
     evidenceKeywords: { companies: 'Xinjiang', responses: 'forced labor' },
     counterSources: [
-      { name: 'ASPI Uyghurs for Sale', url: 'https://www.aspi.org.au/report/uyghurs-sale' },
-      { name: 'Sheffield Hallam University', url: 'https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/in-broad-daylight' },
+      { name: 'ASPI Uyghurs for Sale', url: 'https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25' },
+      { name: 'Sheffield Hallam University', url: 'https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/forced-labour-reports' },
+      { name: 'Covington: UFLPA enforcement (2026)', url: 'https://www.cov.com/en/news-and-insights/insights/2026/08/dhs-expands-uflpa-entity-list-amid-intensifying-enforcement-landscape' },
     ],
   },
   {
@@ -209,12 +210,12 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2021-06',
     lastUsed: '2026-02',
     frequency: 'recurring',
-    debunkSummary: 'Apple Daily was Hong Kong\'s largest pro-democracy newspaper with a readership of millions. Its closure under the NSL represents the most significant blow to press freedom in Hong Kong\'s history. The CPJ, RSF, and international press freedom organizations unanimously condemned the closure as politically motivated.',
+    debunkSummary: 'Apple Daily was a pro-democracy newspaper critical of the Chinese and Hong Kong governments. It closed in June 2021 after police raided its offices, arrested staff, and froze its assets under the NSL. The Committee to Protect Journalists and Reporters Without Borders both condemned the case as an attack on press freedom.',
     evidenceType: ['political_prisoners', 'legal_cases'],
     evidenceKeywords: { prisoners: 'Apple Daily', cases: 'Apple Daily' },
     counterSources: [
-      { name: 'CPJ Report', url: 'https://cpj.org/2021/06/apple-daily-closure-hong-kong/' },
-      { name: 'RSF Condemnation', url: 'https://rsf.org/en/hong-kongs-apple-daily-forced-close-after-police-raids-and-asset-freezes' },
+      { name: 'CPJ Report', url: 'https://cpj.org/2021/06/hong-kongs-apple-daily-newspaper-to-cease-publication/' },
+      { name: 'RSF Condemnation', url: 'https://rsf.org/en/hong-kong-rsf-appalled-prolonged-detention-apple-daily-staff-three-years-after-media-shutdown' },
     ],
   },
 ];

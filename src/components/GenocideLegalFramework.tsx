@@ -171,7 +171,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     ],
     sources: [
       { name: 'UN Committee against Torture — China review', url: 'https://www.ohchr.org/en/treaty-bodies/cat' },
-      { name: 'Amnesty: Torture in China', url: 'https://www.amnesty.org/en/latest/news/2015/11/china-no-end-in-sight-torture-and-forced-confessions-in-china/' },
+      { name: 'Amnesty: Torture in China', url: 'https://www.amnesty.org/en/latest/press-release/2015/11/china-torture-forced-confession/' },
     ],
   },
   {
@@ -214,7 +214,7 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     sources: [
       { name: 'UN Working Group on Arbitrary Detention', url: 'https://www.ohchr.org/en/special-procedures/wg-arbitrary-detention' },
       { name: 'Human Rights Watch: Hong Kong (June 2026)', url: 'https://www.hrw.org/news/2026/06/29/hong-kong-beijing-tightens-social-control' },
-      { name: 'Safeguard Defenders: RSDL', url: 'https://safeguarddefenders.com/en/blog/rsdl-chinas-unique-system-disappearance' },
+      { name: 'Safeguard Defenders: RSDL', url: 'https://safeguarddefenders.com/en/blog/rampant-repression-30000-disappeared-chinas-rsdl-jails-2013' },
     ],
   },
   {
@@ -265,19 +265,19 @@ const LEGAL_VIOLATIONS: LegalViolation[] = [
     article: 'ILO Convention No. 29, Article 1',
     title: 'Suppression of forced or compulsory labor',
     legalText: 'Each Member of the International Labour Organisation which ratifies this Convention undertakes to suppress the use of forced or compulsory labour in all its forms.',
-    documentedActions: 'State-imposed forced labor programs in Xinjiang transferring Uyghur workers to factories across China. Cotton-picking by detained populations. UFLPA entity list identifies 190 companies linked to Xinjiang forced labor. 30+ global brands identified in ASPI "Uyghurs for Sale" investigation.',
+    documentedActions: 'State-imposed forced labor programs in Xinjiang transferring Uyghur workers to factories across China. Cotton-picking by detained populations. UFLPA entity list identifies 190 companies linked to Xinjiang forced labor. ASPI\'s "Uyghurs for Sale" report links 82 brands to factories using transferred Uyghur workers.',
     evidenceType: ['forced_labor', 'sanctions', 'international_responses'],
     evidenceKeywords: { companies: '', responses: 'forced labor' },
     severity: 'critical',
     recognitions: 20,
     keyFindings: [
       'ASPI "Uyghurs for Sale": 80,000+ Uyghurs transferred to factories across China',
-      'US UFLPA Entity List: 190 companies banned from importing to US',
+      'US UFLPA Entity List: 190 companies whose goods are barred from the US',
       'EU Corporate Sustainability Due Diligence Directive addresses supply chain forced labor',
     ],
     sources: [
-      { name: 'ASPI: Uyghurs for Sale', url: 'https://www.aspi.org.au/report/uyghurs-sale' },
-      { name: 'US Customs: UFLPA Entity List', url: 'https://www.cbp.gov/trade/forced-labor/UFLPA/entity-list' },
+      { name: 'ASPI: Uyghurs for Sale', url: 'https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25' },
+      { name: 'US Homeland Security: UFLPA Entity List', url: 'https://www.dhs.gov/uflpa-entity-list' },
     ],
   },
   {
