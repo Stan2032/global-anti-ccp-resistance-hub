@@ -87,7 +87,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   '/profiles/joshua-wong': {
     title: 'Joshua Wong — Profile',
-    description: 'Detailed profile of Joshua Wong (黃之鋒): Hong Kong pro-democracy activist, Scholarism founder, Demosistō co-founder. Sentenced to 4 years 8 months in Hong Kong 47 subversion trial. Faces new NSL collusion charges carrying life imprisonment. Timeline, charges, CCP narrative analysis, and verified sources.',
+    description: 'Detailed profile of Joshua Wong (黃之鋒): Hong Kong pro-democracy activist, Scholarism founder, Demosistō co-founder. Sentenced to 4 years 8 months in Hong Kong 47 subversion trial. Sentenced to 10 more years for collusion in November 2026. Timeline, charges, CCP narrative analysis, and verified sources.',
   },
   '/profiles': {
     title: 'Profiles — Targeted by the CCP',
