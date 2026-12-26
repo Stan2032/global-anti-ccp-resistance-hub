@@ -7,16 +7,15 @@
     "significance": "critical",
     "description": "Chinese military violently suppresses pro-democracy protests in Beijing, killing hundreds to thousands of civilians.",
     "details": "Student-led protests calling for democratic reform, freedom of speech, and an end to corruption were met with martial law and military force. The iconic \"Tank Man\" image became a global symbol of resistance.",
-    "casualties": "300-3,000+ (estimates vary)",
+    "casualties": "Hundreds, possibly thousands, killed; the true number is unknown",
     "impact": "Began era of political repression, censorship of June 4th anniversary",
     "sources": [
-      "Tiananmen Papers",
       "Amnesty International",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/03/tiananmen-anniversary-chinas-crackdown-on-human-rights-30-years-on/",
-      "Human Rights Watch": "https://www.hrw.org/news/2019/06/04/china-one-million-detained-ask-why"
+      "Amnesty International": "https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/",
+      "Human Rights Watch": "https://www.hrw.org/news/2026/06/01/china-no-justice-for-tiananmen-massacre-37-years-on"
     }
   },
   {
@@ -26,14 +25,13 @@
     "category": "tibet",
     "significance": "critical",
     "description": "Six-year-old Gedhun Choekyi Nyima, recognized as the 11th Panchen Lama by the Dalai Lama, is abducted by Chinese authorities.",
-    "details": "Three days after being recognized, the child and his family were taken into custody. China installed their own Panchen Lama. Gedhun has not been seen publicly since, making him the world's youngest political prisoner.",
-    "impact": "Ongoing disappearance for 30 years, symbol of Tibet's religious persecution",
+    "details": "Three days after being recognized, the child and his family were taken into custody. China installed their own Panchen Lama. Neither Gedhun nor his parents have been seen since.",
+    "impact": "Still missing more than 30 years later; a symbol of religious persecution in Tibet",
     "sources": [
-      "International Campaign for Tibet",
-      "UN Committee on the Rights of the Child"
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2020/05/17/china-panchen-lama-detained-25-years"
+      "Human Rights Watch": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years"
     }
   },
   {
@@ -46,12 +44,10 @@
     "details": "Under the Sino-British Joint Declaration (1984), China promised Hong Kong would retain its capitalist system, independent judiciary, and civil liberties for 50 years until 2047. The Basic Law served as Hong Kong's mini-constitution, guaranteeing freedoms of speech, press, and assembly. This framework became the legal basis for all subsequent protests and the benchmark against which the CCP's erosion of Hong Kong's autonomy is measured.",
     "impact": "Established the legal framework that the CCP systematically dismantled, culminating in the 2020 National Security Law",
     "sources": [
-      "BBC News",
-      "UK Government Archives",
-      "Reuters"
+      "History.com"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-40425929"
+      "History.com": "https://www.history.com/articles/hong-kong-china-great-britain"
     }
   },
   {
@@ -101,12 +97,10 @@
     "participants": "~500,000",
     "impact": "Article 23 shelved for 21 years until it was finally passed in March 2024 under very different political conditions",
     "sources": [
-      "BBC",
-      "Reuters",
-      "Hong Kong Free Press"
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-23452906"
+      "Human Rights Watch": "https://www.hrw.org/legacy/backgrounder/asia/china/hk0904/2.htm"
     }
   },
   {
@@ -116,15 +110,14 @@
     "category": "tibet",
     "significance": "high",
     "description": "Major protests erupt across Tibet on the anniversary of the 1959 uprising, met with violent crackdown.",
-    "details": "Protests spread to Tibetan areas in Sichuan, Gansu, and Qinghai. Chinese security forces responded with mass arrests, shootings, and communications blackout.",
-    "casualties": "200+ killed (Tibetan government-in-exile estimate)",
-    "impact": "Increased militarization of Tibet, wave of self-immolations began",
+    "details": "Protests by monks in and around Lhasa from March 10 were suppressed, and order in the city broke down on March 14. Human Rights Watch found that security forces fired on demonstrators in at least four incidents and detained thousands of people without due process. Troops were sent across all Tibetan areas, and journalists were expelled.",
+    "casualties": "21 killed in Lhasa, according to the Chinese government",
+    "impact": "Tibetan areas locked down and closed to outside observers",
     "sources": [
-      "International Campaign for Tibet",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2008/03/15/china-events-tibet-march-10-14-2008"
+      "Human Rights Watch": "https://www.hrw.org/news/2010/07/21/china-witnesses-lift-veil-abuses-security-forces-tibet"
     }
   },
   {
@@ -134,16 +127,17 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Liu Xiaobo and over 300 Chinese intellectuals publish Charter 08, a manifesto calling for political reform, human rights, and an end to one-party rule.",
-    "details": "Modeled on Czechoslovakia's Charter 77, the document called for an independent judiciary, legislative democracy, and protection of human rights. Liu Xiaobo was arrested the day before publication on December 8, 2008, and was later sentenced to 11 years for 'inciting subversion of state power.' Over 10,000 Chinese citizens eventually signed the charter.",
+    "details": "Modeled on Czechoslovakia's Charter 77, the document called for an independent judiciary, legislative democracy, and protection of human rights. Liu Xiaobo was detained on December 8, 2008, two days before publication, and was later sentenced to 11 years for 'inciting subversion of state power.' Police questioned each of the 303 original signatories, and many more people signed in the weeks that followed.",
     "impact": "Liu Xiaobo awarded Nobel Peace Prize in 2010; died in custody July 2017",
     "sources": [
-      "PEN International",
       "Human Rights Watch",
-      "Nobel Prize Committee"
+      "Committee to Protect Journalists",
+      "Congressional-Executive Commission on China"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2017/07/liu-xiaobo-obituary/",
-      "Human Rights Watch": "https://www.hrw.org/news/2008/12/10/china-release-charter-08-signatories"
+      "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
+      "Committee to Protect Journalists": "https://cpj.org/data/people/liu-xiaobo/",
+      "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/commission-analysis/charter-08-and-the-detention-of-liu-xiaobo"
     }
   },
   {
@@ -153,15 +147,16 @@
     "category": "uyghur",
     "significance": "critical",
     "description": "Ethnic violence erupts in Xinjiang's capital after Uyghur protests over factory killings.",
-    "details": "Protests over the killing of Uyghur workers in Guangdong turned violent. Chinese authorities responded with mass arrests and communications blackout. This event is often cited as justification for later mass internment.",
-    "casualties": "197 dead (official), 1,000+ (unofficial estimates)",
+    "details": "Protests over the killing of Uyghur workers in Guangdong turned violent. Over a thousand people were detained afterwards, and Human Rights Watch documented 43 Uyghur men and boys who disappeared in custody. At least nine people were executed after trials that Amnesty International called unfair.",
+    "casualties": "197 dead (official figure, which Amnesty International has questioned)",
     "impact": "Preceded mass surveillance and internment campaign",
     "sources": [
-      "Radio Free Asia",
+      "Amnesty International",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2009/07/10/china-xinjiang-unrest-investigate-use-deadly-force"
+      "Amnesty International": "https://www.amnesty.org.uk/knowledge-hub/all-resources/china-new-testimonies-reinforce-call-xinjiang-riot-investigation/",
+      "Human Rights Watch": "https://www.hrw.org/news/2009/10/20/china-detainees-disappeared-after-xinjiang-protests"
     }
   },
   {
@@ -171,16 +166,17 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Imprisoned dissident Liu Xiaobo is awarded the Nobel Peace Prize for his 'long and non-violent struggle for fundamental human rights in China.'",
-    "details": "The Norwegian Nobel Committee awarded the prize while Liu was serving an 11-year sentence for co-authoring Charter 08. China condemned the award, placed Liu's wife Liu Xia under illegal house arrest, and pressured countries to boycott the ceremony. The empty chair at the December 10 ceremony became an iconic image. Liu remains the only Nobel Peace laureate to die in state custody since Carl von Ossietzky in 1938.",
+    "details": "The Norwegian Nobel Committee awarded the prize while Liu was serving an 11-year sentence for co-authoring Charter 08. China said the award \"profanes the Nobel Peace Prize\" and placed Liu's wife, Liu Xia, under house arrest. When Liu died in 2017, he was the first Nobel Peace laureate to die in custody since Carl von Ossietzky in 1938.",
     "impact": "Global spotlight on China's political repression; Liu Xia held under house arrest until 2018",
     "sources": [
       "Nobel Prize Committee",
-      "Amnesty International",
-      "BBC"
+      "Human Rights Watch",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2017/07/liu-xiaobo-obituary/",
-      "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-nobel-peace-prize-sends-powerful-message"
+      "Nobel Prize Committee": "https://www.nobelprize.org/prizes/peace/2010/press-release/",
+      "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
+      "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo"
     }
   },
   {
@@ -190,15 +186,17 @@
     "category": "mainland",
     "significance": "high",
     "description": "Villagers in Wukan, Guangdong province, revolt against illegal land seizures by local officials in one of the most significant grassroots protests in modern China.",
-    "details": "Protests erupted on September 21 when villagers discovered that local officials had illegally sold collectively owned farmland to developers without compensation. The protests escalated in December 2011 when detained village representative Xue Jinbo died in police custody. Villagers expelled local party officials and police, effectively governing themselves. After a police siege blocking food supplies, provincial authorities intervened and negotiated a settlement. Free elections were held in February 2012 — an extraordinarily rare concession. However, the elected village chief Lin Zuluan was later arrested in 2016, and the promised land reforms were never fully implemented.",
-    "impact": "Rare example of successful grassroots resistance; later reversed when elected leaders were arrested",
+    "details": "Protests erupted on September 21 when villagers discovered that local officials had illegally sold collectively owned farmland to developers without compensation. The protests escalated in December 2011 when detained village representative Xue Jinbo died in police custody. Villagers expelled local party officials and police, effectively governing themselves. After a police siege, provincial authorities intervened and negotiated a settlement. Free elections were held in February and March 2012, a rare concession. In September 2016 the elected village chief, Lin Zuluan, was jailed for 37 months for bribery, charges villagers called trumped up. Little of the land had been returned.",
+    "impact": "Rare example of successful grassroots resistance; later reversed when elected leaders were jailed",
     "sources": [
-      "BBC",
-      "The Guardian",
-      "Reuters"
+      "Global Nonviolent Action Database",
+      "Al Jazeera",
+      "Radio Free Asia"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-16258905"
+      "Global Nonviolent Action Database": "https://nvdatabase.swarthmore.edu/index.php/content/wukan-villagers-protest-corrupt-land-sale-2011",
+      "Al Jazeera": "https://www.aljazeera.com/news/2012/3/4/chinas-rebel-village-elects-new-leader",
+      "Radio Free Asia": "https://www.rfa.org/english/news/china/jailing-09082016115940.html"
     }
   },
   {
@@ -207,18 +205,17 @@
     "title": "Tibetan Self-Immolation Wave Peaks",
     "category": "tibet",
     "significance": "critical",
-    "description": "The wave of Tibetan self-immolation protests reaches its peak with five people setting themselves on fire in a single day, part of 85+ self-immolations in 2012 alone.",
-    "details": "On November 7, 2012 — just before the CCP's 18th Party Congress — five Tibetans self-immolated in separate incidents: three teenage monks from Ngoshul Monastery (aged 15-16) immolated together near a police station in Ngaba, a 23-year-old mother named Tamding Tso called for the Dalai Lama's return while burning in Rebkong, and another man self-immolated in Driru. November 2012 saw 27 self-immolations, the deadliest single month. Since the first protest self-immolation in February 2009, over 150 Tibetans have set themselves on fire protesting Chinese rule, religious repression, and cultural destruction.",
-    "casualties": "85+ self-immolations in 2012 (most fatal); 150+ total since 2009",
-    "impact": "Drew global attention to Tibet's desperation; CCP responded with intensified surveillance and collective punishment of communities",
+    "description": "The wave of Tibetan self-immolation protests reaches its peak with five people setting themselves on fire in a single day, among at least 76 in 2012.",
+    "details": "On November 7, 2012 — just before the CCP's 18th Party Congress — five Tibetans self-immolated in separate incidents: three teenage monks from Ngoshul Monastery (aged 15-16) immolated together near a police station in Ngaba, a 23-year-old mother named Tamding Tso called for the Dalai Lama's return while burning in Rebkong, and another man self-immolated in Driru. By November 29, 27 Tibetans had self-immolated that month and 89 since February 2009. Almost all had called for the return of the Dalai Lama, freedom for Tibet, or an easing of religious and cultural policy.",
+    "casualties": "76 self-immolations in 2012 by November 29; 74 of the 89 people since 2009 had died",
+    "impact": "Drew global attention to Tibet; officials responded by punishing the families and communities of those who protested",
     "sources": [
-      "Free Tibet",
-      "International Campaign for Tibet",
+      "China Digital Times",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2012/11/09/china-tibetan-self-immolations-rise",
-      "International Campaign for Tibet": "https://savetibet.org/tibetan-self-immolations/"
+      "China Digital Times": "https://chinadigitaltimes.net/2012/11/five-tibetans-self-immolate-on-one-day/",
+      "Human Rights Watch": "https://www.hrw.org/news/2012/11/29/china-tibetan-immolations-security-measures-escalate"
     }
   },
   {
@@ -247,15 +244,17 @@
     "significance": "critical",
     "description": "Pro-democracy protests erupt in Hong Kong after Beijing announces restrictive election framework.",
     "details": "Protesters occupied major streets for 79 days demanding genuine universal suffrage. Police use of tear gas on September 28 sparked mass participation. The yellow umbrella became a symbol of resistance.",
-    "participants": "1.2 million+ at peak",
+    "participants": "Tens of thousands",
     "impact": "Sparked generation of activists, led to 2019 protests",
     "sources": [
-      "Hong Kong Free Press",
-      "BBC"
+      "Al Jazeera",
+      "Amnesty International",
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-umbrella-movement-five-years-on/",
-      "BBC": "https://www.bbc.com/news/world-asia-china-29407067"
+      "Al Jazeera": "https://www.aljazeera.com/news/2019/09/28/hong-kong-protesters-mark-5th-anniversary-of-umbrella-movement/",
+      "Amnesty International": "https://amnesty.org/en/latest/news/2015/09/remembering-occupy-hong-kong",
+      "Human Rights Watch": "https://www.hrw.org/news/2015/09/24/hong-kong-investigate-handling-umbrella-movement"
     }
   },
   {
@@ -321,15 +320,15 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Nobel Peace Prize laureate Liu Xiaobo dies of liver cancer while in custody.",
-    "details": "Liu was denied medical parole until his final days. He was serving an 11-year sentence for \"inciting subversion\" for co-authoring Charter 08, calling for political reform. His wife Liu Xia was held under house arrest for years.",
+    "details": "Liu was moved to a hospital on medical parole less than three weeks before his death, still under guard, and was not allowed to go abroad for treatment. He was serving an 11-year sentence for \"inciting subversion\" for co-authoring Charter 08, calling for political reform. His wife Liu Xia was held under house arrest for years.",
     "impact": "International outrage, symbol of CCP's treatment of dissidents",
     "sources": [
-      "Nobel Committee",
-      "PEN International"
+      "Human Rights Watch",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2017/07/liu-xiaobo-obituary/",
-      "Human Rights Watch": "https://www.hrw.org/news/2017/07/13/china-nobel-laureate-liu-xiaobo-dies-custody"
+      "Human Rights Watch": "https://www.hrw.org/news/2017/07/13/china-democratic-voice-liu-xiaobo-dies-custody",
+      "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo"
     }
   },
   {
