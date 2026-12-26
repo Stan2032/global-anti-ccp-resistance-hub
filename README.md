@@ -37,7 +37,7 @@ This platform serves as a centralized resource for:
 - Structured JSON data in `src/data/sanctions_tracker.json`
 
 ### Political Prisoners Database
-- 64 documented political prisoners with source URLs in `src/data/political_prisoners_research.json`
+- 65 documented political prisoners with source URLs in `src/data/political_prisoners_research.json` and `political_prisoners_2_research.json`
 - Status tracking (imprisoned, disappeared, deceased)
 - Action items for advocacy
 
@@ -101,7 +101,7 @@ src/
 ├── contexts/           # ThemeContext, LanguageContext, SocketContext (stub)
 ├── locales/            # 8 locale JSON files (en, zh-CN, zh-TW, vi, ko, ja, ug, bo)
 ├── utils/              # dateUtils, sourceLinks, logger, encryption
-└── test/               # 205 Vitest test files, 3,936 tests (+ 2 content-freshness files)
+└── test/               # 205 Vitest test files, 3,945 tests (+ 2 content-freshness files)
 ```
 
 ### Data Flow
@@ -110,7 +110,7 @@ All structured content lives in `src/data/` as JSON files:
 
 | File | Content | Used by |
 |------|---------|---------|
-| `political_prisoners_research.json` | 64 prisoners with sources | PoliticalPrisoners page |
+| `political_prisoners_research.json`, `political_prisoners_2_research.json` | 65 prisoners with sources, joined by `politicalPrisonersResearch.ts` | PoliticalPrisoners page |
 | `sanctions_tracker.json` | 47 sanctions entries | SanctionsTracker component |
 | `detention_facilities_research.json` | 11 facilities with coordinates | DetentionFacilities component |
 | `sanctioned_officials_research.json` | 34 CCP officials tracked | CCPOfficials component |
@@ -188,7 +188,7 @@ npm run preview         # Preview production build locally
 
 ### Testing
 ```bash
-npm test                # Code correctness — 3,936 tests across 205 files. Must be green.
+npm test                # Code correctness — 3,945 tests across 205 files. Must be green.
 npm run test:watch      # Watch mode for development
 npm run typecheck       # tsc --noEmit
 npm run verify          # lint + typecheck + test + build (what CI runs)

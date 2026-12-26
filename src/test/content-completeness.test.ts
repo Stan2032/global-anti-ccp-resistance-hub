@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readdirSync, readFileSync } from 'fs';
 import { resolve, join } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 /**
  * Content Completeness Audit Tests
@@ -88,7 +89,7 @@ describe('Content Completeness Audit', () => {
   });
 
   it('political prisoners all have prisoner_name and status in output', () => {
-    const data = loadJson('political_prisoners_research.json');
+    const data = allPrisoners;
     const prisoners = data.results || [];
     expect(prisoners.length).toBeGreaterThan(0);
 

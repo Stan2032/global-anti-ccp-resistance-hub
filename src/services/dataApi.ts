@@ -265,7 +265,7 @@ interface DetentionJsonWrapper {
 }
 
 // ── Data imports ────────────────────────────────────────
-import politicalPrisonersData from '../data/political_prisoners_research.json';
+import politicalPrisonersData from '../data/politicalPrisonersResearch';
 import sanctionsData from '../data/sanctions_tracker.json';
 import officialsData from '../data/sanctioned_officials_research.json';
 import timelineData from '../data/timeline_events.json';

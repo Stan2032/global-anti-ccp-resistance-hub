@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import React from 'react';
 import DataExport from '../components/DataExport';
-import prisoners from '../data/political_prisoners_research.json';
+import prisoners from '../data/politicalPrisonersResearch';
 import sanctions from '../data/sanctions_tracker.json';
 import timelineEvents from '../data/timeline_events.json';
 

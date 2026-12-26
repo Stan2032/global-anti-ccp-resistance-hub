@@ -309,6 +309,10 @@ re-checked in full carry `last_verified`. Still without a readable source for
 the company's response: Samsung, Dell, HP, Huawei and Xiaomi. "Target Corporation" was
 really Target Australia and is renamed.
 
+**Prisoner file split (2026-12-26):** the records are in two files of about
+50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.
+Add new people to the end of `political_prisoners_2_research.json`.
+
 **Chinese-language check (2026-12-26):** searched in Chinese for Ekpar Asat,
 Xin Ruoyu, Ren Zhiqiang, Huang Qi, Qin Yongmin, Hada and Kwok Yin-sang. No
 status was wrong; Ren, Huang and Qin were updated. A second round covered Xu

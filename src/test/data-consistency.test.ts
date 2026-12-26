@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import { readFileSync, readdirSync } from 'fs';
 import { resolve } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 /** Timeline event from timeline_events.json */
 interface TimelineEvent {
@@ -133,7 +134,7 @@ describe('Critical date consistency across data files', () => {
     });
 
     it('political_prisoners_research.json has 20-year sentence for Jimmy Lai', () => {
-      const data = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      const data = allPrisoners as PrisonerData;
       const lai = data.results.find((r: PrisonerEntry) => r.output.prisoner_name === 'Jimmy Lai')!;
       expect(lai).toBeDefined();
       expect(lai.output.sentence).toMatch(/20 years/i);
@@ -247,7 +248,7 @@ describe('Critical date consistency across data files', () => {
 
   describe('Zhang Zhan second sentence is recorded', () => {
     it('political_prisoners_research.json reflects second sentence', () => {
-      const data = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      const data = allPrisoners as PrisonerData;
       const zz = data.results.find((r: PrisonerEntry) => r.output.prisoner_name === 'Zhang Zhan')!;
       expect(zz).toBeDefined();
       expect(zz.output.sentence).toMatch(/second|2025|4 years.*4 years/i);
@@ -257,7 +258,7 @@ describe('Critical date consistency across data files', () => {
   describe('Session 29: Verified prisoner data accuracy', () => {
     let prisoners: PrisonerData;
     beforeAll(() => {
-      prisoners = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      prisoners = allPrisoners as PrisonerData;
     });
 
     it('Ilham Tohti sentencing date is September 23, 2014', () => {
@@ -350,7 +351,7 @@ describe('Critical date consistency across data files', () => {
   describe('Session 30: Extended prisoner verification', () => {
     let prisoners: PrisonerData;
     beforeAll(() => {
-      prisoners = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      prisoners = allPrisoners as PrisonerData;
     });
 
     it('Liu Xiaobo sentenced December 25, 2009 and died July 13, 2017', () => {
@@ -415,7 +416,7 @@ describe('Critical date consistency across data files', () => {
   describe('Session 31: Remaining prisoner verification', () => {
     let prisoners: PrisonerData;
     beforeAll(() => {
-      prisoners = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      prisoners = allPrisoners as PrisonerData;
     });
 
     it('Tashi Wangchuk status corrected to RELEASED (not AT RISK)', () => {
@@ -479,7 +480,7 @@ describe('Critical date consistency across data files', () => {
   describe('Session 32: Final prisoner verification batch', () => {
     let prisoners: PrisonerData;
     beforeAll(() => {
-      prisoners = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      prisoners = allPrisoners as PrisonerData;
     });
 
     it('Abduweli Ayup sentence corrected to 18 months (was 15)', () => {
@@ -544,7 +545,7 @@ describe('Critical date consistency across data files', () => {
   describe('Session 33: Final 8 prisoner verification', () => {
     let prisoners: PrisonerData;
     beforeAll(() => {
-      prisoners = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8')) as PrisonerData;
+      prisoners = allPrisoners as PrisonerData;
     });
 
     it('Li Yuhan sentenced Oct 25, 2023 to 6.5 years, Heping District Court', () => {
@@ -656,7 +657,7 @@ const sameThing = (a: string, b: string) => a === b || (HELD.has(a) && HELD.has(
 
 describe('Prisoner statuses written in components', () => {
   it('agree with the prisoner records', () => {
-    const records = (JSON.parse(readFileSync(resolve(__dirname, '../data/political_prisoners_research.json'), 'utf-8')) as { results: PrisonerEntry[] }).results.map(r => r.output);
+    const records = (allPrisoners as { results: PrisonerEntry[] }).results.map(r => r.output);
     const dir = resolve(__dirname, '../components');
     let checked = 0;
     const wrong: string[] = [];
@@ -684,7 +685,7 @@ describe('Prisoner statuses written in components', () => {
 describe('Legal cases marked as released', () => {
   it('name nobody whose prisoner record says they are held', () => {
     const load = (file: string) => JSON.parse(readFileSync(resolve(__dirname, '../data', file), 'utf-8'));
-    const held = (load('political_prisoners_research.json') as { results: PrisonerEntry[] }).results
+    const held = (allPrisoners as { results: PrisonerEntry[] }).results
       .filter(r => HELD.has(r.output.status) || r.output.status === 'DISAPPEARED')
       .map(r => r.output.prisoner_name);
     expect(held).toContain('Zhang Zhan');

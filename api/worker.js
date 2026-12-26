@@ -25,7 +25,7 @@
  */
 
 // ── Data imports ────────────────────────────────────────
-import politicalPrisonersData from '../src/data/political_prisoners_research.json';
+import politicalPrisonersData from '../src/data/politicalPrisonersResearch.ts';
 import sanctionsData from '../src/data/sanctions_tracker.json';
 import officialsData from '../src/data/sanctioned_officials_research.json';
 import timelineData from '../src/data/timeline_events.json';

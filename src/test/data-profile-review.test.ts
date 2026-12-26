@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readdirSync } from 'fs';
 import { resolve } from 'path';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 
 /**
  * Each profile page retells its person's prisoner record in its own words,

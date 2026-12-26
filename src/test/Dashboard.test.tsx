@@ -44,7 +44,7 @@ vi.mock('../hooks/useLiveData', () => ({
 
 import Dashboard from '../pages/Dashboard';
 import orgsData from '../data/human_rights_orgs_research.json';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 
 const renderDashboard = () =>
   render(

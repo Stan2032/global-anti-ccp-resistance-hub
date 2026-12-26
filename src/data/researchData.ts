@@ -7,7 +7,7 @@
  * @module researchData
  */
 
-import politicalPrisonersData from './political_prisoners_research.json';
+import politicalPrisonersData from './politicalPrisonersResearch';
 import recentNewsData from './recent_news_research.json';
 import policeStationsData from './police_stations_research.json';
 

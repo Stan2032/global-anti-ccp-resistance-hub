@@ -8,7 +8,7 @@
  * If a date ages beyond 90 days, the test fails — prompting review.
  */
 import { describe, it, expect } from 'vitest';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 import sanctionsData from '../data/sanctions_tracker.json';
 import casesData from '../data/legal_cases_research.json';
 import timelineData from '../data/timeline_events.json';

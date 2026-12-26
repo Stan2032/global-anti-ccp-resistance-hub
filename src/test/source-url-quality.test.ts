@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 /**
  * Source URL Quality & Specificity Tests
@@ -75,7 +76,7 @@ describe('Political Prisoners source URL quality', () => {
   let data: PrisonersData;
 
   it('loads political prisoners data', () => {
-    data = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8'));
+    data = allPrisoners;
     expect(data.results.length).toBeGreaterThanOrEqual(50);
   });
 

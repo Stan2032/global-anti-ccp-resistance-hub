@@ -26,7 +26,7 @@ describe('API Worker — data integrity', () => {
   it('imports all 13 JSON data files', () => {
     const content = readFileSync(resolve(API_DIR, 'worker.js'), 'utf-8');
     const expectedImports = [
-      'political_prisoners_research.json',
+      'politicalPrisonersResearch.ts',
       'sanctions_tracker.json',
       'sanctioned_officials_research.json',
       'timeline_events.json',
@@ -123,6 +123,7 @@ describe('API Worker — data integrity', () => {
   it('all referenced JSON data files exist', () => {
     const jsonFiles = [
       'political_prisoners_research.json',
+      'political_prisoners_2_research.json',
       'sanctions_tracker.json',
       'sanctioned_officials_research.json',
       'timeline_events.json',

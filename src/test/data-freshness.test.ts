@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import { STATISTICS } from '../data/statistics';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 const DATA_DIR = resolve(__dirname, '../data');
 
@@ -145,7 +146,7 @@ describe('Data Freshness Validation', () => {
     let prisoners: PrisonerData;
 
     it('loads political prisoners data', () => {
-      prisoners = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8'));
+      prisoners = allPrisoners;
       expect(prisoners.results).toBeDefined();
     });
 

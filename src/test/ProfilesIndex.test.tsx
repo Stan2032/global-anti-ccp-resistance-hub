@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import ProfilesIndex from '../pages/profiles/ProfilesIndex';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 
 const renderWithRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 

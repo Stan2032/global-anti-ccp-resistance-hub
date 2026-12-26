@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import { readFileSync, existsSync, readdirSync } from 'fs';
 import { resolve } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 interface PrisonerEntry {
   input: string;
@@ -85,7 +86,7 @@ describe('Cross-JSON Data Consistency', () => {
   let prisoners: PrisonerData, alerts: AlertEntry[], sanctions: SanctionsData, officials: OfficialsData, recentUpdates: UpdateEntry[], forcedLabor: ForcedLaborData, detentionFacilities: DetentionData;
 
   beforeAll(() => {
-    prisoners = loadJSON('political_prisoners_research.json') as PrisonerData;
+    prisoners = allPrisoners as PrisonerData;
     alerts = loadJSON('emergency_alerts.json') as AlertEntry[];
     sanctions = loadJSON('sanctions_tracker.json') as SanctionsData;
     officials = loadJSON('sanctioned_officials_research.json') as OfficialsData;

@@ -15,7 +15,7 @@ import MemorialWall from '../components/MemorialWall';
 import SourceAttribution from '../components/ui/SourceAttribution';
 import DataFreshnessIndicator from '../components/DataFreshnessIndicator';
 import { PROFILE_PATHS, NGO_SOURCES, NEWS_SOURCES, GOV_SOURCES } from './politicalPrisonersData';
-import politicalPrisonersData from '../data/political_prisoners_research.json';
+import politicalPrisonersData from '../data/politicalPrisonersResearch';
 
 /** Shape of each result entry in the imported JSON research data */
 interface PrisonerJsonItem {

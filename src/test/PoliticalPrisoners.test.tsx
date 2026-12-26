@@ -10,7 +10,7 @@ vi.mock('../components/MemorialWall', () => ({ default: () => <div>MemorialWall<
 vi.mock('../components/ui/SourceAttribution', () => ({ default: ({ source }: { source?: { name?: string } }) => <div>Source: {source?.name}</div> }));
 
 import PoliticalPrisoners from '../pages/PoliticalPrisoners';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 
 const records = prisonersData.results.map(r => r.output).filter(Boolean);
 /** Every prisoner card on the page, folded or not. */

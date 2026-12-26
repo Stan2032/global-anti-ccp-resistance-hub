@@ -10,7 +10,7 @@ import { readFileSync } from 'fs';
 import path from 'path';
 import { describe, it, expect } from 'vitest';
 import { fetchStatistics, fetchPoliticalPrisoners, FEED_SOURCES } from '../services/liveDataService';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 import orgsData from '../data/human_rights_orgs_research.json';
 
 describe('fetchStatistics', () => {

@@ -16,7 +16,7 @@
 > **Corrections to claims below this banner:**
 > - "0 npm audit vulnerabilities" was true in March, decayed to 18 (1 critical,
 >   12 high), and is 0 again as of Session 281.
-> - "3714 tests across 201 files" is now **3,936 across 205** for `npm test`,
+> - "3714 tests across 201 files" is now **3,945 across 205** for `npm test`,
 >   plus the content-freshness tests run separately.
 > - "17 profile pages" — there are **16**.
 > - The quick-start path (`/home/runner/work/...`) is environment-specific.
@@ -210,7 +210,9 @@ These are directives from the human owner. Follow them:
 │   │   └── ...
 │   ├── data/                   # JSON data files
 │   │   ├── sanctions_tracker.json     # 46 sanctions entries
-│   │   ├── political_prisoners_research.json
+│   │   ├── political_prisoners_research.json    # first 31 people
+│   │   ├── political_prisoners_2_research.json  # the rest; add new people here
+│   │   ├── politicalPrisonersResearch.ts        # joins the two; import this
 │   │   ├── sanctioned_officials_research.json
 │   │   └── ...
 │   ├── services/               # Service modules (.ts)

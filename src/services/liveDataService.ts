@@ -271,7 +271,7 @@ export async function fetchFeedsProgressively(
  * Data file: src/data/political_prisoners_research.json
  */
 export async function fetchPoliticalPrisoners(): Promise<NormalisedPrisoner[]> {
-  const { default: prisonersData } = await import('../data/political_prisoners_research.json') as {
+  const { default: prisonersData } = await import('../data/politicalPrisonersResearch') as {
     default: { results: PrisonerResearchRecord[] };
   };
   
@@ -306,7 +306,7 @@ export async function fetchPoliticalPrisoners(): Promise<NormalisedPrisoner[]> {
  */
 export async function fetchStatistics(): Promise<PlatformStatistics> {
   // Dynamically count from actual data files to prevent hardcoded staleness
-  const { default: prisonersData } = await import('../data/political_prisoners_research.json') as {
+  const { default: prisonersData } = await import('../data/politicalPrisonersResearch') as {
     default: { results: PrisonerResearchRecord[] };
   };
   const { default: orgsData } = await import('../data/human_rights_orgs_research.json') as {
