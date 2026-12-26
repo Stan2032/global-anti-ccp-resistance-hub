@@ -129,6 +129,14 @@ const TIMELINE = [
     category: 'persecution',
     sourceUrl: 'https://www.rfa.org/english/china/2024/11/27/china-jailed-dissident-xu-zhiyong-ends-hunger-strike/',
   },
+  {
+    date: '2026-11-24',
+    year: '2026',
+    title: 'Partner says he was carried out of the visiting room, and that an eye problem is untreated',
+    detail: 'Xu\'s partner, Li Qiaochu, says he was forcibly carried out of the Lunan Prison visiting room on November 24. She says the sight in his right eye has been persistently blurred since then, and that by December 22 he had not been examined or treated. On December 23 she complained to the provincial justice department and prison administration. Her account has not been independently confirmed.',
+    category: 'persecution',
+    sourceUrl: 'https://www.msguancha.com/a/lanmu4/2026/1224/26149.html',
+  },
 ];
 
 const CHARGES = [
@@ -205,6 +213,7 @@ const SOURCES = [
   { name: 'Front Line Defenders — Case history', url: 'https://www.frontlinedefenders.org/en/case/case-history-xu-zhiyong', tier: 2 },
   { name: 'China Change — Biography', url: 'https://chinachange.org/2024/11/10/an-introduction-to-dr-xu-zhiyong/', tier: 2 },
   { name: 'China Change — Court judgment in English', url: 'https://chinachange.org/2026/01/29/full-text-of-xu-zhiyongs-court-judgment/', tier: 2 },
+  { name: 'Civil Rights and Livelihood Watch — December 2026 complaint (Chinese)', url: 'https://www.msguancha.com/a/lanmu4/2026/1224/26149.html', tier: 2 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────

@@ -311,8 +311,12 @@ really Target Australia and is renamed.
 
 **Chinese-language check (2026-12-26):** searched in Chinese for Ekpar Asat,
 Xin Ruoyu, Ren Zhiqiang, Huang Qi, Qin Yongmin, Hada and Kwok Yin-sang. No
-status was wrong; Ren, Huang and Qin were updated. Still to search: the other
-detained mainland prisoners and those marked released. Weiquanwang's monthly
+status was wrong; Ren, Huang and Qin were updated. A second round covered Xu
+Zhiyong, Ding Jiaxi, Li Yuhan, Yu Wensheng, Wang Quanzhang, Jiang Tianyong, Li
+Qiaochu, Huang Xueqin, Wang Jianbing, Liu Feiyue and Wu Gan: nobody found
+detained again; Xu and Ding updated. Still to search: Zhang Zhan, Gao Zhisheng,
+Chang Weiping, Pu Zhiqiang, Chen Mei, Cai Wei, and the Tibetans and Uyghurs.
+Watch Xu Zhiyong's right eye. Weiquanwang's monthly
 list (wqw2010.blogspot.com) is a quick cross-check, but absence proves nothing.
 
 **Recent news (2026-12-26):** seven repeated items were removed from
