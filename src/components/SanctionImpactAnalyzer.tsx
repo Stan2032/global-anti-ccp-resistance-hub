@@ -477,7 +477,7 @@ export default function SanctionImpactAnalyzer() {
                           Advocacy Opportunity
                         </div>
                         <div className="text-xs text-slate-400">
-                          {official.name} is not yet sanctioned by{' '}
+                          {official.name} is not currently sanctioned by{' '}
                           {unsanctionedCountries
                             .map((c) => COUNTRY_LABELS[c])
                             .join(', ')}

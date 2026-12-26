@@ -144,6 +144,13 @@ const SanctionsTracker = () => {
 
       {/* Sanctions List */}
       <div className="space-y-3">
+        {filteredSanctions.length === 0 && (
+          <p className="border border-[#1c2a35] p-4 text-sm text-slate-300">
+            {activeCountry === 'australia'
+              ? 'Australia has not sanctioned any Chinese officials over human rights abuses, according to its own list (December 2026).'
+              : 'No sanctions match these filters.'}
+          </p>
+        )}
         {filteredSanctions.map(sanction => {
           const countryInfo = getCountryInfo(sanction.country);
           

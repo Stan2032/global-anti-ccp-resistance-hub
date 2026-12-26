@@ -58,14 +58,14 @@ describe('InfluenceNetwork', () => {
     expect(screen.getByText('Events')).toBeTruthy();
   });
 
-  it('shows non-zero values for all stat cards', () => {
+  it('shows a number on every stat card, zero only for Australia', () => {
     const { container } = render(<InfluenceNetwork />);
     const boldValues = container.querySelectorAll('.text-lg.font-bold.text-white');
     expect(boldValues.length).toBeGreaterThanOrEqual(6);
-    for (const el of boldValues) {
-      const val = parseInt(el.textContent, 10);
-      expect(val).toBeGreaterThan(0);
-    }
+    const values = [...boldValues].map((el) => parseInt(el.textContent, 10));
+    values.forEach((val) => expect(val).toBeGreaterThanOrEqual(0));
+    // Australia has sanctioned no Chinese officials over human rights.
+    expect(values.filter((val) => val === 0).length).toBe(1);
   });
 
   // --- Regions: native disclosures ---

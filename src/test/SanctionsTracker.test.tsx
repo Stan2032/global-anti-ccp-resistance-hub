@@ -50,8 +50,8 @@ describe('SanctionsTracker', () => {
     // Use unique (single-occurrence) targets that only appear once
     // Carrie Lam is US-only, appears exactly once in the data
     expect(screen.getByText('Carrie Lam')).toBeTruthy();
-    // Xinjiang Public Security Bureau is UK-only
-    expect(screen.getByText('Xinjiang Public Security Bureau')).toBeTruthy();
+    // You Quan is Canada-only in the tracker
+    expect(screen.getByText('You Quan')).toBeTruthy();
   });
 
   it('filters sanctions when a country is clicked', () => {
@@ -62,20 +62,29 @@ describe('SanctionsTracker', () => {
     // US-only target (Carrie Lam) should be visible
     expect(screen.getByText('Carrie Lam')).toBeTruthy();
     
-    // UK-only target should NOT be visible
-    expect(screen.queryByText('Xinjiang Public Security Bureau')).toBeNull();
+    // Canada-only target should NOT be visible
+    expect(screen.queryByText('You Quan')).toBeNull();
   });
 
   it('returns to all sanctions when All Countries is clicked', () => {
     render(<SanctionsTracker />);
     // Filter to US first
     fireEvent.click(screen.getByText('United States'));
-    // UK target should be hidden
-    expect(screen.queryByText('Xinjiang Public Security Bureau')).toBeNull();
+    // Canada-only target should be hidden
+    expect(screen.queryByText('You Quan')).toBeNull();
     // Return to all
     fireEvent.click(screen.getByText('All Countries'));
-    // Now UK target should be visible again
-    expect(screen.getByText('Xinjiang Public Security Bureau')).toBeTruthy();
+    // Now it should be visible again
+    expect(screen.getByText('You Quan')).toBeTruthy();
+  });
+
+  it('says so when a country has no sanctions, and marks delisted people', () => {
+    render(<SanctionsTracker />);
+    expect(screen.getAllByText('delisted').length).toBe(
+      sanctionsData.sanctions.filter(s => s.status === 'delisted').length,
+    );
+    fireEvent.click(screen.getByText('Australia'));
+    expect(screen.getByText(/Australia has not sanctioned any Chinese officials/)).toBeTruthy();
   });
 
   // --- Type Filters ---
@@ -117,8 +126,8 @@ describe('SanctionsTracker', () => {
     
     // US individual should be hidden
     expect(screen.queryByText('Carrie Lam')).toBeNull();
-    // UK individual should be hidden
-    expect(screen.queryByText('Xinjiang Public Security Bureau')).toBeNull();
+    // Canadian individual should be hidden
+    expect(screen.queryByText('You Quan')).toBeNull();
   });
 
   // --- Sanction Details ---

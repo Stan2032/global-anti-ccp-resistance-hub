@@ -62,13 +62,14 @@ describe('Sanctions Tracker Data', () => {
     });
   });
 
-  it('covers all 5 sanctioning countries', () => {
+  it('covers the 4 sanctioning governments, and not Australia', () => {
     const countries = new Set(sanctionsData.sanctions.map(s => s.country));
     expect(countries.has('us')).toBe(true);
     expect(countries.has('uk')).toBe(true);
     expect(countries.has('eu')).toBe(true);
     expect(countries.has('canada')).toBe(true);
-    expect(countries.has('australia')).toBe(true);
+    // Australia's Consolidated List names no Chinese officials over human rights.
+    expect(countries.has('australia')).toBe(false);
   });
 
   it('does not cite CCP state media sources', () => {

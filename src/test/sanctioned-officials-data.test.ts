@@ -64,7 +64,7 @@ describe('sanctioned_officials_research.json specifics', () => {
         expect(result.output).toHaveProperty(field);
         const val = result.output[field];
         expect(typeof val).toBe('string');
-        expect(val === 'No' || val.startsWith('Yes')).toBe(true);
+        expect(val, result.output.name).toMatch(/^(No|Yes - .+|No - .+ delisted .+)$/);
       }
     }
   });

@@ -18,7 +18,7 @@ const KEY_FACTS = [
   { label: 'Forced labor companies flagged', value: '190', source: 'US UFLPA Entity List' },
   { label: 'Detention facilities (Xinjiang)', value: '380+', source: 'ASPI Xinjiang Data Project' },
   { label: 'Journalists imprisoned', value: '45', source: 'CPJ, December 2026' },
-  { label: 'Sanctioned officials/entities', value: '46', source: 'US, UK, EU, CA, AU sanctions' },
+  { label: 'Sanctioned officials/entities', value: '40', source: 'US, UK, EU, CA sanctions' },
 ];
 
 const ACTION_ITEMS = [

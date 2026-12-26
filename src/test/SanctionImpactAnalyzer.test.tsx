@@ -179,14 +179,14 @@ describe('SanctionImpactAnalyzer', () => {
     render(<SanctionImpactAnalyzer />);
     const input = screen.getByPlaceholderText('Search officials...');
     fireEvent.change(input, { target: { value: 'Chen' } });
-    expect(screen.getByText(/Chen Quanguo/)).toBeTruthy();
+    expect(screen.getByText('Chen Quanguo')).toBeTruthy();
   });
 
   it('search is case-insensitive', () => {
     render(<SanctionImpactAnalyzer />);
     const input = screen.getByPlaceholderText('Search officials...');
     fireEvent.change(input, { target: { value: 'chen quanguo' } });
-    expect(screen.getByText(/Chen Quanguo/)).toBeTruthy();
+    expect(screen.getByText('Chen Quanguo')).toBeTruthy();
   });
 
   it('shows empty state when no search matches', () => {
@@ -200,7 +200,6 @@ describe('SanctionImpactAnalyzer', () => {
 
   it('renders known officials from the data', () => {
     render(<SanctionImpactAnalyzer />);
-    // Chen Quanguo is the most-sanctioned official
     expect(screen.getByText('Chen Quanguo')).toBeTruthy();
   });
 
@@ -208,7 +207,7 @@ describe('SanctionImpactAnalyzer', () => {
     const { container } = render(<SanctionImpactAnalyzer />);
     const counts = officials(container).map(o => Number(o.querySelector('summary')!.textContent!.match(/(\d)\/5/)![1]));
     expect(counts.length).toBe(dataApi.getSanctionedOfficials().length);
-    expect(counts[0]).toBe(5);
+    expect(counts[0]).toBe(4);
     expect(counts).toEqual([...counts].sort((a, b) => b - a));
   });
 
@@ -349,7 +348,7 @@ describe('SanctionImpactAnalyzer', () => {
     });
   });
 
-  it('Chen Quanguo is sanctioned by 5 countries', () => {
+  it('Chen Quanguo is sanctioned by the US and Canada only', () => {
     const officials = dataApi.getSanctionedOfficials();
     const chen = officials.find((o) => o.name === 'Chen Quanguo');
     expect(chen).toBeTruthy();
@@ -358,7 +357,7 @@ describe('SanctionImpactAnalyzer', () => {
       const val = chen![`${c}_sanctions`];
       return val && String(val).toLowerCase().startsWith('yes');
     }).length;
-    expect(sanctionCount).toBe(5);
+    expect(sanctionCount).toBe(2);
   });
 
   // --- No CCP State Media ---

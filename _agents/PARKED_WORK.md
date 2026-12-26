@@ -136,8 +136,13 @@ with the browser check, not by reasoning.
 
 **Size:** large, ongoing · **Value:** high · **Risk:** none technical
 
-**0 of 65** prisoner records, 0 of 25 legal cases, sanctions metadata and
-9 statistics are past verification (2026-12-25). Those 9 are in
+**0 of 65** prisoner records, 0 of 25 legal cases and
+9 statistics are past verification (2026-12-26). The sanctions tracker was
+checked on 2026-12-26 against the US, UK, Canadian and Australian list files
+(and EU listings on 2026-12-25); the US delisted six Hong Kong officials on
+17 July 2026. US listings not in the tracker yet: Huo Liujun, Peng Jiarui,
+Sun Jinlong, Shohrat Zakir, Erkin Tuniyaz, Gao Qi, Hu Lianhe, Zhang Hongbo, You
+Quan. The 9 statistics are in
 `src/data/statistics.ts` and no page shows them; check or delete them. The
 cards readers see come from `live_statistics.json`, re-sourced 2026-12-25 and
 now covered by the freshness test. Confucius Institutes: gao.gov refuses
