@@ -224,16 +224,19 @@
     "title": "Ilham Tohti Arrested",
     "category": "uyghur",
     "significance": "critical",
-    "description": "Uyghur economist and professor Ilham Tohti arrested on separatism charges.",
+    "description": "Uyghur economist and professor Ilham Tohti is arrested at home in Beijing and later charged with separatism.",
     "details": "Tohti, who advocated for dialogue between Uyghurs and Han Chinese and criticized government policies, was sentenced to life imprisonment on September 23, 2014 by the Urumqi Intermediate People's Court. He received the Sakharov Prize in 2019.",
     "sentence": "Life imprisonment (September 23, 2014)",
     "impact": "Symbol of persecution of moderate Uyghur voices",
     "sources": [
-      "PEN International",
-      "European Parliament"
+      "Scholars at Risk",
+      "Human Rights Watch",
+      "Front Line Defenders"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2014/01/16/china-free-scholar-charged-separatism"
+      "Scholars at Risk": "https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/",
+      "Human Rights Watch": "https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence",
+      "Front Line Defenders": "https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment"
     }
   },
   {
@@ -283,14 +286,17 @@
     "category": "hongkong",
     "significance": "high",
     "description": "Five Hong Kong booksellers who published books critical of CCP leaders are abducted.",
-    "details": "Lui Bo disappeared October 14 in Shenzhen; Gui Minhai, a Swedish citizen, was abducted from Thailand on October 17; Lee Bo disappeared from Hong Kong on December 30 without travel documents. The case demonstrated CCP's willingness to conduct extraterritorial abductions and sparked fears about Hong Kong's autonomy.",
-    "impact": "First major cross-border abduction case, Gui Minhai sentenced to 10 years in Feb 2020 — still imprisoned",
+    "details": "Lui Por, last recorded using the bookshop computer on October 14, went missing in mid-October along with Cheung Chi Ping and Lam Wing-kee, all believed to be in Shenzhen and Dongguan; Gui Minhai, a Swedish citizen, was abducted from Thailand on October 17; Lee Bo disappeared from Hong Kong on December 30 without travel documents. The case demonstrated CCP's willingness to conduct extraterritorial abductions and sparked fears about Hong Kong's autonomy.",
+    "impact": "Gui Minhai was sentenced to 10 years in Feb 2020 — still imprisoned",
     "sources": [
-      "Hong Kong Free Press",
-      "PEN International"
+      "Human Rights Watch",
+      "Amnesty International",
+      "Wikipedia"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2016/06/16/china-account-hong-kong-bookseller-detention"
+      "Human Rights Watch": "https://www.hrw.org/news/2016/02/11/china/hong-kong-free-disappeared-booksellers",
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2025/10/china-hong-kong-bookseller-gui-minhai-must-be-released-after-decade-of-cruel-secrecy/",
+      "Wikipedia": "https://en.wikipedia.org/wiki/Causeway_Bay_Books_disappearances"
     }
   },
   {
@@ -357,17 +363,15 @@
     "significance": "critical",
     "description": "Massive protests erupt against proposed extradition bill, evolving into pro-democracy movement.",
     "details": "What began as opposition to an extradition bill grew into the largest protests in Hong Kong history, with demands for democratic reform and police accountability. The \"Five Demands, Not One Less\" became the movement's rallying cry.",
-    "participants": "2 million+ at peak (June 16)",
+    "participants": "Up to 2 million at peak (June 16)",
     "impact": "Led to National Security Law, mass emigration",
     "sources": [
-      "Hong Kong Free Press",
-      "Reuters",
-      "BBC"
+      "Amnesty International",
+      "PBS NewsHour"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/06/hong-kong-brutal-policing-of-peaceful-protesters/",
-      "Human Rights Watch": "https://www.hrw.org/news/2019/06/12/hong-kong-police-utilise-excessive-force-against-protesters",
-      "BBC": "https://www.bbc.com/news/world-asia-china-48607723"
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-protests-explained/",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/massive-extradition-law-protest-fills-hong-kong-streets"
     }
   },
   {
@@ -399,12 +403,14 @@
     "sentence": "Guilty on all charges (Dec 15, 2025); sentenced to 20 years (Feb 9, 2026)",
     "impact": "End of press freedom in Hong Kong",
     "sources": [
+      "Fortune",
       "Committee to Protect Journalists",
-      "Hong Kong Free Press"
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2020/08/hong-kong-arrest-of-jimmy-lai-under-national-security-law/",
-      "BBC": "https://www.bbc.com/news/world-asia-china-53712217"
+      "Fortune": "https://fortune.com/2020/08/10/jimmy-lai-arrest-apple-daily-office-raid/",
+      "Committee to Protect Journalists": "https://cpj.org/data/people/jimmy-lai/",
+      "Human Rights Watch": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years"
     }
   },
   {
@@ -413,17 +419,17 @@
     "title": "Hong Kong 47 Mass Arrests",
     "category": "hongkong",
     "significance": "critical",
-    "description": "47 pro-democracy figures arrested for organizing unofficial primary elections.",
-    "details": "The largest mass arrest under the NSL targeted participants in the 2020 democratic primaries. Charges of \"conspiracy to commit subversion\" carry up to life imprisonment. Most have been denied bail.",
-    "detained": "47 activists, politicians, lawyers",
+    "description": "53 pro-democracy figures are arrested over unofficial primary elections; 47 people are later charged.",
+    "details": "The largest mass arrest under the NSL targeted participants in the 2020 democratic primaries. On February 28, 47 of those involved were charged. Charges of \"conspiracy to commit subversion\" carry up to life imprisonment. Most were denied bail.",
+    "detained": "53 arrested; 47 charged",
     "impact": "Largest NSL prosecution, effectively ended opposition politics",
     "sources": [
-      "Hong Kong Free Press",
-      "Amnesty International"
+      "Al Jazeera",
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2021/01/06/hong-kong-mass-arrests-under-security-law",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2021/01/hong-kong-mass-arrests-of-opposition-figures-a-devastating-blow-to-the-city/"
+      "Al Jazeera": "https://www.aljazeera.com/news/2021/1/6/dozens-arrested-in-hong-kong-crackdown-on-democracy-politicians",
+      "Human Rights Watch": "https://www.hrw.org/news/2021/03/02/hong-kong-47-charged-under-abusive-security-law"
     }
   },
   {
@@ -433,15 +439,15 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Hong Kong's largest pro-democracy newspaper publishes final edition after assets frozen.",
-    "details": "After police raids, arrests of executives, and asset freezes under NSL, Apple Daily was forced to close after 26 years. The final print run of 1 million copies sold out within hours.",
+    "details": "After police raids, arrests of executives, and asset freezes under NSL, Apple Daily was forced to close after 26 years. The final print run was about 1 million copies.",
     "impact": "End of independent media in Hong Kong",
     "sources": [
-      "Committee to Protect Journalists",
-      "Reporters Without Borders"
+      "Voice of America",
+      "Global Voices"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2021/06/24/hong-kong-apple-daily-closure-major-blow-press-freedom",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2021/06/hong-kong-apple-daily-editors-charged-with-collusion/"
+      "Voice of America": "https://www.voanews.com/press-freedom/last-edition-hong-kongs-apple-daily-signs-million-copy-run",
+      "Global Voices": "https://globalvoices.org/2021/06/23/security-police-interventions-force-closure-of-apple-daily-hong-kongs-26-year-old-pro-democracy-news-outlet/"
     }
   },
   {
@@ -451,16 +457,15 @@
     "category": "uyghur",
     "significance": "critical",
     "description": "Massive leak of internal Xinjiang police files provides unprecedented evidence of detention system.",
-    "details": "The leak included thousands of photos of detainees, internal speeches by officials, and security protocols. It provided irrefutable evidence of the mass detention system and contradicted CCP claims of \"voluntary\" vocational training.",
-    "impact": "Most significant evidence leak, strengthened genocide findings",
+    "details": "The leak included thousands of photos, among them mug shots of more than 2,800 detainees, internal speeches by officials, and security protocols. It provided irrefutable evidence of the mass detention system and contradicted CCP claims of \"voluntary\" vocational training.",
+    "impact": "First photos from inside the camps obtained by news organizations without official permission",
     "sources": [
-      "Xinjiang Police Files",
-      "BBC",
-      "Dr. Adrian Zenz"
+      "International Consortium of Investigative Journalists",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/extra/85qihtvw6e/the-faces-from-chinas-uyghur-detention-camps",
-      "Human Rights Watch": "https://www.hrw.org/news/2022/05/24/china-leaked-data-show-scale-uyghur-detention"
+      "International Consortium of Investigative Journalists": "https://www.icij.org/investigations/china-cables/xinjiang-police-files-uyghur-mugshots-detention/",
+      "Al Jazeera": "https://www.aljazeera.com/news/2022/5/24/xinjiang-leak-sheds-new-light-on-chinas-uighur-camps"
     }
   },
   {
@@ -470,18 +475,16 @@
     "category": "mainland",
     "significance": "high",
     "description": "Nationwide protests erupt against Zero-COVID policy, with protesters holding blank white papers.",
-    "details": "Following a deadly fire in Ürümqi where COVID lockdowns allegedly hindered rescue efforts, protests spread to major cities. Protesters held blank papers to symbolize censorship and some called for Xi Jinping's resignation.",
+    "details": "Following a deadly fire in Ürümqi where COVID lockdowns allegedly hindered rescue efforts, protests spread to major cities. Protesters held blank papers to symbolize censorship and some chanted \"Down with the Communist Party\".",
     "participants": "Thousands across multiple cities",
-    "impact": "Largest protests since 1989, led to end of Zero-COVID",
+    "impact": "Zero-COVID policy reversed soon afterwards; many protesters detained",
     "sources": [
-      "BBC",
-      "New York Times",
-      "Reuters"
+      "Human Rights Watch",
+      "Amnesty International"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-63780411",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2022/11/china-authorities-must-respect-right-to-protest/",
-      "Human Rights Watch": "https://www.hrw.org/news/2022/12/01/china-protests-spread-against-zero-covid"
+      "Human Rights Watch": "https://www.hrw.org/news/2023/01/26/china-free-white-paper-protesters",
+      "Amnesty International": "https://www.amnesty.org/en/latest/campaigns/2023/11/chinas-white-paper-movement-one-year-on-six-protesters-share-their-stories/"
     }
   },
   {
@@ -510,17 +513,17 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Hong Kong's Legislative Council unanimously passes the Safeguarding National Security Ordinance (Article 23), 21 years after mass protests shelved the original attempt.",
-    "details": "The bill was fast-tracked through the now-opposition-free legislature in just 11 days, passing unanimously on March 19, 2024 and taking effect March 23. It created new offenses including treason, insurrection, sabotage, sedition, theft of state secrets, espionage, and external interference — many carrying sentences of 10 years to life imprisonment. Unlike the 2003 attempt, there was no meaningful public consultation and no legislative opposition. The law supplements the Beijing-imposed 2020 National Security Law, creating what critics call a comprehensive legal architecture for authoritarian control. The UN, EU, US, UK, and press freedom organizations condemned the legislation.",
+    "details": "The bill was fast-tracked through the now-opposition-free legislature in just 11 days, passing unanimously on March 19, 2024 and taking effect March 23. It created new offenses including treason, insurrection, sabotage, sedition, theft of state secrets, espionage, and external interference — with life imprisonment for the most severe, such as treason and insurrection. Unlike the 2003 attempt, there was no opposition in the legislature. The law supplements the Beijing-imposed 2020 National Security Law, creating what critics call a comprehensive legal architecture for authoritarian control. Human rights groups and foreign governments criticized the law.",
     "impact": "Completed the legal framework for authoritarian control of Hong Kong; fulfilled what 500,000 protesters blocked in 2003",
     "sources": [
-      "Hong Kong Free Press",
-      "Amnesty International",
       "Human Rights Watch",
-      "Reuters"
+      "Amnesty International",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-passes-draconian-new-security-law",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2024/03/hong-kong-authorities-must-repeal-new-draconian-national-security-law/"
+      "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-new-security-law-full-scale-assault-rights",
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2024/03/hong-kong-passing-of-article-23-law-a-devastating-moment-for-human-rights/",
+      "Al Jazeera": "https://www.aljazeera.com/news/2024/3/19/hong-kong-legislature-passes-tough-new-national-security-law"
     }
   },
   {
@@ -530,16 +533,14 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Sentences handed down in largest National Security Law case.",
-    "details": "After the longest NSL trial, sentences ranged from 4 to 10 years. Benny Tai received 10 years, Joshua Wong 4 years 8 months. The case effectively criminalized political participation.",
-    "sentences": "4-10 years for 45 defendants",
+    "details": "Sentences ranged from 4 years 2 months to 10 years, and two defendants were acquitted. Benny Tai received 10 years, Joshua Wong 4 years 8 months. The case effectively criminalized political participation.",
+    "sentences": "4 years 2 months to 10 years for 45 defendants",
     "impact": "Completed destruction of Hong Kong's opposition",
     "sources": [
-      "Hong Kong Free Press",
-      "Amnesty International"
+      "Hong Kong Watch"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/articles/c5ydw9xk51go",
-      "Human Rights Watch": "https://www.hrw.org/news/2024/11/19/hong-kong-47-sentenced-crushing-blow-human-rights"
+      "Hong Kong Watch": "https://www.hongkongwatch.org/all-posts/2024/11/19/hong-kong-watch-strongly-condemns-sentencing-of-45-of-the-hong-kong-47-democrats"
     }
   },
   {
@@ -658,52 +659,47 @@
     "sentence": "8 months imprisonment",
     "impact": "Precedent for targeting family members of overseas activists",
     "sources": [
-      "NPR",
-      "US News & World Report",
-      "CIVICUS Monitor",
-      "Hong Kong Free Press"
+      "NPR"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-passes-draconian-new-security-law"
+      "NPR": "https://www.npr.org/2026/02/26/nx-s1-5727437/father-activist-sentenced-hong-kong"
     }
   },
   {
     "id": 36,
     "date": "2026-03-02",
-    "title": "UN Joint Statement Condemns Hong Kong Human Rights Crisis",
+    "title": "NGOs at UN Condemn Hong Kong Human Rights Crisis",
     "category": "hongkong",
     "significance": "high",
     "description": "Eight UN-accredited NGOs issue joint statement at UN Human Rights Council demanding international action on Hong Kong.",
-    "details": "At the 55th session of the UN Human Rights Council, eight international human rights organizations issued a joint statement condemning the ongoing human rights crisis in Hong Kong. The statement highlighted the 20-year sentence of Jimmy Lai, the prosecution of activist family members under Article 23, and the prolonged detention of Chow Hang-Tung and Lee Cheuk-Yan for over 50 months without trial. The organizations called on member states to publicly raise Hong Kong at the Council and demand the release of political prisoners.",
+    "details": "At the 61st session of the UN Human Rights Council, eight international human rights organizations, backed by six others, issued a joint statement condemning the ongoing human rights crisis in Hong Kong. The statement highlighted the 20-year sentence of Jimmy Lai and the jailing of Kwok Yin-sang, father of the exiled activist Anna Kwok, under Article 23. The organizations urged states to speak out, work for the release of all human rights defenders in Hong Kong, and act against transnational repression.",
     "impact": "Coordinated international NGO pressure on UN member states to address Hong Kong repression",
     "sources": [
       "Fortify Rights",
-      "International Service for Human Rights",
-      "Hong Kong Centre for Human Rights"
+      "International Service for Human Rights"
     ],
     "source_urls": {
-      "UN News": "https://news.un.org/en/story/2026/03/1160162"
+      "Fortify Rights": "https://www.fortifyrights.org/eas-inv-stm-2026-03-02/",
+      "International Service for Human Rights": "https://ishr.ch/latest-updates/hrc61-ngos-denounce-escalating-repression-in-hong-kong/"
     }
   },
   {
     "id": 38,
-    "date": "2026-03-07",
+    "date": "2026-03-06",
     "title": "Jimmy Lai Confirms He Will Not Appeal NSL Sentence",
     "category": "hongkong",
     "significance": "high",
     "description": "Jimmy Lai, 78, has confirmed he will not appeal his 20-year National Security Law sentence, ending his legal options.",
-    "details": "Hong Kong media mogul Jimmy Lai has confirmed through his legal team that he will not appeal his conviction and 20-year sentence for conspiracy to collude with foreign forces under the National Security Law. The decision means Lai, age 78, effectively faces spending the rest of his life in prison. The United Nations has called for his immediate release, with the UN Human Rights Office condemning the sentence as a violation of international legal standards and press freedom protections. Amnesty International called the sentence 'a devastating blow to press freedom in Hong Kong.'",
+    "details": "Hong Kong media mogul Jimmy Lai has confirmed through his legal team that he will not appeal his conviction and 20-year sentence for conspiracy to collude with foreign forces under the National Security Law. The decision means Lai, age 78, effectively faces spending the rest of his life in prison. His lawyers gave no reason for the decision.",
     "sentence": "20 years (no appeal)",
-    "impact": "Lai effectively faces life imprisonment; UN intensifies calls for release",
+    "impact": "Lai effectively faces life imprisonment",
     "sources": [
-      "NBC News",
-      "UN News",
-      "Amnesty International",
-      "BBC"
+      "KSAT (Associated Press)",
+      "The Korea Times (AFP)"
     ],
     "source_urls": {
-      "NBC News": "https://www.nbcnews.com/world/asia/hong-kong-jimmy-lai-will-not-appeal-national-security-conviction-rcna262058",
-      "UN News": "https://news.un.org/en/story/2026/02/1159387"
+      "KSAT (Associated Press)": "https://www.ksat.com/news/world/2026/03/06/hong-kong-ex-media-mogul-jimmy-lai-will-not-appeal-national-security-conviction-legal-team-says/",
+      "The Korea Times (AFP)": "https://www.koreatimes.co.kr/world/20260306/hong-kong-mogul-jimmy-lai-will-not-appeal-national-security"
     }
   },
   {

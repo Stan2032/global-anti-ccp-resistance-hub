@@ -287,7 +287,7 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
   `.../hong-kong-jimmy-lai-sentenced-20-years`, when it is
   `.../hong-kong-publisher-jimmy-lai-sentenced-to-20-years`, and BBC
   article IDs that return "Page cannot be found".
-- **Where they are:** `timeline_events.json` (38; events 1-12, 14 and 18 with dead links re-sourced 2026-12-26, the rest from event 13 on still to do), the profile pages
+- **Where they are:** `timeline_events.json` (38, all replaced 2026-12-26), the profile pages
   (Xu Zhiyong 16 (replaced 2026-12-24), Tashi Wangchuk 15 (replaced 2026-12-25), Nathan Law 15 (replaced 2026-12-25), Ren Zhiqiang 14 (replaced
   2026-12-24), Benny
   Tai 13 (replaced 2026-12-24), Agnes Chow 12 (replaced 2026-12-25), Cardinal Zen 11 (replaced 2026-12-26), Joshua Wong 10 (replaced 2026-12-26), Gao Zhisheng 10,
