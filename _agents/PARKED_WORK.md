@@ -301,9 +301,15 @@ be checked because the sites refuse bots, rate-limit, or did not answer.
 replaced. Behind one of them the site named Che Dalha as Tibet's party chief;
 he never was. It was Wang Junzheng (2021 to September 2026), and is now Hu
 Changsheng. Hu is on none of the US, UK, EU or Canadian lists; Australia's
-list could not be downloaded. Still to check: the page and citation counts in
-`ResearchPapers`, which have no source, and Pema Thinley's Chinese name in
+list could not be downloaded. Still to check: Pema Thinley's Chinese name in
 `sanctioned_officials_research.json`.
+
+**Research papers (2026-12-26):** the citation counts had no source and are
+gone. Seven of the 15 entries named reports that could not be found by that
+title, author or year; each now names the real report by the same group
+(Architecture of Repression is by ASPI, not Jamestown). Page counts come from
+the PDFs themselves. The Uyghur Tribunal's own site shows automated visitors a
+browser check, so its links elsewhere need checking by hand.
 
 **Quotes (2026-12-26):** most quotes in `SurvivorStories` and `VictimStories`
 could not be traced and were replaced with ones read at source. "Glaciar

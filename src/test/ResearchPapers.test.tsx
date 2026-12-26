@@ -21,10 +21,10 @@ describe('ResearchPapers', () => {
   it('renders paper count and statistics', () => {
     render(<ResearchPapers />);
     expect(screen.getByText('15')).toBeTruthy();
-    expect(screen.getByText('Papers')).toBeTruthy();
-    expect(screen.getByText('Total Citations')).toBeTruthy();
-    expect(screen.getByText('Total Pages')).toBeTruthy();
-    expect(screen.getByText('Organizations')).toBeTruthy();
+    expect(screen.getByText('Reports')).toBeTruthy();
+    expect(screen.getByText('Authors and organizations')).toBeTruthy();
+    // Citation counts had no source, so none are shown
+    expect(screen.queryByText(/\d+ citations/)).toBeNull();
   });
 
   // --- Papers list ---
@@ -73,7 +73,7 @@ describe('ResearchPapers', () => {
     render(<ResearchPapers />);
     const searchInput = screen.getByLabelText('Search papers by title, author, or topic');
     fireEvent.change(searchInput, { target: { value: 'organ harvesting' } });
-    expect(screen.getByText(/Involuntary Organ Harvesting/)).toBeTruthy();
+    expect(screen.getByText(/Forced Organ Harvesting from Prisoners/)).toBeTruthy();
     // Unrelated paper should disappear
     expect(screen.queryByText(/110 Overseas/)).toBeNull();
   });
