@@ -319,8 +319,11 @@ sanctioned officials had no check date and 12 more were last checked in February
 EU Council's text of 24 November 2026 renewing the listings (ST 14187/26, on data.consilium.europa.eu; eur-lex does not
 open here), which is behind on Wang Junzheng: savetibet.org has the September replacement and on.cc the November post.
 Zhu's 2021 exit rests on Wikipedia alone. Removed as unsourced: "thousands" of detention orders, "Named in Xinjiang Police
-Files", "Expanded camp system", Tibet training camps. **Next:** the Hong Kong five (Lam, Lee, Cheng, Tang, Xia), then
-Pema Thinley, Wang Yi, Zhao Kezhi and Guo Shengkun. John Lee's source is an opensanctions.org link nobody here can open.
+Files", "Expanded camp system", Tibet training camps. 
+**Hong Kong officials (2026-12-27):** Carrie Lam, John Lee, Teresa Cheng, Chris Tang and Xia Baolong checked. Tang's post is
+in the government directory (tel.directory.gov.hk, updated daily). Xia's latest readable report in office is RTHK, June
+2026. John Lee has not said whether a second term is wanted; the vote is due in spring 2027. **Next:** Pema Thinley, Wang
+Yi, Zhao Kezhi and Guo Shengkun, then the 12 officials last checked in February.
 
 ## P11 — Citations that lead nowhere
 
@@ -381,7 +384,7 @@ Chinese-language reports: Du Bin's August sentence was missed in October.
 `sanctioned_officials_research.json` were updated, most because the post or
 status was out of date (Raymond Siu, Erick Tsang, Luo Huining, Liu Jianchao, Pema
 Thinley and others). `Not confirmed` means no readable source for the current
-post. Not re-checked against a current source: Chris Tang, Paul Lam, Sonny Au,
+post. Not re-checked against a current source: Paul Lam, Sonny Au,
 Dong Jingwei, Wang Yi. Three posts rest on Wikipedia alone:
 Zhao Kezhi, Guo Shengkun and Pema Thinley's dates.
 

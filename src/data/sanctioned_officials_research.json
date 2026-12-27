@@ -174,7 +174,7 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "As Chief Executive of Hong Kong, Carrie Lam was sanctioned for her role in implementing Beijing's policies that suppress freedom and democratic processes. She pushed for an extradition bill to mainland China, which triggered widespread protests, and was involved in the implementation of the National Security Law, which undermines Hong Kong's autonomy.",
-        "current_status": "Retired, living in Hong Kong",
+        "current_status": "Retired; left office on June 30, 2022",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "林鄭月娥",
         "birth_year": 1957,
@@ -182,31 +182,27 @@
         "key_actions": [
           {
             "year": 2019,
-            "action": "Introduced extradition bill"
+            "action": "Introduced the extradition bill, then withdrew it after mass protests"
           },
           {
             "year": 2019,
-            "action": "Refused independent inquiry into police violence"
+            "action": "Refused an independent inquiry into police conduct"
           },
           {
             "year": 2020,
-            "action": "Implemented National Security Law"
+            "action": "Put the National Security Law into effect in Hong Kong"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US Treasury"
-          },
-          {
-            "year": 2021,
-            "action": "Oversaw arrest of 47 democrats"
+            "action": "Sanctioned by the US"
           }
         ],
         "detailed_responsibilities": [
-          "Introduced extradition bill sparking 2019 protests",
-          "Oversaw implementation of National Security Law",
-          "Presided over mass arrests of pro-democracy figures",
-          "Closed Apple Daily and independent media"
-        ]
+          "Introduced the extradition bill that set off the 2019 protests",
+          "Led the government that carried out the National Security Law",
+          "In office when police arrested 53 democrats in January 2021 and when Apple Daily closed that June"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -222,35 +218,35 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "John Lee is accused of undermining Hong Kong's autonomy and restricting the freedom of its residents. He played a key role in the implementation of the National Security Law, which has been used to crack down on dissent and political opposition.",
-        "current_status": "Active in Hong Kong",
-        "source_url": "https://www.opensanctions.org/entities/Q9051824/",
+        "current_status": "In office; the current term ends in June 2027",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "李家超",
         "birth_year": 1957,
         "in_power_since": 2022,
         "key_actions": [
           {
             "year": 2019,
-            "action": "As Security Secretary, oversaw police response to protests"
+            "action": "As Security Secretary, defended the police response to the protests"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US Treasury"
+            "action": "Sanctioned by the US"
           },
           {
             "year": 2022,
-            "action": "Elected Chief Executive (only candidate)"
+            "action": "Became Chief Executive as the only candidate"
           },
           {
             "year": 2024,
-            "action": "Passed Article 23 legislation"
+            "action": "Passed a second national security law, known as Article 23"
           }
         ],
         "detailed_responsibilities": [
-          "Former Security Secretary who oversaw 2019 protest crackdown",
-          "Implemented Article 23 national security legislation",
-          "Continued prosecution of pro-democracy activists",
-          "Expanded surveillance and censorship"
-        ]
+          "Security Secretary during the 2019 protest crackdown",
+          "Set up the police unit that enforces the National Security Law, according to the US Treasury",
+          "Passed the Article 23 security law in March 2024"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -266,9 +262,11 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "As Hong Kong's Secretary for Justice, Teresa Cheng was a key figure in the implementation of the National Security Law, which has been criticized for undermining the city's autonomy and suppressing freedoms of expression and assembly.",
-        "current_status": "Secretary-General of the International Organization for Mediation",
+        "current_status": "Secretary-General of the International Organization for Mediation in Hong Kong since October 2025",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
-        "chinese_name": "鄭若驊"
+        "chinese_name": "鄭若驊",
+        "birth_year": 1958,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -295,7 +293,7 @@
       "input": "Chris Tang - Hong Kong Security Secretary",
       "output": {
         "name": "Chris Tang",
-        "position": "Secretary for Security",
+        "position": "Hong Kong Secretary for Security",
         "responsibility_area": "Hong Kong",
         "us_sanctions": "Yes - August 2020",
         "uk_sanctions": "No",
@@ -303,9 +301,12 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Chris Tang is sanctioned by the U.S. for his role in undermining Hong Kong's autonomy and restricting the freedom of expression or assembly of its citizens. As the former Commissioner of Police, he was responsible for the crackdown on pro-democracy protests, including the siege of Hong Kong Polytechnic University and the arrest of hundreds of protesters. He has been a vocal supporter of the National Security Law, which has been used to suppress dissent and political opposition in Hong Kong.",
-        "current_status": "Active in Hong Kong",
+        "current_status": "In office since June 2021",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
-        "chinese_name": "鄧炳強"
+        "chinese_name": "鄧炳強",
+        "birth_year": 1965,
+        "in_power_since": 2021,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -321,9 +322,12 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Designated for being a leader or official of a government entity that has engaged in, or whose members have engaged in, actions or policies that threaten the peace, security, stability, or autonomy of Hong Kong.",
-        "current_status": "Active in Beijing",
+        "current_status": "In office since February 2020",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
-        "chinese_name": "夏寶龍"
+        "chinese_name": "夏寶龍",
+        "birth_year": 1952,
+        "in_power_since": 2020,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
