@@ -11,34 +11,38 @@
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Implemented a comprehensive surveillance, detention, and indoctrination program in Xinjiang targeting Uyghurs and other ethnic minorities. Oversaw the construction of mass detention camps where torture and abuse were reported. He also intensified security operations in Tibet to tighten control over Tibetan ethnic minorities.",
+        "key_abuses": "Ran the surveillance, detention and indoctrination program in Xinjiang that targeted Uyghurs and other ethnic minorities, with reports of torture and abuse in the camps. Before that, intensified security operations in Tibet to tighten control over Tibetans.",
         "current_status": "Retired",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
-        "canada_source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-19",
+        "canada_source_url": "https://www.rfa.org/english/china/2024/12/12/canada-sanctions-chinese-officials/",
+        "last_verified": "2026-12-27",
         "chinese_name": "陈全国",
         "birth_year": 1955,
         "in_power_since": 2016,
         "key_actions": [
           {
+            "year": 2011,
+            "action": "Became Party Secretary of Tibet"
+          },
+          {
             "year": 2016,
-            "action": "Appointed Xinjiang Party Secretary"
+            "action": "Became Party Secretary of Xinjiang"
           },
           {
             "year": 2017,
-            "action": "Massively expanded detention facilities"
-          },
-          {
-            "year": 2018,
-            "action": "Implemented forced labor programs"
+            "action": "Mass detention camps expanded across Xinjiang"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US under Global Magnitsky Act"
+            "action": "Sanctioned by the US under the Global Magnitsky program"
           },
           {
             "year": 2021,
-            "action": "Transferred out of Xinjiang"
+            "action": "Replaced as Xinjiang Party Secretary"
+          },
+          {
+            "year": 2024,
+            "action": "Sanctioned by Canada"
           }
         ],
         "detailed_responsibilities": [
@@ -437,9 +441,9 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "TAR Party Secretary during the March 2008 Tibetan protests. On March 16, 2008 he called for 'quick arrests, quick hearings and quick sentencing' of those involved. Human Rights Watch documented security forces using lethal force against protesters, and beatings, disappearances and unfair trials afterwards.",
-        "current_status": "Retired - formerly Vice Chairman of CPPCC (2018-2023)",
+        "current_status": "Retired; a vice chairman of the CPPCC, a national advisory body, from 2013 to 2023",
         "source_url": "https://www.hrw.org/report/2010/07/21/i-saw-it-my-own-eyes/abuses-chinese-security-forces-tibet-2008-2010",
-        "last_verified": "2026-02-20"
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -656,10 +660,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Senior CCP Xinjiang official involved in mass detention and forced labor programs targeting Uyghurs",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Vice chairman of Xinjiang from 2008 and its chairman since 2021. The US Treasury said more than one million Uyghurs and members of other mostly Muslim minorities were detained in Xinjiang during that time.",
+        "current_status": "In office as of December 2026",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy0526",
+        "last_verified": "2026-12-27",
         "chinese_name": "额尔肯·吐尼亚孜",
         "birth_year": null,
         "in_power_since": null,
@@ -679,10 +683,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "As former Chairman of Xinjiang defended detention camps as 'vocational training centers' on state media",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Chairman of Xinjiang until 2021, while more than one million Uyghurs and members of other mostly Muslim minorities were detained there. In October 2018 Zakir publicly defended the camps as 'vocational training'.",
+        "current_status": "Vice chairman of the national legislature's Standing Committee since March 2023",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy0526",
+        "last_verified": "2026-12-27",
         "chinese_name": "雪克来提·扎克尔",
         "birth_year": null,
         "in_power_since": null,
@@ -702,10 +706,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Senior Xinjiang official complicit in systematic repression of Uyghurs and other ethnic minorities",
+        "key_abuses": "Commander of the Xinjiang Production and Construction Corps when the US sanctioned both Peng and the Corps over mass arbitrary detention and severe physical abuse of Uyghurs and other minorities.",
         "current_status": "Not confirmed since December 2024",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1073",
+        "last_verified": "2026-12-27",
         "chinese_name": "彭家瑞",
         "birth_year": null,
         "in_power_since": null,
@@ -725,10 +729,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Head of Xinjiang public security apparatus overseeing mass surveillance and detention of Uyghurs",
+        "key_abuses": "Led Xinjiang's police from at least March 2017 to 2018. The US Treasury said that under Huo the police used a mass surveillance system that helped decide who was sent to detention camps.",
         "current_status": "Not confirmed",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
+        "last_verified": "2026-12-27",
         "chinese_name": "霍留军",
         "birth_year": null,
         "in_power_since": null,
@@ -742,16 +746,16 @@
       "output": {
         "name": "Zhang Hongbo",
         "position": "Former Director of the Tibet Public Security Bureau",
-        "responsibility_area": "Xinjiang/Tibet",
+        "responsibility_area": "Tibet",
         "us_sanctions": "Yes - December 2022",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
         "key_abuses": "Head of Tibet's police from 2018. The US Treasury said the bureau's detention centers were involved in torture, physical abuse and killings of prisoners during that time.",
-        "current_status": "Not confirmed",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "current_status": "Replaced as Tibet's police chief in April 2025; a deputy head of Tibet's regional legislature since January 2025",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy1155",
+        "last_verified": "2026-12-27",
         "chinese_name": "张洪波",
         "birth_year": null,
         "in_power_since": null,
@@ -771,10 +775,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Oversaw persecution of Falun Gong practitioners and policies targeting religious minorities through United Front system",
-        "current_status": "Retired",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Headed the CCP's United Front Work Department from 2017 to 2022. The US sanctioned You in January 2021 for undermining Hong Kong's autonomy, and Canada in December 2024 over human rights violations.",
+        "current_status": "Retired; replaced in October 2022",
+        "source_url": "https://ofac.treasury.gov/recent-actions/20210115",
+        "last_verified": "2026-12-27",
         "chinese_name": "尤权",
         "birth_year": null,
         "in_power_since": null,

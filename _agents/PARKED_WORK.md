@@ -327,8 +327,14 @@ in the government directory (tel.directory.gov.hk, updated daily). Xia's latest 
 official now has a check date. Zhao's and Guo's retirement and Pema Thinley's 2023 exit still rest on Wikipedia. China
 Daily named Pema Thinley as president of the China Society for Human Rights Studies in late 2025; not used. Removed from
 Zhao as unsourced: DNA database, Fox Hunt, secret detention; from Wang Yi: "threatened" the UK and Philippines. Source
-labels on both officials pages now come from `src/utils/officialSource.ts`: add a new publisher there. **Next:** the 12
-officials last checked in February, then the detention facilities.
+labels on both officials pages now come from `src/utils/officialSource.ts`: add a new publisher there. 
+**Xinjiang, Tibet and United Front officials (2026-12-27):** Chen Quanguo, Zhang Qingli, Erkin Tuniyaz, Shohrat Zakir,
+Peng Jiarui, Huo Liujun, Zhang Hongbo and You Quan checked against the US Treasury texts; Radio Free Asia names Canada's
+eight, because canada.ca does not open for us. Zakir's defense of the camps: Al Jazeera, 16 October 2018. Zhang Hongbo's
+2025 move rests on Chinese state-linked reports (The Paper), not cited. Retirement and post dates for Chen, Zhang Qingli,
+Zakir and You rest on Wikipedia. Peng's and Huo's current positions are not confirmed. December 2026 rumors that Chen is
+under investigation are social media only: not used, watch for an official notice. **Next:** Xi Jinping, Dong Jingwei,
+Paul Lam and Sonny Au, then the detention facilities.
 
 ## P11 — Citations that lead nowhere
 
