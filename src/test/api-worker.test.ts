@@ -165,6 +165,18 @@ describe('API Worker — wrangler configuration', () => {
   });
 });
 
+describe('API Worker — facilities', () => {
+  it('serves the checked facility records, not the unchecked regional table', async () => {
+    const worker = (await import('../../api/worker.js')).default;
+    const response: Response = await worker.fetch(new Request('https://hub.test/api/v1/facilities'), {});
+    const body = JSON.stringify(await response.json());
+    expect(response.status).toBe(200);
+    expect(body).toContain('Drapchi Prison');
+    expect(body).toContain('source_links');
+    expect(body).not.toContain('facility_count');
+  });
+});
+
 describe('API Worker — rate limiting', () => {
   // The limiter's state lives at module scope, so each test loads a fresh copy.
   const loadWorker = async () => {

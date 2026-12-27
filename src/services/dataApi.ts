@@ -348,7 +348,7 @@ export const dataApi = {
         detention_facilities: {
           count: this.getDetentionFacilities().length,
           description: 'Documented detention and re-education facilities',
-          fields: ['name', 'type', 'region', 'city', 'coordinates', 'estimated_capacity', 'status', 'sources'],
+          fields: ['name', 'type', 'region', 'city', 'estimated_capacity', 'status', 'source_links', 'last_verified'],
         },
         emergency_alerts: {
           count: this.getActiveAlerts(now).length,

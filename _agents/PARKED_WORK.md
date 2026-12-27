@@ -346,7 +346,11 @@ the same file (`results`) is unchecked and has counts with no clear source and s
 **Other six facilities (2026-12-27):** Drapchi, Chushur, Lai Chi Kok, Stanley, Qincheng and RSDL checked; all 11 now have
 check dates and links. Hong Kong capacities are the Correctional Services Department's (1,084 and 1,511). Drapchi's current
 use rests on the International Campaign for Tibet's undated list. Safeguard Defenders' 60,000 RSDL estimate was seen only in
-search results: not used. **Next:** the regional table in that file, then the timeline events.
+search results: not used. 
+**Regional table (2026-12-27):** the 20 `results` rows in `detention_facilities_research.json` are no longer published. The
+page's source list, the data export and `/api/v1/facilities` used them; the page and the other two now use the 11 checked records.
+Known errors in the table: 79 facilities put down to Lhasa alone, a Turpan capacity of "100,000+", list pages on Wikipedia as sources.
+The rows stay in the file until the owner says whether to delete them. **Next:** the timeline events.
 
 ## P11 — Citations that lead nowhere
 

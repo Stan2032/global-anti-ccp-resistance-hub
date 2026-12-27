@@ -44,7 +44,7 @@ const DATA_MAP = {
   sanctions: { raw: sanctionsData, label: 'Sanctioned Officials & Entities' },
   companies: { raw: companiesData, label: 'Forced Labor Companies' },
   timeline: { raw: timelineData, label: 'Historical Timeline' },
-  detention: { raw: detentionData, label: 'Detention Facilities' },
+  detention: { raw: detentionData.facilities, label: 'Detention Facilities' },
 };
 
 /** Newest `last_verified` date among the records, or null when none carries one. */
@@ -111,10 +111,10 @@ function buildDatasets() {
     {
       id: 'detention',
       name: 'Detention Facilities',
-      description: 'Documented internment camps and detention facilities in Xinjiang',
-      records: extractRecords(detentionData).length,
-      lastUpdated: latestCheck(extractRecords(detentionData)),
-      fields: ['region', 'facility_count', 'estimated_capacity', 'key_facilities', 'status', 'source_url'],
+      description: 'Camps, prisons and detention centers in Xinjiang, Tibet, Hong Kong and mainland China',
+      records: detentionData.facilities.length,
+      lastUpdated: latestCheck(detentionData.facilities),
+      fields: ['name', 'type', 'region', 'city', 'estimated_capacity', 'status', 'source_links', 'last_verified'],
       Icon: UserX
     }
   ];

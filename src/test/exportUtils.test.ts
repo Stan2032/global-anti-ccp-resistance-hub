@@ -198,4 +198,10 @@ describe('exportUtils', () => {
       expect(md.split('\n').length).toBeGreaterThan(30);
     });
   });
+
+  it('writes a list of links as its URLs', () => {
+    const records = [{ name: 'A', source_links: [{ name: 'X', url: 'https://x.test/' }, { name: 'Y', url: 'https://y.test/' }] }];
+    expect(recordsToCsv(records, ['name', 'source_links'])).toContain('A,https://x.test/; https://y.test/');
+    expect(recordsToMarkdown(records, ['name', 'source_links'])).toContain('| A | https://x.test/; https://y.test/ |');
+  });
 });

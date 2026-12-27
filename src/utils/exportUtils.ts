@@ -22,6 +22,15 @@ export function extractRecords(data: unknown): Record<string, unknown>[] {
   return [];
 }
 
+/** Text for one table cell. A list of `{ name, url }` links becomes its URLs. */
+function cellText(val: unknown): string {
+  if (val == null) return '';
+  if (Array.isArray(val) && val.length > 0 && val.every(v => typeof v?.url === 'string')) {
+    return val.map(v => v.url).join('; ');
+  }
+  return String(val);
+}
+
 /**
  * Converts an array of record objects to a CSV string.
  *
@@ -34,7 +43,7 @@ export function recordsToCsv(records: Record<string, unknown>[], fields?: string
   if (!records?.length) return '';
   const headers = fields || Object.keys(records[0]);
   const escapeCsv = (val: unknown): string => {
-    const str = val == null ? '' : String(val);
+    const str = cellText(val);
     return str.includes(',') || str.includes('"') || str.includes('\n')
       ? `"${str.replace(/"/g, '""')}"` : str;
   };
@@ -60,7 +69,7 @@ export function recordsToMarkdown(records: Record<string, unknown>[], fields?: s
   const rows = records.map(r =>
     `| ${headers.map(h => {
       const val = r[h];
-      const str = val == null ? '' : String(val).replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ');
+      const str = cellText(val).replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ');
       return str.length > MAX_CELL_LENGTH ? str.slice(0, MAX_CELL_LENGTH - 3) + '...' : str;
     }).join(' | ')} |`
   );

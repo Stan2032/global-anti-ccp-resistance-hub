@@ -8,7 +8,6 @@
  */
 import React, { useState } from 'react';
 import { Building2, MapPin, ExternalLink, AlertTriangle, Search, Eye, ChevronDown } from 'lucide-react';
-import { SourcesList } from './ui/SourceAttribution';
 import detentionResearchData from '../data/detention_facilities_research.json';
 
 interface SourceLink {
@@ -37,104 +36,6 @@ const facilities = (detentionResearchData.facilities || []).map(f => ({
 
 const regions = ['All Regions', 'Xinjiang', 'Tibet', 'Hong Kong', 'Mainland China'];
 const types = ['All Types', 'Internment Camp', 'Prison', 'Detention Center', 'Maximum Security Prison', 'Secret Detention'];
-
-// Process research data into source attribution format
-const MAX_DESCRIPTION_LENGTH = 100;
-
-interface TrustedSource {
-  type: string;
-  org: string;
-  name?: string;
-  nameTemplate?: string;
-}
-
-// Trusted source domain mappings for categorisation
-const TRUSTED_SOURCES: Record<string, TrustedSource> = {
-  'xjdp.aspi.org.au': { type: 'NGO Report', org: 'Australian Strategic Policy Institute (ASPI)', name: 'ASPI Xinjiang Data Project' },
-  'www.rand.org': { type: 'Academic Research', org: 'RAND Corporation', name: 'Tibet Prison Analysis' },
-  'www.ap.org': { type: 'News Report', org: 'Associated Press', nameTemplate: 'AP Investigation: {region}' },
-  'savetibet.org': { type: 'NGO Report', org: 'International Campaign for Tibet', nameTemplate: 'Tibet Report: {region}' },
-  'en.wikipedia.org': { type: 'Reference', org: 'Wikipedia', nameTemplate: '{region}' },
-  'www.hrw.org': { type: 'Human Rights Report', org: 'Human Rights Watch', nameTemplate: 'HRW Report: {region}' },
-  'bitterwinter.org': { type: 'News Report', org: 'Bitter Winter', nameTemplate: '{region}' },
-  'www.csd.gov.hk': { type: 'Government Document', org: 'Hong Kong Correctional Services Department', name: 'Hong Kong Prison Facilities' },
-  'www.amnesty.org': { type: 'Human Rights Report', org: 'Amnesty International', name: 'Hong Kong Prison Conditions' },
-  'www.aninews.in': { type: 'News Report', org: 'ANI News', nameTemplate: '{region}' },
-  'faluninfo.net': { type: 'News Report', org: 'Falun Dafa Info Center', nameTemplate: '{region}' }
-};
-
-const truncateDescription = (text: string | undefined, maxLength: number): string => {
-  if (!text) return 'See source';
-  return text.length > maxLength ? `${text.substring(0, maxLength)}...` : text;
-};
-
-const categorizeDomain = (domain: string, region: string) => {
-  // Check exact domain match first
-  if (TRUSTED_SOURCES[domain]) {
-    const source = TRUSTED_SOURCES[domain];
-    return {
-      type: source.type,
-      organization: source.org,
-      name: source.name || (source.nameTemplate ? source.nameTemplate.replace('{region}', region) : region),
-      verified: source.type === 'Government Document' || source.type === 'Academic Research' || 
-               source.org.includes('ASPI') || source.org.includes('RAND')
-    };
-  }
-  
-  // Fallback for generic sources
-  return {
-    type: 'Research Report',
-    organization: '',
-    name: region,
-    verified: false
-  };
-};
-
-interface ResearchSource {
-  name: string;
-  url: string;
-  type: string;
-  organization: string;
-  verified: boolean;
-  description: string;
-}
-
-const processResearchSources = (): ResearchSource[] => {
-  const sources: ResearchSource[] = [];
-  const seen = new Set();
-  
-  (detentionResearchData?.results || []).forEach(result => {
-    const data = result.output;
-    if (data.source_url && !seen.has(data.source_url)) {
-      seen.add(data.source_url);
-      
-      // Parse URL to extract domain (trusted data source, not user input)
-      let domain: string;
-      try {
-        domain = new URL(data.source_url).hostname;
-      } catch {
-        // If URL parsing fails, skip this entry
-        return;
-      }
-      
-      // Categorize using exact domain matching
-      const category = categorizeDomain(domain, data.region);
-      
-      sources.push({
-        name: category.name,
-        url: data.source_url,
-        type: category.type,
-        organization: category.organization,
-        verified: category.verified,
-        description: `Facility count: ${data.facility_count || 'Unknown'}. Key facilities: ${truncateDescription(data.key_facilities, MAX_DESCRIPTION_LENGTH)}`
-      });
-    }
-  });
-  
-  return sources;
-};
-
-const researchSources = processResearchSources();
 
 export default function DetentionFacilities() {
   const [selectedRegion, setSelectedRegion] = useState('All Regions');
@@ -426,15 +327,6 @@ export default function DetentionFacilities() {
             </div>
           </a>
         </div>
-      </div>
-
-      {/* Research Sources */}
-      <div className="mt-6">
-        <SourcesList 
-          sources={researchSources} 
-          title="Research & Data Sources"
-          compact={false}
-        />
       </div>
     </div>
   );

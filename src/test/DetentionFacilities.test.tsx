@@ -1,17 +1,6 @@
-import { describe, it, expect, vi } from 'vitest';
+import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent, within } from '@testing-library/react';
 import React from 'react';
-
-// Mock SourceAttribution to simplify rendering
-vi.mock('../components/ui/SourceAttribution', () => ({
-  default: ({ source }: { source?: { name?: string } }) => <span data-testid="source">{source?.name || 'source'}</span>,
-  SourcesList: ({ sources, title }: { sources?: { name: string }[]; title?: string }) => (
-    <div data-testid="sources-list">
-      <span>{title}</span>
-      <span>{sources?.length || 0} sources</span>
-    </div>
-  ),
-}));
 
 import DetentionFacilities from '../components/DetentionFacilities';
 import detentionData from '../data/detention_facilities_research.json';
@@ -179,10 +168,11 @@ describe('DetentionFacilities', () => {
     expect(aspiLink!.getAttribute('rel')).toContain('noopener');
   });
 
-  // --- Sources List ---
+  // --- Unchecked regional table ---
 
-  it('renders the research sources list', () => {
-    render(<DetentionFacilities />);
-    expect(screen.getByText('Research & Data Sources')).toBeTruthy();
+  it('shows nothing from the unchecked regional table', () => {
+    const { container } = render(<DetentionFacilities />);
+    expect(container.textContent).not.toContain('Facility count');
+    expect(container.querySelector('a[href*="wikipedia.org"]')).toBeNull();
   });
 });

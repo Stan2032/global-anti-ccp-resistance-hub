@@ -29,7 +29,7 @@ This platform serves as a centralized resource for:
 ### Intelligence Dashboard
 - 9 RSS feed sources from trusted outlets (HKFP, RFA, Taiwan News, SCMP, BBC, HRW, Amnesty, CPJ, Guardian)
 - Regional status panels for Hong Kong, Xinjiang, Tibet, and Taiwan
-- CCP Operations tab with detention facility mapping and overseas police stations
+- CCP Operations tab with detention facilities and overseas police stations
 
 ### Sanctions Tracker
 - 47 sanctioned individuals/entities across US, EU, UK, Canada, and Australia
@@ -49,7 +49,7 @@ This platform serves as a centralized resource for:
 
 ### CCP Tactics Documentation
 - Mass surveillance technologies
-- Detention and "re-education" camps — 11 documented facilities with coordinates
+- Detention and "re-education" camps — 11 documented facilities with linked sources
 - Forced labor programs and supply chain tracking
 - Cultural genocide methods
 - Transnational repression operations (102+ overseas police stations)
@@ -101,7 +101,7 @@ src/
 ├── contexts/           # ThemeContext, LanguageContext, SocketContext (stub)
 ├── locales/            # 8 locale JSON files (en, zh-CN, zh-TW, vi, ko, ja, ug, bo)
 ├── utils/              # dateUtils, sourceLinks, logger, encryption
-└── test/               # 205 Vitest test files, 3,952 tests (+ 2 content-freshness files)
+└── test/               # 205 Vitest test files, 3,954 tests (+ 2 content-freshness files)
 ```
 
 ### Data Flow
@@ -112,7 +112,7 @@ All structured content lives in `src/data/` as JSON files:
 |------|---------|---------|
 | `political_prisoners_research.json`, `political_prisoners_2_research.json` | 77 prisoners with sources, joined by `politicalPrisonersResearch.ts` | PoliticalPrisoners page |
 | `sanctions_tracker.json` | 47 sanctions entries | SanctionsTracker component |
-| `detention_facilities_research.json` | 11 facilities with coordinates | DetentionFacilities component |
+| `detention_facilities_research.json` | 11 facilities with linked sources | DetentionFacilities component |
 | `sanctioned_officials_research.json` | 34 CCP officials tracked | CCPOfficials component |
 | `forced_labor_companies_research.json` | 30 companies linked to forced labor | ForcedLaborTracker component |
 | `timeline_events.json` | 40 events (1989–2026) | InteractiveTimeline component |
@@ -188,7 +188,7 @@ npm run preview         # Preview production build locally
 
 ### Testing
 ```bash
-npm test                # Code correctness — 3,952 tests across 205 files. Must be green.
+npm test                # Code correctness — 3,954 tests across 205 files. Must be green.
 npm run test:watch      # Watch mode for development
 npm run typecheck       # tsc --noEmit
 npm run verify          # lint + typecheck + test + build (what CI runs)
