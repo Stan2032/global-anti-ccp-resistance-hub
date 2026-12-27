@@ -286,6 +286,11 @@ Same day, second step: nothing newer for Chen Mei or Cai Wei (last reports Augus
 Perhat Tursun, Yalqun Rozi, Go Sherab Gyatso or the Panchen Lama. Zhengis Reskhan added (HRW and Amnesty), 66 records.
 Not searched in Chinese: Lobsang Lhundup, Rinchen Tsultrim, Rachung Gendun.
 
+**2026-12-27: sanctioned officials table.** Six people delisted in July 2026 showed as US-sanctioned (parser bug, fixed
+and tested; all six checked against the congressional letter of 14 August 2026). SenseTime's date and source were wrong.
+**Next:** `ChinaTechThreats.tsx` shows UK and EU flags on Hikvision and UK on SenseTime as sanctions, with no sources;
+no such sanctions are known. Check every company there.
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical
