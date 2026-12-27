@@ -342,8 +342,11 @@ Au's latest dated report is RTHK, April 2026.
 Turpan checked. Removed as unsourced: capacities of 8,000+, 5,000+, 7,000+ and 3,000+, coordinates, drone footage, and
 "torture and deaths" at Turpan. Statuses give the year of the latest report instead of "Active". Turpan rests on one RFA report. An AP report of
 11 December 2026 counts 294 deaths in the leaked police files; not used yet. The regional table above the facilities in
-the same file (`results`) is unchecked and has counts with no clear source and several Wikipedia links. **Next:** the other six facilities
-(Drapchi, Chushur, Lai Chi Kok, Stanley, Qincheng, RSDL), then that table, then the timeline events.
+the same file (`results`) is unchecked and has counts with no clear source and several Wikipedia links. 
+**Other six facilities (2026-12-27):** Drapchi, Chushur, Lai Chi Kok, Stanley, Qincheng and RSDL checked; all 11 now have
+check dates and links. Hong Kong capacities are the Correctional Services Department's (1,084 and 1,511). Drapchi's current
+use rests on the International Campaign for Tibet's undated list. Safeguard Defenders' 60,000 RSDL estimate was seen only in
+search results: not used. **Next:** the regional table in that file, then the timeline events.
 
 ## P11 — Citations that lead nowhere
 

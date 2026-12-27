@@ -24,7 +24,6 @@ const facilities = (detentionResearchData.facilities || []).map(f => ({
   type: f.type,
   region: f.region,
   city: f.city,
-  coordinates: f.coordinates,
   estimatedCapacity: f.estimated_capacity,
   status: f.status,
   firstDocumented: f.first_documented,
@@ -161,10 +160,11 @@ export default function DetentionFacilities() {
     return colors[type] || 'bg-gray-600';
   };
 
-  const totalCapacity = facilities.reduce((sum, f) => {
-    const num = parseInt(f.estimatedCapacity.replace(/[^0-9]/g, '')) || 0;
-    return sum + num;
-  }, 0);
+  // Most sites have no published figure, so the total says how many it covers.
+  const capacities = facilities
+    .map(f => parseInt(f.estimatedCapacity.replace(/[^0-9]/g, ''), 10))
+    .filter(n => n > 0);
+  const totalCapacity = capacities.reduce((sum, n) => sum + n, 0);
 
   /** Everything the drill-down view held, shown inside each facility's <details>. */
   const renderDetails = (facility: (typeof facilities)[number]) => (
@@ -254,14 +254,6 @@ export default function DetentionFacilities() {
           </div>
         )}
 
-        {/* Coordinates */}
-        {facility.coordinates && (
-          <div className="px-6 pb-6">
-            <p className="text-xs text-slate-400">
-              Coordinates: {facility.coordinates.lat.toFixed(4)}°N, {facility.coordinates.lng.toFixed(4)}°E
-            </p>
-          </div>
-        )}
       </div>
   );
 
@@ -296,8 +288,8 @@ export default function DetentionFacilities() {
           <p className="text-xs text-slate-400">Facilities Documented</p>
         </div>
         <div className="bg-[#0a0e14]/50 p-4 text-center">
-          <p className="text-2xl font-bold text-red-400">{totalCapacity.toLocaleString()}+</p>
-          <p className="text-xs text-slate-400">Est. Total Capacity</p>
+          <p className="text-2xl font-bold text-red-400">{totalCapacity.toLocaleString()}</p>
+          <p className="text-xs text-slate-400">Capacity of the {capacities.length} sites with a figure</p>
         </div>
         <div className="bg-[#0a0e14]/50 p-4 text-center">
           <p className="text-2xl font-bold text-white">{new Set(facilities.map(f => f.region)).size}</p>

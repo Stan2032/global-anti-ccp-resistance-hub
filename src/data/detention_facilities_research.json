@@ -440,25 +440,42 @@
       "type": "Prison",
       "region": "Tibet",
       "city": "Lhasa",
-      "coordinates": {
-        "lat": 29.65,
-        "lng": 91.1
-      },
-      "estimated_capacity": "2,000+",
+      "coordinates": null,
+      "estimated_capacity": "Not known",
       "status": "Active",
-      "first_documented": "1960s",
-      "description": "Tibet's largest and most notorious prison. Long history of political prisoner detention and documented torture.",
+      "first_documented": "1965",
+      "description": "Also called Lhasa Prison No. 1 or the Tibet Autonomous Region Prison. It opened as a prison in 1965 and held the majority of known Tibetan political prisoners in 2001. Many were moved to Chushur in 2005. The Tibetan Centre for Human Rights and Democracy recorded 27 deaths there between 1987 and 2001. The International Campaign for Tibet lists people still held there, including businessman Dorjee Tashi.",
       "evidence": [
-        "Decades of survivor testimonies",
-        "UN reports",
-        "ICT documentation"
+        "TCHRD report on deaths and torture, 2001",
+        "Former prisoner's account to Radio Free Asia",
+        "International Campaign for Tibet prisoner list"
       ],
       "sources": [
+        "TCHRD",
         "International Campaign for Tibet",
-        "Human Rights Watch",
-        "UN Special Rapporteurs"
+        "Radio Free Asia",
+        "Free Tibet"
       ],
-      "satellite_image_url": null
+      "satellite_image_url": null,
+      "source_links": [
+        {
+          "name": "TCHRD",
+          "url": "https://tchrd.org/2001/06/01/drapchi-prison-tibets-most-dreaded-prison-2/"
+        },
+        {
+          "name": "International Campaign for Tibet",
+          "url": "https://savetibet.org/why-tibet/political-prisoners/priority-tibetan-political-prisoners/"
+        },
+        {
+          "name": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/tibet/tibetan_prisoner-20070420.html"
+        },
+        {
+          "name": "Free Tibet",
+          "url": "https://freetibet.org/drapchi-prison/"
+        }
+      ],
+      "last_verified": "2026-12-27"
     },
     {
       "id": "tb-002",
@@ -467,25 +484,31 @@
       "type": "Prison",
       "region": "Tibet",
       "city": "Chushur",
-      "coordinates": {
-        "lat": 29.3167,
-        "lng": 90.7333
-      },
-      "estimated_capacity": "1,500+",
+      "coordinates": null,
+      "estimated_capacity": "Not known",
       "status": "Active",
-      "first_documented": "1990s",
-      "description": "High-security facility holding many Tibetan political prisoners including monks and nuns.",
+      "first_documented": "2005",
+      "description": "Prison near Lhasa, also written Chushul or Qushui. Political prisoners were moved there from Drapchi in 2005. The UN's torture investigator visited that year, and each Tibetan political prisoner interviewed described abuse and harsh conditions. In February 2026 a relative was allowed to visit the monk Palden Yeshi there, after nearly five years without news.",
       "evidence": [
-        "TCHRD documentation",
-        "Former prisoner accounts",
-        "Family testimonies"
+        "UN Special Rapporteur on Torture's visit, 2005",
+        "Relative's visit to Palden Yeshi, February 2026"
       ],
       "sources": [
-        "Tibetan Centre for Human Rights and Democracy",
-        "ICT",
-        "Free Tibet"
+        "CECC",
+        "International Campaign for Tibet"
       ],
-      "satellite_image_url": null
+      "satellite_image_url": null,
+      "source_links": [
+        {
+          "name": "CECC",
+          "url": "https://www.cecc.gov/publications/commission-analysis/torture-rapporteurs-report-discloses-new-prison-near-lhasa"
+        },
+        {
+          "name": "International Campaign for Tibet",
+          "url": "https://savetibet.org/news/tibetan-monk-enduring-six-year-prison-sentence/"
+        }
+      ],
+      "last_verified": "2026-12-27"
     },
     {
       "id": "hk-001",
@@ -494,25 +517,31 @@
       "type": "Detention Center",
       "region": "Hong Kong",
       "city": "Kowloon",
-      "coordinates": {
-        "lat": 22.3333,
-        "lng": 114.15
-      },
-      "estimated_capacity": "1,400",
+      "coordinates": null,
+      "estimated_capacity": "1,084",
       "status": "Active",
-      "first_documented": "1970s",
-      "description": "Primary remand facility where many pro-democracy activists have been held pending trial.",
+      "first_documented": "1977",
+      "description": "Maximum security center for men awaiting trial. Defendants in national security cases are far less likely to get bail, which adds to the number held on remand. In 2023 the government said the center was running at about 104% of its capacity.",
       "evidence": [
-        "Court records",
-        "Legal documentation",
-        "Media reports"
+        "Correctional Services Department facility page",
+        "Hong Kong government figures given to lawmakers, 2023"
       ],
       "sources": [
-        "HKFP",
-        "Stand News (archived)",
-        "Court records"
+        "Hong Kong Correctional Services Department",
+        "Radio Free Asia"
       ],
-      "satellite_image_url": null
+      "satellite_image_url": null,
+      "source_links": [
+        {
+          "name": "Hong Kong Correctional Services Department",
+          "url": "https://www.csd.gov.hk/english/facility/facility_ind/ins_kln_lckrc.html"
+        },
+        {
+          "name": "Radio Free Asia",
+          "url": "https://www.rfa.org/english/news/china/hk-prisons-overflowing-09062023102749.html"
+        }
+      ],
+      "last_verified": "2026-12-27"
     },
     {
       "id": "hk-002",
@@ -521,25 +550,36 @@
       "type": "Maximum Security Prison",
       "region": "Hong Kong",
       "city": "Stanley",
-      "coordinates": {
-        "lat": 22.2167,
-        "lng": 114.2167
-      },
-      "estimated_capacity": "1,500",
+      "coordinates": null,
+      "estimated_capacity": "1,511",
       "status": "Active",
       "first_documented": "1937",
-      "description": "Maximum security facility where Jimmy Lai and other high-profile political prisoners are held.",
+      "description": "Maximum security prison where Jimmy Lai is serving a sentence. Reporters Without Borders says Lai is held in solitary confinement, in a cell of about six square meters with covered windows and 50 minutes of exercise a day.",
       "evidence": [
-        "Court records",
-        "Legal visits documentation",
-        "Media reports"
+        "Correctional Services Department facility page",
+        "Reporters Without Borders statement, December 2026"
       ],
       "sources": [
-        "HKFP",
-        "Reuters",
-        "BBC"
+        "Hong Kong Correctional Services Department",
+        "Reporters Without Borders",
+        "USCIRF"
       ],
-      "satellite_image_url": null
+      "satellite_image_url": null,
+      "source_links": [
+        {
+          "name": "Hong Kong Correctional Services Department",
+          "url": "https://www.csd.gov.hk/english/facility/facility_ind/ins_hk_sp.html"
+        },
+        {
+          "name": "Reporters Without Borders",
+          "url": "https://rsf.org/en/jimmy-lai-iconic-publisher-hong-kong-s-apple-daily-marks-79th-birthday-solitary-confinement-amid"
+        },
+        {
+          "name": "USCIRF",
+          "url": "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/jimmy-lai"
+        }
+      ],
+      "last_verified": "2026-12-27"
     },
     {
       "id": "ml-001",
@@ -548,25 +588,36 @@
       "type": "Maximum Security Prison",
       "region": "Mainland China",
       "city": "Beijing",
-      "coordinates": {
-        "lat": 40.25,
-        "lng": 116.3
-      },
-      "estimated_capacity": "500+",
-      "status": "Active",
-      "first_documented": "1958",
-      "description": "China's most secure prison for high-profile political prisoners and purged officials.",
+      "coordinates": null,
+      "estimated_capacity": "Not known",
+      "status": "Last confirmed 2018",
+      "first_documented": "1960",
+      "description": "Prison north of Beijing for the political elite. It has held purged officials, leaders of the 1989 Tiananmen protests, and Mao's widow. Former prisoners include Bao Tong, held for seven years, and the journalist Dai Qing, held for about six months without charge.",
       "evidence": [
-        "Historical records",
-        "Former prisoner accounts",
-        "Official court documents"
+        "AP interviews with former prisoners, 2012",
+        "South China Morning Post report on overcrowding, 2018"
       ],
       "sources": [
-        "Various historical sources",
-        "Dui Hua Foundation",
-        "Media reports"
+        "Associated Press (via Deseret News)",
+        "South China Morning Post",
+        "Vision Times"
       ],
-      "satellite_image_url": null
+      "satellite_image_url": null,
+      "source_links": [
+        {
+          "name": "Associated Press (via Deseret News)",
+          "url": "https://www.deseret.com/2012/9/11/20435015/a-jail-for-china-s-elite-better-food-beds-cells/"
+        },
+        {
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/policies-politics/article/2133251/xi-jinpings-anti-graft-drive-has-caught-so-many"
+        },
+        {
+          "name": "Vision Times",
+          "url": "https://www.visiontimes.com/2026/04/06/inside-qincheng-prison-the-ccps-secret-detention-system-and-the-prisoner-who-had-to-stay-alive.html"
+        }
+      ],
+      "last_verified": "2026-12-27"
     },
     {
       "id": "ml-002",
@@ -576,21 +627,30 @@
       "region": "Mainland China",
       "city": "Various",
       "coordinates": null,
-      "estimated_capacity": "Unknown",
+      "estimated_capacity": "Not known",
       "status": "Active",
       "first_documented": "2013",
-      "description": "System of secret detention facilities across China. Detainees held incommunicado for up to 6 months.",
+      "description": "A system, not one place: police hold people in secret, before arrest, for up to six months. UN human rights bodies have called it 'tantamount to enforced disappearance'. Rules issued in June 2025 cut the first period to two months, but police can approve four more themselves.",
       "evidence": [
-        "Safeguard Defenders research",
-        "Survivor testimonies",
-        "Legal documentation"
+        "Safeguard Defenders analysis of the 2025 rules",
+        "Safeguard Defenders report on a site in southern Beijing"
       ],
       "sources": [
-        "Safeguard Defenders",
-        "Human Rights Watch",
-        "Amnesty International"
+        "Safeguard Defenders: the 2025 rules",
+        "Safeguard Defenders: inside RSDL"
       ],
-      "satellite_image_url": null
+      "satellite_image_url": null,
+      "source_links": [
+        {
+          "name": "Safeguard Defenders: the 2025 rules",
+          "url": "https://safeguarddefenders.com/en/blog/china-reforms-its-secret-rsdl-jails-will-anything-change"
+        },
+        {
+          "name": "Safeguard Defenders: inside RSDL",
+          "url": "https://safeguarddefenders.com/en/blog/rare-look-inside-chinas-secret-rsdl-prison-system"
+        }
+      ],
+      "last_verified": "2026-12-27"
     }
   ]
 }
