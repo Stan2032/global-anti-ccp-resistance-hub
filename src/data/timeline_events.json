@@ -303,9 +303,9 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Nationwide crackdown on human rights lawyers begins with mass arrests.",
-    "details": "Over 300 lawyers, legal assistants, and activists were detained, interrogated, or disappeared. Many were tortured and forced to make televised confessions. The crackdown effectively dismantled China's human rights legal community.",
-    "detained": "300+ lawyers and activists",
-    "impact": "Destroyed independent legal advocacy in China",
+    "details": "In July 2015 police rounded up about 300 lawyers, legal assistants and activists across the country. Some were held in secret for months and tortured, and ten were sentenced to prison, the longest for eight years. In the years since, many have lost their licenses to practice and have lived under surveillance and harassment.",
+    "detained": "About 300 lawyers, legal assistants and activists",
+    "impact": "Broke up China's rights defense movement; those still practicing face disbarment, surveillance and arrest",
     "sources": [
       "Chinese Human Rights Defenders",
       "Amnesty International"
@@ -313,7 +313,8 @@
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2025/07/06/china-10-years-since-709-crackdown-lawyers-still-under-fire",
       "Amnesty International": "https://www.amnesty.org/en/latest/news/2025/07/chinese-government-impunity-for-crackdown-on-lawyers-fuels-decade-of-repression/"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 16,
@@ -322,18 +323,19 @@
     "category": "hongkong",
     "significance": "high",
     "description": "Five Hong Kong booksellers who published books critical of CCP leaders are abducted.",
-    "details": "Lui Por, last recorded using the bookshop computer on October 14, went missing in mid-October along with Cheung Chi Ping and Lam Wing-kee, all believed to be in Shenzhen and Dongguan; Gui Minhai, a Swedish citizen, was abducted from Thailand on October 17; Lee Bo disappeared from Hong Kong on December 30 without travel documents. The case demonstrated CCP's willingness to conduct extraterritorial abductions and sparked fears about Hong Kong's autonomy.",
-    "impact": "Gui Minhai was sentenced to 10 years in Feb 2020 — still imprisoned",
+    "details": "Lui Por, Cheung Chi Ping and Lam Wing Kee went missing in October 2015, when they were believed to be in Shenzhen and Dongguan. Gui Minhai, a Swedish citizen, disappeared from Pattaya, Thailand, on October 17. Lee Bo, a British citizen, disappeared from Hong Kong on December 30, leaving travel documents at home. Lam returned to Hong Kong in June 2016 and described being detained and forced to confess.",
+    "impact": "Showed Hong Kong people that they could be seized beyond the mainland's borders. Gui Minhai was sentenced to 10 years in February 2020 and was still in prison in October 2025",
     "sources": [
       "Human Rights Watch",
       "Amnesty International",
-      "Wikipedia"
+      "Amnesty International: Hong Kong protests explained"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2016/02/11/china/hong-kong-free-disappeared-booksellers",
       "Amnesty International": "https://www.amnesty.org/en/latest/news/2025/10/china-hong-kong-bookseller-gui-minhai-must-be-released-after-decade-of-cruel-secrecy/",
-      "Wikipedia": "https://en.wikipedia.org/wiki/Causeway_Bay_Books_disappearances"
-    }
+      "Amnesty International: Hong Kong protests explained": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-protests-explained/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 17,
@@ -342,18 +344,20 @@
     "category": "uyghur",
     "significance": "critical",
     "description": "Mass internment of Uyghurs and other Turkic Muslims begins in Xinjiang.",
-    "details": "Under the guise of \"vocational training centers,\" the CCP began detaining what grew to more than a million Uyghurs and other Turkic Muslims (estimates run up to 1.8 million). Leaked documents revealed forced political indoctrination, torture, and cultural destruction.",
+    "details": "Under the guise of \"vocational training centers,\" the CCP began detaining what grew to more than a million Uyghurs and other Turkic Muslims (estimates run up to 1.8 million). Former detainees have described torture and forced political indoctrination. Hundreds of thousands more were sent to prison.",
     "detained": "More than 1 million estimated (up to 1.8 million)",
-    "impact": "Largest mass internment since WWII, declared genocide by multiple governments",
+    "impact": "Human Rights Watch and Amnesty International have found crimes against humanity; the US government and several parliaments have called it genocide",
     "sources": [
-      "Xinjiang Police Files",
-      "ASPI",
-      "Uyghur Tribunal"
+      "Human Rights Watch",
+      "Amnesty International",
+      "Journal of Political Risk (Adrian Zenz)"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/report/2021/04/19/break-their-lineage-break-their-roots/chinas-crimes-against-humanity-targeting",
-      "Amnesty International": "https://www.amnesty.org/en/latest/research/2021/06/china-draconian-repression-of-muslims-in-xinjiang-amounts-to-crimes-against-humanity/"
-    }
+      "Amnesty International": "https://www.amnesty.org/en/latest/research/2021/06/china-draconian-repression-of-muslims-in-xinjiang-amounts-to-crimes-against-humanity/",
+      "Journal of Political Risk (Adrian Zenz)": "https://www.jpolrisk.com/wash-brains-cleanse-hearts/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 18,
@@ -371,7 +375,8 @@
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2017/07/13/china-democratic-voice-liu-xiaobo-dies-custody",
       "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 19,
@@ -380,16 +385,19 @@
     "category": "mainland",
     "significance": "critical",
     "description": "China's National People's Congress amends the constitution to remove presidential term limits, enabling Xi Jinping to rule indefinitely.",
-    "details": "The amendment, passed with 2,958 votes in favor, 2 against, and 3 abstentions, removed the two-term limit for the president and vice president that had been in place since 1982. Critics called it a return to one-man rule reminiscent of the Mao era. The amendment also enshrined 'Xi Jinping Thought' in the constitution. Online censorship surged as references to the change, including the letter 'N' and Winnie the Pooh comparisons, were scrubbed from Chinese internet.",
-    "impact": "Consolidated Xi's power, ended post-Mao collective leadership norms",
+    "details": "The amendment passed with 2,958 votes in favor, 2 against and 3 abstentions. It removed the two-term limit for the president and vice president, part of a system Deng Xiaoping set up in 1982 to prevent another lifelong dictatorship like Mao's. The same vote wrote \"Xi Jinping Thought\" into the constitution. Censors blocked online discussion, including images of Winnie the Pooh, which people use to stand for Xi.",
+    "impact": "Ended the limits on one-man rule set up after Mao",
     "sources": [
       "BBC",
-      "Reuters",
-      "The Guardian"
+      "PBS NewsHour",
+      "Irish Times"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-43361276"
-    }
+      "BBC": "https://www.bbc.com/news/world-asia-china-43361276",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/china-makes-historic-move-to-allow-xi-to-rule-indefinitely",
+      "Irish Times": "https://www.irishtimes.com/news/world/asia-pacific/chinese-parliament-clears-way-for-xi-jinping-to-rule-indefinitely-1.3422771"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 20,
@@ -398,17 +406,20 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Massive protests erupt against proposed extradition bill, evolving into pro-democracy movement.",
-    "details": "What began as opposition to an extradition bill grew into the largest protests in Hong Kong history, with demands for democratic reform and police accountability. The \"Five Demands, Not One Less\" became the movement's rallying cry.",
-    "participants": "Up to 2 million at peak (June 16)",
-    "impact": "Led to National Security Law, mass emigration",
+    "details": "On June 9 a march against a bill allowing extradition to mainland China drew more than a million people, according to its organizers; police said 240,000. The government later dropped the bill, but by then the movement had grown to five demands, including an independent investigation of the police.",
+    "participants": "Up to 2 million on June 16, the largest march",
+    "impact": "Beijing imposed the National Security Law on Hong Kong a year later, and police arrested more than 10,000 people over the protests",
     "sources": [
       "Amnesty International",
-      "PBS NewsHour"
+      "PBS NewsHour",
+      "Human Rights Watch"
     ],
     "source_urls": {
       "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-protests-explained/",
-      "PBS NewsHour": "https://www.pbs.org/newshour/world/massive-extradition-law-protest-fills-hong-kong-streets"
-    }
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/massive-extradition-law-protest-fills-hong-kong-streets",
+      "Human Rights Watch": "https://www.hrw.org/feature/2021/06/25/dismantling-free-society/hong-kong-one-year-after-national-security-law"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 21,
@@ -417,16 +428,19 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Beijing imposes sweeping National Security Law on Hong Kong, bypassing local legislature.",
-    "details": "The law criminalizes secession, subversion, terrorism, and collusion with foreign forces with penalties up to life imprisonment. It effectively ended Hong Kong's autonomy and triggered mass arrests of pro-democracy figures.",
-    "impact": "End of \"One Country, Two Systems,\" 260+ arrested under NSL",
+    "details": "The law punishes secession, subversion, terrorism and collusion with foreign forces with up to life in prison. Its text was kept secret until it took effect. It claims to apply to anyone, anywhere in the world. Arrests of pro-democracy figures followed, including 53 politicians in January 2021.",
+    "impact": "Dismantled Hong Kong's political freedoms. By June 2026 the government counted 401 arrests for national security offenses, including under later laws, and 182 convictions",
     "sources": [
-      "Hong Kong Watch",
-      "Amnesty International"
+      "Human Rights Watch",
+      "Amnesty International",
+      "Human Rights Watch, June 2026"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/feature/2021/06/25/dismantling-free-society/hong-kong-one-year-after-national-security-law",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2020/07/hong-kong-national-security-law-10-things-you-need-to-know/"
-    }
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2020/07/hong-kong-national-security-law-10-things-you-need-to-know/",
+      "Human Rights Watch, June 2026": "https://www.hrw.org/news/2026/06/28/hong-kong-beijing-tightens-social-control"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 22,

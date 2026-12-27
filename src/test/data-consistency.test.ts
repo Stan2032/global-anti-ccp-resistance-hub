@@ -342,7 +342,8 @@ describe('Critical date consistency across data files', () => {
       const events = JSON.parse(readFileSync(resolve(DATA_DIR, 'timeline_events.json'), 'utf-8')) as TimelineEvent[];
       const cb = events.find((e: TimelineEvent) => e.title === 'Causeway Bay Booksellers Abducted')!;
       expect(cb).toBeDefined();
-      expect(cb.details).toMatch(/October 14/);
+      // Sources disagree on the day the first three vanished, so only the month is given.
+      expect(cb.details).toMatch(/went missing in October 2015/);
       expect(cb.details).toMatch(/October 17/);
       expect(cb.details).toMatch(/December 30/);
     });
