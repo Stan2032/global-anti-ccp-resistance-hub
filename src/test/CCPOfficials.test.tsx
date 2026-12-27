@@ -124,6 +124,17 @@ describe('CCPOfficials', () => {
     expect(cards().every(c => c.querySelector('summary')!.textContent!.includes(category))).toBe(true);
   });
 
+  it('says when a detail is not recorded, and leaves out an empty timeline', () => {
+    render(<CCPOfficials />);
+    const missing = (key: string) =>
+      OFFICIALS.filter(o => !(o as Record<string, unknown>)[key]).length;
+    expect(missing('birth_year') + missing('in_power_since')).toBeGreaterThan(0);
+    expect(screen.getAllByText('Not recorded')).toHaveLength(missing('birth_year') + missing('in_power_since'));
+    expect(screen.getAllByText('Key Actions Timeline')).toHaveLength(
+      OFFICIALS.filter(o => (o as { key_actions?: unknown[] }).key_actions?.length).length,
+    );
+  });
+
   it('renders government sanction list sources section', () => {
     render(<CCPOfficials />);
     expect(screen.getByText('Official Government Sanction Lists')).toBeTruthy();

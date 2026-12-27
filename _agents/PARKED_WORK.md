@@ -312,8 +312,15 @@ Jiaquan Church conflicts with RFA (seven bailed October 23). Candidate: Jia Xuew
 
 **Data changelog (2026-12-27):** `DataChangelog.tsx` had typed-in dates (2026-03-11), record counts and claims. It now
 reads check dates from the records and judges each dataset by its oldest one. That shows what is left: 13 of 37
-sanctioned officials have no check date and 12 more were last checked in February; 5 of 30 forced labour companies
+sanctioned officials had no check date and 12 more were last checked in February; 5 of 30 forced labour companies
 (Samsung Electronics Co., Ltd., Dell Technologies Inc., HP Inc., Huawei Technologies Co., Ltd., Xiaomi Corp.) have none; no detention facility or timeline event has one. **Next:** the sanctioned officials without a date, then the detention facilities.
+
+**Xinjiang officials (2026-12-27):** Zhu Hailun, Wang Junzheng, Wang Mingshan and Chen Mingguo checked. Posts come from the
+EU Council's text of 24 November 2026 renewing the listings (ST 14187/26, on data.consilium.europa.eu; eur-lex does not
+open here), which is behind on Wang Junzheng: savetibet.org has the September replacement and on.cc the November post.
+Zhu's 2021 exit rests on Wikipedia alone. Removed as unsourced: "thousands" of detention orders, "Named in Xinjiang Police
+Files", "Expanded camp system", Tibet training camps. **Next:** the Hong Kong five (Lam, Lee, Cheng, Tang, Xia), then
+Pema Thinley, Wang Yi, Zhao Kezhi and Guo Shengkun. John Lee's source is an opensanctions.org link nobody here can open.
 
 ## P11 — Citations that lead nowhere
 
@@ -375,7 +382,7 @@ Chinese-language reports: Du Bin's August sentence was missed in October.
 status was out of date (Raymond Siu, Erick Tsang, Luo Huining, Liu Jianchao, Pema
 Thinley and others). `Not confirmed` means no readable source for the current
 post. Not re-checked against a current source: Chris Tang, Paul Lam, Sonny Au,
-Dong Jingwei, Chen Mingguo, Wang Yi. Three posts rest on Wikipedia alone:
+Dong Jingwei, Wang Yi. Three posts rest on Wikipedia alone:
 Zhao Kezhi, Guo Shengkun and Pema Thinley's dates.
 
 **Research papers (2026-12-26):** the citation counts had no source and are

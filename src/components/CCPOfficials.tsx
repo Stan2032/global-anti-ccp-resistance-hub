@@ -242,11 +242,11 @@ export default function CCPOfficials() {
         <div className="p-6 border-b border-[#1c2a35] grid grid-cols-2 md:grid-cols-4 gap-4">
           <div className="bg-[#0a0e14]/50 p-3">
             <p className="text-xs text-slate-400 mb-1">Born</p>
-            <p className="text-white font-medium">{official.birthYear}</p>
+            <p className="text-white font-medium">{official.birthYear ?? 'Not recorded'}</p>
           </div>
           <div className="bg-[#0a0e14]/50 p-3">
             <p className="text-xs text-slate-400 mb-1">In Power Since</p>
-            <p className="text-white font-medium">{official.inPowerSince}</p>
+            <p className="text-white font-medium">{official.inPowerSince ?? 'Not recorded'}</p>
           </div>
           <div className="bg-[#0a0e14]/50 p-3">
             <p className="text-xs text-slate-400 mb-1">Category</p>
@@ -294,23 +294,25 @@ export default function CCPOfficials() {
         </div>
 
         {/* Key Actions */}
-        <div className="p-6 border-b border-[#1c2a35]">
-          <h4 className="text-lg font-semibold text-white flex items-center gap-2">
-            <Calendar className="w-5 h-5 text-[#22d3ee]" />
-            Key Actions Timeline
-          </h4>
-          <div className="mt-4 space-y-3">
-            {official.keyActions.map((action, i) => (
-              <div key={i} className="flex gap-4">
-                <div className="w-16 flex-shrink-0 text-sm text-slate-400 font-medium">{action.year}</div>
-                <div className="flex-1">
-                  <div className="w-2 h-2 bg-[#22d3ee] rounded-full mt-1.5 -ml-5 mr-3 float-left"></div>
-                  <p className="text-slate-300">{action.action}</p>
+        {official.keyActions.length > 0 && (
+          <div className="p-6 border-b border-[#1c2a35]">
+            <h4 className="text-lg font-semibold text-white flex items-center gap-2">
+              <Calendar className="w-5 h-5 text-[#22d3ee]" />
+              Key Actions Timeline
+            </h4>
+            <div className="mt-4 space-y-3">
+              {official.keyActions.map((action, i) => (
+                <div key={i} className="flex gap-4">
+                  <div className="w-16 flex-shrink-0 text-sm text-slate-400 font-medium">{action.year}</div>
+                  <div className="flex-1">
+                    <div className="w-2 h-2 bg-[#22d3ee] rounded-full mt-1.5 -ml-5 mr-3 float-left"></div>
+                    <p className="text-slate-300">{action.action}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         {/* Sources */}
         <div className="p-6">

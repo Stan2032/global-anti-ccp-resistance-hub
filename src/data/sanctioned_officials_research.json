@@ -62,7 +62,7 @@
         "canada_sanctions": "Yes - March 22, 2021",
         "australia_sanctions": "No",
         "key_abuses": "Zhu Hailun is held responsible for serious human rights violations in Xinjiang, particularly the large-scale arbitrary detentions of Uyghurs and other Muslim ethnic minorities. He was a key political figure in overseeing and implementing a comprehensive program of surveillance, detention, and indoctrination. He has been described as the 'architect' of this program.",
-        "current_status": "Retired",
+        "current_status": "Retired; left Xinjiang's regional legislature in 2021",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
         "chinese_name": "朱海仑",
         "birth_year": 1958,
@@ -70,27 +70,27 @@
         "key_actions": [
           {
             "year": 2017,
-            "action": "Signed detention orders for thousands"
+            "action": "Signed the leaked orders on how the camps were to be run"
           },
           {
-            "year": 2018,
-            "action": "Expanded camp system"
+            "year": 2019,
+            "action": "Stepped down as Xinjiang's security chief and became deputy head of its legislature"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US Treasury"
+            "action": "Sanctioned by the US"
           },
           {
             "year": 2021,
-            "action": "Sanctioned by UK"
+            "action": "Sanctioned by the UK, EU and Canada"
           }
         ],
         "detailed_responsibilities": [
-          "Head of Xinjiang Political and Legal Affairs Commission",
-          "Oversaw security apparatus and detention system",
-          "Signed documents ordering mass detentions",
-          "Named in Xinjiang Police Files"
-        ]
+          "Head of Xinjiang's Political and Legal Affairs Commission, 2016 to 2019",
+          "Oversaw security and the detention system",
+          "Signed the China Cables, the leaked instructions for the camps"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -106,35 +106,39 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "Wang Junzheng is linked to serious human rights abuses against ethnic minorities in Xinjiang, including arbitrary detention and severe physical abuse. These abuses occurred during his tenure as Secretary of the Party Committee of the Xinjiang Production and Construction Corps (XPCC).",
-        "current_status": "Replaced as Tibet Party Secretary in September 2026",
+        "current_status": "Vice-chairman of the National People's Congress Ethnic Affairs Committee since November 2026",
         "source_url": "https://home.treasury.gov/news/press-releases/jy0070",
         "chinese_name": "王君正",
         "birth_year": 1963,
-        "in_power_since": 2021,
+        "in_power_since": 2019,
         "key_actions": [
           {
             "year": 2019,
-            "action": "Deputy Secretary of Xinjiang"
+            "action": "Became Xinjiang's security chief"
+          },
+          {
+            "year": 2020,
+            "action": "Became Party Secretary of the Xinjiang Production and Construction Corps"
           },
           {
             "year": 2021,
-            "action": "Sanctioned by the US, UK, EU and Canada for Xinjiang role"
+            "action": "Sanctioned by the US, UK, EU and Canada over abuses in Xinjiang"
           },
           {
             "year": 2021,
             "action": "Appointed Tibet Party Secretary"
           },
           {
-            "year": 2022,
-            "action": "Expanded \"vocational training\" in Tibet"
+            "year": 2026,
+            "action": "Replaced as Tibet Party Secretary"
           }
         ],
         "detailed_responsibilities": [
-          "Former Deputy Secretary of Xinjiang during camp expansion",
-          "Tibet Party Secretary from October 2021 to September 2026",
-          "Overseeing forced labor transfer programs",
-          "Expanding surveillance infrastructure"
-        ]
+          "Xinjiang security chief, February 2019 to September 2020",
+          "Party Secretary of the Xinjiang Production and Construction Corps, April 2020 to October 2021. The EU says it systematically used Uyghurs as a forced workforce, in particular in cotton fields",
+          "Tibet Party Secretary, October 2021 to September 2026"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -142,7 +146,7 @@
       "input": "Wang Mingshan - Xinjiang Public Security Director",
       "output": {
         "name": "Wang Mingshan",
-        "position": "Former Director of the Xinjiang Public Security Bureau",
+        "position": "Former Director of the Xinjiang Public Security Bureau and former Xinjiang security chief",
         "responsibility_area": "Xinjiang",
         "us_sanctions": "Yes - July 2020",
         "uk_sanctions": "Yes - March 2021",
@@ -150,9 +154,11 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "As the former Director of the Xinjiang Public Security Bureau, Wang Mingshan was responsible for the implementation of a large-scale surveillance, detention, and indoctrination program targeting Uyghurs and other Muslim minorities. He oversaw the use of the 'Integrated Joint Operations Platform,' a big data system used to track and detain individuals, leading to arbitrary detentions and other severe human rights abuses.",
-        "current_status": "Not confirmed",
+        "current_status": "Deputy to the National People's Congress; stopped being Xinjiang's security chief in February 2024",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
-        "chinese_name": "王明山"
+        "chinese_name": "王明山",
+        "birth_year": 1964,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -444,9 +450,11 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "As Director of the Xinjiang Public Security Bureau, Chen Mingguo is held responsible for serious human rights abuses, including arbitrary detentions and degrading treatment inflicted upon Uyghurs and people from other Muslim ethnic minorities in the Xinjiang Uyghur Autonomous Region.",
-        "current_status": "Unknown",
+        "current_status": "Deputy Party Secretary of Xinjiang since December 2024",
         "source_url": "https://home.treasury.gov/news/press-releases/jy0070",
-        "chinese_name": "陳明國"
+        "chinese_name": "陈明国",
+        "birth_year": 1966,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
