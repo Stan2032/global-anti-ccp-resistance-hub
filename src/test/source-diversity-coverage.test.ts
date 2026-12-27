@@ -104,7 +104,7 @@ describe('Source Diversity', () => {
   });
 
   describe('Timeline Events', () => {
-    const events = timelineData as TimelineEvent[];
+    const events = timelineData as unknown as TimelineEvent[];
 
     it('covers multiple event categories', () => {
       const categories = new Set(events.map(e => e.category));

@@ -96,7 +96,7 @@ const DATASETS: Dataset[] = [
     id: 'timeline_events',
     name: 'Timeline Events',
     files: ['timeline_events.json'],
-    note: 'Dead source links were replaced in December 2026, and the events that relied on them were corrected. A full check of every event is under way, oldest first.',
+    note: 'Every event was checked against its sources in December 2026. Unsupported claims were removed, and the Chinese sanctions on two Canadian groups were moved to their real date, December 2024.',
     records: () => dataApi.getTimelineEvents(),
   },
   {

@@ -358,7 +358,9 @@ and a UN statement on the 2001 fire had no source that opens. Philip Pan's Washi
 Ids 8-14 (2008-2014) checked the same day.
 Ids 15-21 (2015-2020) too; the
 Uyghur detention statistic now links to Zenz's paper instead of ASPI's homepage. Ids 22-35 (August 2020 to February 2026) as well.
-**Next:** ids 36-44, the last ones.
+Ids 36-44 (March to December 2026) finish the set: all 43 events are checked and dated. China's sanctions on two Canadian groups
+were dated March 2026; they were announced on December 22, 2024, so the event moved.
+**Next:** re-run the link checker over the new citations, then go through the links it reports as unknown (P11).
 
 ## P11 — Citations that lead nowhere
 

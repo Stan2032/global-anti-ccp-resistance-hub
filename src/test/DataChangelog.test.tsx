@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { render, screen, fireEvent, within } from '@testing-library/react';
 import React from 'react';
 import DataChangelog from '../components/DataChangelog';
@@ -184,13 +184,18 @@ describe('DataChangelog', () => {
   });
 
   it('says so when some records carry no check date', () => {
-    render(<DataChangelog />);
-    const events = dataset('Timeline Events');
     const all = dataApi.getTimelineEvents();
-    const dated = all.filter((e) => e.last_verified).length;
-    expect(dated).toBeLessThan(all.length);
-    expect(events.textContent).toContain(`${dated} of ${all.length} records have a check date`);
-    expect(within(events).getByText('Check dates missing')).toBeTruthy();
+    const spy = vi
+      .spyOn(dataApi, 'getTimelineEvents')
+      .mockReturnValue(all.map((e, i) => (i === 0 ? { ...e, last_verified: undefined } : e)));
+    try {
+      render(<DataChangelog />);
+      const events = dataset('Timeline Events');
+      expect(events.textContent).toContain(`${all.length - 1} of ${all.length} records have a check date`);
+      expect(within(events).getByText('Check dates missing')).toBeTruthy();
+    } finally {
+      spy.mockRestore();
+    }
   });
 
   // ── No Hashtags ────────────────────────────────────────
