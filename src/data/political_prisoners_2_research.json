@@ -854,6 +854,67 @@
         ]
       },
       "error": ""
+    },
+    {
+      "input": "Huang Yizi - Wenzhou pastor, 6.5 years for giving away audio Bibles",
+      "output": {
+        "prisoner_name": "Huang Yizi",
+        "status": "DETAINED",
+        "location": "Pingyang County Detention Center, Wenzhou, Zhejiang, China",
+        "sentence": "6 years and 6 months for \"illegal business operations\" (sentenced December 8, 2026, Pingyang County People's Court). Held since June 26, 2025. Has appealed.",
+        "latest_news": "Pastor of Fengwo Church, convicted of giving church members audio players loaded with the Bible and recorded sermons. The family says Pastor Huang paid for the players and made no profit. The verdict was given by video link: relatives say the pastor refused to take part and was held down in a chair at the detention center. Jailed twice about a decade ago for opposing the removal of crosses from churches.",
+        "health_status": "Not reported. The family says requests for a Bible have been refused.",
+        "international_response": "ChinaAid's founder called the sentence part of this year's \"Christmas trials\" of Christians in China.",
+        "source_url": "https://www.rfa.org/mandarin/shehui/2026/12/21/china-wenzhou-fengwo-church-pastor-huang-yizi-sentencing-crime-of-illegal-business-operations/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.churchinchains.ie/news-by-country/east-asia/china/china-pastor-huang-yizi-sentenced-to-over-six-years-in-prison/",
+          "https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/25/china-christian-pastor-yizihuang-daughter-krystal-ask-for-prayer/"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Zhou Zixun - Beijing pastor held after raid on church anniversary",
+      "output": {
+        "prisoner_name": "Zhou Zixun",
+        "status": "DETAINED",
+        "location": "Shijingshan District Detention Center, Beijing, China",
+        "sentence": "Not tried yet. Detained September 4, 2026 and formally arrested October 23 on suspicion of \"fraud\".",
+        "latest_news": "Founding pastor of Beijing Jiaquan Church; legal name Cui Xianfeng. More than 100 police surrounded about 50 church members on September 4, 2026 as they prepared for the church's 20th anniversary. Seven church workers were held in the same case and released on bail on October 23. Zhou's wife, a South Korean, says police treat members' voluntary donations as fraud.",
+        "health_status": "In late October 2026, Zhou told a lawyer that his health was all right.",
+        "international_response": "ChinaAid called the case religious persecution.",
+        "source_url": "https://www.rfa.org/mandarin/shehui/2026/10/29/china-family-gathering-religion-jiaquan-church-zhou-zixun/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://duihua.org/prisoner-updates-9/",
+          "https://msguancha.com/a/a/zjzykz/2026/1029/25970.html",
+          "https://bitterwinter.org/police-raid-on-beijing-jiaquan-church-new-testimonies-reveal-the-scale-of-the-operation/"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Wu Huaiyun - online writer, jailed twice over posts",
+      "output": {
+        "prisoner_name": "Wu Huaiyun",
+        "status": "DETAINED",
+        "location": "Anhui Women's Prison, China",
+        "sentence": "4 years. The charge and the date of the sentence are not known. Detained again in May 2025, four months after finishing an earlier term of 3 years and 10 months for \"picking quarrels and provoking trouble\" over posts on Twitter.",
+        "latest_news": "A writer from Huoshan County, Anhui, known online as \"Xinyue Baiyun\". Moved to Anhui Women's Prison in September 2026. After her release in January 2025, police kept visiting her home to question her about her internet use.",
+        "health_status": "Rights Defense Network says she was beaten and forced to take medication during her first term.",
+        "international_response": "Dui Hua has reported on her case.",
+        "source_url": "https://duihua.org/prisoner-updates-9/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.chinahrc.org/content/43795/",
+          "https://www.chinahrc.org/content/43166/"
+        ]
+      },
+      "error": ""
     }
   ]
 }

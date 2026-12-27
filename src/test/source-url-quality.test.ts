@@ -116,6 +116,9 @@ describe('Political Prisoners source URL quality', () => {
   it('no two prisoners share the exact same source URL (unless co-defendants)', () => {
     // Co-defendants in the same trial may legitimately share a source URL
     const KNOWN_CO_DEFENDANT_URLS = new Set([
+      // Dui Hua's update #9 reports Chen Yunfei and Wu Huaiyun in separate
+      // sections. It is the one trusted source for both 2026 cases.
+      'https://duihua.org/prisoner-updates-9/',
       // HK Alliance subversion trial: Chow Hang-tung, Lee Cheuk-yan, Albert Ho.
       // All three were convicted 2026-08-21 and sentenced 2026-09-11 in the
       // same case, so they legitimately cite the same Amnesty report.

@@ -56,7 +56,7 @@ const Dashboard = () => {
     },
     {
       title: 'Political Prisoners',
-      value: stats?.politicalPrisoners || 74,
+      value: stats?.politicalPrisoners || 77,
       icon: AlertTriangle,
       color: 'orange',
       change: 'Documented cases',

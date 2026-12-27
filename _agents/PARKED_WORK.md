@@ -307,7 +307,8 @@ for offerings to the Dalai Lama (TCHRD, reported April 2026, second source neede
 keep the status DISAPPEARED until a place of detention is known. The pastor's liver cancer is unverified, and only Church in
 Chains reports the November 2026 visit (normal health): re-check both. Not to be confused with foreign minister Wang Yi.
 Zou Wei, Li Yingqiang, Dai Zhichao and Chen Yunfei were added the same day. Sources differ on whether the Early Rain case
-is with prosecutors or back with police. Candidates: Jia Xuewei, Wu Huaiyun (Dui Hua updates 9), Pastor Zhou Zixun (Jiaquan Church).
+is with prosecutors or back with police. Huang Yizi, Zhou Zixun and Wu Huaiyun followed. Watch: Huang's appeal. ChinaAid's December count of eight still held at
+Jiaquan Church conflicts with RFA (seven bailed October 23). Candidate: Jia Xuewei.
 
 ## P11 — Citations that lead nowhere
 
