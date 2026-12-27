@@ -37,7 +37,7 @@ const PROFILE = {
   birthDate: 'September 2, 1983',
   nationality: 'Chinese',
   status: 'IMPRISONED',
-  currentLocation: 'Pudong Detention Centre, Shanghai (RSF, August 2026)',
+  currentLocation: "Shanghai Women's Prison, Ward 5 (support group, August 2026)",
   sentence: '4 years (first, Dec 2020) + 4 years (second, Sep 2025) for "picking quarrels and provoking trouble". Due for release August 27, 2028',
   occupation: 'Citizen Journalist, Former Lawyer',
 };
@@ -151,10 +151,10 @@ const TIMELINE = [
   {
     date: '2026-08',
     year: '2026',
-    title: 'Reported moved to Pudong Detention Centre',
-    detail: 'RSF reported that she had been moved to Zone 5 of Shanghai\'s Pudong Detention Centre, with no update on her health. She had been in Shanghai Women\'s Prison as of March, according to the US Congressional-Executive Commission on China.',
+    title: 'Reported held in Ward 5 of Shanghai Women\'s Prison',
+    detail: 'Her support group said she was being held in Ward 5 of Shanghai Women\'s Prison. The US Congressional-Executive Commission on China also places her in that prison, as of March. RSF named Zone 5 of Pudong Detention Centre instead, which Chinese rights groups say is where she was held before the prison. No update on her health was given.',
     category: 'persecution',
-    sourceUrl: 'https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang',
+    sourceUrl: 'https://www.chinahrc.org/content/43081/',
   },
 ];
 
@@ -243,6 +243,7 @@ const SOURCES = [
   { name: 'RSF (Reporters Without Borders)', url: 'https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang', tier: 1 },
   { name: 'US Congressional-Executive Commission on China (December 2026)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
   { name: 'Court judgment, September 2025 (Chinese, published by Weiquanwang)', url: 'https://wqw2010.blogspot.com/2025/12/blog-post_3.html', tier: 2 },
+  { name: 'Weiquanwang report on where she is held (Chinese, August 2026)', url: 'https://www.chinahrc.org/content/43081/', tier: 2 },
   { name: 'Radio Free Asia (end of first sentence, May 2024)', url: 'https://rfa.org/english/news/china/zhang-zhan-released-covid-05132024145307.html', tier: 1 },
 ];
 

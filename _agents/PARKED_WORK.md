@@ -281,6 +281,12 @@ long tail.
 - The IPAC list was years old. It now shows co-chairs of 11 parliaments from ipac.global/the-alliance.
 - Organisation founding years, headquarters and donation ratings were not re-checked.
 
+**2026-12-27: Chinese-language check, Zhang Zhan, Gao Zhisheng, Chang Weiping, Pu Zhiqiang.** Zhang Zhan is in
+Ward 5 of Shanghai Women's Prison, not Pudong Detention Centre (support group via Weiquanwang, Tenchu database, CECC;
+RSF's August wording looks like a mix-up). Nothing newer found for Gao or Pu. Chang's exit ban was still in force in
+January 2025. Reported by one database only, so not added: Liu Xiaobo Human Rights Prize for Zhang Zhan, July 2026.
+Left to search: Chen Mei, Cai Wei, the Tibetans and Uyghurs.
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical

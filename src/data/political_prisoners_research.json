@@ -53,19 +53,21 @@
       "output": {
         "prisoner_name": "Zhang Zhan",
         "status": "DETAINED",
-        "location": "Pudong Detention Centre, Shanghai (RSF, August 2026)",
+        "location": "Shanghai Women's Prison, Ward 5 (support group, August 2026)",
         "sentence": "4 years (first, Dec 2020) + 4 years (second, Sep 2025) for picking quarrels and provoking trouble. The second sentence runs to August 27, 2028.",
-        "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled her among 12 political prisoners. It places her in Shanghai Women's Prison as of March 2026; RSF reported on August 28, 2026 that she had been moved to Zone 5 of Shanghai's Pudong Detention Centre, with no update on her health. Her second conviction was for posts on X and YouTube between June and August 2024, not her Wuhan reporting. Authorities have persistently refused her a lawyer of her choice.",
+        "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled her among 12 political prisoners. It places her in Shanghai Women's Prison as of March 2026, and her support group said in August that she was in Ward 5 there. RSF named Zone 5 of Pudong Detention Centre instead, which Chinese rights groups say is where she was held before the prison. No update on her health was given. A lawyer who asked to see her at the prison in March was refused. Her second conviction was for posts on X and YouTube between June and August 2024, not her Wuhan reporting. Authorities have persistently refused her a lawyer of her choice.",
         "health_status": "Life threatening, per an Amnesty International urgent action (May 15, 2026, ASA 17/1006/2026): serious gastric illness, significant weight loss, extremely weak. Reportedly on hunger strike against her arbitrary detention since January 2025, when RSF reports she was force-fed and developed stomach complications. Earlier hunger strikes in August 2021 (11-day hospitalisation) and September 2023. In 2021 she weighed barely 40 kg at 1.77 m and could not move unassisted. Forced-feeding tube observed during a family visit in October 2024. Amnesty says that pending release she must have access to adequate healthcare.",
         "international_response": "OHCHR called second sentencing 'deeply disturbing'. Amnesty International, CPJ, RSF, EU, US all condemned.",
         "source_url": "https://www.amnesty.org/en/documents/asa17/1006/2026/en/",
         "additional_sources": [
           "https://rsf.org/en/two-years-after-her-second-arrest-rsf-outlines-years-long-repression-chinese-journalism-icon-zhang",
           "https://www.amnesty.org/en/latest/news/2025/09/china-journalist-zhang-zhan-sentenced-to-prison-again-on-baseless-charges/",
-          "https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/"
+          "https://cpj.org/2025/09/cpj-urges-china-to-release-journalist-zhang-zhan-as-she-faces-second-trial/",
+          "https://www.chinahrc.org/content/43081/",
+          "https://wqw2010.blogspot.com/2026/04/4.html"
         ],
         "confidence": "HIGH",
-        "last_verified": "2026-12-24"
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -531,15 +533,16 @@
         "status": "RELEASED",
         "location": "Haikou, Hainan, China",
         "sentence": "3.5 years for subversion of state power (sentenced June 8, 2023, Feng County, Shaanxi). Held from October 22, 2020, after releasing a video about being tortured in detention that January. Released July 8, 2024.",
-        "latest_news": "Released on July 8, 2024 and taken by police to Haikou, where Chang is registered but has no home or relatives. Officials banned Chang from leaving China for two years. That period should have ended in July 2026, but a search in December 2026 found no report on whether it did.",
+        "latest_news": "Released on July 8, 2024 and taken by police to Haikou, where Chang is registered but has no home or relatives. Officials banned Chang from leaving China for two years. Chen Zijuan said in January 2025 that the ban was still in force and that Chang's health had improved. The two years should have ended in July 2026, but a search in December 2026 found no report on whether the ban was lifted.",
         "health_status": "Reported being tortured in January 2020. In July 2024, Chen Zijuan, Chang's wife, said Chang looked much thinner and older but was in fair spirits.",
         "international_response": "After the release, Amnesty International warned that Chang might not be allowed to live freely. Chen Zijuan and their son have lived in the United States since 2022.",
         "source_url": "https://www.rfa.org/english/news/china/human-rights-lawyer-chang-weiping-07092024135023.html",
         "confidence": "HIGH",
-        "last_verified": "2026-12-25",
+        "last_verified": "2026-12-27",
         "additional_sources": [
           "https://www.frontlinedefenders.org/en/case/human-rights-lawyer-chang-weiping-sentenced-three-and-half-years-prison",
           "https://www.cna.com.tw/news/acn/202407140184.aspx",
+          "https://www.rfa.org/mandarin/zhengzhi/renquan/2025/01/28/china-human-rights-lawyers-chinese-new-year/",
           "https://www.cna.com.tw/news/acn/202407100274.aspx",
           "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/chang-weiping"
         ]
