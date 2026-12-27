@@ -685,6 +685,26 @@
         ]
       },
       "error": ""
+    },
+    {
+      "input": "Kalsang Tsultrim - Tibetan monk and teacher, died in police custody 2026",
+      "output": {
+        "prisoner_name": "Kalsang Tsultrim",
+        "status": "DECEASED",
+        "location": "Sangchu (Xiahe) County, Gannan, Gansu (eastern Tibet)",
+        "sentence": "No charge or sentence announced. A monk in his sixties, also spelled Kelsang Tsultrim, and a senior teacher at Amchok monastery. Disappeared in October 2026 while travelling alone to Xining after a family pilgrimage to Labrang monastery.",
+        "latest_news": "Around November 15, 2026, police brought the family what they said were the monk's ashes. They did not say when, where or how the monk died, and warned relatives not to talk about it. Local Tibetans suspect the detention was linked to a religious offering sent abroad after a relative's death.",
+        "health_status": "Died in police custody; no cause has been given. The Tibetan Centre for Human Rights and Democracy says severe beatings allegedly caused the death. Radio Free Asia could not independently establish the cause.",
+        "international_response": "The Tibetan Centre for Human Rights and Democracy called on China on December 17, 2026 to disclose the circumstances of the detention, death and cremation.",
+        "source_url": "https://www.rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://tchrd.org/2026/12/17/china-must-disclose-circumstances-of-tibetan-monks-death-in-custody/",
+          "https://phayul.com/2026/12/senior-tibetan-monk-kalsang-tsultrim-dies-in-chinese-custody/"
+        ]
+      },
+      "error": ""
     }
   ]
 }

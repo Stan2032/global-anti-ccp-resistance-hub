@@ -298,6 +298,11 @@ and a claim that BGI data could be used for bioweapons. ZTE is not on the Entity
 Still unsourced on that page: the infrastructure table, app user numbers, headline counts, the Japan row and Canada's
 TikTok device ban. Watch: DJI v FCC (Ninth Circuit, February 2027) and the EU high-risk supplier proposal.
 
+**2026-12-27: Kalsang Tsultrim added** (Tibetan monk, died in police custody, ashes returned about November 15, 2026; RFA,
+TCHRD, Phayul/Tibet Watch). The cause is not established: keep the beating claim attributed. Also seen: lawyer Zhou
+Shifeng held about 27 hours and freed December 24, 2026 (RFA only, one source, not added); Dhargye, 64, seven years
+for offerings to the Dalai Lama (TCHRD, reported April 2026, second source needed).
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical
