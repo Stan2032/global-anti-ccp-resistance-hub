@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
+import { labelOfficialSource } from '../utils/officialSource';
 
 const DATA_DIR = resolve(__dirname, '../data');
 const filePath = resolve(DATA_DIR, 'sanctioned_officials_research.json');
@@ -130,5 +131,18 @@ describe('sanctioned_officials_research.json specifics', () => {
         expect(action.action.length).toBeGreaterThan(0);
       }
     }
+  });
+
+  it('names the publisher of every source link', () => {
+    for (const { output } of data.results) {
+      expect(labelOfficialSource(output.source_url), output.source_url).not.toBeNull();
+    }
+  });
+
+  it('labels news and NGO links as such, not as government sources', () => {
+    expect(labelOfficialSource('https://www.hrw.org/news/x')?.type).toBe('NGO Report');
+    expect(labelOfficialSource('https://www.rfa.org/mandarin/x')?.type).toBe('News Report');
+    expect(labelOfficialSource('https://home.treasury.gov/news/x')?.type).toBe('Government');
+    expect(labelOfficialSource('https://nottreasury.gov/')).toBeNull();
   });
 });

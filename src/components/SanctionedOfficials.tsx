@@ -8,6 +8,7 @@
 import { useState, useMemo } from 'react';
 import { ExternalLink, Target, Megaphone } from 'lucide-react';
 import { SourcesList } from './ui/SourceAttribution';
+import { labelOfficialSource } from '../utils/officialSource';
 import researchData from '../data/sanctioned_officials_research.json';
 
 interface SanctionDates {
@@ -134,26 +135,6 @@ function parseSanctionValue(value: unknown): string | null {
   return match ? match[1].trim() : 'Yes';
 }
 
-function inferSourceType(url: string | null): string {
-  if (!url) return 'Government';
-  try {
-    const hostname = new URL(url).hostname;
-    if (hostname.endsWith('.treasury.gov') || hostname === 'home.treasury.gov'
-      || hostname.endsWith('.gov.uk') || hostname.endsWith('.europa.eu')
-      || hostname.endsWith('.federalregister.gov'))
-      return 'Government';
-    if (hostname === 'www.opensanctions.org' || hostname === 'opensanctions.org'
-      || hostname === 'safeguarddefenders.com' || hostname === 'www.safeguarddefenders.com'
-      || hostname === 'savetibet.org' || hostname === 'www.hrw.org')
-      return 'NGO Report';
-    if (hostname === 'bitterwinter.org' || hostname === 'www.bitterwinter.org')
-      return 'News Report';
-  } catch {
-    // Invalid URL — fall through to default
-  }
-  return 'Government';
-}
-
 function transformResearchEntry(entry: ResearchEntry): Official {
   const { output } = entry;
   const sanctionedBy: string[] = [];
@@ -221,12 +202,13 @@ const SanctionedOfficials = () => {
       .reduce<SourceEntry[]>((acc, o) => {
         if (!seen.has(o.sourceUrl)) {
           seen.add(o.sourceUrl);
+          const label = o.sourceUrl ? labelOfficialSource(o.sourceUrl) : null;
           acc.push({
-            name: `${o.name} — Sanctions Record`,
+            name: `${o.name} — ${label?.name ?? 'Source'}`,
             url: o.sourceUrl,
-            type: inferSourceType(o.sourceUrl),
+            type: label?.type ?? 'Source',
             verified: true,
-            description: `Source documentation for sanctions and human rights record of ${o.name}.`,
+            description: `Source for the record on ${o.name}.`,
           });
         }
         return acc;

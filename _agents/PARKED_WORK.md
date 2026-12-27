@@ -322,8 +322,13 @@ Zhu's 2021 exit rests on Wikipedia alone. Removed as unsourced: "thousands" of d
 Files", "Expanded camp system", Tibet training camps. 
 **Hong Kong officials (2026-12-27):** Carrie Lam, John Lee, Teresa Cheng, Chris Tang and Xia Baolong checked. Tang's post is
 in the government directory (tel.directory.gov.hk, updated daily). Xia's latest readable report in office is RTHK, June
-2026. John Lee has not said whether a second term is wanted; the vote is due in spring 2027. **Next:** Pema Thinley, Wang
-Yi, Zhao Kezhi and Guo Shengkun, then the 12 officials last checked in February.
+2026. John Lee has not said whether a second term is wanted; the vote is due in spring 2027. 
+**Last four undated officials (2026-12-27):** Wang Yi, Zhao Kezhi, Guo Shengkun and Pema Thinley checked, so every
+official now has a check date. Zhao's and Guo's retirement and Pema Thinley's 2023 exit still rest on Wikipedia. China
+Daily named Pema Thinley as president of the China Society for Human Rights Studies in late 2025; not used. Removed from
+Zhao as unsourced: DNA database, Fox Hunt, secret detention; from Wang Yi: "threatened" the UK and Philippines. Source
+labels on both officials pages now come from `src/utils/officialSource.ts`: add a new publisher there. **Next:** the 12
+officials last checked in February, then the detention facilities.
 
 ## P11 — Citations that lead nowhere
 
@@ -385,7 +390,7 @@ Chinese-language reports: Du Bin's August sentence was missed in October.
 status was out of date (Raymond Siu, Erick Tsang, Luo Huining, Liu Jianchao, Pema
 Thinley and others). `Not confirmed` means no readable source for the current
 post. Not re-checked against a current source: Paul Lam, Sonny Au,
-Dong Jingwei, Wang Yi. Three posts rest on Wikipedia alone:
+Dong Jingwei. Three posts rest on Wikipedia alone:
 Zhao Kezhi, Guo Shengkun and Pema Thinley's dates.
 
 **Research papers (2026-12-26):** the citation counts had no source and are

@@ -400,9 +400,10 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Sanctioned by the US with the other 13 NPC vice-chairpersons over the Hong Kong National Security Law, which the NPC Standing Committee adopted. Also known as Padma Choling. Earlier he was Chairman of the Tibet Autonomous Region government (2010-2013).",
-        "current_status": "Retired",
+        "current_status": "Left the National People's Congress leadership in March 2023",
         "source_url": "https://ofac.treasury.gov/recent-actions/20201207",
-        "chinese_name": "白玛赤林"
+        "chinese_name": "白玛赤林",
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -491,36 +492,39 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As Foreign Minister, Wang Yi is the international face of the CCP and is responsible for defending and implementing its policies, including those related to human rights abuses in Xinjiang, Hong Kong, and Tibet. He has been a vocal critic of other countries for raising human rights concerns and has actively worked to counter international pressure on China.",
-        "current_status": "Active in Beijing",
-        "source_url": "https://www.gov.uk/government/news/uk-holds-china-state-affiliated-organisations-and-individuals-responsible-for-malicious-cyber-activity",
+        "key_abuses": "As Foreign Minister, Wang Yi defends the CCP's policies abroad. In February 2021 Wang told the UN Human Rights Council that there had never been genocide, forced labor or religious oppression in Xinjiang.",
+        "current_status": "In office; foreign minister again since July 2023",
+        "source_url": "https://www.rfa.org/mandarin/yataibaodao/junshiwaijiao/rc-02222021141222.html",
         "chinese_name": "王毅",
         "birth_year": 1953,
         "in_power_since": 2013,
         "key_actions": [
           {
-            "year": 2019,
-            "action": "Defended Xinjiang policies internationally"
+            "year": 2013,
+            "action": "Became Foreign Minister"
           },
           {
-            "year": 2020,
-            "action": "Threatened UK over Hong Kong"
+            "year": 2021,
+            "action": "Told the UN there had never been genocide, forced labor or religious oppression in Xinjiang"
+          },
+          {
+            "year": 2021,
+            "action": "Called reports of genocide \"downright lies\""
           },
           {
             "year": 2022,
-            "action": "Reappointed Foreign Minister"
+            "action": "Joined the Political Bureau and handed the ministry to Qin Gang"
           },
           {
             "year": 2023,
-            "action": "Threatened Philippines over South China Sea"
+            "action": "Became Foreign Minister again after Qin Gang's removal"
           }
         ],
         "detailed_responsibilities": [
-          "Chief diplomat defending CCP human rights record",
-          "Promotes \"wolf warrior\" diplomacy",
-          "Denies genocide and repression allegations",
-          "Threatens countries over Taiwan, Tibet, Xinjiang"
-        ]
+          "China's top diplomat, for both the Party and the government",
+          "Denies the abuses in Xinjiang at the UN and in public"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -535,36 +539,39 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As Minister of Public Security, Zhao Kezhi was responsible for the mass internment and surveillance of Uyghurs in Xinjiang, including the 'strike hard' campaign and the creation of a DNA database. He was also involved in the suppression of protests in Hong Kong and oversaw the 'Residential Surveillance at a Designated Location' (RSDL) system, a form of secret detention that has been described as amounting to torture.",
-        "current_status": "Retired",
-        "source_url": "https://safeguarddefenders.com/en/blog/eu-parliament-calls-sanctions-chief-chinese-police-and-others",
+        "key_abuses": "Minister of Public Security from 2017 to 2022. In a leaked 2018 speech, Zhao cited orders from Xi Jinping to increase the capacity of detention facilities in Xinjiang. In June 2022 the European Parliament called for sanctions on Zhao over abuses there.",
+        "current_status": "Retired; left the government in March 2023",
+        "source_url": "https://www.aljazeera.com/news/2022/5/24/xinjiang-leak-sheds-new-light-on-chinas-uighur-camps",
         "chinese_name": "赵克志",
         "birth_year": 1953,
         "in_power_since": 2017,
         "key_actions": [
           {
             "year": 2017,
-            "action": "Appointed Minister of Public Security"
+            "action": "Became Minister of Public Security"
           },
           {
             "year": 2018,
-            "action": "Expanded overseas police operations"
+            "action": "Cited Xi Jinping's orders to expand detention capacity, in a speech leaked in the Xinjiang Police Files"
           },
           {
             "year": 2019,
-            "action": "Directed response to Hong Kong protests"
+            "action": "Offered Hong Kong's police chief closer cooperation during the protests"
           },
           {
             "year": 2022,
-            "action": "Retired from position"
+            "action": "European Parliament called for sanctions"
+          },
+          {
+            "year": 2022,
+            "action": "Replaced as minister"
           }
         ],
         "detailed_responsibilities": [
-          "Oversaw national police and security apparatus",
-          "Responsible for transnational repression operations",
-          "Directed Fox Hunt and Sky Net operations",
-          "Oversaw expansion of surveillance technology"
-        ]
+          "Ran China's national police, 2017 to 2022",
+          "Passed on Xi Jinping's orders on detention in Xinjiang"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -579,9 +586,13 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As Secretary of the Central Political and Legal Affairs Commission, Guo Shengkun oversaw the Chinese Communist Party's security and legal apparatus. The European Parliament has called for sanctions against him for his role in the systematic human rights violations in the Xinjiang Uyghur Autonomous Region.",
-        "current_status": "Retired",
-        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52022IP0237"
+        "key_abuses": "As Secretary of the Central Political and Legal Affairs Commission, Guo Shengkun oversaw the CCP's police, courts and prosecutors. In June 2022 the European Parliament called for sanctions on Guo over human rights abuses in Xinjiang.",
+        "current_status": "Retired; replaced in October 2022",
+        "source_url": "https://www.ipac.global/news/european-parliament-calls-for-new-sanctions-on-chinese-officials-responsible-for-xinjiang-atrocities",
+        "chinese_name": "郭声琨",
+        "birth_year": 1954,
+        "in_power_since": 2017,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },

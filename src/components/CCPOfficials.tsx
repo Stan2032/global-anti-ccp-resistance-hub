@@ -7,6 +7,7 @@
 import React, { useState } from 'react';
 import { SourcesList } from './ui/SourceAttribution';
 import { User, Search, AlertTriangle, Shield, Calendar, Scale, Globe, ChevronDown } from 'lucide-react';
+import { labelOfficialSource } from '../utils/officialSource';
 import sanctionedOfficialsData from '../data/sanctioned_officials_research.json';
 
 interface KeyAction {
@@ -109,23 +110,6 @@ const getOfficialCategory = (responsibilityArea: string): string => {
   return categoryMap[responsibilityArea] || 'Security';
 };
 
-// Helper function to get source name based on sanctions
-const getSourceName = (sanctionedBy: string[]): string => {
-  const sourceMap: Record<string, string> = {
-    'USA': 'US Treasury OFAC',
-    'UK': 'UK Foreign Office',
-    'EU': 'EU Sanctions',
-    'Canada': 'Canada Global Affairs'
-  };
-  
-  for (const country of ['USA', 'UK', 'EU', 'Canada']) {
-    if (sanctionedBy.includes(country)) {
-      return sourceMap[country];
-    }
-  }
-  return 'Official Sanctions List';
-};
-
 // Helper function to extract year from sanction data
 const extractSanctionYear = (official: ResearchOutput): string | undefined => {
   const sanctionFields = [
@@ -151,6 +135,7 @@ const officials = (sanctionedOfficialsData?.results || []).map((result): CCPOffi
   const official = result?.output as ResearchOutput | undefined;
   if (!official) return null;
   const sanctionedBy = mapSanctionData(official);
+  const source = official.source_url ? labelOfficialSource(official.source_url) : null;
   
   return {
     id: official.name.toLowerCase().replace(/\s+/g, '-'),
@@ -168,9 +153,9 @@ const officials = (sanctionedOfficialsData?.results || []).map((result): CCPOffi
     responsibility: official.detailed_responsibilities || (official.key_abuses ? [official.key_abuses] : []),
     keyActions: official.key_actions || [],
     sources: official.source_url ? [{
-      name: getSourceName(sanctionedBy),
+      name: source?.name ?? 'Source',
       url: official.source_url,
-      type: 'Government',
+      type: source?.type ?? 'Source',
       verified: true,
       date: extractSanctionYear(official)
     }] : [],
