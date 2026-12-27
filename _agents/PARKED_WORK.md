@@ -310,6 +310,11 @@ Zou Wei, Li Yingqiang, Dai Zhichao and Chen Yunfei were added the same day. Sour
 is with prosecutors or back with police. Huang Yizi, Zhou Zixun and Wu Huaiyun followed. Watch: Huang's appeal. ChinaAid's December count of eight still held at
 Jiaquan Church conflicts with RFA (seven bailed October 23). Candidate: Jia Xuewei.
 
+**Data changelog (2026-12-27):** `DataChangelog.tsx` had typed-in dates (2026-03-11), record counts and claims. It now
+reads check dates from the records and judges each dataset by its oldest one. That shows what is left: 13 of 37
+sanctioned officials have no check date and 12 more were last checked in February; 5 of 30 forced labour companies
+(Samsung Electronics Co., Ltd., Dell Technologies Inc., HP Inc., Huawei Technologies Co., Ltd., Xiaomi Corp.) have none; no detention facility or timeline event has one. **Next:** the sanctioned officials without a date, then the detention facilities.
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical

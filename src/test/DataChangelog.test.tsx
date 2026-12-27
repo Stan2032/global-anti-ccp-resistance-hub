@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent, within } from '@testing-library/react';
 import React from 'react';
 import DataChangelog from '../components/DataChangelog';
+import { dataApi } from '../services/dataApi';
 
 // Each dataset is a native <details> whose summary carries its name.
 const dataset = (name: string) => {
@@ -67,9 +68,9 @@ describe('DataChangelog', () => {
 
   it('shows verification freshness labels', () => {
     render(<DataChangelog />);
-    // Should have freshness labels like "Verified recently", "Verified this week", etc.
-    const labels = screen.getAllByText(/Verified|Needs re-verification/);
-    expect(labels.length).toBeGreaterThanOrEqual(1);
+    // One label per dataset
+    const labels = screen.getAllByText(/^(Checked within \d+ days|Needs a new check|Check dates missing)$/);
+    expect(labels).toHaveLength(8);
   });
 
   // ── Native disclosure ──────────────────────────────────
@@ -79,13 +80,14 @@ describe('DataChangelog', () => {
     expect(container.querySelectorAll('[aria-expanded]')).toHaveLength(0);
     const prisoners = within(dataset('Political Prisoners'));
     expect(dataset('Political Prisoners').open).toBe(false);
-    expect(prisoners.getByText(/Last verified:/)).toBeTruthy();
+    expect(prisoners.getByText(/Every record checked since:/)).toBeTruthy();
     expect(prisoners.getByText('political_prisoners_research.json')).toBeTruthy();
+    expect(prisoners.getByText('political_prisoners_2_research.json')).toBeTruthy();
   });
 
   it('shows the verification note without a click', () => {
     render(<DataChangelog />);
-    expect(within(dataset('Political Prisoners')).getByText(/64 records verified/)).toBeTruthy();
+    expect(within(dataset('Political Prisoners')).getByText(/checked against its sources/)).toBeTruthy();
   });
 
   it('shows how many days ago each dataset was verified', () => {
@@ -173,13 +175,20 @@ describe('DataChangelog', () => {
 
   // ── Data Integrity ─────────────────────────────────────
 
-  it('all dataset verification dates are valid ISO dates', () => {
+  it('takes its check dates from the records', () => {
     render(<DataChangelog />);
-    for (const name of ['Political Prisoners', 'Sanctions Tracker', 'Sanctioned Officials', 'Timeline Events', 'Forced Labor Companies', 'Detention Facilities', 'Emergency Alerts', 'Live Statistics']) {
-      const dates = within(dataset(name)).getAllByText(/^\d{4}-\d{2}-\d{2}$/);
-      expect(dates.length).toBeGreaterThanOrEqual(1);
-      dates.forEach(d => expect(Number.isNaN(Date.parse(d.textContent!))).toBe(false));
-    }
+    const dates = dataApi.getPoliticalPrisoners().map((p) => p.last_verified as string).sort();
+    const prisoners = within(dataset('Political Prisoners'));
+    expect(prisoners.getByText(dates[0])).toBeTruthy();
+    expect(prisoners.getByText(dates.at(-1)!)).toBeTruthy();
+  });
+
+  it('says so when records carry no check date', () => {
+    render(<DataChangelog />);
+    const facilities = dataset('Detention Facilities');
+    const count = dataApi.getDetentionFacilities().length;
+    expect(facilities.textContent).toContain(`0 of ${count} records have a check date`);
+    expect(within(facilities).getByText('Check dates missing')).toBeTruthy();
   });
 
   // ── No Hashtags ────────────────────────────────────────

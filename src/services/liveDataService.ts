@@ -316,18 +316,22 @@ export async function fetchStatistics(): Promise<PlatformStatistics> {
     (r: PrisonerResearchRecord) => !r.error && r.output
   ).length;
   const orgCount = orgsData.results.length;
+  const newestCheck = prisonersData.results
+    .map((r: PrisonerResearchRecord) => r.output?.last_verified ?? '')
+    .sort()
+    .at(-1) ?? '';
 
   return {
     verifiedOrganizations: orgCount,
     detentionFacilities: 380,
     activeCampaigns: null,
     politicalPrisoners: prisonerCount,
-    lastUpdated: '2026-03-11',
+    lastUpdated: newestCheck,
     dataNote: 'Counts reflect entries documented in this platform\'s verified database, not global totals.',
     sources: {
       organizations: `human_rights_orgs_research.json — ${orgCount} verified human rights organizations`,
       facilities: 'ASPI Xinjiang Data Project (xjdp.aspi.org.au) — 380+ identified facilities',
-      prisoners: `political_prisoners_research.json — ${prisonerCount} verified individual cases (CECC, HRW, Amnesty)`,
+      prisoners: `political_prisoners_research.json and political_prisoners_2_research.json — ${prisonerCount} verified individual cases (CECC, HRW, Amnesty)`,
     },
   };
 }

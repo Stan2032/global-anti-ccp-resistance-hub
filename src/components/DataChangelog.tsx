@@ -19,6 +19,7 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import { dataApi, type RecentUpdate } from '../services/dataApi';
+import sanctionsTracker from '../data/sanctions_tracker.json';
 import { useClock } from '../utils/ssr';
 
 /**
@@ -36,7 +37,7 @@ type FreshnessStatus = 'fresh' | 'current' | 'aging' | 'stale';
 interface FreshnessResult {
   status: FreshnessStatus;
   label: string;
-  daysAgo: number;
+  daysAgo: number | null;
 }
 
 /** Fields used when rendering recent changelog entries. */
@@ -48,88 +49,111 @@ interface ChangelogUpdate extends RecentUpdate {
 }
 
 // ── Verification metadata per dataset ─────────────────────
-// These track when each dataset was last independently verified
-// against primary sources. Dates correspond to the _agents/DATA_VERIFICATION_LOG.md.
-const DATASET_VERIFICATION = [
+// Check dates are read from the records themselves, so they cannot drift from
+// the data. A dataset whose records carry no dates says so.
+type CheckDates = (string | undefined)[];
+
+const checkDates = (records: unknown[]): CheckDates =>
+  records.map((r) => {
+    const record = r as { last_verified?: string; lastVerified?: string };
+    return record.last_verified || record.lastVerified || undefined;
+  });
+
+interface Dataset {
+  id: string;
+  name: string;
+  files: string[];
+  note: string;
+  records: (now: Date) => unknown[];
+  /** Set when one date covers the whole file instead of one per record. */
+  checkedOn?: string;
+}
+
+const DATASETS: Dataset[] = [
   {
     id: 'political_prisoners',
     name: 'Political Prisoners',
-    file: 'political_prisoners_research.json',
-    lastVerified: '2026-03-11',
-    verificationNote: '64 records verified against BBC, Reuters, HRW, Amnesty. All last_verified fields updated.',
-    recordCount: () => dataApi.getPoliticalPrisoners().length,
+    files: ['political_prisoners_research.json', 'political_prisoners_2_research.json'],
+    note: 'Each record is checked against its sources and carries the date of its last check.',
+    records: () => dataApi.getPoliticalPrisoners(),
   },
   {
     id: 'sanctions',
     name: 'Sanctions Tracker',
-    file: 'sanctions_tracker.json',
-    lastVerified: '2026-03-11',
-    verificationNote: '46 entries verified against US Treasury OFAC, UK OFSI, EU Council (Regulation 2021/478), Canada SEMA. Corrected: Chen Quanguo removed from EU list (not in EU regulation).',
-    recordCount: () => dataApi.getSanctions().length,
+    files: ['sanctions_tracker.json'],
+    note: "Every entry was checked against the sanctioning governments' own published lists.",
+    records: () => dataApi.getSanctions(),
+    checkedOn: sanctionsTracker.metadata.last_verified,
   },
   {
     id: 'sanctioned_officials',
     name: 'Sanctioned Officials',
-    file: 'sanctioned_officials_research.json',
-    lastVerified: '2026-03-11',
-    verificationNote: 'All officials cross-checked with government sanctions databases.',
-    recordCount: () => dataApi.getSanctionedOfficials().length,
+    files: ['sanctioned_officials_research.json'],
+    note: 'Some records were re-checked in December 2026. The rest are waiting for a new check.',
+    records: () => dataApi.getSanctionedOfficials(),
   },
   {
     id: 'timeline_events',
     name: 'Timeline Events',
-    file: 'timeline_events.json',
-    lastVerified: '2026-03-11',
-    verificationNote: '34 events spanning 1989-2026. All dates verified with Tier 1-2 sources.',
-    recordCount: () => dataApi.getTimelineEvents().length,
+    files: ['timeline_events.json'],
+    note: 'Dead source links were replaced in December 2026, and the events that relied on them were corrected. Events do not carry check dates.',
+    records: () => dataApi.getTimelineEvents(),
   },
   {
     id: 'forced_labor',
     name: 'Forced Labor Companies',
-    file: 'forced_labor_companies_research.json',
-    lastVerified: '2026-03-11',
-    verificationNote: 'Companies verified against UFLPA Entity List and ASPI data.',
-    recordCount: () => dataApi.getForcedLaborCompanies().length,
+    files: ['forced_labor_companies_research.json'],
+    note: 'Most records were re-checked in December 2026. The rest are waiting for a new check.',
+    records: () => dataApi.getForcedLaborCompanies(),
   },
   {
     id: 'detention_facilities',
     name: 'Detention Facilities',
-    file: 'detention_facilities_research.json',
-    lastVerified: '2026-03-11',
-    verificationNote: 'Facilities verified via satellite imagery (ASPI) and survivor testimony.',
-    recordCount: () => dataApi.getDetentionFacilities().length,
+    files: ['detention_facilities_research.json'],
+    note: 'These records do not carry check dates and are waiting for a new check.',
+    records: () => dataApi.getDetentionFacilities(),
   },
   {
     id: 'emergency_alerts',
     name: 'Emergency Alerts',
-    file: 'emergency_alerts.json',
-    lastVerified: '2026-03-11',
-    verificationNote: 'Active alerts reviewed and expires/eventDate fields validated.',
-    recordCount: (now: Date) => dataApi.getActiveAlerts(now).length,
+    files: ['emergency_alerts.json'],
+    note: 'Counts current alerts only. Each carries the date of its last check.',
+    records: (now) => dataApi.getActiveAlerts(now),
   },
   {
     id: 'live_statistics',
     name: 'Live Statistics',
-    file: 'live_statistics.json',
-    lastVerified: '2026-03-11',
-    verificationNote: 'Statistics cross-referenced with primary research sources.',
-    recordCount: () => dataApi.getStatistics().length,
+    files: ['live_statistics.json'],
+    note: 'Each figure is checked against its source and carries the date of its last check.',
+    records: () => dataApi.getStatistics(),
   },
 ];
 
-/**
- * Compute freshness status for a verification date.
- * @param {string} dateStr — ISO date string (YYYY-MM-DD)
- * @returns {{ status: string, label: string, daysAgo: number }}
- */
-function getFreshness(dateStr: string, now: Date): FreshnessResult {
-  const verDate = new Date(dateStr);
-  const daysAgo = Math.floor((now.getTime() - verDate.getTime()) / (1000 * 60 * 60 * 24));
+/** Freshness of a dataset, judged by its oldest check. No date counts as stale. */
+function getFreshness(dateStr: string | null, now: Date): FreshnessResult {
+  if (!dateStr) return { status: 'stale', label: 'Check dates missing', daysAgo: null };
+  const daysAgo = Math.max(0, Math.floor((now.getTime() - new Date(dateStr).getTime()) / (1000 * 60 * 60 * 24)));
 
-  if (daysAgo <= 3) return { status: 'fresh', label: 'Verified recently', daysAgo };
-  if (daysAgo <= 7) return { status: 'current', label: 'Verified this week', daysAgo };
-  if (daysAgo <= 14) return { status: 'aging', label: 'Verified within 2 weeks', daysAgo };
-  return { status: 'stale', label: 'Needs re-verification', daysAgo };
+  if (daysAgo <= 30) return { status: 'fresh', label: 'Checked within 30 days', daysAgo };
+  if (daysAgo <= 90) return { status: 'current', label: 'Checked within 90 days', daysAgo };
+  if (daysAgo <= 180) return { status: 'aging', label: 'Checked within 180 days', daysAgo };
+  return { status: 'stale', label: 'Needs a new check', daysAgo };
+}
+
+/** Records, dates and freshness for one dataset. */
+function describe(dataset: Dataset, now: Date) {
+  const records = dataset.records(now);
+  const dates = dataset.checkedOn ? records.map(() => dataset.checkedOn) : checkDates(records);
+  const known = dates.filter((d): d is string => Boolean(d)).sort();
+  const oldest = known.length > 0 && known.length === dates.length ? known[0] : null;
+  return {
+    ...dataset,
+    count: records.length,
+    dated: known.length,
+    oldest,
+    newest: known.at(-1) ?? null,
+    freshness: getFreshness(oldest, now),
+  };
 }
 
 const STATUS_COLORS: Record<FreshnessStatus, { bg: string; border: string; text: string; icon: typeof CheckCircle }> = {
@@ -168,11 +192,7 @@ const DataChangelog = () => {
   const { now, live } = useClock();
 
   // Nothing here changes after the first render, so nothing needs memoising.
-  const datasets = DATASET_VERIFICATION.map((d) => ({
-    ...d,
-    records: d.recordCount(now),
-    freshness: getFreshness(d.lastVerified, now),
-  }));
+  const datasets = DATASETS.map((d) => describe(d, now));
 
   // Recent data-related updates: the newest five, then the rest folded away.
   const recentChanges = (dataApi.getRecentUpdates() as ChangelogUpdate[]).filter(
@@ -188,7 +208,7 @@ const DataChangelog = () => {
     current: datasets.filter((d) => d.freshness.status === 'current').length,
     aging: datasets.filter((d) => d.freshness.status === 'aging').length,
     stale: datasets.filter((d) => d.freshness.status === 'stale').length,
-    totalRecords: datasets.reduce((sum, d) => sum + d.records, 0),
+    totalRecords: datasets.reduce((sum, d) => sum + d.count, 0),
   };
 
 
@@ -243,7 +263,7 @@ const DataChangelog = () => {
                   <StatusIcon className={`w-4 h-4 ${style.text} flex-shrink-0`} />
                   <span className="block min-w-0">
                     <span className="text-white font-medium">{dataset.name}</span>
-                    <span className="text-slate-400 text-sm ml-2">({dataset.records} records)</span>
+                    <span className="text-slate-400 text-sm ml-2">({dataset.count} records)</span>
                   </span>
                 </span>
                 <span className="flex items-center gap-2 flex-shrink-0">
@@ -254,19 +274,38 @@ const DataChangelog = () => {
               <div className="px-3 pb-3 border-t border-[#1c2a35] pt-3 space-y-2">
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
                   <Calendar className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                  <span className="text-slate-400">Last verified:</span>
-                  <span className="text-white">{dataset.lastVerified}</span>
+                  {dataset.oldest ? (
+                    <>
+                      <span className="text-slate-400">Every record checked since:</span>
+                      <span className="text-white">{dataset.oldest}</span>
+                    </>
+                  ) : (
+                    <span className="text-slate-400">
+                      {dataset.dated} of {dataset.count} records have a check date
+                    </span>
+                  )}
                   {/* Only true on the day it is computed: wait for the reader's clock. */}
-                  {live && <span className="text-slate-400">({dataset.freshness.daysAgo} days ago)</span>}
+                  {live && dataset.freshness.daysAgo !== null && <span className="text-slate-400">({dataset.freshness.daysAgo} days ago)</span>}
                 </div>
+                {dataset.newest && dataset.newest !== dataset.oldest && (
+                  <div className="flex items-center gap-2 text-sm">
+                    <CheckCircle className="w-4 h-4 text-slate-400 flex-shrink-0" />
+                    <span className="text-slate-400">Newest check:</span>
+                    <span className="text-white">{dataset.newest}</span>
+                  </div>
+                )}
                 <div className="flex items-center gap-2 text-sm">
                   <Database className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                  <span className="text-slate-400">File:</span>
-                  <code className="min-w-0 text-[#22d3ee] text-xs bg-[#0a0e14] px-1.5 py-0.5 rounded break-all">{dataset.file}</code>
+                  <span className="text-slate-400">{dataset.files.length > 1 ? 'Files:' : 'File:'}</span>
+                  <span className="flex flex-wrap gap-1 min-w-0">
+                    {dataset.files.map((file) => (
+                      <code key={file} className="min-w-0 text-[#22d3ee] text-xs bg-[#0a0e14] px-1.5 py-0.5 rounded break-all">{file}</code>
+                    ))}
+                  </span>
                 </div>
                 <div className="flex items-start gap-2 text-sm">
                   <RefreshCw className="w-4 h-4 text-slate-400 flex-shrink-0 mt-0.5" />
-                  <span className="text-slate-300">{dataset.verificationNote}</span>
+                  <span className="text-slate-300">{dataset.note}</span>
                 </div>
               </div>
             </details>
