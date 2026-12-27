@@ -196,9 +196,6 @@ grown to a fifth of a file that every reader downloads.
   with Tong Ying-kit, Cheung Kim-hung and Wayland Chan. Move him to RELEASED
   once a source readable in full confirms it. The Tong Ying-kit legal case
   mentions these reports (25 December 2026); the Apple Daily one does not yet.
-- **Zhengis Reskhan (possible new record):** Kazakh writer in Xinjiang,
-  sentenced to seven and a half years, reported by HRW on 3 December 2026.
-  HRW could not verify it independently; needs a second Tier 1-2 source.
 - **`ChinaExitBan.tsx`:** every entry checked 24 December 2026; the date is on
   the page. Removed "Liu Kai" and "Dominic Barton (family)": no source found.
   Not found: whether Ian Stones has been freed. Yu Wensheng's family was stopped
@@ -285,7 +282,9 @@ long tail.
 Ward 5 of Shanghai Women's Prison, not Pudong Detention Centre (support group via Weiquanwang, Tenchu database, CECC;
 RSF's August wording looks like a mix-up). Nothing newer found for Gao or Pu. Chang's exit ban was still in force in
 January 2025. Reported by one database only, so not added: Liu Xiaobo Human Rights Prize for Zhang Zhan, July 2026.
-Left to search: Chen Mei, Cai Wei, the Tibetans and Uyghurs.
+Same day, second step: nothing newer for Chen Mei or Cai Wei (last reports August 2021), Rahile Dawut, Gulshan Abbas,
+Perhat Tursun, Yalqun Rozi, Go Sherab Gyatso or the Panchen Lama. Zhengis Reskhan added (HRW and Amnesty), 66 records.
+Not searched in Chinese: Lobsang Lhundup, Rinchen Tsultrim, Rachung Gendun.
 
 ## P11 — Citations that lead nowhere
 

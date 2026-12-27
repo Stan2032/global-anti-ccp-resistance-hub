@@ -124,8 +124,9 @@ const TIMELINE = [
     date: '2024-11',
     year: '2024',
     title: 'Reported to have been arrested again',
-    detail: 'Tibet Times, a Tibetan exile newspaper, reported that police took him from his home a few days after that release. This has not been independently confirmed, and no later report has made clear whether he is free.',
+    detail: 'Tibet Times, a Tibetan exile newspaper, reported that police took him from his home a few days after that release. This has not been independently confirmed. The rights group Weiquanwang reported that he posted his detention and release papers online on November 12. No later report has made clear whether he is free.',
     category: 'persecution',
+    sourceUrl: 'https://wqw2010.blogspot.com/2024/11/515.html',
   },
 ];
 
@@ -195,6 +196,7 @@ const SOURCES = [
   { name: 'USCIRF — Case page', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/tashi-wangchuk', tier: 1 },
   { name: 'Radio Free Asia — October 2024 detention', url: 'https://rfa.org/english/tibet/2024/11/13/tibet-language-rights-activist-detained/', tier: 2 },
   { name: 'Tibet Watch — October 2024 detention', url: 'https://tibetwatch.org/former-political-prisoner-detained-for-social-media-posts/', tier: 2 },
+  { name: 'Weiquanwang — October 2024 detention papers (Chinese)', url: 'https://wqw2010.blogspot.com/2024/11/515.html', tier: 2 },
   { name: 'Radio Free Asia — Release', url: 'https://rfa.org/english/news/tibet/wangchuk-01282021175202.html', tier: 2 },
   { name: 'HRW — Bilingual Education Report', url: 'https://www.hrw.org/report/2020/03/04/chinas-bilingual-education-policy-tibet/tibetan-medium-schooling-under-threat', tier: 1 },
 ];

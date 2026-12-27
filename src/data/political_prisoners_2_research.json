@@ -666,6 +666,25 @@
         ]
       },
       "error": ""
+    },
+    {
+      "input": "Zhengis Reskhan - Kazakh writer, 7.5 years after a secret trial",
+      "output": {
+        "prisoner_name": "Zhengis Reskhan",
+        "status": "DETAINED",
+        "location": "Not disclosed (Xinjiang, China)",
+        "sentence": "7 years 6 months, according to his family (arrested March 19, 2026, Barkol Kazakh Autonomous County, Xinjiang). The authorities have not told them the charges or which court tried him.",
+        "latest_news": "An ethnic Kazakh writer known in Xinjiang for children's books and satire. The family learned of the sentence in November 2026. Police had told them that he had \"extremist thoughts\" and had \"undermined ethnic unity\". Human Rights Watch published the case on December 3, 2026, but could not verify the details independently. His son, Nartay Zhengis, is seeking refugee status in Norway. Relatives have been pressured to cut contact with him.",
+        "health_status": "Unknown. Amnesty International says he is reported to have a history of high blood pressure and mental health conditions.",
+        "international_response": "Human Rights Watch and Amnesty International called for his unconditional release in December 2026. Amnesty's urgent action runs until June 15, 2027.",
+        "source_url": "https://www.hrw.org/news/2026/12/03/china-prominent-ethnic-kazakh-writer-imprisoned-in-xinjiang",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.amnestyusa.org/urgent-actions/china-kazakh-writer-jailed-for-7-5-years-in-secret-trial/"
+        ]
+      },
+      "error": ""
     }
   ]
 }

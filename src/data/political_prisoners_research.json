@@ -320,13 +320,14 @@
         "status": "RELEASED",
         "location": "Not confirmed (last known: Yushu, Qinghai)",
         "sentence": "5 years for inciting separatism (sentenced May 22, 2018, Yushu Intermediate Court, Qinghai). Released January 28, 2021. 5 years deprivation of political rights. Previously detained 15 days for provocation.",
-        "latest_news": "It is not clear whether he is free today. After leaving prison in January 2021 he kept speaking up for Tibetan-language schooling and was detained again in October 2023 and October 2024. Radio Free Asia reported that he was let out on November 4, 2024, after 15 days, and placed under strict surveillance. Tibet Times reported that police took him from his home again a few days later. No report since November 2024 has settled this.",
+        "latest_news": "It is not clear whether he is free today. After leaving prison in January 2021 he kept speaking up for Tibetan-language schooling and was detained again in October 2023 and October 2024. Radio Free Asia reported that he was let out on November 4, 2024, after 15 days, and placed under strict surveillance. Tibet Times reported that police took him from his home again a few days later, but Weiquanwang reported that he posted his detention papers online on November 12. No report since then has settled this.",
         "health_status": "Unknown. He was reported to have been beaten by police in October 2023.",
         "international_response": "The UN Working Group on Arbitrary Detention called for his release in 2017, and UN experts condemned his sentence in 2018. Human Rights Watch and Amnesty International condemned the verdict.",
         "source_url": "https://rfa.org/english/tibet/2024/11/13/tibet-language-rights-activist-detained/",
         "confidence": "HIGH",
-        "last_verified": "2026-12-25",
+        "last_verified": "2026-12-27",
         "additional_sources": [
+          "https://wqw2010.blogspot.com/2024/11/515.html",
           "https://tibetwatch.org/former-political-prisoner-detained-for-social-media-posts/",
           "https://www.nchrd.org/2019/03/tashi-wangchuk/",
           "https://www.hrw.org/news/2018/05/23/china-activist-convicted-promoting-tibetan-language",
@@ -357,13 +358,16 @@
         "prisoner_name": "Go Sherab Gyatso",
         "status": "DETAINED",
         "location": "Chushul Prison, near Lhasa, Tibet Autonomous Region (reported)",
-        "sentence": "10 years for inciting secession (sentenced November 2021, secret trial at Lhasa Intermediate Court). Detained October 26, 2020 in Chengdu while seeking medical treatment.",
+        "sentence": "10 years for inciting secession (sentenced November 2021, secret trial at Lhasa Intermediate Court). Detained October 26, 2020 in Chengdu while seeking medical treatment. The term runs to October 25, 2030.",
         "latest_news": "Dec 10, 2026: the US Congressional-Executive Commission on China profiled him among 12 political prisoners and said he remains imprisoned, with continuing concerns about his chronic lung condition and access to medical care. Previously detained in 1998 (Dalai Lama images), 2008 (Olympics protests), and 2011-2013. Buddhist scholar, educator, and author. PEN International Day of the Imprisoned Writer honoree 2023.",
         "health_status": "Chronic lung condition, concerns about access to adequate medical care.",
         "international_response": "PEN International and the US Department of State have called for his immediate and unconditional release.",
         "source_url": "https://www.pen-international.org/doiw-2023-go-sherab-gyatso",
         "confidence": "HIGH",
-        "last_verified": "2026-12-24"
+        "additional_sources": [
+          "https://tenchu.org/pocd/public/pocs/2406"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
