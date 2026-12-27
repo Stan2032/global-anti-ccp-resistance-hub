@@ -16,7 +16,8 @@
     "source_urls": {
       "Amnesty International": "https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/",
       "Human Rights Watch": "https://www.hrw.org/news/2026/06/01/china-no-justice-for-tiananmen-massacre-37-years-on"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 2,
@@ -25,14 +26,17 @@
     "category": "tibet",
     "significance": "critical",
     "description": "Six-year-old Gedhun Choekyi Nyima, recognized as the 11th Panchen Lama by the Dalai Lama, is abducted by Chinese authorities.",
-    "details": "Three days after being recognized, the child and his family were taken into custody. China installed their own Panchen Lama. Neither Gedhun nor his parents have been seen since.",
+    "details": "Three days after the Dalai Lama recognized him, the child and his family were taken into custody. The authorities later installed Gyaltsen Norbu as their own Panchen Lama. In 2020 they said Gedhun Choekyi Nyima had finished school and had a job. Human Rights Watch says neither he nor his parents have been seen since 1995.",
     "impact": "Still missing more than 30 years later; a symbol of religious persecution in Tibet",
     "sources": [
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "USCIRF"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years",
+      "USCIRF": "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 3,
@@ -41,14 +45,17 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Sovereignty over Hong Kong is transferred from the United Kingdom to the People's Republic of China, beginning the \"One Country, Two Systems\" arrangement.",
-    "details": "Under the Sino-British Joint Declaration (1984), China promised Hong Kong would retain its capitalist system, independent judiciary, and civil liberties for 50 years until 2047. The Basic Law served as Hong Kong's mini-constitution, guaranteeing freedoms of speech, press, and assembly. This framework became the legal basis for all subsequent protests and the benchmark against which the CCP's erosion of Hong Kong's autonomy is measured.",
-    "impact": "Established the legal framework that the CCP systematically dismantled, culminating in the 2020 National Security Law",
+    "details": "In the Sino-British Joint Declaration (1984), China promised that Hong Kong's social and economic systems and way of life would stay unchanged for 50 years, until 2047. It also promised independent courts and freedoms including speech, the press and assembly. Later protests, and criticism of Beijing's control, have rested on these promises.",
+    "impact": "Set the promises that critics say Beijing has broken, above all with the 2020 National Security Law",
     "sources": [
-      "History.com"
+      "History.com",
+      "Sino-British Joint Declaration (Hong Kong government copy)"
     ],
     "source_urls": {
-      "History.com": "https://www.history.com/articles/hong-kong-china-great-britain"
-    }
+      "History.com": "https://www.history.com/articles/hong-kong-china-great-britain",
+      "Sino-British Joint Declaration (Hong Kong government copy)": "https://www.cmab.gov.hk/en/issues/jd2.htm"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 4,
@@ -56,17 +63,23 @@
     "title": "Falun Gong Persecution Begins",
     "category": "falungong",
     "significance": "critical",
-    "description": "CCP launches nationwide campaign to \"eradicate\" Falun Gong spiritual practice.",
-    "details": "Following the peaceful April 25, 1999 gathering of over 10,000 Falun Gong practitioners near Zhongnanhai (the CCP leadership compound) in Beijing, the CCP declared Falun Gong an \"evil cult\" on July 20, 1999 and began systematic persecution including imprisonment, torture, and forced organ harvesting.",
-    "casualties": "4,000+ confirmed deaths in custody (documented by Falun Dafa Information Center with individual named cases; independently corroborated pattern by China Tribunal 2019)",
-    "impact": "Ongoing persecution, forced organ harvesting allegations",
+    "description": "Police across China detain Falun Gong leaders overnight, opening a nationwide campaign to eliminate the spiritual practice.",
+    "details": "On April 25, 1999, more than 10,000 practitioners gathered peacefully outside Zhongnanhai, the CCP leadership compound in Beijing. Arrests of leaders began just after midnight on July 20, and the government banned the group on July 22. The \"evil cult\" label came in October. Practitioners have since been jailed and tortured. In 2019 the China Tribunal, an independent panel in London, found beyond reasonable doubt that prisoners of conscience had been killed for their organs, and that Falun Gong practitioners were probably the main source.",
+    "casualties": "5,069 documented deaths by May 2024, according to the Falun Dafa Information Center",
+    "impact": "The campaign continues, with practitioners still detained and jailed",
     "sources": [
-      "Falun Dafa Information Center",
-      "China Tribunal"
+      "Human Rights Watch",
+      "Freedom House",
+      "China Tribunal",
+      "Falun Dafa Information Center"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/documents/asa17/011/2000/en/"
-    }
+      "Human Rights Watch": "https://www.hrw.org/reports/2002/china/China0102-02.htm",
+      "Freedom House": "https://freedomhouse.org/report/china-religious-freedom/falun-gong",
+      "China Tribunal": "https://chinatribunal.com/final-judgment/",
+      "Falun Dafa Information Center": "https://faluninfo.net/falun-gong-25-years-of-persecution-25-years-too-long/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 5,
@@ -74,17 +87,21 @@
     "title": "Tiananmen Self-Immolation Incident",
     "category": "falungong",
     "significance": "high",
-    "description": "Five people set themselves on fire in Tiananmen Square in an incident the CCP used to intensify persecution of Falun Gong, though independent investigations raised serious doubts about the official narrative.",
-    "details": "On Chinese New Year's Eve, five individuals allegedly self-immolated in Tiananmen Square. Chinese state media immediately broadcast footage and attributed the act to Falun Gong practitioners. However, independent investigations by the Washington Post found that neighbors of the alleged practitioners had never seen them practice Falun Gong. The International Education Development stated at the United Nations that there was evidence the event was staged. Falun Gong's teachings explicitly prohibit killing and suicide. Forensic analysis of the state-broadcast footage revealed anomalies including rapid police intervention with fire extinguishers already on hand. Regardless of whether staged or genuine, the CCP used the incident to dramatically shift public opinion against Falun Gong and escalate persecution.",
-    "impact": "Turned Chinese public opinion against Falun Gong, escalated persecution to include systematic torture and organ harvesting",
+    "description": "Five people set themselves on fire in Tiananmen Square. The CCP blamed Falun Gong and used the incident to step up its campaign, but who was involved has never been independently established.",
+    "details": "On Chinese New Year's Eve, a woman named Liu Chunling died in the square and four others were badly burned, including Liu's 12-year-old daughter, who died weeks later. State media said all were Falun Gong followers. Falun Gong denied it, saying its teachings forbid killing, and argued that the authorities had staged the event. Police detained CNN reporters at the scene and seized their video. Human Rights Watch said in 2002 that questions about whether practitioners were involved, and about the role of security officers, remained unresolved.",
+    "impact": "The authorities used it to turn public opinion against Falun Gong and tighten the crackdown",
     "sources": [
-      "Washington Post (Philip Pan investigation)",
-      "International Education Development (UN statement)",
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "Immigration and Refugee Board of Canada",
+      "Salon"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/documents/asa17/011/2000/en/"
-    }
+      "Human Rights Watch": "https://www.hrw.org/reports/2002/china/China0102-02.htm",
+      "Immigration and Refugee Board of Canada": "https://www.irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=416268",
+      "Salon": "https://www.salon.com/2001/02/02/falun_gong_2"
+    },
+    "casualties": "2 killed, 3 hospitalized",
+    "last_verified": "2026-12-27"
   },
   {
     "id": 6,
@@ -97,11 +114,14 @@
     "participants": "~500,000",
     "impact": "Article 23 shelved for 21 years until it was finally passed in March 2024 under very different political conditions",
     "sources": [
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "Dawn"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/legacy/backgrounder/asia/china/hk0904/2.htm"
-    }
+      "Human Rights Watch": "https://www.hrw.org/legacy/backgrounder/asia/china/hk0904/2.htm",
+      "Dawn": "https://www.dawn.com/news/amp/113963"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 7,
@@ -111,14 +131,17 @@
     "significance": "high",
     "description": "Major protests erupt across Tibet on the anniversary of the 1959 uprising, met with violent crackdown.",
     "details": "Protests by monks in and around Lhasa from March 10 were suppressed, and order in the city broke down on March 14. Human Rights Watch found that security forces fired on demonstrators in at least four incidents and detained thousands of people without due process. Troops were sent across all Tibetan areas, and journalists were expelled.",
-    "casualties": "21 killed in Lhasa, according to the Chinese government",
+    "casualties": "Disputed: the Chinese government counted 19 to 21 deaths in the Lhasa riot; the Tibetan government-in-exile counted at least 218 Tibetans killed across Tibetan areas by June 2008",
     "impact": "Tibetan areas locked down and closed to outside observers",
     "sources": [
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "Congressional-Executive Commission on China"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2010/07/21/china-witnesses-lift-veil-abuses-security-forces-tibet"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2010/07/21/china-witnesses-lift-veil-abuses-security-forces-tibet",
+      "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/annual-reports/2008-annual-report"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 8,

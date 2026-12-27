@@ -271,6 +271,11 @@ export default function InteractiveTimeline() {
                     </div>
                   </div>
                 )}
+                <p className="mt-3 text-xs text-slate-400">
+                  {typeof event.last_verified === 'string'
+                    ? `Last checked ${formatDate(event.last_verified)}`
+                    : 'Not yet checked against its sources'}
+                </p>
               </div>
             </details>
           </li>

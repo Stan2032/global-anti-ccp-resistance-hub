@@ -183,11 +183,13 @@ describe('DataChangelog', () => {
     expect(prisoners.getByText(dates.at(-1)!)).toBeTruthy();
   });
 
-  it('says so when records carry no check date', () => {
+  it('says so when some records carry no check date', () => {
     render(<DataChangelog />);
     const events = dataset('Timeline Events');
-    const count = dataApi.getTimelineEvents().length;
-    expect(events.textContent).toContain(`0 of ${count} records have a check date`);
+    const all = dataApi.getTimelineEvents();
+    const dated = all.filter((e) => e.last_verified).length;
+    expect(dated).toBeLessThan(all.length);
+    expect(events.textContent).toContain(`${dated} of ${all.length} records have a check date`);
     expect(within(events).getByText('Check dates missing')).toBeTruthy();
   });
 
