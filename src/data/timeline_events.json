@@ -448,10 +448,10 @@
     "title": "Jimmy Lai Arrested",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Media tycoon Jimmy Lai arrested under National Security Law, Apple Daily raided.",
-    "details": "Lai, founder of Apple Daily and outspoken pro-democracy advocate, was arrested on collusion charges. His newspaper was forced to close in 2021. He was found guilty on all charges in December 2025.",
+    "description": "Media tycoon Jimmy Lai is arrested under the National Security Law, and police raid the newsroom of Lai's newspaper, Apple Daily.",
+    "details": "Police arrested Lai, the paper's founder, along with Lai's two sons and four executives, on suspicion of colluding with foreign powers. Lai was freed on bail two days later, charged that December, and returned to jail on December 31, 2020. In December 2025 the court convicted Lai of two counts of conspiring to collude with foreign forces and one of conspiring to publish seditious material.",
     "sentence": "Guilty on all charges (Dec 15, 2025); sentenced to 20 years (Feb 9, 2026)",
-    "impact": "End of press freedom in Hong Kong",
+    "impact": "Lai's 20-year sentence is the longest yet under the National Security Law",
     "sources": [
       "Fortune",
       "Committee to Protect Journalists",
@@ -461,7 +461,8 @@
       "Fortune": "https://fortune.com/2020/08/10/jimmy-lai-arrest-apple-daily-office-raid/",
       "Committee to Protect Journalists": "https://cpj.org/data/people/jimmy-lai/",
       "Human Rights Watch": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 23,
@@ -470,17 +471,22 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "53 pro-democracy figures are arrested over unofficial primary elections; 47 people are later charged.",
-    "details": "The largest mass arrest under the NSL targeted participants in the 2020 democratic primaries. On February 28, 47 of those involved were charged. Charges of \"conspiracy to commit subversion\" carry up to life imprisonment. Most were denied bail.",
+    "details": "It was the largest operation under the National Security Law up to then. Those arrested had organized or run in an informal primary in July 2020, meant to help pro-democracy candidates win a majority in the legislature. On February 28, 47 of them were charged with conspiracy to commit subversion. Many were refused bail and spent years in custody before being sentenced.",
     "detained": "53 arrested; 47 charged",
-    "impact": "Largest NSL prosecution, effectively ended opposition politics",
+    "impact": "Removed most of Hong Kong's opposition from politics; 45 of the 47 were later sentenced to prison and two were acquitted",
     "sources": [
       "Al Jazeera",
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "PBS NewsHour",
+      "Global Voices"
     ],
     "source_urls": {
       "Al Jazeera": "https://www.aljazeera.com/news/2021/1/6/dozens-arrested-in-hong-kong-crackdown-on-democracy-politicians",
-      "Human Rights Watch": "https://www.hrw.org/news/2021/03/02/hong-kong-47-charged-under-abusive-security-law"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2021/03/02/hong-kong-47-charged-under-abusive-security-law",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/45-hong-kong-democracy-activists-get-4-to-10-years-in-prison-under-beijing-imposed-law",
+      "Global Voices": "https://globalvoices.org/2024/11/21/45-hong-kong-pro-democracy-activists-jailed-up-to-10-years-in-landmark-national-security-case/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 24,
@@ -488,9 +494,9 @@
     "title": "Apple Daily Forced to Close",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Hong Kong's largest pro-democracy newspaper publishes final edition after assets frozen.",
-    "details": "After police raids, arrests of executives, and asset freezes under NSL, Apple Daily was forced to close after 26 years. The final print run was about 1 million copies.",
-    "impact": "End of independent media in Hong Kong",
+    "description": "Hong Kong's last pro-democracy newspaper publishes its final edition after the government freezes its accounts.",
+    "details": "Police arrested five Apple Daily executives in mid-June 2021 under the National Security Law, then one of its editorial writers. With its accounts frozen, the paper could not pay staff or suppliers. It closed after 26 years with a final print run of about a million copies.",
+    "impact": "Left Hong Kong without a pro-democracy daily newspaper",
     "sources": [
       "Voice of America",
       "Global Voices"
@@ -498,7 +504,8 @@
     "source_urls": {
       "Voice of America": "https://www.voanews.com/press-freedom/last-edition-hong-kongs-apple-daily-signs-million-copy-run",
       "Global Voices": "https://globalvoices.org/2021/06/23/security-police-interventions-force-closure-of-apple-daily-hong-kongs-26-year-old-pro-democracy-news-outlet/"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 25,
@@ -506,8 +513,8 @@
     "title": "Xinjiang Police Files Leaked",
     "category": "uyghur",
     "significance": "critical",
-    "description": "Massive leak of internal Xinjiang police files provides unprecedented evidence of detention system.",
-    "details": "The leak included thousands of photos, among them mug shots of more than 2,800 detainees, internal speeches by officials, and security protocols. It provided irrefutable evidence of the mass detention system and contradicted CCP claims of \"voluntary\" vocational training.",
+    "description": "A huge leak of internal police files shows the inside of Xinjiang's detention system.",
+    "details": "The files came from the police in two Xinjiang counties, Konasheher and Tekes, and were hacked by an anonymous source. They include mug shots of more than 2,800 detainees, police training material and speeches by officials. In one, then Party secretary Chen Quanguo allegedly ordered guards to shoot to kill anyone trying to escape. They undercut the CCP's claim that the camps were voluntary training centers. China called the reports lies.",
     "impact": "First photos from inside the camps obtained by news organizations without official permission",
     "sources": [
       "International Consortium of Investigative Journalists",
@@ -516,7 +523,8 @@
     "source_urls": {
       "International Consortium of Investigative Journalists": "https://www.icij.org/investigations/china-cables/xinjiang-police-files-uyghur-mugshots-detention/",
       "Al Jazeera": "https://www.aljazeera.com/news/2022/5/24/xinjiang-leak-sheds-new-light-on-chinas-uighur-camps"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 26,
@@ -524,10 +532,10 @@
     "title": "White Paper Protests",
     "category": "mainland",
     "significance": "high",
-    "description": "Nationwide protests erupt against Zero-COVID policy, with protesters holding blank white papers.",
-    "details": "Following a deadly fire in Ürümqi where COVID lockdowns allegedly hindered rescue efforts, protests spread to major cities. Protesters held blank papers to symbolize censorship and some chanted \"Down with the Communist Party\".",
+    "description": "Protests against the zero-COVID policy break out across China, with people holding up blank sheets of paper.",
+    "details": "On November 24 a fire in an apartment building in Ürümqi killed at least 10 people, who were reportedly kept from escaping by COVID barriers. Protests spread to cities including Shanghai, Beijing, Chengdu and Wuhan. The blank paper stood for censorship, and some people chanted \"Down with the Communist Party\".",
     "participants": "Thousands across multiple cities",
-    "impact": "Zero-COVID policy reversed soon afterwards; many protesters detained",
+    "impact": "The government dropped most COVID restrictions within days; dozens of protesters were harassed or detained",
     "sources": [
       "Human Rights Watch",
       "Amnesty International"
@@ -535,7 +543,8 @@
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2023/01/26/china-free-white-paper-protesters",
       "Amnesty International": "https://www.amnesty.org/en/latest/campaigns/2023/11/chinas-white-paper-movement-one-year-on-six-protesters-share-their-stories/"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 27,
@@ -543,18 +552,19 @@
     "title": "Safeguard Defenders Report on Overseas Police Stations",
     "category": "global",
     "significance": "high",
-    "description": "Follow-up report reveals 102+ CCP overseas police stations operating in 53 countries.",
-    "details": "The 'Patrol and Persuade' investigation, following the initial '110 Overseas' report (September 2022), documented a network of overseas police service stations used for transnational repression, including harassment, intimidation, and coerced returns of Chinese nationals abroad.",
-    "stations": "102+ in 53 countries",
-    "impact": "Multiple countries launched investigations, some stations closed",
+    "description": "A follow-up report brings the number of known Chinese overseas police stations to at least 102, in 53 countries.",
+    "details": "\"Patrol and Persuade\" followed the group's first report, \"110 Overseas\", from September 2022. It was based on statements by Chinese police and official media. It found that some stations had helped press people to return to China, and that some host countries had stayed silent about it.",
+    "stations": "At least 102 in 53 countries",
+    "impact": "More than a dozen countries opened investigations",
     "sources": [
       "Safeguard Defenders",
-      "FBI",
-      "European Parliament"
+      "Organized Crime and Corruption Reporting Project"
     ],
     "source_urls": {
-      "Safeguard Defenders": "https://safeguarddefenders.com/en/publications/patrol-and-persuade"
-    }
+      "Safeguard Defenders": "https://safeguarddefenders.com/en/blog/patrol-and-persuade-follow-110-overseas-investigation",
+      "Organized Crime and Corruption Reporting Project": "https://www.occrp.org/en/daily/17123-report-chinese-service-centers-chase-dissidents-criminals-abroad"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 28,
@@ -563,8 +573,8 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Hong Kong's Legislative Council unanimously passes the Safeguarding National Security Ordinance (Article 23), 21 years after mass protests shelved the original attempt.",
-    "details": "The bill was fast-tracked through the now-opposition-free legislature in just 11 days, passing unanimously on March 19, 2024 and taking effect March 23. It created new offenses including treason, insurrection, sabotage, sedition, theft of state secrets, espionage, and external interference — with life imprisonment for the most severe, such as treason and insurrection. Unlike the 2003 attempt, there was no opposition in the legislature. The law supplements the Beijing-imposed 2020 National Security Law, creating what critics call a comprehensive legal architecture for authoritarian control. Human rights groups and foreign governments criticized the law.",
-    "impact": "Completed the legal framework for authoritarian control of Hong Kong; fulfilled what 500,000 protesters blocked in 2003",
+    "details": "A legislature with no opposition members passed the bill in 11 days, and it took effect on March 23. It covers treason, insurrection, sabotage, external interference, espionage and theft of state secrets, with life in prison for the most serious. The maximum sentence for sedition rose from two years to seven. Police can hold people for up to 16 days without charge, with a court's approval, and limit their access to lawyers. It adds to the National Security Law Beijing imposed in 2020.",
+    "impact": "Put into law what a march of half a million people had stopped in 2003",
     "sources": [
       "Human Rights Watch",
       "Amnesty International",
@@ -574,7 +584,8 @@
       "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-new-security-law-full-scale-assault-rights",
       "Amnesty International": "https://www.amnesty.org/en/latest/news/2024/03/hong-kong-passing-of-article-23-law-a-devastating-moment-for-human-rights/",
       "Al Jazeera": "https://www.aljazeera.com/news/2024/3/19/hong-kong-legislature-passes-tough-new-national-security-law"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 29,
