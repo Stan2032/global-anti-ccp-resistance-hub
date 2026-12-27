@@ -240,13 +240,13 @@ const TakeAction = () => {
             <p className="text-sm text-slate-400">Emergency assistance for activists</p>
           </a>
           <a
-            href="https://www.frontlinedefenders.org/en/emergency-contact"
+            href="https://www.frontlinedefenders.org/en/secure-contact-human-rights-defenders"
             target="_blank"
             rel="noopener noreferrer"
             className="p-4 bg-[#111820] border border-[#1c2a35] hover:border-red-600 transition-colors"
           >
             <h3 className="font-semibold text-white mb-1">Front Line Defenders</h3>
-            <p className="text-sm text-slate-400">24/7 emergency line for HRDs</p>
+            <p className="text-sm text-slate-400">Secure contact form for human rights defenders at risk</p>
           </a>
         </div>
       </div>

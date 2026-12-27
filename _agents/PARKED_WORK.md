@@ -273,6 +273,14 @@ long tail.
 
 ---
 
+**2026-12-27: directory, community and resources pages re-read.** Findings:
+- Front Line Defenders no longer publishes +353 1 210 0489; its emergency page is now a secure contact
+  form (linked on the site). Its "who we are" page still says it runs a 24-hour phone line. **The number
+  is unconfirmed and still shown in about a dozen places: someone should call it or ask the organisation.**
+- Safeguard Defenders' published address is info@, not contact@ (fixed).
+- The IPAC list was years old. It now shows co-chairs of 11 parliaments from ipac.global/the-alliance.
+- Organisation founding years, headquarters and donation ratings were not re-checked.
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical

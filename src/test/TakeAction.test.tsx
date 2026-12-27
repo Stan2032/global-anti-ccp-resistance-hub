@@ -172,7 +172,7 @@ describe('TakeAction', () => {
   it('links to emergency contact websites', () => {
     renderTakeAction();
     const frontLine = screen.getByText('Front Line Defenders').closest('a');
-    expect(frontLine!.getAttribute('href')).toBe('https://www.frontlinedefenders.org/en/emergency-contact');
+    expect(frontLine!.getAttribute('href')).toBe('https://www.frontlinedefenders.org/en/secure-contact-human-rights-defenders');
     expect(frontLine!.getAttribute('rel')).toContain('noopener');
   });
 

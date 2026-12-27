@@ -74,7 +74,7 @@ const FAQ = () => {
       id: 9,
       category: 'safety',
       question: 'Are there emergency contacts for activists in danger?',
-      answer: 'Yes. Front Line Defenders provides 24/7 emergency support: +353 1 210 0489. Access Now Digital Security Helpline: help@accessnow.org. Safeguard Defenders specializes in CCP transnational repression cases. These organizations can provide guidance, legal support, and emergency assistance.'
+      answer: 'Yes. Front Line Defenders has an emergency phone line, +353 1 210 0489, and a secure contact form on its website, frontlinedefenders.org. Access Now Digital Security Helpline: help@accessnow.org. Safeguard Defenders specializes in CCP transnational repression cases. These organizations can provide guidance, legal support, and emergency assistance.'
     },
 
     // Taking Action

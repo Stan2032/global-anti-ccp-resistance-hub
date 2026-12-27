@@ -138,7 +138,7 @@
       "region": "USA",
       "headquarters": "Washington, D.C., USA",
       "website": "https://www.cecc.gov/",
-      "description": "US government commission monitoring human rights and rule of law in China, maintaining a database of over 10,000 political prisoners.",
+      "description": "US government commission monitoring human rights and rule of law in China, maintaining a public database of political prisoners.",
       "focus": ["Policy", "Research", "Political Prisoner Database"],
       "verified": true,
       "established": 2000
@@ -177,7 +177,7 @@
       "region": "Global",
       "headquarters": "San Francisco, USA",
       "website": "https://duihua.org/",
-      "description": "Organization working to advance human rights through dialogue, maintaining a database of over 50,000 political prisoner records since 1980.",
+      "description": "Organization working to advance human rights through dialogue, with a database of more than 50,000 political and religious prisoners held since 1980. It stopped updating the database on December 31, 2025, but keeps it online as an archive.",
       "focus": ["Prisoner Database", "Dialogue", "Humanitarian Release"],
       "verified": true,
       "established": 1999

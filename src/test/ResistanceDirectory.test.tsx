@@ -164,7 +164,7 @@ describe('ResistanceDirectory', () => {
 
   it('renders footer help text', () => {
     renderPage();
-    expect(screen.getByText(/All organizations are independently verified/)).toBeTruthy();
+    expect(screen.getByText(/Being listed is not an endorsement/)).toBeTruthy();
   });
 
   it('renders IPACMembers section', () => {

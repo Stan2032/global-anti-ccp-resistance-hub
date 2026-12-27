@@ -243,7 +243,7 @@ const ResistanceDirectory = () => {
           Showing {filteredOrgs.length} of {organizations.length} verified organizations
         </p>
         <p className="text-slate-400 text-xs mt-1">
-          All organizations are independently verified • Click an organization to view details
+          Being listed is not an endorsement • Click an organization to view details
         </p>
       </div>
 

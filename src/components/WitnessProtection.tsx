@@ -81,7 +81,7 @@ const WitnessProtection = () => {
       name: 'Safeguard Defenders',
       description: 'Specializes in China-related human rights cases',
       services: ['Legal support', 'Documentation', 'Advocacy', 'Research'],
-      contact: 'contact@safeguarddefenders.com',
+      contact: 'info@safeguarddefenders.com',
       website: 'https://safeguarddefenders.com',
       region: 'China focus',
     },

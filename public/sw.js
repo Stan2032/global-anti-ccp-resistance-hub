@@ -1,6 +1,6 @@
 // Service Worker for Global Anti-CCP Resistance Hub
 // Deployed at: https://global-anti-ccp-resistance-hub.stane203.workers.dev/
-const CACHE_NAME = 'resistance-hub-v3';
+const CACHE_NAME = 'resistance-hub-v4';
 const OFFLINE_URL = '/offline.html';
 
 // Assets to cache immediately (app shell)

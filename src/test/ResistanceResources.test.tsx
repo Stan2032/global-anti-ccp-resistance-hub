@@ -118,7 +118,7 @@ describe('ResistanceResources', () => {
     renderPage();
     expect(screen.getByText('+353 1 210 0489')).toBeTruthy();
     expect(screen.getByText('help@accessnow.org')).toBeTruthy();
-    expect(screen.getByText('contact@safeguarddefenders.com')).toBeTruthy();
+    expect(screen.getByText('info@safeguarddefenders.com')).toBeTruthy();
   });
 
   // --- Lazy Component Sections ---

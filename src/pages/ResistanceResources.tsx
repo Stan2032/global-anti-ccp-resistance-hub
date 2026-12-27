@@ -122,8 +122,8 @@ const ResistanceResources = () => {
     {
       name: 'Front Line Defenders',
       phone: '+353 1 210 0489',
-      description: '24/7 emergency line for human rights defenders',
-      url: 'https://www.frontlinedefenders.org/en/emergency-contact'
+      description: 'Emergency phone line and secure contact form for human rights defenders',
+      url: 'https://www.frontlinedefenders.org/en/secure-contact-human-rights-defenders'
     },
     {
       name: 'Access Now Digital Security',
@@ -133,7 +133,7 @@ const ResistanceResources = () => {
     },
     {
       name: 'Safeguard Defenders',
-      email: 'contact@safeguarddefenders.com',
+      email: 'info@safeguarddefenders.com',
       description: 'Report CCP transnational repression',
       url: 'https://safeguarddefenders.com/en/contact'
     }
@@ -231,7 +231,7 @@ const ResistanceResources = () => {
           <AlertTriangle className="w-5 h-5" /> Emergency Contacts
         </h2>
         <p className="text-slate-300 text-sm mb-4">
-          If you or someone you know is in immediate danger from CCP transnational repression, contact these organizations immediately.
+          If you or someone you know is in immediate danger from CCP transnational repression, call local emergency services first, then contact these organizations.
         </p>
         <div className="grid sm:grid-cols-3 gap-4">
           {emergencyContacts.map(contact => (
