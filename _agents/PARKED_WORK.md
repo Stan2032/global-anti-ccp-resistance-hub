@@ -291,6 +291,13 @@ and tested; all six checked against the congressional letter of 14 August 2026).
 **Next:** `ChinaTechThreats.tsx` shows UK and EU flags on Hikvision and UK on SenseTime as sanctions, with no sources;
 no such sanctions are known. Check every company there.
 
+**2026-12-27: Chinese tech companies list (`ChinaTechThreats.tsx`).** All eight companies now show dated government
+actions, each linked to a page that was read. Removed: UK and EU "sanctions" on Hikvision and UK sanctions on SenseTime
+(no source found; the UK measure is guidance on sensitive sites), a Japanese flag on Huawei, unsourced country counts,
+and a claim that BGI data could be used for bioweapons. ZTE is not on the Entity List: its 2018 denial order was lifted.
+Still unsourced on that page: the infrastructure table, app user numbers, headline counts, the Japan row and Canada's
+TikTok device ban. Watch: DJI v FCC (Ninth Circuit, February 2027) and the EU high-risk supplier proposal.
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical

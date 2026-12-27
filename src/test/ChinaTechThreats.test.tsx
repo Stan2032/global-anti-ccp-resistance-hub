@@ -16,7 +16,7 @@ describe('ChinaTechThreats', () => {
   it('renders header statistics', () => {
     render(<ChinaTechThreats />);
     expect(screen.getByText('8')).toBeTruthy();
-    expect(screen.getByText('Sanctioned Companies')).toBeTruthy();
+    expect(screen.getByText('Restricted Companies')).toBeTruthy();
     expect(screen.getByText('Countries Affected')).toBeTruthy();
     expect(screen.getByText('Safe City Projects')).toBeTruthy();
     expect(screen.getByText('2B+')).toBeTruthy();
@@ -35,11 +35,22 @@ describe('ChinaTechThreats', () => {
   it('shows surveillance companies in the Surveillance Tech section', () => {
     render(<ChinaTechThreats />);
     const section = inSection('Surveillance Tech');
-    expect(section.getByText('Sanctioned Surveillance Companies')).toBeTruthy();
+    expect(section.getByText('Restricted Surveillance Companies')).toBeTruthy();
     expect(section.getByText('Huawei')).toBeTruthy();
     expect(section.getByText('Hikvision')).toBeTruthy();
     expect(section.getByText('SenseTime')).toBeTruthy();
     expect(section.getByText('DJI')).toBeTruthy();
+  });
+
+  it('links a source for every government action and claims no UK or EU sanctions', () => {
+    render(<ChinaTechThreats />);
+    const section = inSection('Surveillance Tech');
+    const links = section.getAllByRole('link', { hidden: true });
+    expect(links.length).toBeGreaterThanOrEqual(20);
+    links.forEach((link) => expect(link.getAttribute('href')).toMatch(/^https:\/\//));
+    expect(section.queryByText('SANCTIONED')).toBeNull();
+    expect(section.queryByText('🇪🇺')).toBeNull();
+    expect(section.getByText(/^Not sanctioned\. In November 2022 the UK/)).toBeTruthy();
   });
 
   it('shows threat levels for surveillance companies', () => {
@@ -111,7 +122,7 @@ describe('ChinaTechThreats', () => {
   it('opening one section hides nothing in the others', () => {
     render(<ChinaTechThreats />);
     fireEvent.click(screen.getByText('Data Collection'));
-    expect(inSection('Surveillance Tech').getByText('Sanctioned Surveillance Companies')).toBeTruthy();
+    expect(inSection('Surveillance Tech').getByText('Restricted Surveillance Companies')).toBeTruthy();
   });
 
   // --- Resources ---
