@@ -705,6 +705,68 @@
         ]
       },
       "error": ""
+    },
+    {
+      "input": "Peng Lifa - \"Bridge Man\", Sitong Bridge protester",
+      "output": {
+        "prisoner_name": "Peng Lifa",
+        "status": "DISAPPEARED",
+        "location": "Unknown. Reportedly moved to an undisclosed prison around May 2025.",
+        "sentence": "Reportedly 9 years, on charges including \"arson\" and \"picking quarrels and provoking trouble\". The date of the trial is not known, and the authorities have never confirmed the sentence.",
+        "latest_news": "On October 13, 2022, Peng hung banners from Beijing's Sitong Bridge calling for freedom, elections and an end to lockdowns, and was taken away by police. The protest helped inspire the White Paper protests a month later. News of the sentence emerged in July 2025. Chinese Human Rights Defenders could not confirm it independently but considers the account credible. Protesters abroad marked the fourth anniversary in October 2026.",
+        "health_status": "Unknown. The authorities have released no information.",
+        "international_response": "Human Rights Watch and Chinese Human Rights Defenders have called for Peng's release. Governments have raised the case at the UN Human Rights Council.",
+        "source_url": "https://www.nchrd.org/2025/07/china-quash-wrongful-sentence-of-beijing-bridge-protester/",
+        "confidence": "MEDIUM",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.hrw.org/world-report/2026/country-chapters/china",
+          "https://www.hrw.org/news/2024/10/11/china-free-bridge-man-protester",
+          "https://www.visiontimes.com/2026/10/19/four-years-after-sitong-bridge-protest-peng-lifa-reportedly-sentenced-to-nine-years-in-prison.html"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Pastor Wang Yi - Early Rain Covenant Church, 9 years",
+      "output": {
+        "prisoner_name": "Pastor Wang Yi (Early Rain Covenant Church)",
+        "status": "DETAINED",
+        "location": "Jintang Prison, Chengdu, Sichuan, China",
+        "sentence": "9 years for \"inciting subversion of state power\" and \"illegal business operations\" (sentenced December 30, 2019, Chengdu Intermediate People's Court). Detained December 9, 2018. Expected release: December 2027.",
+        "latest_news": "The founding pastor of one of China's best-known unregistered churches. In September 2026, ChinaAid said sources in China had reported advanced liver cancer, which it could not verify. Visits were refused in October. Church in Chains says the pastor's wife and parents were allowed to visit in November 2026. Police raided the church again in January 2026, and three of its leaders are still held.",
+        "health_status": "Uncertain. The liver cancer reported in September 2026 has not been confirmed. Church in Chains says the pastor appeared to be in normal health during the November 2026 visit and did not mention serious illness.",
+        "international_response": "The European Union called for immediate and unconditional release on December 10, 2026. CSW and 29 human rights groups made similar calls in autumn 2026.",
+        "source_url": "https://humanrightscommission.house.gov/DFP/Countries/China/Wang-Yi",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.churchinchains.ie/prisoner-profiles/wang-yi/",
+          "https://chinachange.org/2026/10/29/chengdu-early-rain-church-pastor-wang-yis-family-denied-visitation-rights-elder-li-yingqiang-and-two-others-denied-access-to-bibles/",
+          "https://www.csw.org.uk/press/health-concerns-for-pastor-wang-yi-amid-renewed-crackdown-on-early-rain-church/"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Zan Aizong - writer, jailed for remembering Liu Xiaobo",
+      "output": {
+        "prisoner_name": "Zan Aizong",
+        "status": "DETAINED",
+        "location": "Hangzhou, Zhejiang, China",
+        "sentence": "3 years for \"picking quarrels and provoking trouble\" (sentenced February 13, 2026, Hangzhou). Expected release: around July 2027, according to Dui Hua.",
+        "latest_news": "An independent writer and member of the Independent Chinese PEN Center, jailed for joining a riverside memorial in Hangzhou on July 13, 2024, the seventh anniversary of Liu Xiaobo's death. The democracy activist Zou Wei was sentenced to three and a half years in the same case, with release expected around January 2028.",
+        "health_status": "Not reported",
+        "international_response": "PEN International condemned the sentence, saying no one should be jailed for a peaceful act of remembrance.",
+        "source_url": "https://duihua.org/prisoner-updates-2026-2/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.nchrd.org/2026/02/two-zhejiang-activists-sentenced-to-three-years-in-prison-for-remembering-lu-xiaobo/",
+          "https://www.pen-international.org/news/china-nine-years-after-liu-xiaobos-death-in-custody-risks-for-writers-persist"
+        ]
+      },
+      "error": ""
     }
   ]
 }

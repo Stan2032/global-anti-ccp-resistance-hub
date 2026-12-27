@@ -56,7 +56,7 @@ describe('DataExport', () => {
     fireEvent.click(screen.getByText('Political Prisoners Database'));
     // Summary should show 1 dataset selected
     expect(screen.getByText(/1 dataset selected/)).toBeTruthy();
-    expect(screen.getByText(/67 total records/)).toBeTruthy();
+    expect(screen.getByText(/70 total records/)).toBeTruthy();
   });
 
   it('deselects a dataset when clicked again', () => {
@@ -129,11 +129,11 @@ describe('DataExport', () => {
 
   it('calculates total records across selected datasets', () => {
     render(<DataExport />);
-    // Select prisoners (67) and sanctions (56)
+    // Select prisoners (70) and sanctions (56)
     fireEvent.click(screen.getByText('Political Prisoners Database'));
     fireEvent.click(screen.getByText('Sanctioned Officials & Entities'));
     expect(screen.getByText(/2 datasets selected/)).toBeTruthy();
-    expect(screen.getByText(/123 total records/)).toBeTruthy();
+    expect(screen.getByText(/126 total records/)).toBeTruthy();
   });
 
   // --- Usage Guidelines ---

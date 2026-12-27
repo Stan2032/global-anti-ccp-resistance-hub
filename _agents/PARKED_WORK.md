@@ -303,6 +303,11 @@ TCHRD, Phayul/Tibet Watch). The cause is not established: keep the beating claim
 Shifeng held about 27 hours and freed December 24, 2026 (RFA only, one source, not added); Dhargye, 64, seven years
 for offerings to the Dalai Lama (TCHRD, reported April 2026, second source needed).
 
+**2026-12-27: Peng Lifa, Pastor Wang Yi and Zan Aizong added.** Peng's nine-year sentence is reported, never confirmed:
+keep the status DISAPPEARED until a place of detention is known. The pastor's liver cancer is unverified, and only Church in
+Chains reports the November 2026 visit (normal health): re-check both. Not to be confused with foreign minister Wang Yi.
+Candidates: Zou Wei, Li Yingqiang, Dai Zhichao, Jia Xuewei (Early Rain, held since January 2026), Chen Yunfei.
+
 ## P11 — Citations that lead nowhere
 
 **Size:** large · **Value:** high (integrity) · **Risk:** none technical
