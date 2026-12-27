@@ -306,7 +306,8 @@ for offerings to the Dalai Lama (TCHRD, reported April 2026, second source neede
 **2026-12-27: Peng Lifa, Pastor Wang Yi and Zan Aizong added.** Peng's nine-year sentence is reported, never confirmed:
 keep the status DISAPPEARED until a place of detention is known. The pastor's liver cancer is unverified, and only Church in
 Chains reports the November 2026 visit (normal health): re-check both. Not to be confused with foreign minister Wang Yi.
-Candidates: Zou Wei, Li Yingqiang, Dai Zhichao, Jia Xuewei (Early Rain, held since January 2026), Chen Yunfei.
+Zou Wei, Li Yingqiang, Dai Zhichao and Chen Yunfei were added the same day. Sources differ on whether the Early Rain case
+is with prosecutors or back with police. Candidates: Jia Xuewei, Wu Huaiyun (Dui Hua updates 9), Pastor Zhou Zixun (Jiaquan Church).
 
 ## P11 — Citations that lead nowhere
 

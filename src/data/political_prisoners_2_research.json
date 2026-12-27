@@ -767,6 +767,93 @@
         ]
       },
       "error": ""
+    },
+    {
+      "input": "Li Yingqiang - Early Rain Covenant Church elder, awaiting trial",
+      "output": {
+        "prisoner_name": "Li Yingqiang",
+        "status": "DETAINED",
+        "location": "Deyang Detention Center, Sichuan, China",
+        "sentence": "Not tried yet. Detained January 6, 2026 and formally arrested February 12 for \"inciting subversion of state power\". A second charge, \"organizing illegal gatherings\", was added later.",
+        "latest_news": "The elder who has led Early Rain Covenant Church in Chengdu since Pastor Wang Yi was jailed. In August 2026 prosecutors sent the case back to police for more investigation, Civil Rights and Livelihood Watch reported. In October, China Change said the case was with prosecutors. Meetings with lawyers are allowed, but requests for a Bible have been refused.",
+        "health_status": "Not reported",
+        "international_response": "Chinese Human Rights Defenders called for all charges against the church's members to be dropped. The US Commission on International Religious Freedom lists the case.",
+        "source_url": "https://www.hrw.org/news/2026/01/06/china-new-arrests-at-underground-protestant-churches",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.nchrd.org/2026/01/alert-chinese-authorities-seek-to-levy-national-security-charges-escalating-crackdown/",
+          "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/li-yingqiang",
+          "https://duihua.org/prisoner-updates-2026-2/",
+          "https://msguancha.com/a/a/zjzykz/2026/0827/25768.html",
+          "https://chinachange.org/2026/10/29/chengdu-early-rain-church-pastor-wang-yis-family-denied-visitation-rights-elder-li-yingqiang-and-two-others-denied-access-to-bibles/"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Dai Zhichao - Early Rain Covenant Church preacher, awaiting trial",
+      "output": {
+        "prisoner_name": "Dai Zhichao",
+        "status": "DETAINED",
+        "location": "Deyang Detention Center, Sichuan, China",
+        "sentence": "Not tried yet. Detained January 6, 2026 and formally arrested February 12 for \"inciting subversion of state power\". A second charge, \"organizing illegal gatherings\", was added later.",
+        "latest_news": "A preacher at Early Rain Covenant Church in Chengdu, held in the same case as the church's leader, Li Yingqiang. Dai was also among those detained in the 2018 raid on the church. In August 2026 prosecutors sent the case back to police for more investigation, Civil Rights and Livelihood Watch reported. A third member, deacon Jia Xuewei, is also still held.",
+        "health_status": "Not reported",
+        "international_response": "The US Congressional-Executive Commission on China and the US Commission on International Religious Freedom have both raised the case.",
+        "source_url": "https://www.cecc.gov/publications/china-monitor/china-monitor-7",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/dai-zhichao",
+          "https://www.hrw.org/news/2026/01/06/china-new-arrests-at-underground-protestant-churches",
+          "https://msguancha.com/a/a/zjzykz/2026/0827/25768.html",
+          "https://chinachange.org/2026/10/29/chengdu-early-rain-church-pastor-wang-yis-family-denied-visitation-rights-elder-li-yingqiang-and-two-others-denied-access-to-bibles/"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Chen Yunfei - Chengdu activist, arrested again in 2026",
+      "output": {
+        "prisoner_name": "Chen Yunfei",
+        "status": "DETAINED",
+        "location": "Chengdu, Sichuan, China (exact place not known)",
+        "sentence": "Not tried yet. Formally arrested September 23, 2026 for \"picking quarrels and provoking trouble\". Already served two four-year terms: from 2015 for the same charge, and from 2021 for child molestation, a charge Chen denied and says was retaliation for research into compulsory education.",
+        "latest_news": "A veteran of the 1989 democracy movement and a member of Early Rain Covenant Church. Held for 12 days in Gansu from August 5, 2026 while travelling, then handed to Chengdu police. Relatives have had no written notice, and the police have not said what Chen is accused of doing.",
+        "health_status": "Beaten by an unknown attacker outside home in Chengdu on January 8, 2026, and warned to stop posting on X.",
+        "international_response": "CSW raised the arrest in autumn 2026. Chinese Human Rights Defenders reported the January attack.",
+        "source_url": "https://duihua.org/prisoner-updates-9/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://wqw2010.blogspot.com/2026/09/blog-post_827.html",
+          "https://www.nchrd.org/2026/01/alert-chinese-authorities-seek-to-levy-national-security-charges-escalating-crackdown/",
+          "https://www.csw.org.uk/press/health-concerns-for-pastor-wang-yi-amid-renewed-crackdown-on-early-rain-church/",
+          "https://www.rfa.org/english/news/china/charge-12062021141519.html"
+        ]
+      },
+      "error": ""
+    },
+    {
+      "input": "Zou Wei - democracy activist, jailed for remembering Liu Xiaobo",
+      "output": {
+        "prisoner_name": "Zou Wei",
+        "status": "DETAINED",
+        "location": "Hangzhou, Zhejiang, China",
+        "sentence": "3 years and 6 months for \"picking quarrels and provoking trouble\" (sentenced February 13, 2026, Hangzhou). Expected release: around January 2028, according to Dui Hua.",
+        "latest_news": "A member of the banned China Democracy Party in Zhejiang, jailed with the writer Zan Aizong for a riverside memorial on July 13, 2024, the seventh anniversary of Liu Xiaobo's death.",
+        "health_status": "Not reported",
+        "international_response": "Chinese Human Rights Defenders says the charge is often used to silence people who exercise or defend human rights.",
+        "source_url": "https://www.nchrd.org/2026/02/two-zhejiang-activists-sentenced-to-three-years-in-prison-for-remembering-lu-xiaobo/",
+        "confidence": "HIGH",
+        "last_verified": "2026-12-27",
+        "additional_sources": [
+          "https://duihua.org/prisoner-updates-2026-2/",
+          "https://www.zyd1998.com/archives/6293"
+        ]
+      },
+      "error": ""
     }
   ]
 }
