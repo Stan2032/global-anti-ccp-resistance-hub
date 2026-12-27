@@ -357,8 +357,8 @@ Gong events were rewritten: the "evil cult" label came in October 1999, not July
 and a UN statement on the 2001 fire had no source that opens. Philip Pan's Washington Post report does not open here.
 Ids 8-14 (2008-2014) checked the same day.
 Ids 15-21 (2015-2020) too; the
-Uyghur detention statistic now links to Zenz's paper instead of ASPI's homepage. Ids 22-28 (2020-2024) as well.
-**Next:** ids 29-35, then onward by id.
+Uyghur detention statistic now links to Zenz's paper instead of ASPI's homepage. Ids 22-35 (August 2020 to February 2026) as well.
+**Next:** ids 36-44, the last ones.
 
 ## P11 — Citations that lead nowhere
 
