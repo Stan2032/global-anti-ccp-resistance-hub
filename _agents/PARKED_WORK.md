@@ -355,7 +355,8 @@ The rows stay in the file until the owner says whether to delete them.
 **Timeline events (2026-12-27):** ids 1-7 (1989-2008) checked and dated; the page shows each event's check date. The two Falun
 Gong events were rewritten: the "evil cult" label came in October 1999, not July 20, and the claims about neighbours, forensics
 and a UN statement on the 2001 fire had no source that opens. Philip Pan's Washington Post report does not open here.
-**Next:** ids 8-14, then onward by id.
+Ids 8-14 (2008-2014) checked the same day.
+**Next:** ids 15-21, then onward by id.
 
 ## P11 — Citations that lead nowhere
 

@@ -161,7 +161,8 @@
       "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
       "Committee to Protect Journalists": "https://cpj.org/data/people/liu-xiaobo/",
       "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/commission-analysis/charter-08-and-the-detention-of-liu-xiaobo"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 9,
@@ -170,8 +171,8 @@
     "category": "uyghur",
     "significance": "critical",
     "description": "Ethnic violence erupts in Xinjiang's capital after Uyghur protests over factory killings.",
-    "details": "Protests over the killing of Uyghur workers in Guangdong turned violent. Over a thousand people were detained afterwards, and Human Rights Watch documented 43 Uyghur men and boys who disappeared in custody. At least nine people were executed after trials that Amnesty International called unfair.",
-    "casualties": "197 dead (official figure, which Amnesty International has questioned)",
+    "details": "A peaceful demonstration over the killing of Uyghur factory workers in Guangdong turned violent after police moved in. Most of the dead counted by the authorities were Han Chinese. Over a thousand people were detained afterwards, and Human Rights Watch documented 43 Uyghur men and boys who disappeared in custody. At least nine people were executed after trials that Amnesty International called unfair.",
+    "casualties": "197 dead (official figure; Amnesty International has asked how many people really died)",
     "impact": "Preceded mass surveillance and internment campaign",
     "sources": [
       "Amnesty International",
@@ -180,7 +181,8 @@
     "source_urls": {
       "Amnesty International": "https://www.amnesty.org.uk/knowledge-hub/all-resources/china-new-testimonies-reinforce-call-xinjiang-riot-investigation/",
       "Human Rights Watch": "https://www.hrw.org/news/2009/10/20/china-detainees-disappeared-after-xinjiang-protests"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 10,
@@ -189,18 +191,21 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Imprisoned dissident Liu Xiaobo is awarded the Nobel Peace Prize for his 'long and non-violent struggle for fundamental human rights in China.'",
-    "details": "The Norwegian Nobel Committee awarded the prize while Liu was serving an 11-year sentence for co-authoring Charter 08. China said the award \"profanes the Nobel Peace Prize\" and placed Liu's wife, Liu Xia, under house arrest. When Liu died in 2017, he was the first Nobel Peace laureate to die in custody since Carl von Ossietzky in 1938.",
-    "impact": "Global spotlight on China's political repression; Liu Xia held under house arrest until 2018",
+    "details": "The Norwegian Nobel Committee awarded the prize while Liu was serving an 11-year sentence for subversion, partly for writing Charter 08. China said the award \"profanes the Nobel Peace Prize\", and Liu's wife, Liu Xia, was put under house arrest within days. Liu died in 2017, the first Nobel Peace laureate to die in custody since the German pacifist Carl von Ossietzky.",
+    "impact": "Global spotlight on China's political repression; Liu Xia was held under house arrest until allowed to leave for Berlin in July 2018",
     "sources": [
       "Nobel Prize Committee",
       "Human Rights Watch",
-      "Al Jazeera"
+      "Al Jazeera",
+      "China Digital Times"
     ],
     "source_urls": {
       "Nobel Prize Committee": "https://www.nobelprize.org/prizes/peace/2010/press-release/",
       "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
-      "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo"
-    }
+      "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo",
+      "China Digital Times": "https://chinadigitaltimes.net/2018/07/liu-xia-leaves-china-after-years-of-house-arrest-reactions/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 11,
@@ -209,18 +214,23 @@
     "category": "mainland",
     "significance": "high",
     "description": "Villagers in Wukan, Guangdong province, revolt against illegal land seizures by local officials in one of the most significant grassroots protests in modern China.",
-    "details": "Protests erupted on September 21 when villagers discovered that local officials had illegally sold collectively owned farmland to developers without compensation. The protests escalated in December 2011 when detained village representative Xue Jinbo died in police custody. Villagers expelled local party officials and police, effectively governing themselves. After a police siege, provincial authorities intervened and negotiated a settlement. Free elections were held in February and March 2012, a rare concession. In September 2016 the elected village chief, Lin Zuluan, was jailed for 37 months for bribery, charges villagers called trumped up. Little of the land had been returned.",
-    "impact": "Rare example of successful grassroots resistance; later reversed when elected leaders were jailed",
+    "details": "Protests began on September 21 over farmland that villagers said officials had sold without proper compensation. They escalated in December after Xue Jinbo, a village representative, died in police custody; Xue's family said the body showed signs of torture. Village officials and police left, and police blockaded the village until provincial leaders agreed to talks. Villagers elected their own committee in early 2012. In September 2016 the elected chief, Lin Zuluan, was jailed for 37 months for bribery, charges villagers called trumped up. That December nine more villagers were jailed for two to ten years over protests for Lin's release.",
+    "impact": "Won a rare free village election, but the land dispute was never settled and the elected chief was jailed",
     "sources": [
       "Global Nonviolent Action Database",
       "Al Jazeera",
-      "Radio Free Asia"
+      "Radio Free Asia",
+      "Congressional-Executive Commission on China",
+      "China Digital Times"
     ],
     "source_urls": {
       "Global Nonviolent Action Database": "https://nvdatabase.swarthmore.edu/index.php/content/wukan-villagers-protest-corrupt-land-sale-2011",
       "Al Jazeera": "https://www.aljazeera.com/news/2012/3/4/chinas-rebel-village-elects-new-leader",
-      "Radio Free Asia": "https://www.rfa.org/english/news/china/jailing-09082016115940.html"
-    }
+      "Radio Free Asia": "https://www.rfa.org/english/news/china/jailing-09082016115940.html",
+      "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/commission-analysis/corruption-and-weak-property-protections-fuel-protests-in-rural-0",
+      "China Digital Times": "https://chinadigitaltimes.net/2016/12/nine-imprisoned-ten-years-2016-wukan-protests/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 12,
@@ -239,7 +249,8 @@
     "source_urls": {
       "China Digital Times": "https://chinadigitaltimes.net/2012/11/five-tibetans-self-immolate-on-one-day/",
       "Human Rights Watch": "https://www.hrw.org/news/2012/11/29/china-tibetan-immolations-security-measures-escalate"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 13,
@@ -260,7 +271,8 @@
       "Scholars at Risk": "https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/",
       "Human Rights Watch": "https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence",
       "Front Line Defenders": "https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 14,
@@ -268,10 +280,10 @@
     "title": "Umbrella Movement Begins",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Pro-democracy protests erupt in Hong Kong after Beijing announces restrictive election framework.",
-    "details": "Protesters occupied major streets for 79 days demanding genuine universal suffrage. Police use of tear gas on September 28 sparked mass participation. The yellow umbrella became a symbol of resistance.",
+    "description": "Pro-democracy protesters occupy central Hong Kong after Beijing sets limits on how the city's leader would be elected.",
+    "details": "On September 28 police fired tear gas to clear the streets, and protesters used umbrellas to protect themselves from pepper spray, which gave the movement its name. Sit-ins blocked major roads for 79 days, calling for genuine universal suffrage. Beijing made no concessions, but in June 2015 Hong Kong's legislature voted down its election plan. About a thousand people were arrested.",
     "participants": "Tens of thousands",
-    "impact": "Sparked generation of activists, led to 2019 protests",
+    "impact": "Hong Kong's longest-running demonstration at the time; the 2019 protesters took up the same call for full democracy",
     "sources": [
       "Al Jazeera",
       "Amnesty International",
@@ -281,7 +293,8 @@
       "Al Jazeera": "https://www.aljazeera.com/news/2019/09/28/hong-kong-protesters-mark-5th-anniversary-of-umbrella-movement/",
       "Amnesty International": "https://amnesty.org/en/latest/news/2015/09/remembering-occupy-hong-kong",
       "Human Rights Watch": "https://www.hrw.org/news/2015/09/24/hong-kong-investigate-handling-umbrella-movement"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 15,
