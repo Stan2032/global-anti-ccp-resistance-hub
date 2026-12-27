@@ -337,7 +337,13 @@ under investigation are social media only: not used, watch for an official notic
 **Last four February officials (2026-12-27):** Xi Jinping, Dong Jingwei, Paul Lam and Sonny Au checked; no official
 record is now older than March. The six officials from the March 2025 US list link to Al Jazeera, because state.gov does not
 open for us. Lam's no-jury order: Voice of America, August 2022. In office: Lam 23 December and Dong 25 December 2026;
-Au's latest dated report is RTHK, April 2026. **Next:** the 11 detention facilities, then the timeline events.
+Au's latest dated report is RTHK, April 2026. 
+**Xinjiang detention facilities (2026-12-27):** Dabancheng, Artux, Konasheher (was "Kashgar Detention Center"), Hotan and
+Turpan checked. Removed as unsourced: capacities of 8,000+, 5,000+, 7,000+ and 3,000+, coordinates, drone footage, and
+"torture and deaths" at Turpan. Statuses give the year of the latest report instead of "Active". Turpan rests on one RFA report. An AP report of
+11 December 2026 counts 294 deaths in the leaked police files; not used yet. The regional table above the facilities in
+the same file (`results`) is unchecked and has counts with no clear source and several Wikipedia links. **Next:** the other six facilities
+(Drapchi, Chushur, Lai Chi Kok, Stanley, Qincheng, RSDL), then that table, then the timeline events.
 
 ## P11 — Citations that lead nowhere
 

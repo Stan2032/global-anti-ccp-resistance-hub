@@ -110,7 +110,7 @@ const DATASETS: Dataset[] = [
     id: 'detention_facilities',
     name: 'Detention Facilities',
     files: ['detention_facilities_research.json'],
-    note: 'These records do not carry check dates and are waiting for a new check.',
+    note: 'The Xinjiang records were re-checked in December 2026. The rest are waiting for a new check.',
     records: () => dataApi.getDetentionFacilities(),
   },
   {

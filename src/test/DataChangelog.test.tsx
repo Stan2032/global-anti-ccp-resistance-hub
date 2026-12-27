@@ -185,10 +185,10 @@ describe('DataChangelog', () => {
 
   it('says so when records carry no check date', () => {
     render(<DataChangelog />);
-    const facilities = dataset('Detention Facilities');
-    const count = dataApi.getDetentionFacilities().length;
-    expect(facilities.textContent).toContain(`0 of ${count} records have a check date`);
-    expect(within(facilities).getByText('Check dates missing')).toBeTruthy();
+    const events = dataset('Timeline Events');
+    const count = dataApi.getTimelineEvents().length;
+    expect(events.textContent).toContain(`0 of ${count} records have a check date`);
+    expect(within(events).getByText('Check dates missing')).toBeTruthy();
   });
 
   // ── No Hashtags ────────────────────────────────────────

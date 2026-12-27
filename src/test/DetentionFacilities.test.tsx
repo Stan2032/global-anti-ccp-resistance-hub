@@ -37,14 +37,14 @@ describe('DetentionFacilities', () => {
 
   it('renders facility count statistics', () => {
     render(<DetentionFacilities />);
-    // '11' appears twice: total facilities and active facilities (all 11 are active)
-    expect(screen.getAllByText('11').length).toBe(2);
-    expect(screen.getByText('Facilities Documented')).toBeTruthy();
+    const total = screen.getByText('Facilities Documented').parentElement!;
+    expect(total.textContent).toContain(String(FACILITIES.length));
   });
 
   it('renders active facilities count', () => {
     render(<DetentionFacilities />);
-    expect(screen.getByText('Active Facilities')).toBeTruthy();
+    const active = screen.getByText('Listed as Active').parentElement!;
+    expect(active.textContent).toContain(String(FACILITIES.filter(f => f.status === 'Active').length));
   });
 
   it('renders region count', () => {
@@ -130,6 +130,23 @@ describe('DetentionFacilities', () => {
       evidence += facility.evidence.length;
     }
     expect(evidence).toBeGreaterThan(FACILITIES.length);
+  });
+
+  it('links the sources of checked facilities and flags the rest', () => {
+    render(<DetentionFacilities />);
+    const checked = FACILITIES.filter(f => 'last_verified' in f);
+    expect(checked.length).toBeGreaterThan(0);
+    for (const facility of FACILITIES) {
+      const card = cards().find(d => d.querySelector('summary h3')!.textContent === facility.name)!;
+      if ('source_links' in facility) {
+        for (const link of facility.source_links as { name: string; url: string }[]) {
+          expect(within(card).getByRole('link', { name: link.name, hidden: true }).getAttribute('href')).toBe(link.url);
+        }
+        expect(card.textContent).toContain(`Last checked ${(facility as { last_verified: string }).last_verified}`);
+      } else {
+        expect(card.textContent).toContain('Not yet checked against its sources');
+      }
+    }
   });
 
   it('opens and closes a facility natively', () => {

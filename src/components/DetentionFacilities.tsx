@@ -11,6 +11,11 @@ import { Building2, MapPin, ExternalLink, AlertTriangle, Search, Eye, ChevronDow
 import { SourcesList } from './ui/SourceAttribution';
 import detentionResearchData from '../data/detention_facilities_research.json';
 
+interface SourceLink {
+  name: string;
+  url: string;
+}
+
 // Import facility data from JSON — previously hardcoded in this component
 const facilities = (detentionResearchData.facilities || []).map(f => ({
   id: f.id,
@@ -26,6 +31,8 @@ const facilities = (detentionResearchData.facilities || []).map(f => ({
   description: f.description,
   evidence: f.evidence,
   sources: f.sources,
+  sourceLinks: ('source_links' in f ? f.source_links : []) as SourceLink[],
+  lastVerified: ('last_verified' in f ? f.last_verified : null) as string | null,
   satelliteImage: f.satellite_image_url || null,
 }));
 
@@ -91,7 +98,6 @@ interface ResearchSource {
   organization: string;
   verified: boolean;
   description: string;
-  date: string;
 }
 
 const processResearchSources = (): ResearchSource[] => {
@@ -121,8 +127,7 @@ const processResearchSources = (): ResearchSource[] => {
         type: category.type,
         organization: category.organization,
         verified: category.verified,
-        description: `Facility count: ${data.facility_count || 'Unknown'}. Key facilities: ${truncateDescription(data.key_facilities, MAX_DESCRIPTION_LENGTH)}`,
-        date: 'Accessed 2024'
+        description: `Facility count: ${data.facility_count || 'Unknown'}. Key facilities: ${truncateDescription(data.key_facilities, MAX_DESCRIPTION_LENGTH)}`
       });
     }
   });
@@ -212,12 +217,26 @@ export default function DetentionFacilities() {
         <div className="p-6 border-b border-[#1c2a35]">
           <h4 className="text-sm font-semibold text-slate-400 mb-2">Sources</h4>
           <div className="flex flex-wrap gap-2">
-            {facility.sources.map((source, i) => (
+            {facility.sourceLinks.map((link) => (
+              <a
+                key={link.url}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-2 py-1 bg-[#111820] rounded text-sm text-[#22d3ee] underline hover:text-white"
+              >
+                {link.name}
+              </a>
+            ))}
+            {facility.sourceLinks.length === 0 && facility.sources.map((source, i) => (
               <span key={i} className="px-2 py-1 bg-[#111820] rounded text-sm text-slate-300">
                 {source}
               </span>
             ))}
           </div>
+          <p className="mt-3 text-xs text-slate-400">
+            {facility.lastVerified ? `Last checked ${facility.lastVerified}` : 'Not yet checked against its sources'}
+          </p>
         </div>
 
         {/* Satellite Imagery Link */}
@@ -286,7 +305,7 @@ export default function DetentionFacilities() {
         </div>
         <div className="bg-[#0a0e14]/50 p-4 text-center">
           <p className="text-2xl font-bold text-white">{facilities.filter(f => f.status === 'Active').length}</p>
-          <p className="text-xs text-slate-400">Active Facilities</p>
+          <p className="text-xs text-slate-400">Listed as Active</p>
         </div>
       </div>
 
