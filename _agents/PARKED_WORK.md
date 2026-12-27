@@ -333,8 +333,11 @@ Peng Jiarui, Huo Liujun, Zhang Hongbo and You Quan checked against the US Treasu
 eight, because canada.ca does not open for us. Zakir's defense of the camps: Al Jazeera, 16 October 2018. Zhang Hongbo's
 2025 move rests on Chinese state-linked reports (The Paper), not cited. Retirement and post dates for Chen, Zhang Qingli,
 Zakir and You rest on Wikipedia. Peng's and Huo's current positions are not confirmed. December 2026 rumors that Chen is
-under investigation are social media only: not used, watch for an official notice. **Next:** Xi Jinping, Dong Jingwei,
-Paul Lam and Sonny Au, then the detention facilities.
+under investigation are social media only: not used, watch for an official notice. 
+**Last four February officials (2026-12-27):** Xi Jinping, Dong Jingwei, Paul Lam and Sonny Au checked; no official
+record is now older than March. The six officials from the March 2025 US list link to Al Jazeera, because state.gov does not
+open for us. Lam's no-jury order: Voice of America, August 2022. In office: Lam 23 December and Dong 25 December 2026;
+Au's latest dated report is RTHK, April 2026. **Next:** the 11 detention facilities, then the timeline events.
 
 ## P11 — Citations that lead nowhere
 

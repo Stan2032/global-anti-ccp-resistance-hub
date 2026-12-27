@@ -611,33 +611,33 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Ultimate authority over all CCP policies including mass detention in Xinjiang, crackdown in Hong Kong, cultural repression in Tibet. Architect of constitutional changes removing term limits. Oversees Belt and Road Initiative and military expansion. Responsible for crackdown on civil society, lawyers, and journalists.",
+        "key_abuses": "Holds ultimate authority over CCP policy, including mass detention in Xinjiang, the crackdown in Hong Kong and repression in Tibet. In leaked 2014 speeches, Xi told officials to show 'absolutely no mercy' to people in Xinjiang seen as religious extremists.",
         "current_status": "In power",
-        "source_url": "https://www.bbc.com/news/world-asia-china-49631120",
-        "last_verified": "2026-02-25",
+        "source_url": "https://thechinaproject.com/2019/11/19/xi-jinping-on-xinjiang-in-leaked-documents-absolutely-no-mercy/",
+        "last_verified": "2026-12-27",
         "chinese_name": "习近平",
         "birth_year": 1953,
         "in_power_since": 2012,
         "key_actions": [
           {
-            "year": 2013,
-            "action": "Launched anti-corruption campaign targeting rivals"
+            "year": 2012,
+            "action": "Became General Secretary of the CCP"
           },
           {
-            "year": 2017,
-            "action": "Escalated Xinjiang internment camps"
+            "year": 2014,
+            "action": "Called for 'absolutely no mercy' in Xinjiang, in speeches later leaked"
           },
           {
             "year": 2018,
-            "action": "Removed presidential term limits"
+            "action": "Presidential term limits removed from the constitution"
           },
           {
             "year": 2020,
-            "action": "Imposed Hong Kong National Security Law"
+            "action": "Beijing imposed the National Security Law on Hong Kong"
           },
           {
             "year": 2022,
-            "action": "Secured unprecedented third term"
+            "action": "Took an unprecedented third term as General Secretary"
           }
         ],
         "detailed_responsibilities": [
@@ -798,10 +798,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Developed and implemented National Security Law framework enabling prosecution of peaceful protesters and overseas activists",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Heads Beijing's national security office in Hong Kong. The US said Dong was among six officials who used national security laws to 'intimidate, silence and harass' 19 pro-democracy activists overseas.",
+        "current_status": "In office since July 2023",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-27",
         "chinese_name": "董经纬",
         "birth_year": null,
         "in_power_since": null,
@@ -821,10 +821,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As chief legal officer directed prosecution of Hong Kong pro-democracy figures under National Security Law including Jimmy Lai",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Ordered that the trial of 47 pro-democracy figures be held without a jury, in August 2022. The US said Lam was among six officials who used national security laws to 'intimidate, silence and harass' 19 pro-democracy activists overseas.",
+        "current_status": "In office since July 2022",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-27",
         "chinese_name": "林定国",
         "birth_year": null,
         "in_power_since": null,
@@ -846,7 +846,7 @@
         "australia_sanctions": "No",
         "key_abuses": "Oversaw Hong Kong police enforcement of National Security Law including arrests of journalists activists and protesters",
         "current_status": "Retired in April 2025",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
         "last_verified": "2026-12-26",
         "chinese_name": "萧泽颐",
         "birth_year": null,
@@ -867,10 +867,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Senior national security official coordinating enforcement of security laws against pro-democracy movement",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Senior official on the committee that directs national security work in Hong Kong. The US said Au was among six officials who used national security laws to 'intimidate, silence and harass' 19 pro-democracy activists overseas.",
+        "current_status": "Appointed in August 2022; still in office in April 2026",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-27",
         "chinese_name": "区志光",
         "birth_year": null,
         "in_power_since": null,
@@ -892,7 +892,7 @@
         "australia_sanctions": "No",
         "key_abuses": "Led national security police division targeting pro-democracy activists including transnational repression efforts",
         "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
         "last_verified": "2026-12-26",
         "chinese_name": "黄宗淳",
         "birth_year": null,
@@ -915,7 +915,7 @@
         "australia_sanctions": "No",
         "key_abuses": "Senior national security police officer involved in enforcement actions against pro-democracy movement",
         "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
         "last_verified": "2026-12-26",
         "chinese_name": "赵慧贤",
         "birth_year": null,

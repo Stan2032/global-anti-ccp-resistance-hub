@@ -20,6 +20,7 @@ const PUBLISHERS: Record<string, SourceLabel> = {
   'aljazeera.com': { name: 'Al Jazeera', type: 'News Report' },
   'bbc.com': { name: 'BBC', type: 'News Report' },
   'bitterwinter.org': { name: 'Bitter Winter', type: 'News Report' },
+  'thechinaproject.com': { name: 'The China Project', type: 'News Report' },
   'rfa.org': { name: 'Radio Free Asia', type: 'News Report' },
 };
 
