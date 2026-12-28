@@ -4,46 +4,50 @@
       "input": "Chen Quanguo - Xinjiang Party Secretary",
       "output": {
         "name": "Chen Quanguo",
-        "position": "Xinjiang Party Secretary",
+        "position": "Former Party Secretary of Xinjiang (2016-2021)",
         "responsibility_area": "Xinjiang",
         "us_sanctions": "Yes - July 2020",
-        "uk_sanctions": "Yes - March 2021",
-        "eu_sanctions": "Yes - March 2021",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
-        "australia_sanctions": "Yes - March 2021",
-        "key_abuses": "Implemented a comprehensive surveillance, detention, and indoctrination program in Xinjiang targeting Uyghurs and other ethnic minorities. Oversaw the construction of mass detention camps where torture and abuse were reported. He also intensified security operations in Tibet to tighten control over Tibetan ethnic minorities.",
+        "australia_sanctions": "No",
+        "key_abuses": "Ran the surveillance, detention and indoctrination program in Xinjiang that targeted Uyghurs and other ethnic minorities, with reports of torture and abuse in the camps. Before that, intensified security operations in Tibet to tighten control over Tibetans.",
         "current_status": "Retired",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
-        "canada_source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-19",
+        "canada_source_url": "https://www.rfa.org/english/china/2024/12/12/canada-sanctions-chinese-officials/",
+        "last_verified": "2026-12-27",
         "chinese_name": "陈全国",
         "birth_year": 1955,
         "in_power_since": 2016,
         "key_actions": [
           {
+            "year": 2011,
+            "action": "Became Party Secretary of Tibet"
+          },
+          {
             "year": 2016,
-            "action": "Appointed Xinjiang Party Secretary"
+            "action": "Became Party Secretary of Xinjiang"
           },
           {
             "year": 2017,
-            "action": "Massively expanded detention facilities"
-          },
-          {
-            "year": 2018,
-            "action": "Implemented forced labor programs"
+            "action": "Mass detention camps expanded across Xinjiang"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US under Global Magnitsky Act"
+            "action": "Sanctioned by the US under the Global Magnitsky program"
           },
           {
             "year": 2021,
-            "action": "Transferred out of Xinjiang"
+            "action": "Replaced as Xinjiang Party Secretary"
+          },
+          {
+            "year": 2024,
+            "action": "Sanctioned by Canada"
           }
         ],
         "detailed_responsibilities": [
           "Architect of mass internment camp system in Xinjiang",
-          "Implemented \"vocational training centers\" holding 1-3 million Uyghurs",
+          "Implemented \"vocational training centers\" that held more than a million Uyghurs",
           "Previously implemented similar tactics in Tibet (2011-2016)",
           "Expanded surveillance and \"grid management\" systems"
         ]
@@ -54,7 +58,7 @@
       "input": "Zhu Hailun - Xinjiang Security Chief",
       "output": {
         "name": "Zhu Hailun",
-        "position": "Vice Chairman of the Standing Committee of the People's Congress of Xinjiang",
+        "position": "Former Deputy Party Secretary of Xinjiang",
         "responsibility_area": "Xinjiang",
         "us_sanctions": "Yes - July 9, 2020",
         "uk_sanctions": "Yes - March 22, 2021",
@@ -62,7 +66,7 @@
         "canada_sanctions": "Yes - March 22, 2021",
         "australia_sanctions": "No",
         "key_abuses": "Zhu Hailun is held responsible for serious human rights violations in Xinjiang, particularly the large-scale arbitrary detentions of Uyghurs and other Muslim ethnic minorities. He was a key political figure in overseeing and implementing a comprehensive program of surveillance, detention, and indoctrination. He has been described as the 'architect' of this program.",
-        "current_status": "Retired",
+        "current_status": "Retired; left Xinjiang's regional legislature in 2021",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
         "chinese_name": "朱海仑",
         "birth_year": 1958,
@@ -70,27 +74,27 @@
         "key_actions": [
           {
             "year": 2017,
-            "action": "Signed detention orders for thousands"
+            "action": "Signed the leaked orders on how the camps were to be run"
           },
           {
-            "year": 2018,
-            "action": "Expanded camp system"
+            "year": 2019,
+            "action": "Stepped down as Xinjiang's security chief and became deputy head of its legislature"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US Treasury"
+            "action": "Sanctioned by the US"
           },
           {
             "year": 2021,
-            "action": "Sanctioned by UK"
+            "action": "Sanctioned by the UK, EU and Canada"
           }
         ],
         "detailed_responsibilities": [
-          "Head of Xinjiang Political and Legal Affairs Commission",
-          "Oversaw security apparatus and detention system",
-          "Signed documents ordering mass detentions",
-          "Named in Xinjiang Police Files"
-        ]
+          "Head of Xinjiang's Political and Legal Affairs Commission, 2016 to 2019",
+          "Oversaw security and the detention system",
+          "Signed the China Cables, the leaked instructions for the camps"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -98,7 +102,7 @@
       "input": "Wang Junzheng - XPCC Secretary",
       "output": {
         "name": "Wang Junzheng",
-        "position": "Party Secretary of the Tibet Autonomous Region",
+        "position": "Former Party Secretary of the Tibet Autonomous Region (2021-2026)",
         "responsibility_area": "Xinjiang",
         "us_sanctions": "Yes - March 2021",
         "uk_sanctions": "Yes - March 2021",
@@ -106,35 +110,39 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "Wang Junzheng is linked to serious human rights abuses against ethnic minorities in Xinjiang, including arbitrary detention and severe physical abuse. These abuses occurred during his tenure as Secretary of the Party Committee of the Xinjiang Production and Construction Corps (XPCC).",
-        "current_status": "Active in Tibet",
+        "current_status": "Vice-chairman of the National People's Congress Ethnic Affairs Committee since November 2026",
         "source_url": "https://home.treasury.gov/news/press-releases/jy0070",
         "chinese_name": "王君正",
         "birth_year": 1963,
-        "in_power_since": 2021,
+        "in_power_since": 2019,
         "key_actions": [
           {
             "year": 2019,
-            "action": "Deputy Secretary of Xinjiang"
+            "action": "Became Xinjiang's security chief"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US for Xinjiang role"
+            "action": "Became Party Secretary of the Xinjiang Production and Construction Corps"
+          },
+          {
+            "year": 2021,
+            "action": "Sanctioned by the US, UK, EU and Canada over abuses in Xinjiang"
           },
           {
             "year": 2021,
             "action": "Appointed Tibet Party Secretary"
           },
           {
-            "year": 2022,
-            "action": "Expanded \"vocational training\" in Tibet"
+            "year": 2026,
+            "action": "Replaced as Tibet Party Secretary"
           }
         ],
         "detailed_responsibilities": [
-          "Former Deputy Secretary of Xinjiang during camp expansion",
-          "Now implementing similar policies in Tibet",
-          "Overseeing forced labor transfer programs",
-          "Expanding surveillance infrastructure"
-        ]
+          "Xinjiang security chief, February 2019 to September 2020",
+          "Party Secretary of the Xinjiang Production and Construction Corps, April 2020 to October 2021. The EU says it systematically used Uyghurs as a forced workforce, in particular in cotton fields",
+          "Tibet Party Secretary, October 2021 to September 2026"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -142,7 +150,7 @@
       "input": "Wang Mingshan - Xinjiang Public Security Director",
       "output": {
         "name": "Wang Mingshan",
-        "position": "Deputy Director of the Standing Committee of the Party Committee of the Xinjiang Uyghur Autonomous Region",
+        "position": "Former Director of the Xinjiang Public Security Bureau and former Xinjiang security chief",
         "responsibility_area": "Xinjiang",
         "us_sanctions": "Yes - July 2020",
         "uk_sanctions": "Yes - March 2021",
@@ -150,9 +158,11 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "As the former Director of the Xinjiang Public Security Bureau, Wang Mingshan was responsible for the implementation of a large-scale surveillance, detention, and indoctrination program targeting Uyghurs and other Muslim minorities. He oversaw the use of the 'Integrated Joint Operations Platform,' a big data system used to track and detain individuals, leading to arbitrary detentions and other severe human rights abuses.",
-        "current_status": "Active in Xinjiang",
+        "current_status": "Deputy to the National People's Congress; stopped being Xinjiang's security chief in February 2024",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
-        "chinese_name": "王明山"
+        "chinese_name": "王明山",
+        "birth_year": 1964,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -168,7 +178,7 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "As Chief Executive of Hong Kong, Carrie Lam was sanctioned for her role in implementing Beijing's policies that suppress freedom and democratic processes. She pushed for an extradition bill to mainland China, which triggered widespread protests, and was involved in the implementation of the National Security Law, which undermines Hong Kong's autonomy.",
-        "current_status": "Retired, living in Hong Kong",
+        "current_status": "Retired; left office on June 30, 2022",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "林鄭月娥",
         "birth_year": 1957,
@@ -176,31 +186,27 @@
         "key_actions": [
           {
             "year": 2019,
-            "action": "Introduced extradition bill"
+            "action": "Introduced the extradition bill, then withdrew it after mass protests"
           },
           {
             "year": 2019,
-            "action": "Refused independent inquiry into police violence"
+            "action": "Refused an independent inquiry into police conduct"
           },
           {
             "year": 2020,
-            "action": "Implemented National Security Law"
+            "action": "Put the National Security Law into effect in Hong Kong"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US Treasury"
-          },
-          {
-            "year": 2021,
-            "action": "Oversaw arrest of 47 democrats"
+            "action": "Sanctioned by the US"
           }
         ],
         "detailed_responsibilities": [
-          "Introduced extradition bill sparking 2019 protests",
-          "Oversaw implementation of National Security Law",
-          "Presided over mass arrests of pro-democracy figures",
-          "Closed Apple Daily and independent media"
-        ]
+          "Introduced the extradition bill that set off the 2019 protests",
+          "Led the government that carried out the National Security Law",
+          "In office when police arrested 53 democrats in January 2021 and when Apple Daily closed that June"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -216,35 +222,35 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "John Lee is accused of undermining Hong Kong's autonomy and restricting the freedom of its residents. He played a key role in the implementation of the National Security Law, which has been used to crack down on dissent and political opposition.",
-        "current_status": "Active in Hong Kong",
-        "source_url": "https://www.opensanctions.org/entities/Q9051824/",
+        "current_status": "In office; the current term ends in June 2027",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "李家超",
         "birth_year": 1957,
         "in_power_since": 2022,
         "key_actions": [
           {
             "year": 2019,
-            "action": "As Security Secretary, oversaw police response to protests"
+            "action": "As Security Secretary, defended the police response to the protests"
           },
           {
             "year": 2020,
-            "action": "Sanctioned by US Treasury"
+            "action": "Sanctioned by the US"
           },
           {
             "year": 2022,
-            "action": "Elected Chief Executive (only candidate)"
+            "action": "Became Chief Executive as the only candidate"
           },
           {
             "year": 2024,
-            "action": "Passed Article 23 legislation"
+            "action": "Passed a second national security law, known as Article 23"
           }
         ],
         "detailed_responsibilities": [
-          "Former Security Secretary who oversaw 2019 protest crackdown",
-          "Implemented Article 23 national security legislation",
-          "Continued prosecution of pro-democracy activists",
-          "Expanded surveillance and censorship"
-        ]
+          "Security Secretary during the 2019 protest crackdown",
+          "Set up the police unit that enforces the National Security Law, according to the US Treasury",
+          "Passed the Article 23 security law in March 2024"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -252,7 +258,7 @@
       "input": "Teresa Cheng - Hong Kong Justice Secretary",
       "output": {
         "name": "Teresa Cheng",
-        "position": "Hong Kong Justice Secretary",
+        "position": "Former Hong Kong Secretary for Justice",
         "responsibility_area": "Hong Kong",
         "us_sanctions": "Yes - August 2020",
         "uk_sanctions": "No",
@@ -260,9 +266,11 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "As Hong Kong's Secretary for Justice, Teresa Cheng was a key figure in the implementation of the National Security Law, which has been criticized for undermining the city's autonomy and suppressing freedoms of expression and assembly.",
-        "current_status": "Active as secretary-general of the International Organization for Mediation.",
+        "current_status": "Secretary-General of the International Organization for Mediation in Hong Kong since October 2025",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
-        "chinese_name": "鄭若驊"
+        "chinese_name": "鄭若驊",
+        "birth_year": 1958,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -270,7 +278,7 @@
       "input": "Erick Tsang - Hong Kong Secretary for Constitutional Affairs",
       "output": {
         "name": "Erick Tsang",
-        "position": "Secretary for Constitutional and Mainland Affairs",
+        "position": "Former Secretary for Constitutional and Mainland Affairs",
         "responsibility_area": "Hong Kong",
         "us_sanctions": "Yes - August 7, 2020",
         "uk_sanctions": "No",
@@ -278,7 +286,8 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Undermining Hong Kong's autonomy and restricting the freedom of expression or assembly of the citizens of Hong Kong.",
-        "current_status": "Active in Hong Kong",
+        "current_status": "Resigned in January 2026 for health reasons",
+        "last_verified": "2026-12-26",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "曾國衞"
       },
@@ -288,7 +297,7 @@
       "input": "Chris Tang - Hong Kong Security Secretary",
       "output": {
         "name": "Chris Tang",
-        "position": "Secretary for Security",
+        "position": "Hong Kong Secretary for Security",
         "responsibility_area": "Hong Kong",
         "us_sanctions": "Yes - August 2020",
         "uk_sanctions": "No",
@@ -296,9 +305,12 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Chris Tang is sanctioned by the U.S. for his role in undermining Hong Kong's autonomy and restricting the freedom of expression or assembly of its citizens. As the former Commissioner of Police, he was responsible for the crackdown on pro-democracy protests, including the siege of Hong Kong Polytechnic University and the arrest of hundreds of protesters. He has been a vocal supporter of the National Security Law, which has been used to suppress dissent and political opposition in Hong Kong.",
-        "current_status": "Active in Hong Kong",
+        "current_status": "In office since June 2021",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
-        "chinese_name": "鄧炳強"
+        "chinese_name": "鄧炳強",
+        "birth_year": 1965,
+        "in_power_since": 2021,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -314,9 +326,12 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Designated for being a leader or official of a government entity that has engaged in, or whose members have engaged in, actions or policies that threaten the peace, security, stability, or autonomy of Hong Kong.",
-        "current_status": "Active in Beijing",
+        "current_status": "In office since February 2020",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
-        "chinese_name": "夏寶龍"
+        "chinese_name": "夏寶龍",
+        "birth_year": 1952,
+        "in_power_since": 2020,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -324,7 +339,7 @@
       "input": "Luo Huining - Hong Kong Liaison Office Director",
       "output": {
         "name": "Luo Huining",
-        "position": "Hong Kong Liaison Office Director",
+        "position": "Former Director of the Liaison Office in Hong Kong",
         "responsibility_area": "Hong Kong",
         "us_sanctions": "Yes - August 2020",
         "uk_sanctions": "No",
@@ -332,7 +347,8 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Undermining Hong Kong's autonomy and restricting the freedom of expression or assembly of the citizens of Hong Kong. He was designated by the U.S. for being a leader of a government entity whose members have engaged in actions or policies that threaten the peace, security, stability, or autonomy of Hong Kong.",
-        "current_status": "Active in Beijing, leading a party campaign to study and implement Xi Jinping's political ideology.",
+        "current_status": "Replaced in January 2023",
+        "last_verified": "2026-12-26",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "駱惠寧"
       },
@@ -350,7 +366,8 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "As the inaugural Director of the Office for Safeguarding National Security in Hong Kong, he was responsible for implementing the National Security Law, which has been used to undermine Hong Kong's autonomy and restrict the freedom of expression and assembly.",
-        "current_status": "Removed from Hong Kong posts in May 2025, new role unconfirmed.",
+        "current_status": "Removed from Hong Kong posts in May 2025; new role unconfirmed",
+        "last_verified": "2026-12-26",
         "source_url": "https://home.treasury.gov/news/press-releases/sm1088",
         "chinese_name": "鄭雁雄"
       },
@@ -368,7 +385,8 @@
         "canada_sanctions": "Yes - December 10, 2024",
         "australia_sanctions": "No",
         "key_abuses": "During his tenure as TAR Party Secretary, Wu Yingjie directed stability policies that resulted in serious human rights abuses, including extrajudicial killings, physical abuse, arbitrary arrests, mass detentions, forced sterilization, coerced abortion, restrictions on religious and political freedoms, and the torture of prisoners.",
-        "current_status": "Under investigation for corruption in China, sentenced to a suspended death sentence.",
+        "current_status": "Sentenced in July 2025 to death with a two-year reprieve, for bribery",
+        "last_verified": "2026-12-26",
         "source_url": "https://home.treasury.gov/news/press-releases/jy1155",
         "chinese_name": "吳英傑"
       },
@@ -378,35 +396,36 @@
       "input": "Pema Thinley - Tibet Government Chairman",
       "output": {
         "name": "Pema Thinley",
-        "position": "Vice-Chairperson, 13th National People's Congress Standing Committee",
+        "position": "Former Vice-Chairperson of the National People's Congress Standing Committee (2018-2023)",
         "responsibility_area": "Tibet",
         "us_sanctions": "Yes - December 7, 2020 (under EO 13936, as NPC vice-chairperson involved in Hong Kong NSL)",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Sanctioned under EO 13936 as NPC Vice-Chairperson for involvement in the passage and implementation of the Hong Kong National Security Law. Previously, as Chairman of the Tibet Autonomous Region (2010-2013) and Chairman of the TAR People's Congress (2013-2018), he led the harsh crackdown against the 2008 protests in Lhasa and implemented restrictive policies toward Tibetans.",
-        "current_status": "Active in Beijing",
-        "source_url": "https://www.opensanctions.org/entities/Q967949/",
-        "chinese_name": "帕巴拉·格列朗傑"
+        "key_abuses": "Sanctioned by the US with the other 13 NPC vice-chairpersons over the Hong Kong National Security Law, which the NPC Standing Committee adopted. Also known as Padma Choling. Earlier he was Chairman of the Tibet Autonomous Region government (2010-2013).",
+        "current_status": "Left the National People's Congress leadership in March 2023",
+        "source_url": "https://ofac.treasury.gov/recent-actions/20201207",
+        "chinese_name": "白玛赤林",
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
     {
-      "input": "Che Dalha - TAR Party Secretary",
+      "input": "Hu Changsheng - TAR Party Secretary",
       "output": {
-        "name": "Che Dalha (Qi Zhala)",
-        "position": "Party Secretary of the Tibet Autonomous Region (since 2021)",
+        "name": "Hu Changsheng",
+        "position": "Party Secretary of the Tibet Autonomous Region (since September 2026)",
         "responsibility_area": "Tibet",
         "us_sanctions": "No",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As TAR Party Secretary since October 2021, has continued and expanded the coercive labor transfer programs, religious restrictions, and surveillance systems in Tibet. Under his leadership, Tibetan monasteries face ongoing restrictions on religious practice, Tibetan language education has been further marginalized in schools, and the network of 'convenience police stations' has expanded. Continues Wu Yingjie's policies of political indoctrination campaigns in monasteries and residential surveillance.",
+        "key_abuses": "On taking office in September 2026 he vowed to 'deepen the anti-separatist struggle' in Tibet. According to the International Campaign for Tibet, security forces fired on Tibetans in Kardze prefecture while he was its Party Secretary (2012-2015), and controls on Tibetan monasteries in Gansu tightened while he led that province (2022-2026).",
         "current_status": "Active - Current TAR Party Secretary",
-        "source_url": "https://www.hrw.org/world-report/2025/country-chapters/china-and-tibet",
-        "last_verified": "2026-02-20"
+        "source_url": "https://savetibet.org/new-tibet-autonomous-region-party-secretary-vows-to-prioritize-national-security-and-stability-deepen-anti-separatist-struggle/",
+        "last_verified": "2026-12-26"
       },
       "error": ""
     },
@@ -421,10 +440,10 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "TAR Party Secretary during the March 2008 Tibetan uprising. Ordered the violent military crackdown on protesters across the Tibetan Plateau, resulting in an estimated 100-220 deaths and over 5,000 detained. Called the Dalai Lama 'a wolf in monk's robes, a devil with a human face' in official rhetoric. Imposed martial law conditions including communications blackouts, mass arrests, and forced patriotic education campaigns in monasteries. Under his tenure, self-immolations by Tibetans began as a form of protest against religious suppression.",
-        "current_status": "Retired - formerly Vice Chairman of CPPCC (2018-2023)",
-        "source_url": "https://www.hrw.org/reports/2010/03/22/i-saw-it-my-own-eyes",
-        "last_verified": "2026-02-20"
+        "key_abuses": "TAR Party Secretary during the March 2008 Tibetan protests. On March 16, 2008 he called for 'quick arrests, quick hearings and quick sentencing' of those involved. Human Rights Watch documented security forces using lethal force against protesters, and beatings, disappearances and unfair trials afterwards.",
+        "current_status": "Retired; a vice chairman of the CPPCC, a national advisory body, from 2013 to 2023",
+        "source_url": "https://www.hrw.org/report/2010/07/21/i-saw-it-my-own-eyes/abuses-chinese-security-forces-tibet-2008-2010",
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -440,9 +459,11 @@
         "canada_sanctions": "Yes - March 2021",
         "australia_sanctions": "No",
         "key_abuses": "As Director of the Xinjiang Public Security Bureau, Chen Mingguo is held responsible for serious human rights abuses, including arbitrary detentions and degrading treatment inflicted upon Uyghurs and people from other Muslim ethnic minorities in the Xinjiang Uyghur Autonomous Region.",
-        "current_status": "Unknown",
+        "current_status": "Deputy Party Secretary of Xinjiang since December 2024",
         "source_url": "https://home.treasury.gov/news/press-releases/jy0070",
-        "chinese_name": "陳明國"
+        "chinese_name": "陈明国",
+        "birth_year": 1966,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -450,7 +471,7 @@
       "input": "Liu Jianchao - CCP International Liaison",
       "output": {
         "name": "Liu Jianchao",
-        "position": "Head of the International Department of the Chinese Communist Party",
+        "position": "Former Head of the International Department of the Chinese Communist Party (2022-2025)",
         "responsibility_area": "General",
         "us_sanctions": "No",
         "uk_sanctions": "No",
@@ -458,7 +479,8 @@
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Liu Jianchao is a key figure in China's 'Operation Fox Hunt,' a global campaign of transnational repression. He is accused of overseeing the kidnapping, trapping, and 'persuasion to return' of thousands of overseas Chinese, in violation of international human rights standards and the sovereignty of other nations.",
-        "current_status": "Detained and under investigation in China since August 2025. Last public appearance July 29, 2025 in Algeria. Taken in for questioning by CCDI (Central Commission for Discipline Inspection) upon return to Beijing.",
+        "current_status": "Detained by anti-corruption investigators around August 2025; expelled from the Communist Party in October 2026",
+        "last_verified": "2026-12-26",
         "source_url": "https://bitterwinter.org/liu-jianchao-human-rights-violator-received-with-honors-in-uk/"
       },
       "error": ""
@@ -474,36 +496,39 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As Foreign Minister, Wang Yi is the international face of the CCP and is responsible for defending and implementing its policies, including those related to human rights abuses in Xinjiang, Hong Kong, and Tibet. He has been a vocal critic of other countries for raising human rights concerns and has actively worked to counter international pressure on China.",
-        "current_status": "Active in Beijing",
-        "source_url": "https://www.gov.uk/government/news/uk-holds-china-state-affiliated-organisations-and-individuals-responsible-for-malicious-cyber-activity",
+        "key_abuses": "As Foreign Minister, Wang Yi defends the CCP's policies abroad. In February 2021 Wang told the UN Human Rights Council that there had never been genocide, forced labor or religious oppression in Xinjiang.",
+        "current_status": "In office; foreign minister again since July 2023",
+        "source_url": "https://www.rfa.org/mandarin/yataibaodao/junshiwaijiao/rc-02222021141222.html",
         "chinese_name": "王毅",
         "birth_year": 1953,
         "in_power_since": 2013,
         "key_actions": [
           {
-            "year": 2019,
-            "action": "Defended Xinjiang policies internationally"
+            "year": 2013,
+            "action": "Became Foreign Minister"
           },
           {
-            "year": 2020,
-            "action": "Threatened UK over Hong Kong"
+            "year": 2021,
+            "action": "Told the UN there had never been genocide, forced labor or religious oppression in Xinjiang"
+          },
+          {
+            "year": 2021,
+            "action": "Called reports of genocide \"downright lies\""
           },
           {
             "year": 2022,
-            "action": "Reappointed Foreign Minister"
+            "action": "Joined the Political Bureau and handed the ministry to Qin Gang"
           },
           {
             "year": 2023,
-            "action": "Threatened Philippines over South China Sea"
+            "action": "Became Foreign Minister again after Qin Gang's removal"
           }
         ],
         "detailed_responsibilities": [
-          "Chief diplomat defending CCP human rights record",
-          "Promotes \"wolf warrior\" diplomacy",
-          "Denies genocide and repression allegations",
-          "Threatens countries over Taiwan, Tibet, Xinjiang"
-        ]
+          "China's top diplomat, for both the Party and the government",
+          "Denies the abuses in Xinjiang at the UN and in public"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -511,43 +536,46 @@
       "input": "Zhao Kezhi - Public Security Minister",
       "output": {
         "name": "Zhao Kezhi",
-        "position": "Minister of Public Security",
+        "position": "Former Minister of Public Security (2017-2022)",
         "responsibility_area": "General",
         "us_sanctions": "No",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As Minister of Public Security, Zhao Kezhi was responsible for the mass internment and surveillance of Uyghurs in Xinjiang, including the 'strike hard' campaign and the creation of a DNA database. He was also involved in the suppression of protests in Hong Kong and oversaw the 'Residential Surveillance at a Designated Location' (RSDL) system, a form of secret detention that has been described as amounting to torture.",
-        "current_status": "Retired",
-        "source_url": "https://safeguarddefenders.com/en/blog/eu-parliament-calls-sanctions-chief-chinese-police-and-others",
+        "key_abuses": "Minister of Public Security from 2017 to 2022. In a leaked 2018 speech, Zhao cited orders from Xi Jinping to increase the capacity of detention facilities in Xinjiang. In June 2022 the European Parliament called for sanctions on Zhao over abuses there.",
+        "current_status": "Retired; left the government in March 2023",
+        "source_url": "https://www.aljazeera.com/news/2022/5/24/xinjiang-leak-sheds-new-light-on-chinas-uighur-camps",
         "chinese_name": "赵克志",
         "birth_year": 1953,
         "in_power_since": 2017,
         "key_actions": [
           {
             "year": 2017,
-            "action": "Appointed Minister of Public Security"
+            "action": "Became Minister of Public Security"
           },
           {
             "year": 2018,
-            "action": "Expanded overseas police operations"
+            "action": "Cited Xi Jinping's orders to expand detention capacity, in a speech leaked in the Xinjiang Police Files"
           },
           {
             "year": 2019,
-            "action": "Directed response to Hong Kong protests"
+            "action": "Offered Hong Kong's police chief closer cooperation during the protests"
           },
           {
             "year": 2022,
-            "action": "Retired from position"
+            "action": "European Parliament called for sanctions"
+          },
+          {
+            "year": 2022,
+            "action": "Replaced as minister"
           }
         ],
         "detailed_responsibilities": [
-          "Oversaw national police and security apparatus",
-          "Responsible for transnational repression operations",
-          "Directed Fox Hunt and Sky Net operations",
-          "Oversaw expansion of surveillance technology"
-        ]
+          "Ran China's national police, 2017 to 2022",
+          "Passed on Xi Jinping's orders on detention in Xinjiang"
+        ],
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -555,16 +583,20 @@
       "input": "Guo Shengkun - Political-Legal Affairs Commission",
       "output": {
         "name": "Guo Shengkun",
-        "position": "Secretary of the Central Political and Legal Affairs Commission",
+        "position": "Former Secretary of the Central Political and Legal Affairs Commission (2017-2022)",
         "responsibility_area": "General",
         "us_sanctions": "No",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As Secretary of the Central Political and Legal Affairs Commission, Guo Shengkun oversaw the Chinese Communist Party's security and legal apparatus. The European Parliament has called for sanctions against him for his role in the systematic human rights violations in the Xinjiang Uyghur Autonomous Region.",
-        "current_status": "Retired",
-        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52022IP0237"
+        "key_abuses": "As Secretary of the Central Political and Legal Affairs Commission, Guo Shengkun oversaw the CCP's police, courts and prosecutors. In June 2022 the European Parliament called for sanctions on Guo over human rights abuses in Xinjiang.",
+        "current_status": "Retired; replaced in October 2022",
+        "source_url": "https://www.ipac.global/news/european-parliament-calls-for-new-sanctions-on-chinese-officials-responsible-for-xinjiang-atrocities",
+        "chinese_name": "郭声琨",
+        "birth_year": 1954,
+        "in_power_since": 2017,
+        "last_verified": "2026-12-27"
       },
       "error": ""
     },
@@ -579,33 +611,33 @@
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Ultimate authority over all CCP policies including mass detention in Xinjiang, crackdown in Hong Kong, cultural repression in Tibet. Architect of constitutional changes removing term limits. Oversees Belt and Road Initiative and military expansion. Responsible for crackdown on civil society, lawyers, and journalists.",
+        "key_abuses": "Holds ultimate authority over CCP policy, including mass detention in Xinjiang, the crackdown in Hong Kong and repression in Tibet. In leaked 2014 speeches, Xi told officials to show 'absolutely no mercy' to people in Xinjiang seen as religious extremists.",
         "current_status": "In power",
-        "source_url": "https://www.bbc.com/news/world-asia-china-49631120",
-        "last_verified": "2026-02-25",
+        "source_url": "https://thechinaproject.com/2019/11/19/xi-jinping-on-xinjiang-in-leaked-documents-absolutely-no-mercy/",
+        "last_verified": "2026-12-27",
         "chinese_name": "习近平",
         "birth_year": 1953,
         "in_power_since": 2012,
         "key_actions": [
           {
-            "year": 2013,
-            "action": "Launched anti-corruption campaign targeting rivals"
+            "year": 2012,
+            "action": "Became General Secretary of the CCP"
           },
           {
-            "year": 2017,
-            "action": "Escalated Xinjiang internment camps"
+            "year": 2014,
+            "action": "Called for 'absolutely no mercy' in Xinjiang, in speeches later leaked"
           },
           {
             "year": 2018,
-            "action": "Removed presidential term limits"
+            "action": "Presidential term limits removed from the constitution"
           },
           {
             "year": 2020,
-            "action": "Imposed Hong Kong National Security Law"
+            "action": "Beijing imposed the National Security Law on Hong Kong"
           },
           {
             "year": 2022,
-            "action": "Secured unprecedented third term"
+            "action": "Took an unprecedented third term as General Secretary"
           }
         ],
         "detailed_responsibilities": [
@@ -621,17 +653,17 @@
       "input": "Erkin Tuniyaz - Deputy Secretary of CCP Xinjiang",
       "output": {
         "name": "Erkin Tuniyaz",
-        "position": "Deputy Secretary of CCP Xinjiang Uyghur Autonomous Region",
+        "position": "Chairman of the Xinjiang government",
         "responsibility_area": "Xinjiang",
-        "us_sanctions": "No",
+        "us_sanctions": "Yes - December 2021",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Senior CCP Xinjiang official involved in mass detention and forced labor programs targeting Uyghurs",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Vice chairman of Xinjiang from 2008 and its chairman since 2021. The US Treasury said more than one million Uyghurs and members of other mostly Muslim minorities were detained in Xinjiang during that time.",
+        "current_status": "In office as of December 2026",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy0526",
+        "last_verified": "2026-12-27",
         "chinese_name": "额尔肯·吐尼亚孜",
         "birth_year": null,
         "in_power_since": null,
@@ -646,15 +678,15 @@
         "name": "Shohrat Zakir",
         "position": "Vice Chairman of NPC Standing Committee (former Xinjiang Chairman)",
         "responsibility_area": "Xinjiang",
-        "us_sanctions": "No",
+        "us_sanctions": "Yes - December 2021",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "As former Chairman of Xinjiang defended detention camps as 'vocational training centers' on state media",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Chairman of Xinjiang until 2021, while more than one million Uyghurs and members of other mostly Muslim minorities were detained there. In October 2018 Zakir publicly defended the camps as 'vocational training'.",
+        "current_status": "Vice chairman of the national legislature's Standing Committee since March 2023",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy0526",
+        "last_verified": "2026-12-27",
         "chinese_name": "雪克来提·扎克尔",
         "birth_year": null,
         "in_power_since": null,
@@ -667,17 +699,17 @@
       "input": "Peng Jiarui - Vice Chairman of Xinjiang CPPCC",
       "output": {
         "name": "Peng Jiarui",
-        "position": "Vice Chairman of Xinjiang CPPCC",
+        "position": "Vice Chairman of Xinjiang CPPCC; former commander of the Xinjiang Production and Construction Corps",
         "responsibility_area": "Xinjiang",
-        "us_sanctions": "No",
+        "us_sanctions": "Yes - July 2020",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Senior Xinjiang official complicit in systematic repression of Uyghurs and other ethnic minorities",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Commander of the Xinjiang Production and Construction Corps when the US sanctioned both Peng and the Corps over mass arbitrary detention and severe physical abuse of Uyghurs and other minorities.",
+        "current_status": "Not confirmed since December 2024",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1073",
+        "last_verified": "2026-12-27",
         "chinese_name": "彭家瑞",
         "birth_year": null,
         "in_power_since": null,
@@ -690,17 +722,17 @@
       "input": "Huo Liujun - Party Secretary of Xinjiang Public Security Department",
       "output": {
         "name": "Huo Liujun",
-        "position": "Party Secretary of Xinjiang Public Security Department",
+        "position": "Former Party Secretary of the Xinjiang Public Security Bureau",
         "responsibility_area": "Xinjiang",
-        "us_sanctions": "No",
+        "us_sanctions": "Yes - July 2020",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Head of Xinjiang public security apparatus overseeing mass surveillance and detention of Uyghurs",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Led Xinjiang's police from at least March 2017 to 2018. The US Treasury said that under Huo the police used a mass surveillance system that helped decide who was sent to detention camps.",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1055",
+        "last_verified": "2026-12-27",
         "chinese_name": "霍留军",
         "birth_year": null,
         "in_power_since": null,
@@ -713,17 +745,17 @@
       "input": "Zhang Hongbo - Vice Chairman of Xinjiang / Former Director Tibet PSB",
       "output": {
         "name": "Zhang Hongbo",
-        "position": "Vice Chairman of Xinjiang and former Director of Tibet Public Security Bureau",
-        "responsibility_area": "Xinjiang/Tibet",
-        "us_sanctions": "No",
+        "position": "Former Director of the Tibet Public Security Bureau",
+        "responsibility_area": "Tibet",
+        "us_sanctions": "Yes - December 2022",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Senior security official involved in repression in both Xinjiang and Tibet autonomous regions",
-        "current_status": "Active",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Head of Tibet's police from 2018. The US Treasury said the bureau's detention centers were involved in torture, physical abuse and killings of prisoners during that time.",
+        "current_status": "Replaced as Tibet's police chief in April 2025; a deputy head of Tibet's regional legislature since January 2025",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy1155",
+        "last_verified": "2026-12-27",
         "chinese_name": "张洪波",
         "birth_year": null,
         "in_power_since": null,
@@ -738,15 +770,15 @@
         "name": "You Quan",
         "position": "Former Director of United Front Work Department",
         "responsibility_area": "Religious minorities",
-        "us_sanctions": "No",
+        "us_sanctions": "Yes - January 2021",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "Yes - December 2024",
         "australia_sanctions": "No",
-        "key_abuses": "Oversaw persecution of Falun Gong practitioners and policies targeting religious minorities through United Front system",
-        "current_status": "Retired",
-        "source_url": "https://www.canada.ca/en/global-affairs/news/2024/12/canada-sanctions-chinese-officials-for-human-rights-violations.html",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Headed the CCP's United Front Work Department from 2017 to 2022. The US sanctioned You in January 2021 for undermining Hong Kong's autonomy, and Canada in December 2024 over human rights violations.",
+        "current_status": "Retired; replaced in October 2022",
+        "source_url": "https://ofac.treasury.gov/recent-actions/20210115",
+        "last_verified": "2026-12-27",
         "chinese_name": "尤权",
         "birth_year": null,
         "in_power_since": null,
@@ -761,15 +793,15 @@
         "name": "Dong Jingwei",
         "position": "Director of Office for Safeguarding National Security in HKSAR",
         "responsibility_area": "Hong Kong",
-        "us_sanctions": "Yes - March 2025",
+        "us_sanctions": "No - sanctioned March 2025, delisted July 2026",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Developed and implemented National Security Law framework enabling prosecution of peaceful protesters and overseas activists",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Heads Beijing's national security office in Hong Kong. The US said Dong was among six officials who used national security laws to 'intimidate, silence and harass' 19 pro-democracy activists overseas.",
+        "current_status": "In office since July 2023",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-27",
         "chinese_name": "董经纬",
         "birth_year": null,
         "in_power_since": null,
@@ -784,15 +816,15 @@
         "name": "Paul Lam Ting Kwok",
         "position": "Secretary for Justice of Hong Kong",
         "responsibility_area": "Hong Kong",
-        "us_sanctions": "Yes - March 2025",
+        "us_sanctions": "No - sanctioned March 2025, delisted July 2026",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "As chief legal officer directed prosecution of Hong Kong pro-democracy figures under National Security Law including Jimmy Lai",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Ordered that the trial of 47 pro-democracy figures be held without a jury, in August 2022. The US said Lam was among six officials who used national security laws to 'intimidate, silence and harass' 19 pro-democracy activists overseas.",
+        "current_status": "In office since July 2022",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-27",
         "chinese_name": "林定国",
         "birth_year": null,
         "in_power_since": null,
@@ -805,17 +837,17 @@
       "input": "Raymond Siu Chak Yee - Commissioner of Hong Kong Police Force",
       "output": {
         "name": "Raymond Siu Chak Yee",
-        "position": "Commissioner of Hong Kong Police Force",
+        "position": "Former Commissioner of the Hong Kong Police Force (2021-2025)",
         "responsibility_area": "Hong Kong",
-        "us_sanctions": "Yes - March 2025",
+        "us_sanctions": "No - sanctioned March 2025, delisted July 2026",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Oversaw Hong Kong police enforcement of National Security Law including arrests of journalists activists and protesters",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "current_status": "Retired in April 2025",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-26",
         "chinese_name": "萧泽颐",
         "birth_year": null,
         "in_power_since": null,
@@ -830,15 +862,15 @@
         "name": "Sonny Au Chi Kwong",
         "position": "Secretary-General of Committee for Safeguarding National Security",
         "responsibility_area": "Hong Kong",
-        "us_sanctions": "Yes - March 2025",
+        "us_sanctions": "No - sanctioned March 2025, delisted July 2026",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
-        "key_abuses": "Senior national security official coordinating enforcement of security laws against pro-democracy movement",
-        "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "key_abuses": "Senior official on the committee that directs national security work in Hong Kong. The US said Au was among six officials who used national security laws to 'intimidate, silence and harass' 19 pro-democracy activists overseas.",
+        "current_status": "Appointed in August 2022; still in office in April 2026",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-27",
         "chinese_name": "区志光",
         "birth_year": null,
         "in_power_since": null,
@@ -851,17 +883,17 @@
       "input": "Dick Wong Chung Chun - Assistant Commissioner of Police (National Security)",
       "output": {
         "name": "Dick Wong Chung Chun",
-        "position": "Assistant Commissioner of Police (National Security)",
+        "position": "Assistant Commissioner of Police, National Security (1)",
         "responsibility_area": "Hong Kong",
-        "us_sanctions": "Yes - March 2025",
+        "us_sanctions": "No - sanctioned March 2025, delisted July 2026",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Led national security police division targeting pro-democracy activists including transnational repression efforts",
         "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-26",
         "chinese_name": "黄宗淳",
         "birth_year": null,
         "in_power_since": null,
@@ -874,18 +906,87 @@
       "input": "Margaret Chiu Wing Lan - Assistant Commissioner of Police (National Security)",
       "output": {
         "name": "Margaret Chiu Wing Lan",
-        "position": "Assistant Commissioner of Police (National Security)",
+        "position": "Director of Management Services, Hong Kong Police Force; formerly Assistant Commissioner (National Security)",
         "responsibility_area": "Hong Kong",
-        "us_sanctions": "Yes - March 2025",
+        "us_sanctions": "No - sanctioned March 2025, delisted July 2026",
         "uk_sanctions": "No",
         "eu_sanctions": "No",
         "canada_sanctions": "No",
         "australia_sanctions": "No",
         "key_abuses": "Senior national security police officer involved in enforcement actions against pro-democracy movement",
         "current_status": "Active",
-        "source_url": "https://www.state.gov/u-s-sanctions-six-individuals-for-undermining-hong-kongs-autonomy/",
-        "last_verified": "2026-02-25",
+        "source_url": "https://www.aljazeera.com/news/2025/3/31/us-slaps-sanctions-on-top-chinese-and-hong-kong-officials-over-abuses",
+        "last_verified": "2026-12-26",
         "chinese_name": "赵慧贤",
+        "birth_year": null,
+        "in_power_since": null,
+        "key_actions": [],
+        "detailed_responsibilities": []
+      },
+      "error": ""
+    },
+    {
+      "input": "Sun Jinlong - Former Political Commissar of the Xinjiang Production and Construction Corps",
+      "output": {
+        "name": "Sun Jinlong",
+        "position": "Former Political Commissar of the Xinjiang Production and Construction Corps",
+        "responsibility_area": "Xinjiang",
+        "us_sanctions": "Yes - July 2020",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
+        "canada_sanctions": "No",
+        "australia_sanctions": "No",
+        "key_abuses": "Senior leader of the XPCC, the paramilitary body the US sanctioned over serious abuses against ethnic minorities in Xinjiang",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/sm1073",
+        "last_verified": "2026-12-26",
+        "chinese_name": "孙金龙",
+        "birth_year": null,
+        "in_power_since": null,
+        "key_actions": [],
+        "detailed_responsibilities": []
+      },
+      "error": ""
+    },
+    {
+      "input": "Gao Qi - Former head of the Yili Prefecture Public Security Bureau",
+      "output": {
+        "name": "Gao Qi",
+        "position": "Former head of the Yili Prefecture Public Security Bureau",
+        "responsibility_area": "Xinjiang",
+        "us_sanctions": "Yes - December 2023",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
+        "canada_sanctions": "No",
+        "australia_sanctions": "No",
+        "key_abuses": "Led the police in Yili Prefecture, Xinjiang, while they carried out abuses against Uyghurs and other minorities, according to the US Treasury",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy1972",
+        "last_verified": "2026-12-26",
+        "chinese_name": "高琪",
+        "birth_year": null,
+        "in_power_since": null,
+        "key_actions": [],
+        "detailed_responsibilities": []
+      },
+      "error": ""
+    },
+    {
+      "input": "Hu Lianhe - Deputy Office Director, Communist Party group coordinating Xinjiang policy",
+      "output": {
+        "name": "Hu Lianhe",
+        "position": "Deputy Office Director, Communist Party group coordinating Xinjiang policy",
+        "responsibility_area": "Xinjiang",
+        "us_sanctions": "Yes - December 2023",
+        "uk_sanctions": "No",
+        "eu_sanctions": "No",
+        "canada_sanctions": "No",
+        "australia_sanctions": "No",
+        "key_abuses": "Held a senior post in the Communist Party body coordinating Xinjiang policy during mass detentions, according to the US Treasury",
+        "current_status": "Not confirmed",
+        "source_url": "https://home.treasury.gov/news/press-releases/jy1972",
+        "last_verified": "2026-12-26",
+        "chinese_name": "胡联合",
         "birth_year": null,
         "in_power_since": null,
         "key_actions": [],

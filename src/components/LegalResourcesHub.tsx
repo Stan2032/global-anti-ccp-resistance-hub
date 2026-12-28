@@ -5,7 +5,7 @@
  * @module LegalResourcesHub
  */
 import React, { useState } from 'react';
-import { Scale, Search, ExternalLink, AlertTriangle, CheckCircle, FileText, Phone, Mail } from 'lucide-react';
+import { Scale, Search, ExternalLink, AlertTriangle, CheckCircle, Phone, Mail } from 'lucide-react';
 
 const LegalResourcesHub = () => {
   const [selectedCountry, setSelectedCountry] = useState('all');
@@ -20,14 +20,14 @@ const LegalResourcesHub = () => {
       topics: ['Asylum', 'Immigration', 'Transnational Repression'],
       resources: [
         {
-          title: 'Asylum Application Guide for Chinese Dissidents',
-          type: 'Guide',
+          title: 'Find Free or Low-Cost Immigration Legal Help',
+          type: 'Directory',
           topic: 'Asylum',
-          description: 'Comprehensive guide on applying for political asylum in the US. Includes eligibility criteria, documentation requirements, and process timeline.',
-          organization: 'Human Rights First',
-          url: 'https://www.humanrightsfirst.org/resource/asylum-seekers',
-          lastUpdated: '2024-11',
-          language: 'English, Chinese'
+          description: 'Search by state, county or detention facility for nonprofit immigration legal services in the US.',
+          organization: 'Immigration Advocates Network',
+          url: 'https://www.immigrationadvocates.org/legaldirectory/',
+          lastUpdated: '2026-12',
+          language: 'English'
         },
         {
           title: 'Reporting CCP Transnational Repression to FBI',
@@ -43,10 +43,10 @@ const LegalResourcesHub = () => {
           title: 'Pro Bono Legal Services Directory',
           type: 'Directory',
           topic: 'Immigration',
-          description: 'List of organizations providing free legal assistance to asylum seekers and immigrants from China.',
-          organization: 'American Immigration Lawyers Association',
-          url: 'https://www.ailalawyer.com',
-          lastUpdated: '2024-12',
+          description: 'The official US government list of lawyers and groups that offer free help to people in immigration court.',
+          organization: 'US Department of Justice',
+          url: 'https://www.justice.gov/eoir/list-pro-bono-legal-service-providers',
+          lastUpdated: '2026-12',
           language: 'English, Spanish, Chinese'
         },
         {
@@ -64,14 +64,14 @@ const LegalResourcesHub = () => {
         {
           name: 'FBI Transnational Repression Hotline',
           phone: '1-800-CALL-FBI',
-          email: 'tips.fbi.gov',
+          email: 'https://tips.fbi.gov',
           description: 'Report CCP harassment or intimidation'
         },
         {
-          name: 'Human Rights First Legal Hotline',
-          phone: '(202) 547-5692',
-          email: 'asylum@humanrightsfirst.org',
-          description: 'Free legal consultation for asylum seekers'
+          name: 'Human Rights First',
+          phone: '(212) 845-5200',
+          email: 'https://humanrightsfirst.org/contact/',
+          description: 'Main office line. The group matches some asylum seekers with volunteer lawyers.'
         }
       ]
     },
@@ -96,29 +96,29 @@ const LegalResourcesHub = () => {
           title: 'Reporting Foreign Interference to RCMP',
           type: 'Guide',
           topic: 'Transnational Repression',
-          description: 'How to report CCP interference and harassment to Royal Canadian Mounted Police.',
-          organization: 'RCMP',
-          url: 'https://www.rcmp-grc.gc.ca/en/foreign-interference',
-          lastUpdated: '2024-10',
+          description: 'How to report threats to national security to the Royal Canadian Mounted Police, by phone or online form.',
+          organization: 'RCMP National Security Information Network',
+          url: 'https://rcmp.ca/en/federal-policing/national-security/national-security-information-network',
+          lastUpdated: '2026-12',
           language: 'English, French'
         },
         {
-          title: 'Legal Aid for Refugees',
+          title: 'Refugee Support Organizations',
           type: 'Directory',
           topic: 'Immigration',
-          description: 'Province-by-province directory of free legal aid services for refugees and asylum seekers.',
+          description: 'Member organizations that help refugees and immigrants across Canada, including community legal clinics.',
           organization: 'Canadian Council for Refugees',
-          url: 'https://ccrweb.ca/en/legal-aid',
-          lastUpdated: '2024-12',
+          url: 'https://ccrweb.ca/en/members',
+          lastUpdated: '2026-12',
           language: 'English, French'
         }
       ],
       emergencyContacts: [
         {
-          name: 'RCMP National Security Hotline',
+          name: 'RCMP National Security Information Network',
           phone: '1-800-420-5805',
-          email: 'nsii-insi@rcmp-grc.gc.ca',
-          description: 'Report foreign interference'
+          email: 'https://rcmp.ca/en/federal-policing/national-security/national-security-information-network',
+          description: 'Report threats to national security. In immediate danger, call 911.'
         }
       ]
     },
@@ -143,30 +143,30 @@ const LegalResourcesHub = () => {
           title: 'Asylum Application Process',
           type: 'Guide',
           topic: 'Asylum',
-          description: 'How to apply for asylum in the UK, including screening interview and substantive interview preparation.',
-          organization: 'Refugee Council',
-          url: 'https://www.refugeecouncil.org.uk/information/refugee-asylum-facts/the-truth-about-asylum/',
-          lastUpdated: '2024-11',
+          description: 'The official guide to claiming asylum in the UK, including the screening and the asylum interview.',
+          organization: 'UK Home Office',
+          url: 'https://www.gov.uk/claim-asylum',
+          lastUpdated: '2026-12',
           language: 'English, Multiple'
         },
         {
-          title: 'Reporting CCP Harassment to Police',
+          title: 'If You Are a Victim of Transnational Repression',
           type: 'Guide',
           topic: 'Transnational Repression',
-          description: 'How to report intimidation from CCP agents to UK police and MI5.',
-          organization: 'Metropolitan Police',
-          url: 'https://www.met.police.uk/advice/advice-and-information/h-harm/hate-crime/',
-          lastUpdated: '2024-10',
+          description: 'Official UK guidance on what to do, how to report it to the police, and how to protect yourself.',
+          organization: 'UK Government',
+          url: 'https://www.gov.uk/government/publications/transnational-repression/what-to-do-if-you-think-you-are-the-victim-of-transnational-repression',
+          lastUpdated: '2026-12',
           language: 'English'
         },
         {
-          title: 'Free Immigration Legal Advice',
+          title: 'Find a Registered Immigration Adviser',
           type: 'Directory',
           topic: 'Immigration',
-          description: 'Directory of organizations providing free immigration legal advice in the UK.',
-          organization: 'Immigration Advice Service',
-          url: 'https://iasservices.org.uk',
-          lastUpdated: '2024-12',
+          description: 'How to find a registered adviser and check whether they charge a fee.',
+          organization: 'UK Government',
+          url: 'https://www.gov.uk/find-an-immigration-adviser',
+          lastUpdated: '2026-12',
           language: 'English'
         }
       ],
@@ -178,10 +178,10 @@ const LegalResourcesHub = () => {
           description: 'Report foreign interference'
         },
         {
-          name: 'Hong Kong Watch Legal Support',
-          phone: '+44 20 7193 7073',
+          name: 'Hong Kong Watch',
+          phone: '+44 20 7488 1867',
           email: 'info@hongkongwatch.org',
-          description: 'Legal support for Hong Kongers'
+          description: 'Advocacy charity, not a legal service. Questions about BNO policy: bno@hongkongwatch.org'
         }
       ]
     },
@@ -203,32 +203,32 @@ const LegalResourcesHub = () => {
           language: 'English, Chinese'
         },
         {
-          title: 'Reporting Foreign Interference to ASIO',
+          title: 'Reporting Foreign Interference',
           type: 'Guide',
           topic: 'Transnational Repression',
-          description: 'How to report CCP harassment and intimidation to Australian Security Intelligence Organisation.',
-          organization: 'ASIO',
-          url: 'https://www.asio.gov.au/report-suspicious-activity.html',
-          lastUpdated: '2024-10',
+          description: 'How to report intimidation or harassment linked to a foreign government to the National Security Hotline, by phone or online. You can stay anonymous.',
+          organization: 'Australian Government',
+          url: 'https://www.nationalsecurity.gov.au/what-can-i-do/report-suspicious-behaviour',
+          lastUpdated: '2026-12',
           language: 'English'
         },
         {
-          title: 'Refugee Legal Services Directory',
-          type: 'Directory',
+          title: 'Finding Legal or Migration Advice',
+          type: 'Guide',
           topic: 'Immigration',
-          description: 'State-by-state directory of free legal services for refugees and asylum seekers.',
+          description: 'How to find a registered migration agent for a refugee application in Australia, and what to expect from one.',
           organization: 'Refugee Council of Australia',
-          url: 'https://www.refugeecouncil.org.au/get-help/',
-          lastUpdated: '2024-12',
+          url: 'https://www.refugeecouncil.org.au/migration-advice/',
+          lastUpdated: '2026-12',
           language: 'English'
         }
       ],
       emergencyContacts: [
         {
-          name: 'ASIO Hotline',
+          name: 'National Security Hotline',
           phone: '1800 123 400',
-          email: 'https://www.asio.gov.au/contact-us',
-          description: 'Report foreign interference'
+          email: 'https://www.nationalsecurity.gov.au/what-can-i-do/report-suspicious-behaviour',
+          description: 'Report foreign interference, 24 hours a day'
         }
       ]
     },
@@ -253,10 +253,10 @@ const LegalResourcesHub = () => {
           title: 'Free Legal Counseling for Refugees',
           type: 'Directory',
           topic: 'Immigration',
-          description: 'Directory of organizations providing free legal advice to refugees in Germany.',
-          organization: 'Refugee Law Clinics Germany',
+          description: 'Free legal advice from volunteer law students across Germany. The association has merged and is building a new website.',
+          organization: 'Law Clinics Deutschland (formerly Refugee Law Clinics)',
           url: 'https://www.rlc-deutschland.de',
-          lastUpdated: '2024-12',
+          lastUpdated: '2026-12',
           language: 'German, English'
         }
       ],
@@ -277,13 +277,13 @@ const LegalResourcesHub = () => {
       topics: ['Asylum', 'Transnational Repression', 'Human Rights'],
       resources: [
         {
-          title: 'UNHCR Refugee Status Determination',
+          title: 'UNHCR Help for Refugees and Asylum Seekers',
           type: 'Guide',
           topic: 'Asylum',
-          description: 'International guide to refugee status determination under UNHCR mandate.',
+          description: 'How to apply for refugee status and contact the UNHCR office in the country you are in.',
           organization: 'UNHCR',
-          url: 'https://www.unhcr.org/refugee-status-determination.html',
-          lastUpdated: '2024-11',
+          url: 'https://help.unhcr.org/',
+          lastUpdated: '2026-12',
           language: 'Multiple'
         },
         {
@@ -309,10 +309,10 @@ const LegalResourcesHub = () => {
       ],
       emergencyContacts: [
         {
-          name: 'UNHCR Emergency Hotline',
+          name: 'UNHCR headquarters',
           phone: '+41 22 739 8111',
-          email: 'hqpr@unhcr.org',
-          description: 'International refugee support'
+          email: 'https://help.unhcr.org/',
+          description: 'Office switchboard in Geneva, not an emergency line. For help, contact the office in your country through the website.'
         }
       ]
     }
@@ -374,9 +374,9 @@ const LegalResourcesHub = () => {
         <div className="relative">
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-slate-400" />
           <input
-            aria-label="Search"
+            aria-label="Search legal resources by country, topic, or keyword"
             type="text"
-            placeholder="Search by country, topic, or keyword..."
+            placeholder="Search legal resources by country, topic, or keyword..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="w-full pl-10 pr-4 py-2 bg-[#0a0e14]/50 border border-[#1c2a35]/50 text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#22d3ee]/50"
@@ -505,22 +505,26 @@ const LegalResourcesHub = () => {
               <div className="bg-red-500/10 border border-red-500/30 p-4">
                 <h4 className="text-red-400 font-bold mb-3 flex items-center gap-2">
                   <Phone className="w-5 h-5" />
-                  Emergency Contacts
+                  Help and Reporting Contacts
                 </h4>
-                <div className="grid md:grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {countryResource.emergencyContacts.map((contact, cIndex) => (
                     <div key={cIndex} className="bg-[#111820]/50 rounded p-3">
                       <div className="font-medium text-white text-sm mb-1">{contact.name}</div>
                       <div className="text-xs text-slate-400 mb-2">{contact.description}</div>
                       {contact.phone && (
                         <a href={`tel:${contact.phone}`} className="block text-red-400 text-sm font-mono mb-1">
-                          <span className="flex items-center gap-1"><Phone className="w-3 h-3" /> {contact.phone}</span>
+                          <span className="flex items-center gap-1"><Phone className="w-3 h-3 flex-shrink-0" /> {contact.phone}</span>
                         </a>
                       )}
                       {contact.email && (
-                        <div className="text-[#22d3ee] text-sm font-mono">
-                          <span className="flex items-center gap-1"><Mail className="w-3 h-3" /> {contact.email}</span>
-                        </div>
+                        <a
+                          href={contact.email.includes('@') ? `mailto:${contact.email}` : contact.email}
+                          className="block text-[#22d3ee] text-sm font-mono break-all hover:underline"
+                          {...(contact.email.includes('@') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+                        >
+                          <span className="flex items-center gap-1"><Mail className="w-3 h-3 flex-shrink-0" /> {contact.email.replace(/^https:\/\/(www\.)?/, '')}</span>
+                        </a>
                       )}
                     </div>
                   ))}

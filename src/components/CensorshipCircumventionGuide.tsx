@@ -8,7 +8,8 @@
  */
 import { useState, useMemo } from 'react';
 import { dataApi } from '../services/dataApi';
-import { Shield, Search, ChevronDown, ChevronUp, Copy, Check, Wifi, WifiOff, Lock, Eye, EyeOff, Globe, AlertTriangle, Server, MessageSquare } from 'lucide-react';
+import { Shield, Search, ChevronDown, Copy, Check, WifiOff, Lock, Eye, Globe, AlertTriangle, Server, MessageSquare } from 'lucide-react';
+import { DisclosureSection } from './DisclosureSection';
 // CensorshipCircumventionGuide — Tracks CCP internet censorship methods
 // and provides verified circumvention tools with safety ratings.
 // Cross-references political prisoners, international responses, and legal cases.
@@ -18,7 +19,7 @@ const CENSORSHIP_CATEGORIES = [
   { id: 'firewall', label: 'Great Firewall', icon: WifiOff, description: 'IP blocking, DNS poisoning, deep packet inspection, protocol filtering' },
   { id: 'content', label: 'Content Filtering', icon: Eye, description: 'Keyword blacklists, image recognition, automated deletion, shadow banning' },
   { id: 'vpn', label: 'VPN Crackdowns', icon: Lock, description: 'VPN bans, provider shutdowns, app store removals, criminal penalties' },
-  { id: 'social', label: 'Social Media Monitoring', icon: MessageSquare, description: 'Real-name registration, AI surveillance, account deletion, social credit impact' },
+  { id: 'social', label: 'Social Media Monitoring', icon: MessageSquare, description: 'Real-name registration, AI surveillance, account deletion, social credit blacklists' },
   { id: 'infrastructure', label: 'Infrastructure Control', icon: Server, description: 'Data localization, cable monitoring, internet shutdowns, license requirements' },
 ];
 
@@ -65,8 +66,8 @@ const CENSORSHIP_METHODS = [
     detail: 'All internet accounts linked to government ID. Phone numbers require biometric verification. SIM card registration with facial recognition since 2019. Pseudonymity eliminated.', source: 'Reuters, BBC, HRW', year: 2012 },
   { id: 'social-ai', category: 'social', name: 'AI-Powered Surveillance', risk: 'critical',
     detail: 'Machine learning monitors social media for dissent signals. Sentiment analysis flags potential organizers. Network analysis maps relationships between activists. Automated alerts to police.', source: 'HRW, ASPI, Reuters', year: 2018 },
-  { id: 'social-credit', category: 'social', name: 'Social Credit System Integration', risk: 'high',
-    detail: 'Online behavior impacts social credit score. "Spreading rumors" (dissent) penalized. Restrictions on travel, education, employment. System integration between platforms and government.', source: 'BBC, Reuters, Wired', year: 2014 },
+  { id: 'social-credit', category: 'social', name: 'Social Credit Blacklists', risk: 'high',
+    detail: 'Government blacklists can restrict travel and other services, mostly for ignoring court orders. Journalist Liu Hu was barred from flying after a court rejected an apology for tweets. Some cities tried scores that deducted points for petitions or online comments, but there is no national score for every citizen.', source: 'MERICS, Brookings, CBS News', year: 2014 },
   { id: 'infra-local', category: 'infrastructure', name: 'Data Localization Requirements', risk: 'high',
     detail: 'All "critical information infrastructure" must store data on Chinese servers. Foreign companies must provide access to encryption keys. Cross-border data transfer requires security review.', source: 'Reuters, FT, BBC', year: 2017 },
   { id: 'infra-cable', category: 'infrastructure', name: 'Submarine Cable Monitoring', risk: 'high',
@@ -137,11 +138,9 @@ function _classifyMethodRisk(methods: typeof CENSORSHIP_METHODS) {
 }
 
 const CensorshipCircumventionGuide = () => {
-  const [activeView, setActiveView] = useState('methods');
   const [searchQuery, setSearchQuery] = useState('');
   const [categoryFilter, setCategoryFilter] = useState('all');
   const [riskFilter, setRiskFilter] = useState('all');
-  const [expandedItem, setExpandedItem] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
   const prisoners = useMemo(() => dataApi.getPoliticalPrisoners(), []);
@@ -218,12 +217,6 @@ const CensorshipCircumventionGuide = () => {
     setTimeout(() => setCopied(false), 2000);
   };
 
-  const views = [
-    { id: 'methods', label: 'Censorship Methods' },
-    { id: 'tools', label: 'Circumvention Tools' },
-    { id: 'safety', label: 'Safety Guide' },
-  ];
-
   const getRiskStyle = (risk: string) => RISK_LEVELS.find(r => r.id === risk) || RISK_LEVELS[3];
   const _getCategoryInfo = (catId: string) => CENSORSHIP_CATEGORIES.find(c => c.id === catId) || CENSORSHIP_CATEGORIES[0];
   const getSafetyStyle = (safety: string) => TOOL_SAFETY.find(s => s.id === safety) || TOOL_SAFETY[0];
@@ -294,22 +287,6 @@ const CensorshipCircumventionGuide = () => {
       </div>
 
       {/* View Toggle */}
-      <div className="flex space-x-1" role="group" aria-label="View options">
-        {views.map(v => (
-          <button
-            key={v.id}
-            onClick={() => setActiveView(v.id)}
-            aria-pressed={activeView === v.id}
-            className={`px-3 py-1.5 text-xs font-mono border transition-colors ${
-              activeView === v.id
-                ? 'border-[#22d3ee] text-[#22d3ee] bg-[#22d3ee]/10'
-                : 'border-[#1c2a35] text-slate-400 hover:text-white hover:border-slate-400'
-            }`}
-          >
-            {v.label}
-          </button>
-        ))}
-      </div>
 
       {/* Search & Filters */}
       <div className="flex flex-col sm:flex-row gap-3">
@@ -324,77 +301,69 @@ const CensorshipCircumventionGuide = () => {
             aria-label="Search censorship circumvention data"
           />
         </div>
-        {activeView === 'methods' && (
-          <>
-            <select
-              value={categoryFilter}
-              onChange={e => setCategoryFilter(e.target.value)}
-              className="bg-[#0d1117] border border-[#1c2a35] px-3 py-2 text-sm font-mono text-slate-300 focus:border-[#22d3ee] focus:outline-none"
-              aria-label="Filter by censorship category"
-            >
-              <option value="all">All Categories</option>
-              {CENSORSHIP_CATEGORIES.map(c => (
-                <option key={c.id} value={c.id}>{c.label}</option>
-              ))}
-            </select>
-            <select
-              value={riskFilter}
-              onChange={e => setRiskFilter(e.target.value)}
-              className="bg-[#0d1117] border border-[#1c2a35] px-3 py-2 text-sm font-mono text-slate-300 focus:border-[#22d3ee] focus:outline-none"
-              aria-label="Filter by risk level"
-            >
-              <option value="all">All Risk Levels</option>
-              {RISK_LEVELS.map(rl => (
-                <option key={rl.id} value={rl.id}>{rl.label}</option>
-              ))}
-            </select>
-          </>
-        )}
       </div>
 
       {/* METHODS VIEW */}
-      {activeView === 'methods' && (
-        <div className="space-y-6">
-          {CENSORSHIP_CATEGORIES.map(cat => {
-            const methods = filteredMethods.filter(m => m.category === cat.id);
-            if (methods.length === 0) return null;
-            const CatIcon = cat.icon;
-            return (
-              <div key={cat.id} className="border border-[#1c2a35] bg-[#111820]/30">
-                <div className="p-3 sm:p-4 border-b border-[#1c2a35]">
-                  <div className="flex items-center gap-2">
-                    <CatIcon className="w-4 h-4 text-[#22d3ee]" aria-hidden="true" />
-                    <h4 className="text-sm font-bold text-white font-mono">{cat.label}</h4>
-                    <span className="text-xs text-slate-400 font-mono">({methods.length} methods)</span>
+      <DisclosureSection title="Censorship Methods">
+          <div className="flex flex-col sm:flex-row gap-3 mb-4">
+              <select
+                value={categoryFilter}
+                onChange={e => setCategoryFilter(e.target.value)}
+                className="bg-[#0d1117] border border-[#1c2a35] px-3 py-2 text-sm font-mono text-slate-300 focus:border-[#22d3ee] focus:outline-none"
+                aria-label="Filter censorship methods by category"
+              >
+                <option value="all">All Categories</option>
+                {CENSORSHIP_CATEGORIES.map(c => (
+                  <option key={c.id} value={c.id}>{c.label}</option>
+                ))}
+              </select>
+              <select
+                value={riskFilter}
+                onChange={e => setRiskFilter(e.target.value)}
+                className="bg-[#0d1117] border border-[#1c2a35] px-3 py-2 text-sm font-mono text-slate-300 focus:border-[#22d3ee] focus:outline-none"
+                aria-label="Filter censorship methods by risk level"
+              >
+                <option value="all">All Risk Levels</option>
+                {RISK_LEVELS.map(rl => (
+                  <option key={rl.id} value={rl.id}>{rl.label}</option>
+                ))}
+              </select>
+          </div>
+          <div className="space-y-6">
+            {CENSORSHIP_CATEGORIES.map(cat => {
+              const methods = filteredMethods.filter(m => m.category === cat.id);
+              if (methods.length === 0) return null;
+              const CatIcon = cat.icon;
+              return (
+                <div key={cat.id} className="border border-[#1c2a35] bg-[#111820]/30">
+                  <div className="p-3 sm:p-4 border-b border-[#1c2a35]">
+                    <div className="flex items-center gap-2">
+                      <CatIcon className="w-4 h-4 text-[#22d3ee]" aria-hidden="true" />
+                      <h4 className="text-sm font-bold text-white font-mono">{cat.label}</h4>
+                      <span className="text-xs text-slate-400 font-mono">({methods.length} methods)</span>
+                    </div>
+                    <p className="text-xs text-slate-400 mt-1">{cat.description}</p>
                   </div>
-                  <p className="text-xs text-slate-400 mt-1">{cat.description}</p>
-                </div>
-                <div className="divide-y divide-[#1c2a35]">
-                  {methods.map(m => {
-                    const riskStyle = getRiskStyle(m.risk);
-                    const isExpanded = expandedItem === m.id;
-                    return (
-                      <div key={m.id}>
-                        <button
-                          onClick={() => setExpandedItem(isExpanded ? null : m.id)}
-                          className="w-full flex items-center justify-between p-3 text-left"
-                          aria-expanded={isExpanded}
-                        >
-                          <div className="flex items-center gap-3 min-w-0">
-                            <span className={`w-2 h-2 rounded-full flex-shrink-0 ${riskStyle.dot}`} aria-hidden="true" />
-                            <div className="min-w-0">
-                              <span className="text-white text-sm font-mono">{m.name}</span>
-                              <span className={`ml-2 text-xs px-1.5 py-0.5 border ${riskStyle.border} ${riskStyle.color} font-mono`}>
-                                {m.risk.toUpperCase()}
+                  <div className="divide-y divide-[#1c2a35]">
+                    {methods.map(m => {
+                      const riskStyle = getRiskStyle(m.risk);
+                      return (
+                        <details key={m.id}>
+                          <summary className="w-full flex items-center justify-between p-3 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                            <span className="flex items-center gap-3 min-w-0">
+                              <span className={`w-2 h-2 rounded-full flex-shrink-0 ${riskStyle.dot}`} aria-hidden="true" />
+                              <span className="block min-w-0">
+                                <span className="text-white text-sm font-mono">{m.name}</span>
+                                <span className={`ml-2 text-xs px-1.5 py-0.5 border ${riskStyle.border} ${riskStyle.color} font-mono`}>
+                                  {m.risk.toUpperCase()}
+                                </span>
                               </span>
-                            </div>
-                          </div>
-                          <div className="flex items-center gap-2 flex-shrink-0">
-                            <span className="text-xs text-slate-400 font-mono hidden sm:inline">Since {m.year}</span>
-                            {isExpanded ? <ChevronUp className="w-4 h-4 text-slate-500" /> : <ChevronDown className="w-4 h-4 text-slate-500" />}
-                          </div>
-                        </button>
-                        {isExpanded && (
+                            </span>
+                            <span className="flex items-center gap-2 flex-shrink-0">
+                              <span className="text-xs text-slate-400 font-mono hidden sm:inline">Since {m.year}</span>
+                              <ChevronDown className="w-4 h-4 text-slate-500 transition-transform summary-open:rotate-180" aria-hidden="true" />
+                            </span>
+                          </summary>
                           <div className="border-t border-[#1c2a35] p-3 space-y-2">
                             <p className="text-slate-300 text-xs">{m.detail}</p>
                             <div className="flex items-center gap-2 text-xs">
@@ -406,49 +375,42 @@ const CensorshipCircumventionGuide = () => {
                               <span className="text-slate-300 font-mono">{m.year}</span>
                             </div>
                           </div>
-                        )}
-                      </div>
-                    );
-                  })}
+                        </details>
+                      );
+                    })}
+                  </div>
                 </div>
-              </div>
-            );
-          })}
-          {filteredMethods.length === 0 && (
-            <p className="text-slate-400 text-sm font-mono py-4 text-center">No methods match your filters</p>
-          )}
-        </div>
-      )}
+              );
+            })}
+            {filteredMethods.length === 0 && (
+              <p className="text-slate-400 text-sm font-mono py-4 text-center">No methods match your filters</p>
+            )}
+          </div>
+      </DisclosureSection>
 
       {/* TOOLS VIEW */}
-      {activeView === 'tools' && (
-        <div className="space-y-3">
-          {filteredTools.length === 0 ? (
-            <p className="text-slate-400 text-sm font-mono py-4 text-center">No tools match your search</p>
-          ) : (
-            filteredTools.map(tool => {
-              const safetyStyle = getSafetyStyle(tool.safety);
-              const isExpanded = expandedItem === tool.id;
-              return (
-                <div key={tool.id} className="border border-[#1c2a35] bg-[#111820]/30">
-                  <button
-                    onClick={() => setExpandedItem(isExpanded ? null : tool.id)}
-                    className="w-full flex items-center justify-between p-3 sm:p-4 text-left"
-                    aria-expanded={isExpanded}
-                  >
-                    <div className="flex items-center gap-3 min-w-0">
-                      <Shield className="w-4 h-4 text-[#22d3ee] flex-shrink-0" aria-hidden="true" />
-                      <div className="min-w-0">
-                        <span className="text-white text-sm font-mono font-bold">{tool.name}</span>
-                        <span className={`ml-2 text-xs font-mono ${safetyStyle.color}`}>{safetyStyle.label}</span>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-2 flex-shrink-0">
-                      <span className="text-xs text-slate-400 font-mono hidden sm:inline">{tool.category}</span>
-                      {isExpanded ? <ChevronUp className="w-4 h-4 text-slate-500" /> : <ChevronDown className="w-4 h-4 text-slate-500" />}
-                    </div>
-                  </button>
-                  {isExpanded && (
+      <DisclosureSection title="Circumvention Tools">
+          <div className="space-y-3">
+            {filteredTools.length === 0 ? (
+              <p className="text-slate-400 text-sm font-mono py-4 text-center">No tools match your search</p>
+            ) : (
+              filteredTools.map(tool => {
+                const safetyStyle = getSafetyStyle(tool.safety);
+                return (
+                  <details key={tool.id} className="border border-[#1c2a35] bg-[#111820]/30">
+                    <summary className="w-full flex items-center justify-between p-3 sm:p-4 text-left cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                      <span className="flex items-center gap-3 min-w-0">
+                        <Shield className="w-4 h-4 text-[#22d3ee] flex-shrink-0" aria-hidden="true" />
+                        <span className="block min-w-0">
+                          <span className="text-white text-sm font-mono font-bold">{tool.name}</span>
+                          <span className={`ml-2 text-xs font-mono ${safetyStyle.color}`}>{safetyStyle.label}</span>
+                        </span>
+                      </span>
+                      <span className="flex items-center gap-2 flex-shrink-0">
+                        <span className="text-xs text-slate-400 font-mono hidden sm:inline">{tool.category}</span>
+                        <ChevronDown className="w-4 h-4 text-slate-500 transition-transform summary-open:rotate-180" aria-hidden="true" />
+                      </span>
+                    </summary>
                     <div className="border-t border-[#1c2a35] p-3 sm:p-4 space-y-3">
                       <p className="text-slate-300 text-sm">{tool.description}</p>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -478,74 +440,73 @@ const CensorshipCircumventionGuide = () => {
                         <span className="text-[#22d3ee] font-mono">{tool.source}</span>
                       </div>
                     </div>
-                  )}
-                </div>
-              );
-            })
-          )}
-        </div>
-      )}
+                  </details>
+                );
+              })
+            )}
+          </div>
+      </DisclosureSection>
 
       {/* SAFETY VIEW */}
-      {activeView === 'safety' && (
-        <div className="space-y-6">
-          {/* General safety advice */}
-          <div className="border border-red-400/30 bg-red-400/5 p-4">
-            <h4 className="text-sm font-bold text-red-400 font-mono mb-2 flex items-center gap-2">
-              <AlertTriangle className="w-4 h-4" aria-hidden="true" />
-              CRITICAL SAFETY WARNING
-            </h4>
-            <p className="text-slate-300 text-xs">
-              Using circumvention tools in China carries real criminal risk. At least {stats.prisonersForSpeech} documented political prisoners were detained for online speech or organizing. Always assess your personal risk level before using any tool.
-            </p>
+      <DisclosureSection title="Safety Guide">
+          <div className="space-y-6">
+            {/* General safety advice */}
+            <div className="border border-red-400/30 bg-red-400/5 p-4">
+              <h4 className="text-sm font-bold text-red-400 font-mono mb-2 flex items-center gap-2">
+                <AlertTriangle className="w-4 h-4" aria-hidden="true" />
+                CRITICAL SAFETY WARNING
+              </h4>
+              <p className="text-slate-300 text-xs">
+                Using circumvention tools in China carries real criminal risk. At least {stats.prisonersForSpeech} documented political prisoners were detained for online speech or organizing. Always assess your personal risk level before using any tool.
+              </p>
+            </div>
+            {/* Safety guidelines */}
+            {[
+              { title: 'Before You Start', icon: Eye, items: [
+                'Assess your threat model — are you a journalist, activist, or casual user?',
+                'Use a separate device for sensitive communications if possible',
+                'Never discuss circumvention tools on monitored platforms (WeChat, Weibo)',
+                'Understand that real-name registration links all accounts to your identity',
+              ]},
+              { title: 'Tool Selection', icon: Shield, items: [
+                'Prioritize tools rated "Recommended" — they have been independently audited',
+                'Use Tor with bridges (obfs4/snowflake) for maximum anonymity',
+                'Signal for messaging, but remember it requires a phone number',
+                'Layer tools: VPN + Tor provides defense in depth',
+              ]},
+              { title: 'Operational Security', icon: Lock, items: [
+                'Use Tails OS for sensitive work — it leaves no trace',
+                'Never access real accounts through circumvention tools',
+                'Assume all domestic platforms are monitored in real-time',
+                'Change tools and servers regularly — the GFW adapts quickly',
+              ]},
+              { title: 'If Detained', icon: AlertTriangle, items: [
+                'You have the right to remain silent under Chinese law (Article 33, CPL)',
+                'Request to contact a lawyer immediately (Article 34, CPL)',
+                'Do not provide passwords or unlock devices voluntarily',
+                'Contact your embassy if you are a foreign national',
+              ]},
+            ].map(section => {
+              const SectionIcon = section.icon;
+              return (
+                <div key={section.title} className="border border-[#1c2a35] bg-[#111820]/30 p-4">
+                  <h4 className="text-sm font-bold text-white font-mono mb-3 flex items-center gap-2">
+                    <SectionIcon className="w-4 h-4 text-[#22d3ee]" aria-hidden="true" />
+                    {section.title}
+                  </h4>
+                  <ul className="space-y-2">
+                    {section.items.map((item, i) => (
+                      <li key={i} className="text-xs text-slate-400 flex items-start gap-2">
+                        <span className="text-[#22d3ee] mt-0.5 flex-shrink-0">›</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
-          {/* Safety guidelines */}
-          {[
-            { title: 'Before You Start', icon: Eye, items: [
-              'Assess your threat model — are you a journalist, activist, or casual user?',
-              'Use a separate device for sensitive communications if possible',
-              'Never discuss circumvention tools on monitored platforms (WeChat, Weibo)',
-              'Understand that real-name registration links all accounts to your identity',
-            ]},
-            { title: 'Tool Selection', icon: Shield, items: [
-              'Prioritize tools rated "Recommended" — they have been independently audited',
-              'Use Tor with bridges (obfs4/snowflake) for maximum anonymity',
-              'Signal for messaging, but remember it requires a phone number',
-              'Layer tools: VPN + Tor provides defense in depth',
-            ]},
-            { title: 'Operational Security', icon: Lock, items: [
-              'Use Tails OS for sensitive work — it leaves no trace',
-              'Never access real accounts through circumvention tools',
-              'Assume all domestic platforms are monitored in real-time',
-              'Change tools and servers regularly — the GFW adapts quickly',
-            ]},
-            { title: 'If Detained', icon: AlertTriangle, items: [
-              'You have the right to remain silent under Chinese law (Article 33, CPL)',
-              'Request to contact a lawyer immediately (Article 34, CPL)',
-              'Do not provide passwords or unlock devices voluntarily',
-              'Contact your embassy if you are a foreign national',
-            ]},
-          ].map(section => {
-            const SectionIcon = section.icon;
-            return (
-              <div key={section.title} className="border border-[#1c2a35] bg-[#111820]/30 p-4">
-                <h4 className="text-sm font-bold text-white font-mono mb-3 flex items-center gap-2">
-                  <SectionIcon className="w-4 h-4 text-[#22d3ee]" aria-hidden="true" />
-                  {section.title}
-                </h4>
-                <ul className="space-y-2">
-                  {section.items.map((item, i) => (
-                    <li key={i} className="text-xs text-slate-400 flex items-start gap-2">
-                      <span className="text-[#22d3ee] mt-0.5 flex-shrink-0">›</span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            );
-          })}
-        </div>
-      )}
+      </DisclosureSection>
 
       {/* Footer */}
       <div className="border-t border-[#1c2a35] pt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs font-mono text-slate-400">

@@ -55,7 +55,7 @@ const DonationGuide = () => {
       cause: 'uyghur',
       description: 'Grassroots advocacy organization led by Uyghur activists',
       website: 'https://campaignforuyghurs.org',
-      donateUrl: 'https://campaignforuyghurs.org/donate/',
+      donateUrl: 'https://campaignforuyghurs.org/donation/',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -68,8 +68,8 @@ const DonationGuide = () => {
       category: 'direct',
       cause: 'uyghur',
       description: 'Community organization supporting Uyghur diaspora and advocacy',
-      website: 'https://uyghuramerican.org',
-      donateUrl: 'https://uyghuramerican.org/donate',
+      website: 'https://www.uyghuraa.org/',
+      donateUrl: 'https://www.uyghuraa.org/donate',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -98,8 +98,8 @@ const DonationGuide = () => {
       category: 'advocacy',
       cause: 'hongkong',
       description: 'US-based organization advocating for Hong Kong democracy',
-      website: 'https://cfhk.org',
-      donateUrl: 'https://cfhk.org/donate/',
+      website: 'https://thecfhk.org/',
+      donateUrl: 'https://thecfhk.org/support-us',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -129,7 +129,7 @@ const DonationGuide = () => {
       cause: 'tibet',
       description: 'Leading organization promoting Tibetan human rights and self-determination',
       website: 'https://savetibet.org',
-      donateUrl: 'https://savetibet.org/donate/',
+      donateUrl: 'https://savetibet.org/ways-to-give/',
       taxDeductible: true,
       country: 'USA',
       rating: 'Highly Recommended',
@@ -143,7 +143,7 @@ const DonationGuide = () => {
       cause: 'tibet',
       description: 'Grassroots network of students and activists for Tibetan independence',
       website: 'https://studentsforafreetibet.org',
-      donateUrl: 'https://studentsforafreetibet.org/donate/',
+      donateUrl: 'https://studentsforafreetibet.org/support-sft',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -157,7 +157,7 @@ const DonationGuide = () => {
       cause: 'tibet',
       description: 'Strategic research and technology for Tibetan freedom movement',
       website: 'https://tibetaction.net',
-      donateUrl: 'https://tibetaction.net/donate/',
+      donateUrl: 'https://tibetaction.net/donate-tibet-action-institute/',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -201,7 +201,7 @@ const DonationGuide = () => {
       cause: 'china',
       description: 'Supports persecuted Christians and human rights defenders in China',
       website: 'https://chinaaid.org',
-      donateUrl: 'https://chinaaid.org/donate/',
+      donateUrl: 'https://chinaaid.org/give/',
       taxDeductible: true,
       country: 'USA',
       rating: 'Recommended',
@@ -240,20 +240,6 @@ const DonationGuide = () => {
     
     // Independent Media
     {
-      id: 15,
-      name: 'Radio Free Asia',
-      acronym: 'RFA',
-      category: 'media',
-      cause: 'general',
-      description: 'Independent news organization covering Asia',
-      website: 'https://www.rfa.org',
-      donateUrl: 'https://www.rfa.org/about/donate',
-      taxDeductible: false,
-      country: 'USA',
-      rating: 'Recommended',
-      impact: 'Independent journalism in Uyghur, Tibetan, Cantonese, Mandarin',
-    },
-    {
       id: 16,
       name: 'Hong Kong Free Press',
       acronym: 'HKFP',
@@ -277,7 +263,7 @@ const DonationGuide = () => {
       cause: 'general',
       description: 'Think tank with leading research on Xinjiang and CCP influence',
       website: 'https://www.aspi.org.au',
-      donateUrl: 'https://www.aspi.org.au/support-aspi',
+      donateUrl: 'https://aspi.networkforgood.com/projects/247578-support-aspi-usa',
       taxDeductible: true,
       country: 'Australia',
       rating: 'Highly Recommended',
@@ -344,14 +330,14 @@ const DonationGuide = () => {
       {/* Filters */}
       <div className="space-y-3">
         <div>
-          <label className="block text-xs text-slate-400 mb-1">Category</label>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Organization categories">
+          <p className="text-xs text-slate-400 mb-1">Category</p>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter organizations by category">
             {categories.map(cat => (
               <button
                 key={cat.id}
+                type="button"
                 onClick={() => setActiveCategory(cat.id)}
-                role="tab"
-                aria-selected={activeCategory === cat.id}
+                aria-pressed={activeCategory === cat.id}
                 className={`flex items-center space-x-1 px-3 py-1.5 text-sm font-medium transition-colors ${
                   activeCategory === cat.id
                     ? 'bg-green-600 text-white'
@@ -365,14 +351,14 @@ const DonationGuide = () => {
           </div>
         </div>
         <div>
-          <label className="block text-xs text-slate-400 mb-1">Cause</label>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Cause filter">
+          <p className="text-xs text-slate-400 mb-1">Cause</p>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Filter organizations by cause">
             {causes.map(cause => (
               <button
                 key={cause.id}
+                type="button"
                 onClick={() => setActiveCause(cause.id)}
-                role="tab"
-                aria-selected={activeCause === cause.id}
+                aria-pressed={activeCause === cause.id}
                 className={`px-3 py-1.5 text-sm font-medium transition-colors ${
                   activeCause === cause.id
                     ? 'bg-[#22d3ee] text-[#0a0e14]'

@@ -7,7 +7,7 @@
 import React, { useState, useMemo } from 'react';
 import { Building2, Ban, AlertTriangle, TrendingUp, BarChart3, BookOpen, Search, Landmark, Briefcase, Handshake, type LucideIcon } from 'lucide-react';
 import GlobalDisclaimer from './ui/GlobalDisclaimer';
-import SourceAttribution, { SourcesList } from './ui/SourceAttribution';
+import SourceAttribution from './ui/SourceAttribution';
 import forcedLaborData from '../data/forced_labor_companies_research.json';
 
 type CompanyStatus = 'avoid' | 'concern' | 'improving' | 'good';
@@ -18,7 +18,7 @@ interface CompanySource {
   type: string;
   organization?: string;
   verified: boolean;
-  date: string;
+  date?: string;
 }
 
 interface TrackedCompany {
@@ -32,7 +32,7 @@ interface TrackedCompany {
   uflpaActions?: string | null;
   action: string;
   source: CompanySource;
-  lastUpdated: string;
+  lastUpdated?: string;
   isFromResearch?: boolean;
 }
 
@@ -53,7 +53,6 @@ interface StatusEntry {
 const CompanyTracker = () => {
   const [activeCategory, setActiveCategory] = useState('all');
   const [searchTerm, setSearchTerm] = useState('');
-  const [expandedCompany, setExpandedCompany] = useState<number | null>(null);
 
   const categories: CategoryFilter[] = [
     { id: 'all', name: 'All Companies' },
@@ -108,7 +107,7 @@ const CompanyTracker = () => {
             const url = new URL(data.source_url);
             const hostname = url.hostname.toLowerCase();
             
-            if (hostname === 'www.aspi.org.au' || hostname === 'aspi.org.au') {
+            if (hostname === 'ad-aspi.s3.ap-southeast-2.amazonaws.com') {
               sourceName = 'ASPI - Uyghurs for Sale';
               sourceOrg = 'Australian Strategic Policy Institute';
               sourceType = 'NGO Report';
@@ -124,6 +123,8 @@ const CompanyTracker = () => {
               sourceName = 'Sheffield Hallam University Report';
               sourceOrg = 'Sheffield Hallam University';
               sourceType = 'Academic Research';
+            } else {
+              sourceName = hostname.replace(/^www\./, '');
             }
           } catch {
             // Invalid URL, use defaults
@@ -146,9 +147,8 @@ const CompanyTracker = () => {
             type: sourceType,
             organization: sourceOrg,
             verified: true,
-            date: '2024-03'
           },
-          lastUpdated: '2024-11',
+          lastUpdated: data.last_verified,
           isFromResearch: true
         };
       });
@@ -159,23 +159,6 @@ const CompanyTracker = () => {
     // Hardcoded companies for additional context
     const hardcoded: TrackedCompany[] = [
       {
-        id: 1,
-        name: 'Shein',
-        category: 'fashion',
-        status: 'avoid',
-        issue: 'Documented links to Xinjiang cotton and forced labor',
-        evidence: 'Multiple investigations found Xinjiang cotton in products',
-        action: 'Avoid purchasing',
-        source: {
-          name: 'Bloomberg Investigation',
-          url: 'https://www.bloomberg.com',
-          type: 'News Report',
-          verified: true,
-          date: '2024-11'
-        },
-        lastUpdated: '2024-11',
-      },
-      {
         id: 8,
         name: 'Hikvision',
         category: 'tech',
@@ -184,48 +167,29 @@ const CompanyTracker = () => {
         evidence: 'US Entity List, documented surveillance contracts',
         action: 'Do not purchase, advocate for removal',
         source: {
-          name: 'US Commerce Department Entity List',
-          url: 'https://www.bis.doc.gov/index.php/policy-guidance/lists-of-parties-of-concern/entity-list',
-          type: 'Government Document',
-          organization: 'U.S. Department of Commerce',
+          name: 'IPVM investigation',
+          url: 'https://ipvm.com/reports/hikvision-xinjiang',
+          type: 'News Report',
           verified: true,
-          date: '2024-11'
         },
-        lastUpdated: '2024-11',
+        lastUpdated: '2026-12-26',
       },
       {
         id: 9,
         name: 'TikTok (ByteDance)',
         category: 'tech',
         status: 'avoid',
-        issue: 'CCP data access, censorship of Xinjiang content',
-        evidence: 'Internal documents, content moderation leaks',
+        issue: 'Staff in China repeatedly accessed US user data',
+        evidence: 'Leaked recordings of internal meetings, reported by BuzzFeed News in 2022',
         action: 'Consider alternatives, support legislation',
         source: {
-          name: 'BuzzFeed News Investigation',
-          url: 'https://www.buzzfeednews.com',
+          name: 'TechCrunch, on leaked TikTok recordings',
+          url: 'https://techcrunch.com/2022/06/17/tiktok-oracle-us-traffic-china-access',
           type: 'News Report',
           verified: true,
-          date: '2024-11'
+          date: '2022-06-17'
         },
-        lastUpdated: '2024-11',
-      },
-      {
-        id: 15,
-        name: 'Costco',
-        category: 'retail',
-        status: 'improving',
-        issue: 'Taking steps to audit supply chain',
-        evidence: 'Announced enhanced due diligence',
-        action: 'Monitor progress',
-        source: {
-          name: 'Company Statements',
-          url: 'https://www.costco.com',
-          type: 'NGO Report',
-          verified: true,
-          date: '2024-05'
-        },
-        lastUpdated: '2024-05',
+        lastUpdated: '2026-12-26',
       },
     ];
     
@@ -322,11 +286,11 @@ const CompanyTracker = () => {
       <div className="space-y-3">
         <div>
           <input
-            aria-label="Search"
+            aria-label="Search tracked companies by name"
             type="text"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            placeholder="Search companies..."
+            placeholder="Search tracked companies by name..."
             className="w-full bg-[#0a0e14] border border-[#1c2a35] px-4 py-2 text-white placeholder:text-slate-400 focus:outline-none focus:border-[#4afa82]"
           />
         </div>
@@ -352,7 +316,6 @@ const CompanyTracker = () => {
       <div className="grid md:grid-cols-2 gap-4">
         {filteredCompanies.map(company => {
           const status = statusInfo[company.status];
-          const isExpanded = expandedCompany === company.id;
           
           return (
             <div 
@@ -380,36 +343,43 @@ const CompanyTracker = () => {
                   </div>
                 )}
                 
-                {/* Show company response if available */}
-                {company.companyResponse && isExpanded && (
-                  <div className="bg-yellow-900/20 border border-yellow-700/30 rounded p-2 mt-2">
-                    <p className="text-yellow-300 flex items-center gap-1"><Briefcase className="w-3 h-3" /><strong>Company Response:</strong></p>
-                    <p className="mt-1">{company.companyResponse}</p>
-                  </div>
-                )}
-                
                 <p><strong>Recommended Action:</strong> {company.action}</p>
               </div>
 
               {/* Source Attribution */}
               {company.source && (
                 <div className="mb-3">
-                  <SourceAttribution source={company.source} compact={!isExpanded} />
+                  <SourceAttribution source={company.source} compact />
                 </div>
               )}
 
-              {/* Toggle Details Button */}
-              {(company.companyResponse || company.uflpaActions) && (
-                <button
-                  onClick={() => setExpandedCompany(isExpanded ? null : company.id)}
-                  className="text-xs text-[#22d3ee] hover:text-white underline mb-2"
-                >
-                  {isExpanded ? '▼ Show Less' : '▶ Show More Details'}
-                </button>
+              {/* The company's response and the full source, in the page and
+                  folded: this opens without JavaScript. */}
+              {(company.companyResponse || company.source) && (
+                <details className="mb-2">
+                  <summary
+                    className="text-xs text-[#22d3ee] hover:text-white underline cursor-pointer list-none
+                               focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#4afa82]
+                               [&::-webkit-details-marker]:hidden"
+                  >
+                    <span className="summary-open:hidden">▶ Show More Details</span>
+                    <span className="hidden summary-open:inline">▼ Show Less</span>
+                    <span className="sr-only"> about {company.name}</span>
+                  </summary>
+                  <div className="mt-2 space-y-2 text-xs text-slate-400">
+                    {company.companyResponse && (
+                      <div className="bg-yellow-900/20 border border-yellow-700/30 rounded p-2">
+                        <p className="text-yellow-300 flex items-center gap-1"><Briefcase className="w-3 h-3" /><strong>Company Response:</strong></p>
+                        <p className="mt-1">{company.companyResponse}</p>
+                      </div>
+                    )}
+                    {company.source && <SourceAttribution source={company.source} />}
+                  </div>
+                </details>
               )}
               
               <div className="flex items-center justify-between text-xs text-slate-400">
-                <span>Updated: {company.lastUpdated}</span>
+                <span>{company.lastUpdated && `Checked: ${company.lastUpdated}`}</span>
                 <span className="capitalize">{company.category.replace('-', ' ')}</span>
               </div>
             </div>
@@ -476,7 +446,7 @@ const CompanyTracker = () => {
             <p className="text-slate-400 text-xs mb-2">
               "In Broad Daylight" - Comprehensive supply chain research
             </p>
-            <a href="https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/in-broad-daylight" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline text-xs">
+            <a href="https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/forced-labour-reports" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline text-xs">
               View Report →
             </a>
           </div>

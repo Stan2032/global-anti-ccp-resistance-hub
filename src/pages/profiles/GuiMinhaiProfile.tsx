@@ -5,30 +5,28 @@
  *
  * @module GuiMinhaiProfile
  */
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
+import ProfileFacts from '../../components/ProfileFacts';
 import { calculateAge } from '../../utils/dateUtils';
+import { useClock } from '../../utils/ssr';
 import GlobalDisclaimer from '../../components/ui/GlobalDisclaimer';
+import { DisclosureSection } from '../../components/DisclosureSection';
+import { ProfileTimeline } from '../../components/ProfileTimeline';
 import {
-  User, Calendar, MapPin, Scale, AlertTriangle, ExternalLink,
-  ChevronDown, ChevronUp, Globe, FileText, BookOpen, Clock,
-  ArrowLeft, Shield, Newspaper, Flag, Heart, Book
+  Scale,
+  AlertTriangle,
+  ExternalLink,
+  Globe,
+  BookOpen,
+  Clock,
+  ArrowLeft,
+  Newspaper,
+  Flag,
+  Heart,
+  Book,
 } from 'lucide-react';
 
-
-interface TimelineEventType {
-  year: string;
-  title: string;
-  detail: string;
-  category: string;
-  sourceUrl?: string;
-}
-
-interface TimelineEventProps {
-  event: TimelineEventType;
-  isExpanded: boolean;
-  onToggle: () => void;
-}
 
 // ─── DATA ──────────────────────────────────────────────────────────
 // All dates verified against Amnesty International, Safeguard Defenders, NCHRD,
@@ -39,12 +37,10 @@ const PROFILE = {
   name: 'Gui Minhai',
   chineseName: '桂民海',
   birthDate: 'May 5, 1964',
-  birthPlace: 'Ningbo, Zhejiang, China',
   nationality: 'Swedish (naturalized 1996; China claims he "voluntarily" renounced it)',
   status: 'IMPRISONED',
   currentLocation: 'Unknown — Chinese authorities refuse to disclose',
-  sentence: '10 years for "illegally providing intelligence to foreign countries"',
-  sentenceEnd: 'February 2030',
+  sentence: '10 years for "illegally providing intelligence to foreign countries", due to end February 2030',
   occupation: 'Publisher, Writer, Bookseller — Co-owner of Mighty Current Media & Causeway Bay Books',
 };
 
@@ -155,6 +151,14 @@ const TIMELINE = [
     category: 'persecution',
     sourceUrl: 'https://hongkongfp.com/2025/12/14/china-defends-jailing-chinese-swedish-bookseller-gui-minhai-after-un-group-urges-release/',
   },
+  {
+    date: '2026-07-04',
+    year: '2026',
+    title: 'Sweden raises his case with China\'s foreign minister',
+    detail: 'Swedish Foreign Minister Maria Malmer Stenergard again demanded Gui\'s release when Wang Yi visited Stockholm. She said Wang told her Gui is in good health. Neither Swedish officials nor his family have been allowed to see him to confirm it.',
+    category: 'international',
+    sourceUrl: 'https://scandasia.com/sweden-raises-espionage-case-and-gui-minhai-with-chinas-foreign-minister/',
+  },
 ];
 
 const CHARGES = [
@@ -202,8 +206,8 @@ const CCP_NARRATIVES = [
 const INTERNATIONAL_RESPONSES = [
   {
     entity: 'Sweden',
-    response: 'Has consistently demanded Gui Minhai\'s release and consular access. Sweden does not recognize his forced renunciation of citizenship. Expelled the Chinese ambassador in 2019 after she threatened a Swedish journalist. Sweden\'s Culture Minister awarded Gui the Tucholsky Prize for persecuted writers in 2019.',
-    sourceUrl: 'https://www.nchrd.org/2025/10/china-end-decade-long-disappearance-of-swedish-publisher-gui-minhai/',
+    response: 'Has repeatedly demanded Gui Minhai\'s release and consular access, most recently when Foreign Minister Maria Malmer Stenergard met Wang Yi in Stockholm in July 2026. Sweden does not recognize his forced renunciation of citizenship. In November 2019, Culture Minister Amanda Lind presented him with Swedish PEN\'s Tucholsky Prize despite Chinese threats of "countermeasures."',
+    sourceUrl: 'https://www.aljazeera.com/news/2019/12/20/china-cancels-sweden-business-trips-after-prize-for-dissident',
   },
   {
     entity: 'United Nations',
@@ -212,7 +216,8 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'European Union',
-    response: 'Multiple EU resolutions have condemned the Causeway Bay Books abductions. The European Parliament called for Gui\'s immediate release.',
+    response: 'The European Parliament passed resolutions on his case in November 2016 and October 2025. The second, adopted by 546 votes to 3, called for his immediate and unconditional release and for access to a doctor, his family and consular officials.',
+    sourceUrl: 'https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1851821',
   },
   {
     entity: 'Amnesty International',
@@ -236,7 +241,13 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'PEN International',
-    response: 'Awarded Gui Minhai the PEN/Barbara Goldsmith Freedom to Write Award in 2018, recognizing his courage as a persecuted publisher.',
+    response: 'Lists Gui Minhai as imprisoned and has called for his release, including at China\'s UN human rights review in July 2024.',
+    sourceUrl: 'https://www.pen-international.org/cases/gui-minhai',
+  },
+  {
+    entity: 'International Publishers Association',
+    response: 'Awarded Gui Minhai its 2018 Prix Voltaire, which honors publishers who face adversity for the freedom to publish.',
+    sourceUrl: 'https://publishingperspectives.com/2018/02/gui-minhai-publisher-awarded-2018-prix-voltaire-ipa/',
   },
 ];
 
@@ -249,7 +260,9 @@ const SOURCES = [
   { name: 'RSF — UN WGAD ruling coverage', url: 'https://rsf.org/en/china-united-nations-experts-recognise-detention-swedish-publisher-gui-minhai-arbitrary-and', tier: 1 },
   { name: 'Fortify Rights', url: 'https://www.fortifyrights.org/eas-inv-2025-10-17/', tier: 1 },
   { name: 'Hong Kong Free Press (HKFP)', url: 'https://hongkongfp.com/2025/12/14/china-defends-jailing-chinese-swedish-bookseller-gui-minhai-after-un-group-urges-release/', tier: 2 },
-  { name: 'Free Gui Minhai Campaign', url: 'https://www.freeguiminhai.com/timeline', tier: 2 },
+  { name: 'RSF — July 2026 appeal', url: 'https://rsf.org/en/sweden-given-extraordinary-opportunity-secure-release-publisher-gui-minhai-chinese-foreign-minister', tier: 1 },
+  { name: 'PEN International', url: 'https://www.pen-international.org/cases/gui-minhai', tier: 1 },
+  { name: 'Free Gui Minhai Campaign', url: 'https://www.freeguiminhai.com/timelinesummary', tier: 2 },
   { name: 'OMCT (World Organisation Against Torture)', url: 'https://www.omct.org/en/resources/statements/china-arbitrary-detention-of-swedish-publisher-gui-minhai', tier: 1 },
 ];
 
@@ -263,62 +276,13 @@ const CATEGORY_COLORS: Record<string, { bg: string; text: string; label: string 
 
 // ─── SUB-COMPONENTS ─────────────────────────────────────────────────
 
-const TimelineEvent = ({ event, isExpanded, onToggle }: TimelineEventProps) => {
-  const cat = CATEGORY_COLORS[event.category] || CATEGORY_COLORS.life;
-  return (
-    <div className={`border border-[#1c2a35] overflow-hidden ${cat.bg}`} aria-label={`Timeline event: ${event.title}`}>
-      <button
-        onClick={onToggle}
-        className="w-full text-left px-4 py-3 flex items-center justify-between hover:bg-white/5 transition-colors"
-        aria-expanded={isExpanded}
-      >
-        <div className="flex items-center gap-3 min-w-0">
-          <span className="text-xs font-mono text-slate-400 whitespace-nowrap">{event.year}</span>
-          <span className={`text-xs px-2 py-0.5 rounded-full ${cat.bg} ${cat.text} border border-white/10`}>{cat.label}</span>
-          <span className="text-sm font-medium text-white truncate">{event.title}</span>
-        </div>
-        {isExpanded ? <ChevronUp className="w-4 h-4 text-slate-400 flex-shrink-0" /> : <ChevronDown className="w-4 h-4 text-slate-400 flex-shrink-0" />}
-      </button>
-      {isExpanded && (
-        <div className="px-4 pb-3 border-t border-white/5">
-          <p className="text-sm text-slate-300 mt-2 leading-relaxed">{event.detail}</p>
-          {event.sourceUrl && (
-            <a href={event.sourceUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-[#22d3ee] hover:text-white mt-2">
-              <ExternalLink className="w-3 h-3" /> Source
-            </a>
-          )}
-        </div>
-      )}
-    </div>
-  );
-};
 
 // ─── MAIN COMPONENT ────────────────────────────────────────────────
 
 export default function GuiMinhaiProfile() {
-  const [activeTab, setActiveTab] = useState('timeline');
-  const [expandedEvents, setExpandedEvents] = useState<Set<number>>(new Set());
+  const { now } = useClock();
 
-  const toggleEvent = (idx: number) => {
-    setExpandedEvents((prev) => {
-      const next = new Set(prev);
-      next.has(idx) ? next.delete(idx) : next.add(idx);
-      return next;
-    });
-  };
-
-  const expandAll = () => setExpandedEvents(new Set(TIMELINE.map((_, i) => i)));
-  const collapseAll = () => setExpandedEvents(new Set());
-
-  const tabs = [
-    { id: 'timeline', label: 'Timeline', icon: Clock },
-    { id: 'charges', label: 'Charges & Verdict', icon: Scale },
-    { id: 'narratives', label: 'CCP Narratives', icon: AlertTriangle },
-    { id: 'response', label: 'International Response', icon: Globe },
-    { id: 'sources', label: 'Sources', icon: BookOpen },
-  ];
-
-  const daysDetained = Math.floor((new Date().getTime() - new Date('2015-10-17').getTime()) / (1000 * 60 * 60 * 24));
+  const daysDetained = Math.floor((now.getTime() - new Date('2015-10-17').getTime()) / (1000 * 60 * 60 * 24));
 
   return (
     <div className="max-w-5xl mx-auto space-y-8">
@@ -344,7 +308,7 @@ export default function GuiMinhaiProfile() {
 
             {/* Status badges */}
             <div className="flex flex-wrap gap-2 mb-4">
-              <span className="px-3 py-1 rounded-full text-xs font-bold bg-red-600 text-white animate-pulse">IMPRISONED</span>
+              <span className="px-3 py-1 rounded-full text-xs font-bold bg-red-600 text-white animate-pulse">{PROFILE.status}</span>
               <span className="px-3 py-1 rounded-full text-xs font-semibold bg-[#111820]/60 text-[#22d3ee] border border-[#1c2a35]">
                 SWEDISH CITIZEN
               </span>
@@ -352,9 +316,15 @@ export default function GuiMinhaiProfile() {
                 CROSS-BORDER ABDUCTION
               </span>
               <span className="px-3 py-1 rounded-full text-xs bg-[#111820] text-slate-300">
-                Age {calculateAge(PROFILE.birthDate)}
+                Age {calculateAge(PROFILE.birthDate, undefined, now)}
               </span>
             </div>
+
+            <ProfileFacts
+              location={PROFILE.currentLocation}
+              sentence={PROFILE.sentence}
+              nationality={PROFILE.nationality}
+            />
 
             {/* Key stats */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
@@ -410,36 +380,14 @@ export default function GuiMinhaiProfile() {
         </div>
       </div>
 
-      {/* ─── TABS ───────────────────────────────────────────── */}
-      <div className="flex overflow-x-auto gap-1 bg-[#111820]/50 p-1 border border-[#1c2a35]" role="tablist" aria-label="Profile sections">
-        {tabs.map(({ id, label, icon: Icon }) => (
-          <button
-            key={id}
-            role="tab"
-            aria-selected={activeTab === id}
-            aria-controls={`panel-${id}`}
-            onClick={() => setActiveTab(id)}
-            className={`flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium whitespace-nowrap transition-colors ${
-              activeTab === id ? 'bg-[#22d3ee] text-[#0a0e14]' : 'text-slate-400 hover:text-white hover:bg-[#111820]'
-            }`}
-          >
-            <Icon className="w-4 h-4" /> {label}
-          </button>
-        ))}
-      </div>
 
       {/* ─── TAB PANELS ─────────────────────────────────────── */}
-      <div id={`panel-${activeTab}`} role="tabpanel" aria-labelledby={activeTab}>
+      <div className="space-y-3">
         {/* TIMELINE */}
-        {activeTab === 'timeline' && (
+        <DisclosureSection title="Timeline" defaultOpen>
           <div className="space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-bold text-white flex items-center gap-2"><Clock className="w-5 h-5 text-[#22d3ee]" /> Timeline — {TIMELINE.length} Events</h2>
-              <div className="flex gap-2">
-                <button onClick={expandAll} className="text-xs text-[#22d3ee] hover:text-white">Expand all</button>
-                <span className="text-slate-600">|</span>
-                <button onClick={collapseAll} className="text-xs text-slate-400 hover:text-white">Collapse all</button>
-              </div>
             </div>
             {/* Category legend */}
             <div className="flex flex-wrap gap-2">
@@ -448,15 +396,16 @@ export default function GuiMinhaiProfile() {
               ))}
             </div>
             <div className="space-y-2">
-              {TIMELINE.map((event, idx) => (
-                <TimelineEvent key={idx} event={event} isExpanded={expandedEvents.has(idx)} onToggle={() => toggleEvent(idx)} />
-              ))}
+              <ProfileTimeline events={TIMELINE.map(event => {
+                const cat = CATEGORY_COLORS[event.category] || CATEGORY_COLORS.life;
+                return { year: event.year, title: event.title, detail: event.detail, sourceUrl: event.sourceUrl, label: cat.label, tone: `border-[#1c2a35] ${cat.bg}`, labelTone: cat.text };
+              })} />
             </div>
           </div>
-        )}
+        </DisclosureSection>
 
         {/* CHARGES & VERDICT */}
-        {activeTab === 'charges' && (
+        <DisclosureSection title="Charges & Verdict">
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><Scale className="w-5 h-5 text-[#22d3ee]" /> Charges & Verdict</h2>
 
@@ -466,7 +415,8 @@ export default function GuiMinhaiProfile() {
                 Gui Minhai is serving a 10-year sentence imposed in a secret trial. His sentence is due to end 
                 in <strong className="text-[#22d3ee]">February 2030</strong>, but given the CCP&#39;s pattern of extending 
                 sentences or filing new charges (as seen with Joshua Wong), there is no guarantee of release. 
-                His location, health status, and access to legal counsel remain unknown.
+                His location and access to legal counsel remain unknown. In July 2026 China told Sweden he is in 
+                good health, but has let no one see him to confirm it.
               </p>
             </div>
 
@@ -498,10 +448,10 @@ export default function GuiMinhaiProfile() {
               </p>
             </div>
           </div>
-        )}
+        </DisclosureSection>
 
         {/* CCP NARRATIVE ANALYSIS */}
-        {activeTab === 'narratives' && (
+        <DisclosureSection title="CCP Narratives">
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><AlertTriangle className="w-5 h-5 text-[#22d3ee]" /> CCP Narrative Analysis</h2>
             <p className="text-sm text-slate-400">
@@ -529,10 +479,10 @@ export default function GuiMinhaiProfile() {
               </div>
             ))}
           </div>
-        )}
+        </DisclosureSection>
 
         {/* INTERNATIONAL RESPONSE */}
-        {activeTab === 'response' && (
+        <DisclosureSection title="International Response">
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><Globe className="w-5 h-5 text-[#22d3ee]" /> International Response</h2>
 
@@ -541,7 +491,7 @@ export default function GuiMinhaiProfile() {
               <h3 className="text-sm font-semibold text-[#22d3ee] mb-3">Awards & Recognition</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                 {[
-                  { year: '2018', award: 'PEN/Barbara Goldsmith Freedom to Write Award', org: 'PEN America' },
+                  { year: '2018', award: 'Prix Voltaire', org: 'International Publishers Association' },
                   { year: '2019', award: 'Tucholsky Prize for persecuted writers', org: 'Swedish PEN' },
                 ].map((a, i) => (
                   <div key={i} className="bg-[#111820]/50 p-3 flex items-start gap-3">
@@ -573,10 +523,10 @@ export default function GuiMinhaiProfile() {
               </div>
             ))}
           </div>
-        )}
+        </DisclosureSection>
 
         {/* SOURCES */}
-        {activeTab === 'sources' && (
+        <DisclosureSection title="Sources">
           <div className="space-y-4">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><BookOpen className="w-5 h-5 text-[#22d3ee]" /> Sources</h2>
             <p className="text-sm text-slate-400 mb-2">
@@ -606,7 +556,7 @@ export default function GuiMinhaiProfile() {
               </p>
             </div>
           </div>
-        )}
+        </DisclosureSection>
       </div>
     </div>
   );

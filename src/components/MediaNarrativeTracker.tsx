@@ -10,7 +10,7 @@
  */
 import { useState, useMemo } from 'react';
 import { dataApi, type PoliticalPrisoner, type DetentionFacility, type ForcedLabourCompany, type InternationalResponse, type PoliceStation, type LegalCase, type Sanction } from '../services/dataApi';
-import { Newspaper, Search, ChevronDown, ChevronUp, ExternalLink, Copy, Check, AlertTriangle, Eye, Shield, Globe, Scale, Megaphone } from 'lucide-react';
+import { Search, ChevronDown, ExternalLink, Copy, Check, AlertTriangle, Eye, Shield, Globe, Scale, Megaphone } from 'lucide-react';
 // MediaNarrativeTracker — Tracks CCP state media propaganda narratives,
 // cross-referencing with verified evidence from political prisoners, detention
 // facilities, forced labor, legal cases, and international responses data.
@@ -55,7 +55,7 @@ const PROPAGANDA_NARRATIVES = [
     evidenceKeywords: { prisoners: 'Hong Kong', cases: 'Hong Kong' },
     counterSources: [
       { name: 'Hong Kong Free Press', url: 'https://hongkongfp.com/' },
-      { name: 'Human Rights Watch', url: 'https://www.hrw.org/asia/china-and-tibet/hong-kong' },
+      { name: 'Human Rights Watch', url: 'https://www.hrw.org/asia/china-and-tibet' },
     ],
   },
   {
@@ -98,12 +98,13 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2020-03',
     lastUsed: '2026-02',
     frequency: 'persistent',
-    debunkSummary: 'Government documents, corporate audits, investigative journalism, and the UFLPA enforcement data reveal systematic coerced labor transfers. Over 10,000 shipments blocked under UFLPA. Major brands have been implicated through supply chain investigations.',
+    debunkSummary: 'Government documents, corporate audits, investigative journalism, and the UFLPA enforcement data reveal systematic coerced labor transfers. US customs has detained thousands of shipments, worth nearly $4 billion, under the UFLPA. Major brands have been implicated through supply chain investigations.',
     evidenceType: ['forced_labor', 'international_responses'],
     evidenceKeywords: { companies: 'Xinjiang', responses: 'forced labor' },
     counterSources: [
-      { name: 'ASPI Uyghurs for Sale', url: 'https://www.aspi.org.au/report/uyghurs-sale' },
-      { name: 'Sheffield Hallam University', url: 'https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/in-broad-daylight' },
+      { name: 'ASPI Uyghurs for Sale', url: 'https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2022-10/Uyghurs_for_sale-11OCT2022.pdf?VersionId=N2JQOako7S4OTiSb6L7kKE5nY2d_LD25' },
+      { name: 'Sheffield Hallam University', url: 'https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/forced-labour-reports' },
+      { name: 'Covington: UFLPA enforcement (2026)', url: 'https://www.cov.com/en/news-and-insights/insights/2026/08/dhs-expands-uflpa-entity-list-amid-intensifying-enforcement-landscape' },
     ],
   },
   {
@@ -130,7 +131,7 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2022-09',
     lastUsed: '2025-12',
     frequency: 'recurring',
-    debunkSummary: 'Safeguard Defenders documented 102+ stations across 53 countries used for transnational repression operations including coerced returns, surveillance, and intimidation of diaspora communities. Multiple countries have launched investigations and closed stations.',
+    debunkSummary: 'In 2022 Safeguard Defenders documented 102 stations across 53 countries, and in 2026 it counted 1,247 liaison points in 91 countries, used for transnational repression operations including coerced returns, surveillance, and intimidation of diaspora communities. Multiple countries have launched investigations and closed stations.',
     evidenceType: ['police_stations', 'international_responses', 'legal_cases'],
     evidenceKeywords: { stations: '', responses: 'police', cases: 'police' },
     counterSources: [
@@ -193,7 +194,7 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2008-08',
     lastUsed: '2025-12',
     frequency: 'recurring',
-    debunkSummary: 'China ranks near the bottom of press freedom indices (RSF: 172/180). Multiple foreign correspondents have been expelled. Domestic journalists face imprisonment, surveillance, and censorship. The Great Firewall blocks international news sources.',
+    debunkSummary: 'China ranks near the bottom of press freedom indices (RSF: 178/180 in 2026). Multiple foreign correspondents have been expelled. Domestic journalists face imprisonment, surveillance, and censorship. The Great Firewall blocks international news sources.',
     evidenceType: ['political_prisoners'],
     evidenceKeywords: { prisoners: 'journalist' },
     counterSources: [
@@ -209,12 +210,12 @@ const PROPAGANDA_NARRATIVES = [
     firstAppeared: '2021-06',
     lastUsed: '2026-02',
     frequency: 'recurring',
-    debunkSummary: 'Apple Daily was Hong Kong\'s largest pro-democracy newspaper with a readership of millions. Its closure under the NSL represents the most significant blow to press freedom in Hong Kong\'s history. The CPJ, RSF, and international press freedom organizations unanimously condemned the closure as politically motivated.',
+    debunkSummary: 'Apple Daily was a pro-democracy newspaper critical of the Chinese and Hong Kong governments. It closed in June 2021 after police raided its offices, arrested staff, and froze its assets under the NSL. The Committee to Protect Journalists and Reporters Without Borders both condemned the case as an attack on press freedom.',
     evidenceType: ['political_prisoners', 'legal_cases'],
     evidenceKeywords: { prisoners: 'Apple Daily', cases: 'Apple Daily' },
     counterSources: [
-      { name: 'CPJ Report', url: 'https://cpj.org/2021/06/apple-daily-closure-hong-kong/' },
-      { name: 'RSF Condemnation', url: 'https://rsf.org/en/hong-kongs-apple-daily-forced-close-after-police-raids-and-asset-freezes' },
+      { name: 'CPJ Report', url: 'https://cpj.org/2021/06/hong-kongs-apple-daily-newspaper-to-cease-publication/' },
+      { name: 'RSF Condemnation', url: 'https://rsf.org/en/hong-kong-rsf-appalled-prolonged-detention-apple-daily-staff-three-years-after-media-shutdown' },
     ],
   },
 ];
@@ -280,7 +281,6 @@ function getEvidenceCounts(narrative: NarrativeItem, allData: EvidenceData): Rec
 const MediaNarrativeTracker = () => {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
-  const [expandedNarrative, setExpandedNarrative] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
 
   const prisoners = dataApi.getPoliticalPrisoners();
@@ -409,77 +409,74 @@ const MediaNarrativeTracker = () => {
         <p className="text-xs text-slate-400 font-mono">{filtered.length} of {stats.total} narratives shown</p>
         {filtered.map(n => {
           const cat = getCategoryStyle(n.category);
-          const isExpanded = expandedNarrative === n.id;
           const totalEvidence = Object.values(n.evidenceCounts).reduce((s, v) => s + v, 0);
           return (
-            <div key={n.id} className="border border-[#1c2a35] bg-[#111820]/50">
-              <button onClick={() => setExpandedNarrative(isExpanded ? null : n.id)} className="w-full text-left p-4 flex items-start justify-between gap-3" aria-expanded={isExpanded} aria-label={`${n.narrative.substring(0, 60)} — ${cat.label}`}>
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-2 mb-1.5">
+            <details key={n.id} className="border border-[#1c2a35] bg-[#111820]/50">
+              <summary className="w-full text-left p-4 flex items-start justify-between gap-3 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                <span className="block min-w-0 flex-1">
+                  <span className="flex items-center gap-2 mb-1.5">
                     <span className={`text-xs font-mono px-2 py-0.5 whitespace-nowrap ${cat.color} bg-current/10`}>{cat.label?.toUpperCase()}</span>
                     <span className={`text-xs font-mono px-2 py-0.5 whitespace-nowrap ${n.frequency === 'persistent' ? 'text-red-400 bg-red-400/10' : n.frequency === 'recurring' ? 'text-yellow-400 bg-yellow-400/10' : 'text-slate-400 bg-slate-400/10'}`}>{n.frequency}</span>
-                  </div>
-                  <p className="text-sm text-white font-mono leading-relaxed">"{n.narrative}"</p>
-                  <p className="text-xs text-slate-400 mt-1">Source: {n.source} • {totalEvidence} evidence points</p>
+                  </span>
+                  <span className="block text-sm text-white font-mono leading-relaxed">"{n.narrative}"</span>
+                  <span className="block text-xs text-slate-400 mt-1">Source: {n.source} • {totalEvidence} evidence points</span>
+                </span>
+                <span className="text-slate-500 flex-shrink-0 mt-1"><ChevronDown className="w-4 h-4 transition-transform summary-open:rotate-180" aria-hidden="true" /></span>
+              </summary>
+              <div className="px-4 pb-4 space-y-4 border-t border-[#1c2a35]">
+                {/* Debunk */}
+                <div className="mt-3 space-y-2">
+                  <h4 className="text-xs font-mono text-[#4afa82] uppercase tracking-wider flex items-center gap-1.5">
+                    <Shield className="w-3.5 h-3.5" aria-hidden="true" /> Evidence-Based Debunk
+                  </h4>
+                  <p className="text-sm text-slate-300 leading-relaxed">{n.debunkSummary}</p>
                 </div>
-                <span className="text-slate-500 flex-shrink-0 mt-1">{isExpanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}</span>
-              </button>
-              {isExpanded && (
-                <div className="px-4 pb-4 space-y-4 border-t border-[#1c2a35]">
-                  {/* Debunk */}
-                  <div className="mt-3 space-y-2">
-                    <h4 className="text-xs font-mono text-[#4afa82] uppercase tracking-wider flex items-center gap-1.5">
-                      <Shield className="w-3.5 h-3.5" aria-hidden="true" /> Evidence-Based Debunk
-                    </h4>
-                    <p className="text-sm text-slate-300 leading-relaxed">{n.debunkSummary}</p>
-                  </div>
 
-                  {/* Evidence Counts */}
+                {/* Evidence Counts */}
+                <div className="space-y-2">
+                  <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">Cross-Referenced Evidence</h4>
+                  <div className="flex flex-wrap gap-2">
+                    {Object.entries(n.evidenceCounts).map(([type, count]) => (
+                      <span key={type} className="text-xs font-mono px-2 py-1 bg-[#0a0e14] border border-[#1c2a35] text-slate-300">
+                        {type}: <span className="text-[#22d3ee]">{count}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Timeline */}
+                <div className="space-y-2">
+                  <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">Narrative Timeline</h4>
+                  <div className="bg-[#0a0e14] border border-[#1c2a35] p-3 flex items-center justify-between">
+                    <div>
+                      <p className="text-xs text-slate-400">First appeared</p>
+                      <p className="text-sm text-white font-mono">{n.firstAppeared}</p>
+                    </div>
+                    <div className="flex-1 mx-4 h-px bg-[#1c2a35] relative">
+                      <div className="absolute inset-y-0 left-0 bg-red-400/30" style={{ width: '100%' }} />
+                    </div>
+                    <div className="text-right">
+                      <p className="text-xs text-slate-400">Last used</p>
+                      <p className="text-sm text-white font-mono">{n.lastUsed}</p>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Counter-sources */}
+                {n.counterSources.length > 0 && (
                   <div className="space-y-2">
-                    <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">Cross-Referenced Evidence</h4>
-                    <div className="flex flex-wrap gap-2">
-                      {Object.entries(n.evidenceCounts).map(([type, count]) => (
-                        <span key={type} className="text-xs font-mono px-2 py-1 bg-[#0a0e14] border border-[#1c2a35] text-slate-300">
-                          {type}: <span className="text-[#22d3ee]">{count}</span>
-                        </span>
+                    <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">Counter-Evidence Sources</h4>
+                    <div className="space-y-1">
+                      {n.counterSources.map((src, i) => (
+                        <a key={i} href={src.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs text-[#22d3ee] hover:underline">
+                          <ExternalLink className="w-3 h-3" aria-hidden="true" /> {src.name}
+                        </a>
                       ))}
                     </div>
                   </div>
-
-                  {/* Timeline */}
-                  <div className="space-y-2">
-                    <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">Narrative Timeline</h4>
-                    <div className="bg-[#0a0e14] border border-[#1c2a35] p-3 flex items-center justify-between">
-                      <div>
-                        <p className="text-xs text-slate-400">First appeared</p>
-                        <p className="text-sm text-white font-mono">{n.firstAppeared}</p>
-                      </div>
-                      <div className="flex-1 mx-4 h-px bg-[#1c2a35] relative">
-                        <div className="absolute inset-y-0 left-0 bg-red-400/30" style={{ width: '100%' }} />
-                      </div>
-                      <div className="text-right">
-                        <p className="text-xs text-slate-400">Last used</p>
-                        <p className="text-sm text-white font-mono">{n.lastUsed}</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Counter-sources */}
-                  {n.counterSources.length > 0 && (
-                    <div className="space-y-2">
-                      <h4 className="text-xs font-mono text-slate-400 uppercase tracking-wider">Counter-Evidence Sources</h4>
-                      <div className="space-y-1">
-                        {n.counterSources.map((src, i) => (
-                          <a key={i} href={src.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs text-[#22d3ee] hover:underline">
-                            <ExternalLink className="w-3 h-3" aria-hidden="true" /> {src.name}
-                          </a>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              )}
-            </div>
+                )}
+              </div>
+            </details>
           );
         })}
       </div>

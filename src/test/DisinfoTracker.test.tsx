@@ -79,9 +79,9 @@ describe('DisinfoTracker', () => {
   it('renders fact-checking resources section', () => {
     render(<DisinfoTracker />);
     expect(screen.getByText('Fact-Checking Resources')).toBeTruthy();
-    expect(screen.getByText('ASPI - CCP Influence Tracking')).toBeTruthy();
+    expect(screen.getByText('ASPI - Cyber, Technology and Security Program')).toBeTruthy();
     expect(screen.getByText('China Digital Times')).toBeTruthy();
-    expect(screen.getByText('ProPublica - China Propaganda')).toBeTruthy();
+    expect(screen.getByText("ProPublica - China's Twitter Propaganda (2020)")).toBeTruthy();
     expect(screen.getByText('EU DisinfoLab')).toBeTruthy();
   });
 

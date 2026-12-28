@@ -50,7 +50,7 @@ Each profile is a React component in `src/pages/profiles/` with 5 tabs:
 
 ### 2. Political Prisoner Data
 
-Add entries to `src/data/political_prisoners_research.json`. Each entry needs:
+Add entries to the end of `src/data/political_prisoners_2_research.json`. Each entry needs:
 - `name`, `status` (imprisoned/disappeared/deceased/released)
 - `detention_start` date, `location`
 - `charges` or reasons for detention

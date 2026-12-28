@@ -60,7 +60,9 @@ All structured content lives in `src/data/` as JSON files. Components import the
 
 ```
 src/data/
-├── political_prisoners_research.json     # 64 prisoners with status, dates, sources
+├── political_prisoners_research.json     # Prisoners 1-31: status, dates, sources
+├── political_prisoners_2_research.json   # Prisoners 32-65
+├── politicalPrisonersResearch.ts         # Joins the two; import this one
 ├── sanctions_tracker.json                # 47 sanctions across US/EU/UK/CA/AU
 ├── sanctioned_officials_research.json    # 34 CCP officials under international sanctions
 ├── forced_labor_companies_research.json  # 30 companies linked to forced labor
@@ -77,7 +79,6 @@ src/data/
 ├── emergency_alerts.json                 # Active emergency alerts
 ├── live_data_feeds.json                  # Live data source configurations
 ├── live_statistics.json                  # Live statistics data
-├── educational_modules.json              # Educational content modules
 ├── legal_cases_research.json             # Legal cases data
 └── take_action_steps.json                # Action step guides
 ```

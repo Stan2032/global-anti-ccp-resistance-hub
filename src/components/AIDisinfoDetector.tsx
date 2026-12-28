@@ -7,7 +7,7 @@
  * @module AIDisinfoDetector
  */
 import React, { useState } from 'react';
-import { Brain, AlertTriangle, CheckCircle, Search, ExternalLink, TrendingUp, Eye } from 'lucide-react';
+import { Brain, AlertTriangle, Search, ExternalLink, Eye } from 'lucide-react';
 import GlobalDisclaimer from './ui/GlobalDisclaimer';
 
 interface DetectedPattern {
@@ -228,7 +228,7 @@ const AIDisinfoDetector = () => {
                   <h4 className="font-medium text-white text-sm">{example.title}</h4>
                   <span className="text-xs text-slate-400">Expected: {example.expectedRisk}</span>
                 </div>
-                <p className="text-sm text-slate-400 mb-3 line-clamp-3">{example.text}</p>
+                <p className="text-sm text-slate-400 mb-3">{example.text}</p>
                 <button
                   onClick={() => setInputText(example.text)}
                   className="text-sm text-cyan-400 hover:text-cyan-300"
@@ -389,7 +389,7 @@ const AIDisinfoDetector = () => {
         <h3 className="text-white font-bold mb-3">Learn More About CCP Propaganda</h3>
         <div className="space-y-2">
           <a
-            href="https://freedomhouse.org/report/special-report/2021/beijings-global-megaphone"
+            href="https://freedomhouse.org/report/beijing-global-media-influence/2022/authoritarian-expansion-power-democratic-resilience"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 p-3 bg-[#111820]/50 hover:bg-[#111820] transition-colors text-sm text-slate-300"
@@ -398,13 +398,13 @@ const AIDisinfoDetector = () => {
             Freedom House - Beijing's Global Megaphone
           </a>
           <a
-            href="https://www.aspi.org.au/report/party-speak"
+            href="https://www.aspistrategist.org.au/the-party-speaks-for-you/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 p-3 bg-[#111820]/50 hover:bg-[#111820] transition-colors text-sm text-slate-300"
           >
             <ExternalLink className="w-4 h-4" />
-            ASPI - Party Speak: CCP Propaganda Language
+            ASPI - The Party Speaks for You: Foreign Interference and the United Front
           </a>
           <a
             href="https://www.ned.org/sharp-power-rising-authoritarian-influence-forum/"

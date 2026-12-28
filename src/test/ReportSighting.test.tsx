@@ -92,7 +92,7 @@ describe('ReportSighting', () => {
     expect(screen.getByText(/FBI Tips/)).toBeTruthy();
     expect(screen.getByText(/MI5/)).toBeTruthy();
     expect(screen.getByText(/RCMP/)).toBeTruthy();
-    expect(screen.getByText(/ASIO/)).toBeTruthy();
+    expect(screen.getByText(/National Security Hotline/)).toBeTruthy();
     expect(screen.getByText(/Safeguard Defenders/)).toBeTruthy();
   });
 });

@@ -9,6 +9,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Siren, Phone, Mail, Lock } from 'lucide-react';
+import { useClock } from '../utils/ssr';
 
 /**
  * Footer — Site-wide footer with links, emergency contacts, and legal notice.
@@ -17,7 +18,7 @@ import { Siren, Phone, Mail, Lock } from 'lucide-react';
  * @returns {React.ReactElement} Footer component
  */
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
+  const currentYear = useClock().now.getUTCFullYear();
 
   const footerLinks = {
     platform: [
@@ -160,7 +161,7 @@ const Footer = () => {
                 This platform does not collect personal data. For maximum security, use{' '}
                 <a href="https://www.torproject.org/" target="_blank" rel="noopener noreferrer" className="text-[#4afa82] hover:text-[#7dffaa]">Tor Browser</a>
                 {' '}and a trusted{' '}
-                <a href="https://www.privacytools.io/providers/vpn/" target="_blank" rel="noopener noreferrer" className="text-[#4afa82] hover:text-[#7dffaa]">VPN</a>.
+                <a href="https://www.privacyguides.org/en/vpn/" target="_blank" rel="noopener noreferrer" className="text-[#4afa82] hover:text-[#7dffaa]">VPN</a>.
               </p>
             </div>
           </div>

@@ -33,8 +33,8 @@ describe('SanctionedOfficials', () => {
 
   it('renders hardcoded tech entities', () => {
     render(<SanctionedOfficials />);
-    expect(screen.getByText('Hikvision Executives')).toBeTruthy();
-    expect(screen.getByText('SenseTime Executives')).toBeTruthy();
+    expect(screen.getByText('Hikvision')).toBeTruthy();
+    expect(screen.getByText('SenseTime')).toBeTruthy();
   });
 
   it('renders sanction badges', () => {
@@ -45,8 +45,8 @@ describe('SanctionedOfficials', () => {
   it('filters officials by category when clicked', () => {
     render(<SanctionedOfficials />);
     fireEvent.click(screen.getByText(/Tech\/Surveillance/));
-    expect(screen.getByText('Hikvision Executives')).toBeTruthy();
-    expect(screen.getByText('SenseTime Executives')).toBeTruthy();
+    expect(screen.getByText('Hikvision')).toBeTruthy();
+    expect(screen.getByText('SenseTime')).toBeTruthy();
     expect(screen.queryByText('Chen Quanguo')).toBeNull();
   });
 
@@ -60,10 +60,19 @@ describe('SanctionedOfficials', () => {
 
   it('filters officials by search query', () => {
     render(<SanctionedOfficials />);
-    const searchInput = screen.getByLabelText('Search');
+    const searchInput = screen.getByLabelText('Search sanctioned officials by name, position, or Chinese characters');
     fireEvent.change(searchInput, { target: { value: 'Hikvision' } });
-    expect(screen.getByText('Hikvision Executives')).toBeTruthy();
+    expect(screen.getByText('Hikvision')).toBeTruthy();
     expect(screen.queryByText('Chen Quanguo')).toBeNull();
+  });
+
+  it('does not show delisted officials as sanctioned', () => {
+    render(<SanctionedOfficials />);
+    expect(screen.getAllByText('SANCTIONS LIFTED')).toHaveLength(6);
+    const card = screen.getByText('Dong Jingwei').closest('div.border')!;
+    expect(card.textContent).toContain('sanctioned March 2025, delisted July 2026');
+    expect(card.textContent).not.toContain('Sanctioned by:');
+    expect(card.textContent).not.toContain('No international sanctions yet');
   });
 
   it('renders sanctions data sources section', () => {
@@ -74,7 +83,7 @@ describe('SanctionedOfficials', () => {
   it('renders the advocacy call to action', () => {
     render(<SanctionedOfficials />);
     expect(screen.getByText('Advocate for More Sanctions')).toBeTruthy();
-    expect(screen.getByText('CECC Sanctions Resources →')).toBeTruthy();
+    expect(screen.getByText('CECC Resources →')).toBeTruthy();
     expect(screen.getByText('US Treasury SDN List →')).toBeTruthy();
   });
 

@@ -8,9 +8,9 @@
  * @module DataExport
  */
 import React, { useState, useCallback, useMemo } from 'react';
-import { Link2, ShieldAlert, Users, Ban, Factory, Calendar, UserX, BarChart3, FileText, Upload, ClipboardList, type LucideIcon } from 'lucide-react';
+import { Link2, ShieldAlert, Users, Ban, Factory, Calendar, UserX, BarChart3, FileText, Upload, ClipboardList } from 'lucide-react';
 import { extractRecords, recordsToCsv, recordsToMarkdown } from '../utils/exportUtils';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 import policeStationsData from '../data/police_stations_research.json';
 import organizationsData from '../data/human_rights_orgs_research.json';
 import sanctionsData from '../data/sanctions_tracker.json';
@@ -24,7 +24,7 @@ interface ExportMetadata {
   name: string;
   description: string;
   records: number;
-  lastUpdated: string;
+  lastUpdated: string | null;
   exportedAt: string;
   source: string;
   license: string;
@@ -36,15 +36,6 @@ interface ExportEntry {
   data: Record<string, unknown>[];
 }
 
-interface Dataset {
-  id: string;
-  name: string;
-  description: string;
-  records: number;
-  lastUpdated: string;
-  fields: string[];
-  Icon: LucideIcon;
-}
 
 const DATA_MAP = {
   prisoners: { raw: prisonersData, label: 'Political Prisoners Database' },
@@ -53,8 +44,13 @@ const DATA_MAP = {
   sanctions: { raw: sanctionsData, label: 'Sanctioned Officials & Entities' },
   companies: { raw: companiesData, label: 'Forced Labor Companies' },
   timeline: { raw: timelineData, label: 'Historical Timeline' },
-  detention: { raw: detentionData, label: 'Detention Facilities' },
+  detention: { raw: detentionData.facilities, label: 'Detention Facilities' },
 };
+
+/** Newest `last_verified` date among the records, or null when none carries one. */
+function latestCheck(records: unknown[]): string | null {
+  return JSON.stringify(records).match(/"last_verified":"\d{4}-\d{2}-\d{2}/g)?.map(m => m.slice(-10)).sort().at(-1) ?? null;
+}
 
 function buildDatasets() {
   return [
@@ -63,7 +59,7 @@ function buildDatasets() {
       name: 'Political Prisoners Database',
       description: 'Documented cases of political detention including names, charges, sentences, and status',
       records: extractRecords(prisonersData).length,
-      lastUpdated: '2026-03-03',
+      lastUpdated: latestCheck(extractRecords(prisonersData)),
       fields: ['prisoner_name', 'status', 'location', 'sentence', 'latest_news', 'source_url', 'last_verified'],
       Icon: Link2
     },
@@ -72,7 +68,7 @@ function buildDatasets() {
       name: 'Overseas Police Stations',
       description: 'CCP police service stations operating in foreign countries',
       records: extractRecords(policeStationsData).length,
-      lastUpdated: '2026-03-03',
+      lastUpdated: latestCheck(extractRecords(policeStationsData)),
       fields: ['country', 'city', 'status', 'government_response', 'source_url'],
       Icon: ShieldAlert
     },
@@ -81,7 +77,7 @@ function buildDatasets() {
       name: 'Human Rights Organizations',
       description: 'Human rights and advocacy organizations fighting CCP abuses',
       records: extractRecords(organizationsData).length,
-      lastUpdated: '2026-03-03',
+      lastUpdated: latestCheck(extractRecords(organizationsData)),
       fields: ['organization', 'focus_area', 'org_type', 'headquarters', 'website'],
       Icon: Users
     },
@@ -90,7 +86,7 @@ function buildDatasets() {
       name: 'Sanctioned Officials & Entities',
       description: 'CCP officials and entities under Magnitsky and other sanctions across 5 countries',
       records: extractRecords(sanctionsData).length,
-      lastUpdated: '2026-03-03',
+      lastUpdated: latestCheck(extractRecords(sanctionsData)),
       fields: ['target', 'role', 'country', 'type', 'reason', 'date'],
       Icon: Ban
     },
@@ -99,7 +95,7 @@ function buildDatasets() {
       name: 'Forced Labor Companies',
       description: 'Companies linked to Uyghur forced labor under UFLPA enforcement',
       records: extractRecords(companiesData).length,
-      lastUpdated: '2026-03-03',
+      lastUpdated: latestCheck(extractRecords(companiesData)),
       fields: ['company', 'industry', 'connection_type', 'status', 'source_url'],
       Icon: Factory
     },
@@ -108,17 +104,17 @@ function buildDatasets() {
       name: 'Historical Timeline',
       description: 'Key events in CCP repression history (1989-2026)',
       records: extractRecords(timelineData).length,
-      lastUpdated: '2026-03-03',
+      lastUpdated: latestCheck(extractRecords(timelineData)),
       fields: ['date', 'title', 'description', 'category', 'significance'],
       Icon: Calendar
     },
     {
       id: 'detention',
       name: 'Detention Facilities',
-      description: 'Documented internment camps and detention facilities in Xinjiang',
-      records: extractRecords(detentionData).length,
-      lastUpdated: '2026-03-03',
-      fields: ['region', 'facility_count', 'estimated_capacity', 'key_facilities', 'status', 'source_url'],
+      description: 'Camps, prisons and detention centers in Xinjiang, Tibet, Hong Kong and mainland China',
+      records: detentionData.facilities.length,
+      lastUpdated: latestCheck(detentionData.facilities),
+      fields: ['name', 'type', 'region', 'city', 'estimated_capacity', 'status', 'source_links', 'last_verified'],
       Icon: UserX
     }
   ];
@@ -210,7 +206,7 @@ const DataExport = () => {
         break;
       case 'csv': {
         const csvParts = Object.entries(data).map(([, value]) => {
-          const header = `# ${value.metadata.name}\n# ${value.metadata.description}\n# Records: ${value.metadata.records}\n# Last Updated: ${value.metadata.lastUpdated}\n# Source: ${value.metadata.source}\n# License: ${value.metadata.license}\n`;
+          const header = `# ${value.metadata.name}\n# ${value.metadata.description}\n# Records: ${value.metadata.records}\n# Latest Record Check: ${value.metadata.lastUpdated ?? 'not recorded'}\n# Source: ${value.metadata.source}\n# License: ${value.metadata.license}\n`;
           const csv = recordsToCsv(value.data, value.schema);
           return header + '\n' + csv;
         });
@@ -221,7 +217,7 @@ const DataExport = () => {
       }
       case 'markdown': {
         const mdParts = Object.entries(data).map(([, value]) => {
-          const header = `# ${value.metadata.name}\n\n${value.metadata.description}\n\n- **Records:** ${value.metadata.records}\n- **Last Updated:** ${value.metadata.lastUpdated}\n- **Source:** ${value.metadata.source}\n- **License:** ${value.metadata.license}\n`;
+          const header = `# ${value.metadata.name}\n\n${value.metadata.description}\n\n- **Records:** ${value.metadata.records}\n- **Latest Record Check:** ${value.metadata.lastUpdated ?? 'not recorded'}\n- **Source:** ${value.metadata.source}\n- **License:** ${value.metadata.license}\n`;
           const table = recordsToMarkdown(value.data, value.schema);
           return header + '\n' + table;
         });
@@ -329,7 +325,7 @@ const DataExport = () => {
                   <p className="text-sm text-slate-400 mt-1">{dataset.description}</p>
                   <div className="flex items-center space-x-4 mt-2 text-xs text-slate-400">
                     <span>{dataset.records} records</span>
-                    <span>Updated: {dataset.lastUpdated}</span>
+                    {dataset.lastUpdated && <span>Latest record check: {dataset.lastUpdated}</span>}
                   </div>
                 </div>
               </div>

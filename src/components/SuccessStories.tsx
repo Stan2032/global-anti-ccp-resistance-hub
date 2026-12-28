@@ -25,36 +25,51 @@ const SuccessStories = () => {
       date: 'September 2021',
       category: 'releases',
       impact: 'HIGH',
-      description: 'Michael Kovrig and Michael Spavor released after 1,000+ days of arbitrary detention in China, following resolution of Meng Wanzhou case.',
+      description: 'Canadians Michael Kovrig and Michael Spavor were released after more than 1,000 days of arbitrary detention in China, hours after Huawei executive Meng Wanzhou reached a deal with US prosecutors. China denied a link.',
       outcome: 'Two Canadian citizens freed',
-      lessons: 'International pressure and diplomatic coordination can secure releases'
+      lessons: 'International pressure and diplomatic coordination can secure releases',
+      sources: [
+        'https://www.rfa.org/english/news/china/canada-huawei-hostages-09252021095333.html',
+        'https://www.cbc.ca/news/politics/spavor-kovrig-return-1.6189516',
+      ]
     },
     {
       title: 'UFLPA Enacted',
       date: 'December 2021',
       category: 'legislation',
       impact: 'CRITICAL',
-      description: 'Uyghur Forced Labor Prevention Act signed into law, presuming all goods from Xinjiang made with forced labor.',
-      outcome: 'Major supply chain disruption for forced labor products',
-      lessons: 'Bipartisan legislation possible on human rights issues'
+      description: 'The Uyghur Forced Labor Prevention Act was signed into law. It bars goods from Xinjiang from the US unless importers can show they were not made with forced labor.',
+      outcome: '190 companies are on the ban list as of October 2026',
+      lessons: 'Bipartisan legislation possible on human rights issues',
+      sources: [
+        'https://www.aljazeera.com/economy/2023/8/1/us-blacklists-two-chinese-firms-over-uighur-forced-labour-accusations',
+        'https://www.dhs.gov/uflpa-entity-list',
+      ]
     },
     {
       title: 'Huawei 5G Bans',
       date: '2020-2023',
       category: 'closures',
       impact: 'CRITICAL',
-      description: 'Multiple countries banned Huawei from 5G networks: UK, Australia, Sweden, Japan, Canada, and others.',
+      description: 'The US, UK, Canada, Australia, New Zealand, Japan and Sweden banned or effectively shut Huawei out of their 5G networks. By August 2024, 11 EU countries had restricted high-risk suppliers.',
       outcome: 'Reduced CCP access to critical infrastructure',
-      lessons: 'Security concerns can override economic interests'
+      lessons: 'Security concerns can override economic interests',
+      sources: [
+        'https://www.cfr.org/backgrounders/chinas-huawei-threat-us-national-security',
+        'https://www.euronews.com/next/2024/08/12/eleven-eu-countries-took-5g-security-measures-to-ban-huawei-zte',
+      ]
     },
     {
       title: 'Confucius Institute Closures',
-      date: '2019-2024',
+      date: '2019-2023',
       category: 'closures',
       impact: 'HIGH',
-      description: '100+ Confucius Institutes closed at US universities, with similar closures in Europe and Australia.',
+      description: 'The US had 96 Confucius Institutes in 2019. All but five had closed by 2023, the Government Accountability Office found. Some universities in Europe and Australia also closed theirs.',
       outcome: 'Reduced CCP academic influence',
-      lessons: 'Transparency requirements effective at exposing influence operations'
+      lessons: 'Transparency requirements effective at exposing influence operations',
+      sources: [
+        'https://www.thestandard.com.hk/china/article/209975/Chinas-Confucius-Institutes-Are-Disappearing-From-US-Campuses',
+      ]
     },
     {
       title: 'Coordinated Magnitsky Sanctions',
@@ -62,26 +77,38 @@ const SuccessStories = () => {
       category: 'sanctions',
       impact: 'HIGH',
       description: 'US, UK, EU, and Canada simultaneously sanctioned Chinese officials for Xinjiang abuses.',
-      outcome: 'First coordinated Western sanctions on China for human rights',
-      lessons: 'IPAC coordination enables synchronized action'
+      outcome: 'Four allies acted on the same day',
+      lessons: 'Sanctions are harder to dismiss when allies act together',
+      sources: [
+        'https://home.treasury.gov/news/press-releases/jy0070',
+        'https://www.gov.uk/government/news/uk-sanctions-perpetrators-of-gross-human-rights-violations-in-xinjiang-alongside-eu-canada-and-us',
+      ]
     },
     {
       title: 'UN Xinjiang Report',
       date: 'August 2022',
       category: 'awareness',
       impact: 'CRITICAL',
-      description: 'UN OHCHR released report finding "serious human rights violations" that "may constitute crimes against humanity."',
+      description: 'The UN human rights office found that “serious human rights violations” had been committed in Xinjiang, and that they “may constitute international crimes, in particular crimes against humanity”.',
       outcome: 'Official UN documentation of abuses',
-      lessons: 'Persistent advocacy can achieve institutional recognition'
+      lessons: 'Persistent advocacy can achieve institutional recognition',
+      sources: [
+        'https://www.rfa.org/english/news/uyghur/bachelet-report-08312022172403.html',
+        'https://www.hrw.org/news/2022/09/01/china-new-un-report-alleges-crimes-against-humanity',
+      ]
     },
     {
       title: 'Genocide Declarations',
       date: '2021-2022',
       category: 'legislation',
       impact: 'CRITICAL',
-      description: 'US, UK, Canada, Netherlands, Belgium, Lithuania, and Czech Republic declared Uyghur treatment a genocide.',
-      outcome: 'Official recognition of genocide',
-      lessons: 'Parliamentary motions can establish historical record'
+      description: 'The US government and the parliaments of Canada, the Netherlands, the UK, Lithuania and France, plus the Czech Senate, called the treatment of Uyghurs genocide. Belgium’s parliament warned of a “serious risk of genocide”.',
+      outcome: 'Official recognition, though most of these votes do not bind governments',
+      lessons: 'Parliamentary motions can establish historical record',
+      sources: [
+        'https://www.rfa.org/english/news/uyghur/genocide-declarations-06152021171101.html',
+        'https://www.rfa.org/english/news/uyghur/french-parliament-01202022172111.html',
+      ]
     },
     {
       title: 'Police Station Closures',
@@ -89,26 +116,38 @@ const SuccessStories = () => {
       category: 'closures',
       impact: 'HIGH',
       description: 'Following Safeguard Defenders report, multiple countries closed CCP overseas police stations.',
-      outcome: 'Netherlands, Ireland, Canada closed stations; FBI arrests',
-      lessons: 'Investigative journalism drives government action'
+      outcome: 'The Netherlands and Ireland ordered stations shut, and the FBI made arrests in New York',
+      lessons: 'Investigative journalism drives government action',
+      sources: [
+        'https://www.rfa.org/english/news/china/police-service-station-concern-11072022041158.html',
+        'https://www.brookings.edu/articles/chinas-overseas-police-stations-an-imminent-security-threat',
+      ]
     },
     {
       title: 'Hong Kong BN(O) Visa',
       date: 'January 2021',
       category: 'legislation',
       impact: 'HIGH',
-      description: 'UK opened pathway to citizenship for 5.4 million Hong Kong BN(O) passport holders.',
-      outcome: '150,000+ Hong Kongers moved to UK',
-      lessons: 'Immigration policy can provide refuge for persecuted'
+      description: 'UK opened a route to settlement and citizenship for Hong Kong BN(O) status holders and their families.',
+      outcome: '187,552 visas granted by June 2026, and 39,629 people granted settlement',
+      lessons: 'Immigration policy can provide refuge for persecuted',
+      sources: [
+        'https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes',
+      ]
     },
     {
       title: 'TikTok Government Bans',
-      date: '2023-2024',
+      date: '2020-2023',
       category: 'closures',
       impact: 'MEDIUM',
-      description: 'US, UK, EU, Canada, Australia banned TikTok on government devices; India banned entirely.',
-      outcome: 'Reduced data security risks for officials',
-      lessons: 'Security agencies can drive policy change'
+      description: 'The US, UK, Canada, Australia and the main EU institutions banned TikTok on official devices. India banned the app entirely in 2020. In July 2026 the US Justice Department said the federal ban no longer applies, because a mostly American-owned venture now runs TikTok in the US.',
+      outcome: 'Fewer data security risks for officials, though the US ban has lapsed',
+      lessons: 'Security agencies can drive policy change',
+      sources: [
+        'https://www.pbs.org/newshour/world/these-countries-have-already-banned-tiktok',
+        'https://www.euronews.com/2025/01/17/which-countries-have-banned-tiktok-cybersecurity-data-privacy-espionage-fears',
+        'https://www.cbsnews.com/news/doj-tiktok-on-federal-devices-trump/',
+      ]
     },
     {
       title: 'Nathan Law Granted Asylum',
@@ -117,16 +156,23 @@ const SuccessStories = () => {
       impact: 'MEDIUM',
       description: 'UK granted asylum to Hong Kong activist Nathan Law, defying CCP pressure.',
       outcome: 'Safe haven for prominent activist',
-      lessons: 'Western countries can provide protection despite CCP threats'
+      lessons: 'Western countries can provide protection despite CCP threats',
+      sources: [
+        'https://www.aljazeera.com/news/2021/4/8/hong-kong-democracy-activist-granted-asylum-in-the-uk',
+      ]
     },
     {
       title: 'Lithuania Taiwan Office',
       date: 'November 2021',
       category: 'awareness',
       impact: 'HIGH',
-      description: 'Lithuania allowed Taiwan to open representative office using "Taiwan" name, defying China.',
-      outcome: 'Diplomatic breakthrough for Taiwan',
-      lessons: 'Small countries can lead on principled positions'
+      description: 'Lithuania allowed Taiwan to open a representative office using the “Taiwanese” name, defying China. In September 2026 Lithuania reportedly asked for the name to be changed; Taiwan says it has no plans to do so.',
+      outcome: 'Diplomatic breakthrough for Taiwan, now under pressure',
+      lessons: 'Small countries can lead on principled positions',
+      sources: [
+        'https://focustaiwan.tw/politics/202611100009',
+        'https://www.lrt.lt/en/news-in-english/19/3109087/lithuania-asked-taiwan-s-vilnius-office-to-change-its-name-report-says',
+      ]
     },
     {
       title: 'Ilham Tohti Sakharov Prize',
@@ -135,61 +181,88 @@ const SuccessStories = () => {
       impact: 'MEDIUM',
       description: 'European Parliament awarded Sakharov Prize to imprisoned Uyghur economist Ilham Tohti.',
       outcome: 'International recognition of Uyghur cause',
-      lessons: 'Awards keep attention on political prisoners'
+      lessons: 'Awards keep attention on political prisoners',
+      sources: [
+        'https://www.rfa.org/english/news/uyghur/sakharov-10242019150117.html',
+        'https://www.aljazeera.com/news/2019/12/18/jailed-uighur-economist-ilham-tohti-receives-sakharov-prize',
+      ]
     },
     {
       title: 'CHIPS Act Passed',
       date: 'August 2022',
       category: 'legislation',
       impact: 'CRITICAL',
-      description: 'US CHIPS and Science Act provides $52B for domestic semiconductor production, reducing China dependence.',
-      outcome: 'Major reshoring of critical technology',
-      lessons: 'Economic security legislation can pass with bipartisan support'
+      description: 'The US CHIPS and Science Act set aside $39 billion to help companies build and expand chip factories in the US.',
+      outcome: '$13.1 billion paid out by April 2026, about 42% of the money awarded',
+      lessons: 'Economic security legislation can pass with bipartisan support',
+      sources: [
+        'https://www.everycrsreport.com/reports/R49031.html',
+        'https://files.gao.gov/reports/GAO-26-109121/index.html',
+      ]
     },
     {
       title: 'Export Controls on AI Chips',
       date: 'October 2022',
       category: 'sanctions',
       impact: 'CRITICAL',
-      description: 'US imposed sweeping export controls on advanced semiconductors and AI chips to China.',
-      outcome: 'Significant slowdown of China AI development',
-      lessons: 'Technology controls can be effective leverage'
+      description: 'US imposed sweeping export controls on advanced semiconductors and AI chips to China. In January 2026 it loosened them, allowing licensed sales of Nvidia’s H200 chip.',
+      outcome: 'China’s access to the most advanced chips restricted, then partly reopened',
+      lessons: 'Technology controls can be effective leverage',
+      sources: [
+        'https://securityandtechnology.org/virtual-library/primer/a-changing-export-control-landscape/',
+        'https://qz.com/how-nvidias-ai-chips-reached-china-despite-us-export-controls',
+      ]
     },
     {
       title: 'Jimmy Lai Case Global Attention',
-      date: 'December 2025',
+      date: 'December 2025 – February 2026',
       category: 'awareness',
       impact: 'CRITICAL',
-      description: "Jimmy Lai's trial, conviction, and 20-year sentence drew unprecedented global condemnation from world leaders, UN experts, and press freedom organizations.",
-      outcome: 'Massive international spotlight on Hong Kong repression',
-      lessons: 'High-profile cases can galvanize global attention'
+      description: 'The US, UK, EU, Australia and the UN human rights chief criticized the 20-year sentence given to publisher Jimmy Lai. He is still in custody.',
+      outcome: 'The US, UK and EU called for his release',
+      lessons: 'High-profile cases can galvanize global attention',
+      sources: [
+        'https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years',
+        'https://www.aljazeera.com/news/2026/2/10/evil-deeds-hong-kong-leader-praises-lengthy-jail-sentence-for-jimmy-lai',
+      ]
     },
     {
-      title: 'EU Foreign Agents Transparency',
-      date: '2024',
+      title: 'EU Foreign Lobbying Rules Move Forward',
+      date: 'December 2026',
       category: 'legislation',
-      impact: 'HIGH',
-      description: 'EU introduced foreign interference transparency measures targeting CCP influence operations.',
-      outcome: 'Increased scrutiny of CCP-linked entities',
-      lessons: 'Transparency requirements expose hidden influence'
+      impact: 'MEDIUM',
+      description: 'EU governments agreed a negotiating position on a law that would make lobbyists for non-EU governments register. It covers every non-EU country, not only China.',
+      outcome: 'Not law yet: talks with the European Parliament come next',
+      lessons: 'Transparency rules can take years to agree',
+      sources: [
+        'https://data.consilium.europa.eu/doc/document/ST-16794-2026-INIT/en/pdf',
+        'https://agenceurope.eu/en/bulletin/article/13995/22/eu-council-adopts-position-on-transparency-of-interest-representation-activities-carried-out-on-behalf-of-third-countries',
+      ]
     },
     {
       title: 'Australia FITS Act',
-      date: 'December 2018',
+      date: 'June 2018',
       category: 'legislation',
       impact: 'HIGH',
-      description: 'Australia passed Foreign Influence Transparency Scheme Act, first Western country to do so.',
-      outcome: 'Model legislation for other democracies',
-      lessons: 'Early action can set precedent for allies'
+      description: 'Australia passed the Foreign Influence Transparency Scheme Act, modelled on the US Foreign Agents Registration Act.',
+      outcome: 'Lobbyists for foreign governments must register',
+      lessons: 'Early action can set precedent for allies',
+      sources: [
+        'https://en.wikipedia.org/wiki/Foreign_Influence_Transparency_Scheme_Act_2018',
+      ]
     },
     {
       title: 'Chen Guangcheng Escape',
       date: 'April 2012',
       category: 'releases',
       impact: 'HIGH',
-      description: 'Blind lawyer Chen Guangcheng escaped house arrest and reached US Embassy, later granted asylum.',
-      outcome: 'Prominent dissident freed, continues advocacy',
-      lessons: 'Individual courage combined with diplomatic support can succeed'
+      description: 'Blind lawyer Chen Guangcheng escaped house arrest and reached the US Embassy, and was later allowed to leave for the United States.',
+      outcome: 'Allowed to leave with his family on May 19, 2012',
+      lessons: 'Individual courage combined with diplomatic support can succeed',
+      sources: [
+        'https://www.hrw.org/world-report/2013/country-chapters/china-and-tibet',
+        'https://www.cecc.gov/publications/newsletters/china-human-rights-and-rule-of-law-update-no-2-may-18-2012',
+      ]
     },
     {
       title: 'Hikvision/Dahua Entity List',
@@ -198,52 +271,75 @@ const SuccessStories = () => {
       impact: 'HIGH',
       description: 'US added Hikvision, Dahua, and other surveillance companies to Entity List for Xinjiang abuses.',
       outcome: 'Restricted access to US technology',
-      lessons: 'Export controls can target surveillance enablers'
+      lessons: 'Export controls can target surveillance enablers',
+      sources: [
+        'https://www.rfa.org/english/news/uyghur/blacklist-10082019150829.html',
+        'https://www.govinfo.gov/content/pkg/FR-2019-10-09/html/2019-22210.htm',
+      ]
     },
     {
       title: 'IPAC Formation',
       date: 'June 2020',
       category: 'awareness',
       impact: 'HIGH',
-      description: 'Inter-Parliamentary Alliance on China formed with 250+ legislators from 30+ countries.',
+      description: 'Inter-Parliamentary Alliance on China formed by lawmakers from several democracies. Its November 2026 summit brought together 52 lawmakers from 30 countries.',
       outcome: 'Coordinated cross-border legislative action',
-      lessons: 'Parliamentary networks amplify individual efforts'
+      lessons: 'Parliamentary networks amplify individual efforts',
+      sources: [
+        'https://www.rfa.org/english/news/china/parliamentary-alliance-06082020100310.html',
+        'https://www.ipac.global/',
+      ]
     },
     {
       title: 'Apple Daily Archives Preserved',
-      date: '2021-2022',
+      date: 'June 2021',
       category: 'awareness',
       impact: 'MEDIUM',
-      description: 'Despite forced closure, Apple Daily archives preserved by activists and institutions worldwide.',
-      outcome: 'Historical record of Hong Kong press freedom preserved',
-      lessons: 'Digital preservation can defeat censorship'
+      description: 'After Apple Daily was forced to close, anonymous volunteers copied its articles to a blockchain archive that is hard to censor.',
+      outcome: 'About 5,000 items saved within days of the closure',
+      lessons: 'Digital preservation can defeat censorship',
+      sources: [
+        'https://www.theblock.co/post/109481/hong-kong-apple-daily-blockchain-government-shutdown',
+        'https://www.thestandard.com.hk/breaking-news/section/4/175356/Cyber-activists-preserve-Apple-Daily-content-in-digital-repository',
+      ]
     },
     {
       title: 'Uyghur Tribunal Verdict',
       date: 'December 2021',
       category: 'awareness',
       impact: 'HIGH',
-      description: 'Independent Uyghur Tribunal in London found China guilty of genocide against Uyghurs.',
+      description: 'The Uyghur Tribunal, an independent panel in London with no state backing, found that China had committed genocide against Uyghurs.',
       outcome: 'Detailed legal findings documenting atrocities',
-      lessons: "People's tribunals can establish facts when official bodies fail"
+      lessons: "People's tribunals can establish facts when official bodies fail",
+      sources: [
+        'https://www.rfa.org/english/news/uyghur/tribunal-ruling-12092021063715.html',
+      ]
     },
     {
       title: 'Hong Kong 47 Global Solidarity',
-      date: '2021-2024',
+      date: 'November 2024',
       category: 'awareness',
       impact: 'HIGH',
-      description: 'Worldwide solidarity campaigns for Hong Kong 47 defendants kept international attention on case.',
-      outcome: 'Sustained pressure on CCP throughout lengthy trial',
-      lessons: 'Sustained campaigns maintain pressure over years'
+      description: 'The US, UK, Australia and the UN condemned the sentencing of 45 Hong Kong democrats, and the European Parliament called for sanctions on Hong Kong officials.',
+      outcome: 'Calls for sanctions followed. Hong Kong’s top court will hear an appeal by 11 of them in April 2027',
+      lessons: 'Sustained campaigns maintain pressure over years',
+      sources: [
+        'https://www.rfa.org/english/china/2024/11/19/china-hong-kong-45-democrats-sentences-reaction/',
+        'https://www.hongkongwatch.org/all-posts/2024/11/28/european-parliament-passes-resolution-following-hong-kong-47-sentencing-calling-for-targeted-sanctions-on-hong-kong-officials',
+      ]
     },
     {
       title: 'Safeguard Defenders 110 Report',
-      date: 'September 2022',
+      date: 'September–December 2022',
       category: 'awareness',
       impact: 'CRITICAL',
-      description: 'NGO report exposed 102+ CCP overseas police stations, triggering global investigations.',
-      outcome: '14+ countries launched investigations, multiple closures',
-      lessons: 'Investigative NGO work can drive government action'
+      description: 'Two NGO reports exposed at least 102 CCP overseas police stations in 53 countries, triggering investigations.',
+      outcome: '14 countries launched investigations, and some ordered stations shut',
+      lessons: 'Investigative NGO work can drive government action',
+      sources: [
+        'https://www.brookings.edu/articles/chinas-overseas-police-stations-an-imminent-security-threat',
+        'https://safeguarddefenders.com/en/blog/patrol-and-persuade-follow-110-overseas-investigation',
+      ]
     }
   ];
 
@@ -273,7 +369,7 @@ const SuccessStories = () => {
             <div className="text-xs text-slate-400">Genocide Declarations</div>
           </div>
           <div className="text-center">
-            <div className="text-2xl font-bold text-yellow-400">100+</div>
+            <div className="text-2xl font-bold text-yellow-400">90+</div>
             <div className="text-xs text-slate-400">CI Closures</div>
           </div>
           <div className="text-center">
@@ -293,13 +389,13 @@ const SuccessStories = () => {
       </div>
 
       {/* Category Filter */}
-      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Victory categories">
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter victories by type">
         {categories.map((cat) => (
           <button
             key={cat.id}
+            type="button"
             onClick={() => setSelectedCategory(cat.id)}
-            role="tab"
-            aria-selected={selectedCategory === cat.id}
+            aria-pressed={selectedCategory === cat.id}
             className={`px-4 py-2 text-sm font-medium transition-colors ${
               selectedCategory === cat.id
                 ? 'bg-green-600 text-white'
@@ -346,6 +442,16 @@ const SuccessStories = () => {
                 <p className="text-slate-300 text-sm mt-1">{victory.lessons}</p>
               </div>
             </div>
+            {victory.sources && (
+              <p className="mt-3 text-sm text-slate-400">
+                Sources:{' '}
+                {victory.sources.map((url, n) => (
+                  <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`${victory.title}, source ${n + 1}`} className="mr-3 text-[#22d3ee] hover:underline">
+                    source {n + 1}
+                  </a>
+                ))}
+              </p>
+            )}
           </div>
         ))}
       </div>

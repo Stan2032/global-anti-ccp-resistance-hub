@@ -29,7 +29,7 @@ describe('Recent news data integrity', () => {
   it('all entries have source_url using HTTPS', () => {
     for (const result of data.results) {
       expect(result.output.source_url).toBeTruthy();
-      expect(result.output.source_url).toMatch(/^https:\/\//);
+      expect(result.output.source_url).toMatch(/^https:\/\/[^\s,]+$/); // one address: two joined by a comma make a dead link
     }
   });
 

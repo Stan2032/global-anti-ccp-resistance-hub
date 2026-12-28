@@ -16,7 +16,7 @@ describe('LegalResourcesHub', () => {
 
   it('renders search input', () => {
     render(<LegalResourcesHub />);
-    const searchInput = screen.getByLabelText('Search');
+    const searchInput = screen.getByLabelText('Search legal resources by country, topic, or keyword');
     expect(searchInput).toBeTruthy();
   });
 
@@ -39,7 +39,7 @@ describe('LegalResourcesHub', () => {
 
   it('renders resource titles by default', () => {
     render(<LegalResourcesHub />);
-    expect(screen.getByText('Asylum Application Guide for Chinese Dissidents')).toBeTruthy();
+    expect(screen.getByText('Find Free or Low-Cost Immigration Legal Help')).toBeTruthy();
     expect(screen.getByText('BN(O) Visa Route for Hong Kongers')).toBeTruthy();
   });
 
@@ -48,13 +48,16 @@ describe('LegalResourcesHub', () => {
     const ukButtons = screen.getAllByText('United Kingdom');
     fireEvent.click(ukButtons[0]);
     expect(screen.getByText('BN(O) Visa Route for Hong Kongers')).toBeTruthy();
-    expect(screen.queryByText('Asylum Application Guide for Chinese Dissidents')).toBeFalsy();
+    expect(screen.queryByText('Find Free or Low-Cost Immigration Legal Help')).toBeFalsy();
   });
 
   it('renders emergency contacts section', () => {
     render(<LegalResourcesHub />);
-    const emergencyHeadings = screen.getAllByText('Emergency Contacts');
+    const emergencyHeadings = screen.getAllByText('Help and Reporting Contacts');
     expect(emergencyHeadings.length).toBeGreaterThan(0);
+    // Web addresses and email addresses are both real links
+    expect(screen.getByText('info@hongkongwatch.org').closest('a')?.getAttribute('href')).toBe('mailto:info@hongkongwatch.org');
+    expect(screen.getByText('tips.fbi.gov').closest('a')?.getAttribute('href')).toBe('https://tips.fbi.gov');
   });
 
   it('renders the legal disclaimer', () => {

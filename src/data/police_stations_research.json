@@ -40,14 +40,14 @@
         "country": "Canada",
         "city": "Toronto",
         "address": "One of the locations is a convenience store in Scarborough, another is a single-storey commercial building in Markham, and the third is a residential home in Markham. Specific addresses are not publicly available.",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Royal Canadian Mounted Police (RCMP) has launched an investigation into the alleged police stations. The Canadian government has expressed deep concerns about the matter.",
+        "government_response": "The RCMP says it investigated five alleged stations in Toronto, Montreal and Vancouver. No charges were laid.",
         "linked_to": "Fuzhou",
-        "latest_news": "As of September 2025, the RCMP has closed its investigation into two alleged Chinese police stations in Montreal without laying charges. The status of the investigation in Toronto is not explicitly stated in the provided sources, but it is part of the broader national investigation.",
-        "source_url": "https://www.cbc.ca/news/canada/rcmp-investigating-chinese-police-stations-canada-1.6627166"
+        "latest_news": "In November 2026 Safeguard Defenders counted 18 liaison points in Canada and said the network was renamed, not shut down. It could not say how many are active.",
+        "source_url": "https://www.cp24.com/news/canada/2026/11/06/report-alleges-china-linked-to-18-overseas-police-stations-in-canada/"
       },
       "error": ""
     },
@@ -57,14 +57,14 @@
         "country": "Canada",
         "city": "Vancouver",
         "address": "Wenzhou Friendship Society, Hazelbridge Way, Richmond",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The RCMP is actively investigating reports of criminal activity in relation to the so-called 'police stations.'",
+        "government_response": "The RCMP says it investigated five alleged stations in Toronto, Montreal and Vancouver. No charges were laid.",
         "linked_to": "Wenzhou",
-        "latest_news": "Richmond RCMP confirmed the Integrated National Security Enforcement Team was looking into an “alleged” Chinese police station in Richmond. (2022-12-15)",
-        "source_url": "https://www.richmond-news.com/local-news/richmond-rcmp-confirms-investigation-into-alleged-chinese-police-station-6257353"
+        "latest_news": "In November 2026 Safeguard Defenders counted 18 liaison points in Canada and said the network was renamed, not shut down. It could not say how many are active.",
+        "source_url": "https://thehub.ca/2026/12/17/chinese-secret-police-activities-in-canada-likely-still-operational-under-rebrand-report/"
       },
       "error": ""
     },
@@ -77,10 +77,10 @@
         "status": "CLOSED",
         "closure_date": "2022-10-01",
         "arrests_made": "Yes",
-        "arrest_details": "Two American citizens, Lu Jianwang and Chen Jinping, were arrested. Chen Jinping pleaded guilty to conspiring to act as an illegal agent of the Chinese government.",
+        "arrest_details": "Two American citizens, Lu Jianwang and Chen Jinping, were arrested. Chen pleaded guilty to conspiring to act as an illegal agent of the Chinese government, and a jury later convicted Lu.",
         "government_response": "The FBI investigated and raided the station. The Department of Justice charged the operators and 34 Ministry of Public Security officers in China.",
         "linked_to": "Fuzhou",
-        "latest_news": "On December 18, 2024, Chen Jinping pleaded guilty to conspiring to act as an illegal agent of the Chinese government.",
+        "latest_news": "On May 13, 2026, a federal jury convicted Lu Jianwang of acting as an illegal agent of China and of obstructing justice, and acquitted him of conspiracy. Chen Jinping pleaded guilty in December 2024.",
         "source_url": "https://www.justice.gov/archives/opa/pr/new-york-resident-pleads-guilty-operating-secret-police-station-chinese-government-lower"
       },
       "error": ""
@@ -91,13 +91,13 @@
         "country": "United States",
         "city": "Los Angeles",
         "address": "Unknown",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
-        "arrest_details": "While no arrests have been made in direct connection to the Los Angeles station, a related case involves the arrest of Yaoning “Mike” Sun in Chino Hills. Sun was charged with acting as an illegal agent of a foreign power and conspiring with John Chen, who was sentenced for acting as an unregistered agent of the People’s Republic of China and bribing an IRS agent.",
-        "government_response": "The U.S. government has expressed deep concern over the presence of these stations. The FBI is actively investigating these operations as part of a broader effort to counter China's transnational repression and influence campaigns within the United States.",
+        "arrest_details": "No arrests over the contact point itself are reported here.",
+        "government_response": "We found no public statement about this contact point.",
         "linked_to": "Wenzhou",
-        "latest_news": "As of December 22, 2024, federal prosecutors are investigating an alleged Chinese spy operation in the San Gabriel Valley, which is linked to efforts to gain political influence in the region. This investigation has led to the arrest of a Chino Hills man, Yaoning “Mike” Sun, for acting as an illegal agent of the Chinese government.",
+        "latest_news": "Safeguard Defenders listed a Wenzhou police contact point in Los Angeles in December 2022. We found no later report on it. In a separate case, Yaoning \"Mike\" Sun of Chino Hills was sentenced in February 2026 to four years in prison for acting as an illegal agent of China.",
         "source_url": "https://www.newsweek.com/china-overseas-police-service-center-public-security-bureau-safeguard-defenders-transnational-crime-1764531"
       },
       "error": ""
@@ -125,14 +125,14 @@
         "country": "France",
         "city": "Paris",
         "address": "Avenue de Choisy, 13th arrondissement",
-        "status": "UNDER INVESTIGATION",
-        "closure_date": "N/A",
-        "arrests_made": "Unknown",
-        "arrest_details": "N/A",
-        "government_response": "The French Ministry of the Interior and the DGSI are monitoring the activities and have stated they will not tolerate practices that violate national sovereignty. A judge has suspended the deportation of a Chinese entrepreneur for their involvement in operating a secret police station.",
+        "status": "CLOSED",
+        "closure_date": "2026",
+        "arrests_made": "No",
+        "arrest_details": "No arrests are reported here. The interior ministry ordered three Chinese nationals expelled for running the stations. Two had left by June 2026.",
+        "government_response": "French counterintelligence closed nine secret Chinese police stations in early 2026, most of them in the Paris area. In June 2026 France's highest administrative court backed the expulsion of the man who in practice ran the Fujian business association that hosted the Paris station. The Paris administrative court upheld the expulsion in October 2026.",
         "linked_to": "Fuzhou",
-        "latest_news": "A French judge suspended the deportation of a Chinese entrepreneur in June 2025 for 'operating secret police station'.",
-        "source_url": "https://www.lemonde.fr/en/france/article/2022/11/02/the-chinese-security-apparatus-is-weaving-its-web-abroad-with-police-offices-in-paris_6002621_7.html"
+        "latest_news": "In October 2026 a Paris court upheld the expulsion of the head of the association that hosted the Fuzhou police station in Paris. Le Monde reported in June 2026 that nine stations in France had been closed.",
+        "source_url": "https://asialyst.com/fr/2026/10/22/regime-chinois-repression-transnationale-oeuvre-dans-monde/"
       },
       "error": ""
     },
@@ -142,14 +142,14 @@
         "country": "Germany",
         "city": "Frankfurt",
         "address": "Unknown",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "Unknown",
         "arrest_details": "N/A",
-        "government_response": "The German government has confirmed the existence of the station and is investigating. A note of protest has been sent to the Chinese embassy.",
+        "government_response": "Germany asked China in November 2022 to shut its police stations. China said in February 2023 that they had closed. In May 2023 the interior ministry said it still assumed two were active, and that they were mobile rather than fixed offices.",
         "linked_to": "Qingtian",
-        "latest_news": "German authorities are investigating the station as of December 2022.",
-        "source_url": "https://www.politico.eu/article/china-shadow-police-stations-germany/"
+        "latest_news": "In May 2023 the German government said it still assumed two Chinese police stations were active in the country. We found no later official statement.",
+        "source_url": "https://globalnews.ca/news/9698458/china-police-stations-germany"
       },
       "error": ""
     },
@@ -163,10 +163,10 @@
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Spanish Ministry of Interior has launched an investigation into the alleged Chinese parapolice centers.",
+        "government_response": "Spain's interior ministry said in October 2022 that it was investigating the stations. We found no reported outcome.",
         "linked_to": "Both",
-        "latest_news": "The Spanish government is investigating the existence of these stations. (2023-02-14)",
-        "source_url": "https://en.wikipedia.org/wiki/Chinese_police_overseas_service_stations"
+        "latest_news": "In December 2022 Safeguard Defenders listed nine stations in Spain, in Madrid, Barcelona, Valencia and Santiago de Compostela. We found no reported outcome.",
+        "source_url": "https://www.cmmedia.es/noticias/espana/hay-nueve-comisarias-ilegales-chinas-espana-denuncia-ong-safeguard-defenders.html"
       },
       "error": ""
     },
@@ -180,10 +180,10 @@
         "closure_date": "N/A",
         "arrests_made": "Unknown",
         "arrest_details": "N/A",
-        "government_response": "The Italian government is investigating the matter and has held meetings with Chinese officials.",
+        "government_response": "The interior minister told parliament in December 2022 that he was following the case himself and did not rule out penalties. Italian and Chinese officials discussed the stations in January 2025. We found no reported outcome.",
         "linked_to": "Qingtian",
-        "latest_news": "Italian authorities are grappling with the contentious issue of Chinese “police stations” operating within the country. An NGO report identifies at least 11 such centres across the country. Experts Oriana Skylar Mastro and Laura Harth warn that these centres serve both economic and political interests, violating national sovereignty. (Decode39, March 28, 2025)",
-        "source_url": "https://decode39.com/10316/delving-into-italys-challenge-with-chinese-secret-overseas-police-stations/"
+        "latest_news": "In March 2025 the Italian news site Formiche reported that more than two years of inquiry had brought no change from Beijing, which says volunteers run the centers. Safeguard Defenders listed at least 11 in Italy.",
+        "source_url": "https://formiche.net/2025/03/ecco-che-fine-non-hanno-fatto-le-stazioni-di-polizia-cinesi-in-italia/"
       },
       "error": ""
     },
@@ -197,10 +197,10 @@
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Portuguese Public Ministry, through the Central Department of Investigation and Criminal Action (DCIAP), has opened an investigation into the activities of the alleged police stations. The government has stated that any such stations would be illegal.",
+        "government_response": "Portuguese prosecutors confirmed in October 2022 that they were investigating the alleged stations. We found no reported outcome.",
         "linked_to": "Qingtian",
-        "latest_news": "As of October 2022, the investigation was ongoing. In May 2023, the Portuguese Minister of Foreign Affairs stated he had received assurances from China that it would not support alleged secret police stations.",
-        "source_url": "https://cnnportugal.iol.pt/china/espionagem/operacoes-secretas-com-ameacas-a-familiares-para-persuadir-cidadaos-a-voltar-a-china-suspeitas-recaem-em-tres-associacoes-que-operam-em-portugal/20221008/633effd30cf2f9a86eb92d97"
+        "latest_news": "In May 2023 the foreign minister told parliament that China had given assurances it would not support secret police stations in Portugal.",
+        "source_url": "https://safeguarddefenders.com/en/blog/14-governments-launch-investigations-chinese-110-overseas-police-service-stations"
       },
       "error": ""
     },
@@ -244,14 +244,14 @@
         "country": "Croatia",
         "city": "Zagreb",
         "address": "Unknown",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Croatian Interior Ministry denied the existence of illegal Chinese police stations, stating that Chinese police officers were present for joint patrols to assist tourists.",
+        "government_response": "The Croatian interior ministry said police had no information about any illegal Chinese police stations in the country. It said Chinese officers had come only for joint tourist-season patrols.",
         "linked_to": "Unknown",
-        "latest_news": "As of May 2023, reports from CNN and Safeguard Defenders allege the existence of an illegal Chinese police station in Zagreb, which the Croatian government denies, stating the police presence is for joint patrols to assist tourists.",
-        "source_url": "https://total-croatia-news.com/news/chinese-police-2/"
+        "latest_news": "In December 2022 CNN reported on a Safeguard Defenders finding that China had a police station in Croatia. The interior ministry said it had no information about one.",
+        "source_url": "https://n1info.hr/english/news/interior-ministry-says-there-are-no-illegal-chinese-police-in-croatia/"
       },
       "error": ""
     },
@@ -261,14 +261,14 @@
         "country": "Serbia",
         "city": "Belgrade",
         "address": "Unknown",
-        "status": "OPERATING",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Serbian government has not officially commented on the station. An opposition lawmaker has stated they will raise the issue in parliament, but the government is reportedly trying to avoid jeopardizing its relationship with Beijing.",
+        "government_response": "Radio Free Europe reported in November 2022 that Serbian authorities denied the findings. The interior ministry did not answer its questions.",
         "linked_to": "Qingtian",
-        "latest_news": "In November 2022, an opposition Serbian lawmaker announced their intention to launch a parliamentary inquiry into the activities of the Chinese police station.",
-        "source_url": "https://safeguarddefenders.com/en/blog/chinese-overseas-police-service-stations-tied-illegal-policing-madrid-and-belgrade"
+        "latest_news": "In 2022 Safeguard Defenders said Qingtian police used a Belgrade station to find a man and persuade him to return to China in 2018. We found no later report on whether the station is still active.",
+        "source_url": "https://www.rferl.org/a/reports-china-policestations-controversy-denial-hungary-serbia/32122899.html"
       },
       "error": ""
     },
@@ -278,14 +278,14 @@
         "country": "Romania",
         "city": "Bucharest",
         "address": "Unknown",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "Romania's Interior Ministry (MAI) denied claims of a clandestine Chinese police station on its territory.",
+        "government_response": "Romania's interior ministry said in December 2022 that it had signed no agreement with China allowing illegal police stations. It did not say whether one existed.",
         "linked_to": "Nantong",
-        "latest_news": "In December 2022, Romania's Interior Ministry denied the existence of a Chinese police station. However, a December 2022 report by Safeguard Defenders lists a Nantong-operated station in Romania.",
-        "source_url": "https://www.romania-insider.com/MAI-denies-claims-romania-hosting-clandestine-chinese-police-station-dec-2022"
+        "latest_news": "In December 2022 Safeguard Defenders listed a station in Romania run by Nantong police, at an unknown location. We found no later report on it.",
+        "source_url": "https://www.stiripesurse.ro/no-deal-signed-with-china-to-set-up-illegal-police-stations_2689080.html"
       },
       "error": ""
     },
@@ -299,10 +299,10 @@
         "closure_date": "N/A",
         "arrests_made": "Unknown",
         "arrest_details": "N/A",
-        "government_response": "Greek police announced in December 2022 that they were investigating a similar operation in downtown Athens.",
+        "government_response": "Greek police were reported in December 2022 to be watching the building on Agisilaou Street. We found no reported outcome.",
         "linked_to": "Fuzhou",
-        "latest_news": "In December 2022, Greek police initiated an investigation into an unofficial Chinese police station operating in Athens, as reported by Politico in April 2023.",
-        "source_url": "https://www.politico.com/news/2023/04/19/china-police-state-outposts-00092913"
+        "latest_news": "In December 2022 Greek media reported that a Fujian association in central Athens hosted the station and that police had begun watching the building.",
+        "source_url": "https://www.in.gr/2022/12/26/greece/parartima-tis-kinezikis-astynomias-stin-athina/"
       },
       "error": ""
     },
@@ -329,7 +329,7 @@
         "country": "South Korea",
         "city": "Seoul",
         "address": "Dongfang Mingzhu Restaurant, Songpa-gu, Seoul",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
@@ -345,14 +345,14 @@
       "output": {
         "country": "Australia",
         "city": "Sydney",
-        "address": "Unknown (cloud-based), previously at a location in Rydalmere.",
-        "status": "OPERATING",
+        "address": "Unknown",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Australian Federal Police (AFP) has stated it has \"no concerns\". The Attorney-General's department is \"taking the allegations... seriously\". The Australian Security Intelligence Organisation (ASIO) is investigating potential security threats. The AFP is discontinuing its police cooperation agreement with China.",
-        "linked_to": "Wenzhou, Hai'an (Nantong)",
-        "latest_news": "As of August 2023, a cloud-based police contact point is operational. While the AFP has no concerns, other government bodies are investigating.",
+        "government_response": "An Australian Federal Police deputy commissioner told a Senate hearing in November 2022 that he did not believe the office was active.",
+        "linked_to": "Wenzhou",
+        "latest_news": "ABC reported in 2022 that Wenzhou police had set up a liaison office in Sydney in 2018. We found no later report that it was active.",
         "source_url": "https://www.abc.net.au/news/2023-08-04/china-overseas-police-contact-point-australia-cloud/102683332"
       },
       "error": ""
@@ -361,16 +361,16 @@
       "input": "CCP overseas police station Australia Melbourne",
       "output": {
         "country": "Australia",
-        "city": "Melbourne",
-        "address": "Unknown",
-        "status": "UNDER INVESTIGATION",
+        "city": "Online, no fixed office",
+        "address": "None. An earlier office in Rydalmere, Sydney, closed during the COVID-19 pandemic.",
+        "status": "OPERATING",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Australian Federal Police (AFP) is aware of the reports and has stated that it has a greater awareness of foreign interference threats. The AFP also stopped allowing Chinese police to operate in Australia in 2019.",
-        "linked_to": "Nantong",
-        "latest_news": "As of June 2024, the Australian Federal Police (AFP) has halted its policy of allowing Chinese police to operate in Australia due to foreign interference concerns. This decision was made following a 2019 incident and a greater awareness of foreign interference threats. The AFP has also renewed agreements with Chinese authorities on organized and economic crime.",
-        "source_url": "https://www.abc.net.au/news/2024-06-03/afp-stopped-allowing-chinese-police-to-operate-in-australia/103925174"
+        "government_response": "In 2023 the Australian Federal Police said it had no concerns about the contact point. The Attorney-General's Department said it took the allegations seriously.",
+        "linked_to": "Hai'an (Nantong)",
+        "latest_news": "In August 2023 Hai'an police confirmed to ABC that their online contact point for Chinese nationals in Australia was operating. We found no later report on it.",
+        "source_url": "https://www.abc.net.au/news/2023-08-04/china-overseas-police-contact-point-australia-cloud/102683332"
       },
       "error": ""
     },
@@ -380,7 +380,7 @@
         "country": "New Zealand",
         "city": "Auckland",
         "address": "Great South Road, Epsom, Auckland",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
@@ -414,13 +414,13 @@
         "country": "Argentina",
         "city": "Buenos Aires",
         "address": "Gabriela Mistral 5452",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "No",
         "arrest_details": "N/A",
-        "government_response": "The Argentine government has launched an investigation into the activities of the alleged clandestine Chinese police station.",
+        "government_response": "Safeguard Defenders said in November 2022 that Argentina had not responded to its reports.",
         "linked_to": "Fuzhou",
-        "latest_news": "Argentina has opened an investigation into the Chinese overseas police station in Buenos Aires. The investigation is ongoing, and no arrests have been made. (2022-11-07)",
+        "latest_news": "In 2022 Safeguard Defenders listed two police contact points in Buenos Aires, run by Fuzhou and Wenzhou police. We found no later report on them.",
         "source_url": "https://www.rfa.org/english/news/china/police-service-station-concern-11072022041158.html"
       },
       "error": ""
@@ -448,13 +448,13 @@
         "country": "Tanzania",
         "city": "Dar es Salaam",
         "address": "Unknown",
-        "status": "OPERATING",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
         "arrests_made": "Unknown",
         "arrest_details": "N/A",
         "government_response": "The Tanzanian government and the Chinese Embassy have both denied the existence of a Chinese-run police station in Dar es Salaam.",
         "linked_to": "Qingtian",
-        "latest_news": "An article from the Pulitzer Center on December 6, 2023, provided a detailed look into a 'Chinese help center' in Dar es Salaam, which is believed to be a front for the police station. The center is reportedly located in a small, gated compound off a main highway.",
+        "latest_news": "In December 2023 Axios visited a Chinese help center in Dar es Salaam. Its director denied any link to the Chinese government, but the embassy's website said the embassy and Beijing founded and oversee it. Axios did not say it was a police station.",
         "source_url": "https://pulitzercenter.org/stories/exclusive-inside-beijing-linked-chinese-help-center-tanzania"
       },
       "error": ""
@@ -480,16 +480,16 @@
       "input": "CCP overseas police station Indonesia Jakarta",
       "output": {
         "country": "Indonesia",
-        "city": "Jakarta",
+        "city": "Unknown location",
         "address": "Unknown",
-        "status": "UNDER INVESTIGATION",
+        "status": "UNKNOWN",
         "closure_date": "N/A",
-        "arrests_made": "Yes",
-        "arrest_details": "27 Chinese citizens were arrested for running a cybercrime syndicate, posing as Chinese police officers to extort victims in China.",
-        "government_response": "The Indonesian government is deporting the 27 Chinese citizens and coordinating with the Chinese Embassy in Jakarta.",
+        "arrests_made": "No",
+        "arrest_details": "No arrests over this station are reported here. The 27 Chinese nationals arrested in Lampung in October 2025 were accused of an online scam in which they posed as Chinese police. That was not an overseas police station.",
+        "government_response": "We found no public statement about this station.",
         "linked_to": "Nantong",
-        "latest_news": "27 Chinese citizens are facing deportation after a joint operation uncovered a fake police station in a luxury house in Lampung. (2025-11-19)",
-        "source_url": "https://inp.polri.go.id/artikel/fake-chinese-police-station-uncovered-27-chinese-citizens-face-deportation"
+        "latest_news": "In December 2022 Safeguard Defenders listed a station in Indonesia run by Nantong police, at an unknown location. We found no later report on it.",
+        "source_url": "https://www.newsweek.com/china-overseas-police-service-center-public-security-bureau-safeguard-defenders-transnational-crime-1764531"
       },
       "error": ""
     },

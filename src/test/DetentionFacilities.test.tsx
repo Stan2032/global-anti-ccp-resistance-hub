@@ -1,19 +1,13 @@
-import { describe, it, expect, vi } from 'vitest';
-import { render, screen, fireEvent } from '@testing-library/react';
+import { describe, it, expect } from 'vitest';
+import { render, screen, fireEvent, within } from '@testing-library/react';
 import React from 'react';
 
-// Mock SourceAttribution to simplify rendering
-vi.mock('../components/ui/SourceAttribution', () => ({
-  default: ({ source }: { source?: { name?: string } }) => <span data-testid="source">{source?.name || 'source'}</span>,
-  SourcesList: ({ sources, title }: { sources?: { name: string }[]; title?: string }) => (
-    <div data-testid="sources-list">
-      <span>{title}</span>
-      <span>{sources?.length || 0} sources</span>
-    </div>
-  ),
-}));
-
 import DetentionFacilities from '../components/DetentionFacilities';
+import detentionData from '../data/detention_facilities_research.json';
+
+const FACILITIES = detentionData.facilities;
+/** Every facility's card: a native <details> named by its heading. */
+const cards = () => [...document.querySelectorAll('details')].filter(d => d.querySelector(':scope > summary > h3'));
 
 describe('DetentionFacilities', () => {
   // --- Rendering ---
@@ -32,14 +26,14 @@ describe('DetentionFacilities', () => {
 
   it('renders facility count statistics', () => {
     render(<DetentionFacilities />);
-    // '11' appears twice: total facilities and active facilities (all 11 are active)
-    expect(screen.getAllByText('11').length).toBe(2);
-    expect(screen.getByText('Facilities Documented')).toBeTruthy();
+    const total = screen.getByText('Facilities Documented').parentElement!;
+    expect(total.textContent).toContain(String(FACILITIES.length));
   });
 
   it('renders active facilities count', () => {
     render(<DetentionFacilities />);
-    expect(screen.getByText('Active Facilities')).toBeTruthy();
+    const active = screen.getByText('Listed as Active').parentElement!;
+    expect(active.textContent).toContain(String(FACILITIES.filter(f => f.status === 'Active').length));
   });
 
   it('renders region count', () => {
@@ -66,12 +60,12 @@ describe('DetentionFacilities', () => {
 
   it('renders search input', () => {
     render(<DetentionFacilities />);
-    expect(screen.getByPlaceholderText('Search facilities...')).toBeTruthy();
+    expect(screen.getByPlaceholderText('Search detention facilities...')).toBeTruthy();
   });
 
   it('filters facilities by search query', () => {
     render(<DetentionFacilities />);
-    const searchInput = screen.getByPlaceholderText('Search facilities...');
+    const searchInput = screen.getByPlaceholderText('Search detention facilities...');
     fireEvent.change(searchInput, { target: { value: 'Dabancheng' } });
     expect(screen.getByText('Dabancheng Internment Camp')).toBeTruthy();
     // Other facilities should be filtered out
@@ -80,16 +74,14 @@ describe('DetentionFacilities', () => {
 
   it('shows empty state when no facilities match search', () => {
     render(<DetentionFacilities />);
-    const searchInput = screen.getByPlaceholderText('Search facilities...');
+    const searchInput = screen.getByPlaceholderText('Search detention facilities...');
     fireEvent.change(searchInput, { target: { value: 'zzzznonexistent' } });
     expect(screen.getByText('No facilities match your search')).toBeTruthy();
   });
 
   it('filters by region dropdown', () => {
     render(<DetentionFacilities />);
-    const regionSelects = screen.getAllByLabelText('Region filter');
-    // First dropdown is region filter
-    fireEvent.change(regionSelects[0], { target: { value: 'Tibet' } });
+    fireEvent.change(screen.getByLabelText('Filter facilities by region'), { target: { value: 'Tibet' } });
     expect(screen.getByText('Drapchi Prison')).toBeTruthy();
     // Xinjiang facilities should be hidden
     expect(screen.queryByText('Dabancheng Internment Camp')).toBeFalsy();
@@ -97,80 +89,90 @@ describe('DetentionFacilities', () => {
 
   it('filters by type dropdown', () => {
     render(<DetentionFacilities />);
-    const regionSelects = screen.getAllByLabelText('Region filter');
-    // Second dropdown is type filter (both have same aria-label)
-    fireEvent.change(regionSelects[1], { target: { value: 'Internment Camp' } });
+    fireEvent.change(screen.getByLabelText('Filter facilities by type'), { target: { value: 'Internment Camp' } });
     expect(screen.getByText('Dabancheng Internment Camp')).toBeTruthy();
     // Non-camp facilities should be hidden
     expect(screen.queryByText('Drapchi Prison')).toBeFalsy();
   });
 
-  // --- Detail View ---
+  // --- Every facility, without JavaScript ---
+  // Each facility's description, evidence and sources were in a view that
+  // replaced the list when a card was clicked, so none of it reached a
+  // reader without JavaScript. Each card is a native <details> now.
 
-  it('shows detail view when facility card is clicked', () => {
+  it('puts every facility in the page as a closed native disclosure', () => {
     render(<DetentionFacilities />);
-    fireEvent.click(screen.getByText('Dabancheng Internment Camp'));
-    // Detail view should show back button
-    expect(screen.getByText('← Back to all facilities')).toBeTruthy();
-    // Should show facility name as heading
-    expect(screen.getByText('Estimated Capacity')).toBeTruthy();
-    expect(screen.getByText('First Documented')).toBeTruthy();
-    expect(screen.getByText('Description')).toBeTruthy();
+    expect(FACILITIES.length).toBeGreaterThan(0);
+    expect(cards()).toHaveLength(FACILITIES.length);
+    expect(cards().every(d => !d.open)).toBe(true);
+    expect(screen.queryByText(/Back to all facilities/)).toBeNull();
   });
 
-  it('detail view shows evidence section', () => {
+  it("puts each facility's description and evidence in the page before any click", () => {
     render(<DetentionFacilities />);
-    fireEvent.click(screen.getByText('Dabancheng Internment Camp'));
-    expect(screen.getByText('Documented Evidence')).toBeTruthy();
+    let evidence = 0;
+    for (const facility of FACILITIES) {
+      const card = cards().find(d => d.querySelector('summary h3')!.textContent === facility.name)!;
+      expect(card, facility.name).toBeTruthy();
+      expect(card.textContent).toContain(facility.description);
+      for (const item of facility.evidence) expect(card.textContent).toContain(item);
+      evidence += facility.evidence.length;
+    }
+    expect(evidence).toBeGreaterThan(FACILITIES.length);
   });
 
-  it('back button returns to facility list', () => {
+  it('links the sources of checked facilities and flags the rest', () => {
     render(<DetentionFacilities />);
-    fireEvent.click(screen.getByText('Dabancheng Internment Camp'));
-    expect(screen.getByText('← Back to all facilities')).toBeTruthy();
-    fireEvent.click(screen.getByText('← Back to all facilities'));
-    // Should be back in list view
-    expect(screen.getByText('Detention Facility Database')).toBeTruthy();
-    expect(screen.getByText('Facilities Documented')).toBeTruthy();
+    const checked = FACILITIES.filter(f => 'last_verified' in f);
+    expect(checked.length).toBeGreaterThan(0);
+    for (const facility of FACILITIES) {
+      const card = cards().find(d => d.querySelector('summary h3')!.textContent === facility.name)!;
+      if ('source_links' in facility) {
+        for (const link of facility.source_links as { name: string; url: string }[]) {
+          expect(within(card).getByRole('link', { name: link.name, hidden: true }).getAttribute('href')).toBe(link.url);
+        }
+        expect(card.textContent).toContain(`Last checked ${(facility as { last_verified: string }).last_verified}`);
+      } else {
+        expect(card.textContent).toContain('Not yet checked against its sources');
+      }
+    }
   });
 
-  // --- Evidence Toggle ---
-
-  it('toggles evidence section collapse', () => {
+  it('opens and closes a facility natively', () => {
     render(<DetentionFacilities />);
-    fireEvent.click(screen.getByText('Dabancheng Internment Camp'));
-    // Evidence starts expanded (evidence: true in setExpandedSections)
-    const toggleButton = screen.getByText('Documented Evidence').closest('button');
-    expect(toggleButton).toBeTruthy();
-    // Click to collapse
-    fireEvent.click(toggleButton!);
-    // Click again to expand
-    fireEvent.click(toggleButton!);
-    // Should still show evidence header
-    expect(screen.getByText('Documented Evidence')).toBeTruthy();
+    const card = cards().find(d => d.querySelector('summary h3')!.textContent === 'Dabancheng Internment Camp')!;
+    fireEvent.click(card.querySelector('summary')!);
+    expect(card.open).toBe(true);
+    expect(within(card).getByText('Documented Evidence')).toBeTruthy();
+    fireEvent.click(card.querySelector('summary')!);
+    expect(card.open).toBe(false);
   });
 
   // --- Research Resources ---
 
+  // Facilities' own source lists name some of these too, so look in the block.
+  const resources = () => within(screen.getByText('Research Resources').parentElement!);
+
   it('renders research resource links', () => {
     render(<DetentionFacilities />);
-    expect(screen.getByText('ASPI Xinjiang Data Project')).toBeTruthy();
-    expect(screen.getByText('Xinjiang Police Files')).toBeTruthy();
-    expect(screen.getByText('Xinjiang Victims Database')).toBeTruthy();
+    expect(resources().getByText('ASPI Xinjiang Data Project')).toBeTruthy();
+    expect(resources().getByText('Xinjiang Police Files')).toBeTruthy();
+    expect(resources().getByText('Xinjiang Victims Database')).toBeTruthy();
   });
 
   it('resource links use HTTPS and open in new tab', () => {
     render(<DetentionFacilities />);
-    const aspiLink = screen.getByText('ASPI Xinjiang Data Project').closest('a');
+    const aspiLink = resources().getByText('ASPI Xinjiang Data Project').closest('a');
     expect(aspiLink!.getAttribute('href')).toBe('https://xjdp.aspi.org.au/');
     expect(aspiLink!.getAttribute('target')).toBe('_blank');
     expect(aspiLink!.getAttribute('rel')).toContain('noopener');
   });
 
-  // --- Sources List ---
+  // --- Unchecked regional table ---
 
-  it('renders the research sources list', () => {
-    render(<DetentionFacilities />);
-    expect(screen.getByText('Research & Data Sources')).toBeTruthy();
+  it('shows nothing from the unchecked regional table', () => {
+    const { container } = render(<DetentionFacilities />);
+    expect(container.textContent).not.toContain('Facility count');
+    expect(container.querySelector('a[href*="wikipedia.org"]')).toBeNull();
   });
 });

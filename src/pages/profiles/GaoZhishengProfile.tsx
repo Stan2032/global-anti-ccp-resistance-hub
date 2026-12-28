@@ -5,30 +5,26 @@
  *
  * @module GaoZhishengProfile
  */
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
+import ProfileFacts from '../../components/ProfileFacts';
 import { calculateAge } from '../../utils/dateUtils';
+import { useClock } from '../../utils/ssr';
 import GlobalDisclaimer from '../../components/ui/GlobalDisclaimer';
+import { DisclosureSection } from '../../components/DisclosureSection';
+import { ProfileTimeline } from '../../components/ProfileTimeline';
 import {
-  User, Calendar, MapPin, Scale, AlertTriangle, ExternalLink,
-  ChevronDown, ChevronUp, Globe, FileText, BookOpen, Clock,
-  ArrowLeft, Shield, Newspaper, Flag, Heart, Book
+  Scale,
+  AlertTriangle,
+  ExternalLink,
+  Globe,
+  BookOpen,
+  Clock,
+  ArrowLeft,
+  Newspaper,
+  Flag,
 } from 'lucide-react';
 
-
-interface TimelineEventType {
-  year: string;
-  title: string;
-  detail: string;
-  category: string;
-  sourceUrl?: string;
-}
-
-interface TimelineEventProps {
-  event: TimelineEventType;
-  isExpanded: boolean;
-  onToggle: () => void;
-}
 
 // ─── DATA ──────────────────────────────────────────────────────────
 // All dates verified against Amnesty International, NCHRD, Tom Lantos
@@ -39,10 +35,9 @@ const PROFILE = {
   name: 'Gao Zhisheng',
   chineseName: '高智晟',
   birthDate: 'April 20, 1966',
-  birthPlace: 'Shaanxi Province, China',
   nationality: 'Chinese',
   status: 'DISAPPEARED',
-  currentLocation: 'Unknown — last seen August 13, 2017, in Shaanxi Province',
+  currentLocation: 'Unknown — seized by police in Shaanxi Province on August 13, 2017',
   sentence: '3 years suspended sentence (2006), revoked and served 2011-2014. Disappeared since August 2017.',
   occupation: 'Human Rights Lawyer — named one of China\'s top 10 lawyers by the Ministry of Justice in 2001',
 };
@@ -77,19 +72,28 @@ const TIMELINE = [
     category: 'legal_work',
   },
   {
-    date: '2005-12',
-    year: '2005',
+    date: '2004-12',
+    year: '2004–2005',
     title: 'Published open letters documenting torture',
-    detail: 'Published open letters to the Chinese leadership documenting torture and persecution of Falun Gong practitioners and calling for an end to the crackdown.',
+    detail: 'Published three open letters to the Chinese leadership, the first in December 2004, documenting torture and persecution of Falun Gong practitioners and calling for an end to the crackdown.',
     category: 'legal_work',
-    sourceUrl: 'https://www.chinaaid.org/search/label/Gao%20Zhisheng',
+    sourceUrl: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf',
+  },
+  {
+    date: '2005',
+    year: '2005',
+    title: 'Law firm shut down and disbarred',
+    detail: 'Beijing authorities shut down his law firm and disbarred him.',
+    category: 'persecution',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     date: '2006-08-15',
     year: '2006',
-    title: 'Detained — law license revoked',
-    detail: 'Detained by police. His law license was revoked and his firm was shut down.',
+    title: 'Detained over his writing',
+    detail: 'Detained on the charge of "inciting subversion of state power" over the open letters and six other articles.',
     category: 'persecution',
+    sourceUrl: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf',
   },
   {
     date: '2006-12-22',
@@ -119,7 +123,7 @@ const TIMELINE = [
     title: 'Sent to Shaya Prison in Xinjiang',
     detail: 'Suspended sentence revoked. Sent to Shaya Prison in Xinjiang to serve the original 3-year term.',
     category: 'persecution',
-    sourceUrl: 'https://www.nchrd.org/2017/08/gao-zhisheng/',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     date: '2014-08-07',
@@ -138,18 +142,26 @@ const TIMELINE = [
   {
     date: '2017-08-13',
     year: '2017',
-    title: 'Last seen — disappeared from home',
-    detail: 'Last seen by his family. Disappeared from his home in Shaanxi Province. Chinese authorities have refused to disclose his whereabouts or confirm he is alive.',
+    title: 'Seized while escaping house arrest — disappeared',
+    detail: 'Seized while attempting to escape house arrest in Shaanxi Province with the help of several activists, by police believed to be from Beijing and Shaanxi. He was not simply "last seen". Chinese authorities have never confirmed holding him, and have refused to disclose his whereabouts or confirm he is alive.',
     category: 'persecution',
-    sourceUrl: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     date: '2025-08',
     year: '2025',
-    title: '8th anniversary of disappearance — wife appeals on Capitol Hill',
-    detail: 'On the 8th anniversary of his disappearance, Gao\'s wife Geng He testified at a symposium on Capitol Hill, pleading: "Please do not let him disappeared forever." ChinaAid, Lawyers for Lawyers, and NCHRD issued coordinated demands for China to confirm whether he is alive. UN Special Rapporteur also called on the Chinese government to disclose his whereabouts. As of March 2026, his location, health status, and whether he is still alive remain completely unknown.',
+    title: 'Eight years missing — China deflects UN experts',
+    detail: 'UN Special Rapporteur Mary Lawlor called on China to disclose his whereabouts. China had denied holding him in replies to UN experts in 2020 and 2022. In 2025 it said only that there were "no issues of so-called \'enforced disappearance\'" and gave no information about him. His wife, Geng He, told CHRD: "Our family has exhausted every avenue and resource available, yet we still have no information on his whereabouts."',
     category: 'international',
     sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
+  },
+  {
+    date: '2026-09-16',
+    year: '2026',
+    title: 'Nine years missing — 29 groups write to Xi Jinping',
+    detail: 'Twenty-nine human rights organizations called for his release before Xi Jinping\'s visit to Washington. In December 2026 the US Congressional-Executive Commission on China said his whereabouts remain unknown.',
+    category: 'international',
+    sourceUrl: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng',
   },
 ];
 
@@ -168,11 +180,11 @@ const CCP_NARRATIVES = [
   {
     claim: '"Gao Zhisheng was lawfully convicted and served his sentence"',
     reality: 'Gao was convicted for practicing law — specifically, for defending Falun Gong practitioners and writing open letters. His 3-year suspended sentence was used as a mechanism for years of extrajudicial control: enforced disappearances, torture, and house arrest outside any legal framework. When the suspension was revoked in 2011, he was sent to the most remote prison possible (Shaya, Xinjiang) to isolate him.',
-    sourceUrl: 'https://www.nchrd.org/2017/08/gao-zhisheng/',
+    sourceUrl: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/',
   },
   {
     claim: '"His whereabouts are a private family matter"',
-    reality: 'Gao Zhisheng has been missing since August 13, 2017. His wife Geng He, who fled to the United States with their children in 2009, has had no contact with him. Chinese authorities have refused all requests for information from his family, the UN, and foreign governments. The UN Working Group on Enforced or Involuntary Disappearances has taken up his case. This is a textbook enforced disappearance.',
+    reality: 'Gao Zhisheng has been missing since August 13, 2017. His wife Geng He, who fled to the United States with their children in 2009, has had no contact with him. Chinese authorities have denied holding him, and have given his family, the UN and foreign governments no information about where he is. The UN Working Group on Enforced or Involuntary Disappearances has taken up his case. This is a textbook enforced disappearance.',
     sourceUrl: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng',
   },
   {
@@ -195,11 +207,13 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'USCIRF (US Commission on International Religious Freedom)',
-    response: 'Named Gao as a victim of religious freedom violations. Recommended sanctions.',
+    response: 'Lists him in its database of religious prisoners as "forcibly disappeared for his work defending human rights and religious minorities".',
+    sourceUrl: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gao-zhisheng',
   },
   {
     entity: 'Lawyers for Lawyers',
-    response: 'Advocacy organization tracking his case. Called for urgent action on his disappearance.',
+    response: 'Wrote jointly with the Law Society of England and Wales urging China to disclose his whereabouts and to release him if the state is holding him.',
+    sourceUrl: 'https://www.lawyersforlawyers.org/letter-on-the-alleged-enforced-disappearance-of-gao-zhisheng/',
   },
   {
     entity: 'ChinaAid',
@@ -208,18 +222,19 @@ const INTERNATIONAL_RESPONSES = [
   },
   {
     entity: 'UN Working Group on Enforced Disappearances',
-    response: 'Took up his case after his 2017 disappearance.',
+    response: 'Already in December 2011, during an earlier disappearance, its chair called his secret detention "an enforced disappearance and a crime under international law".',
+    sourceUrl: 'https://www.scoop.co.nz/stories/WO1112/S00751/china-un-experts-denounce-secret-detention-of-gao-zhisheng.htm',
   },
 ];
 
 const SOURCES = [
   { name: 'Tom Lantos Human Rights Commission', url: 'https://humanrightscommission.house.gov/DFP/Countries/China/Gao-Zhisheng', tier: 1 },
   { name: 'Amnesty International', url: 'https://www.amnesty.org/en/documents/asa17/9497/2019/en/', tier: 1 },
-  { name: 'NCHRD (Network of Chinese Human Rights Defenders)', url: 'https://www.nchrd.org/2017/08/gao-zhisheng/', tier: 2 },
-  { name: 'Front Line Defenders', url: 'https://www.frontlinedefenders.org/en/case/gao-zhisheng', tier: 2 },
+  { name: 'NCHRD (Network of Chinese Human Rights Defenders)', url: 'https://www.nchrd.org/2025/08/china-release-lawyer-gao-zhisheng-forcibly-disappeared-since-2017/', tier: 2 },
+  { name: 'Front Line Defenders', url: 'https://www.frontlinedefenders.org/en/profile/gao-zhisheng', tier: 2 },
   { name: 'ChinaAid', url: 'https://www.chinaaid.org/search/label/Gao%20Zhisheng', tier: 2 },
-  { name: 'BBC', url: 'https://www.bbc.com/news/world-asia-china-41504057', tier: 1 },
-  { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2017/09/14/china-free-missing-rights-lawyer', tier: 1 },
+  { name: 'Radio Free Asia', url: 'https://www.rfa.org/english/news/china/china-missing-lawyer-08152023131015.html', tier: 1 },
+  { name: 'US Congressional-Executive Commission on China (December 2026)', url: 'https://www.cecc.gov/sites/evo-subsites/cecc.house.gov/files/evo-media-document/ppd-report-2026-12.10.26-compressed_0.pdf', tier: 1 },
 ];
 
 // ─── CATEGORY COLORS ───────────────────────────────────────────────
@@ -232,62 +247,13 @@ const CATEGORY_COLORS: Record<string, { bg: string; text: string; label: string 
 
 // ─── SUB-COMPONENTS ─────────────────────────────────────────────────
 
-const TimelineEvent = ({ event, isExpanded, onToggle }: TimelineEventProps) => {
-  const cat = CATEGORY_COLORS[event.category] || CATEGORY_COLORS.life;
-  return (
-    <div className={`border border-[#1c2a35] overflow-hidden ${cat.bg}`} aria-label={`Timeline event: ${event.title}`}>
-      <button
-        onClick={onToggle}
-        className="w-full text-left px-4 py-3 flex items-center justify-between hover:bg-white/5 transition-colors"
-        aria-expanded={isExpanded}
-      >
-        <div className="flex items-center gap-3 min-w-0">
-          <span className="text-xs font-mono text-slate-400 whitespace-nowrap">{event.year}</span>
-          <span className={`text-xs px-2 py-0.5 rounded-full ${cat.bg} ${cat.text} border border-white/10`}>{cat.label}</span>
-          <span className="text-sm font-medium text-white truncate">{event.title}</span>
-        </div>
-        {isExpanded ? <ChevronUp className="w-4 h-4 text-slate-400 flex-shrink-0" /> : <ChevronDown className="w-4 h-4 text-slate-400 flex-shrink-0" />}
-      </button>
-      {isExpanded && (
-        <div className="px-4 pb-3 border-t border-white/5">
-          <p className="text-sm text-slate-300 mt-2 leading-relaxed">{event.detail}</p>
-          {event.sourceUrl && (
-            <a href={event.sourceUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-[#22d3ee] hover:text-white mt-2">
-              <ExternalLink className="w-3 h-3" /> Source
-            </a>
-          )}
-        </div>
-      )}
-    </div>
-  );
-};
 
 // ─── MAIN COMPONENT ────────────────────────────────────────────────
 
 export default function GaoZhishengProfile() {
-  const [activeTab, setActiveTab] = useState('timeline');
-  const [expandedEvents, setExpandedEvents] = useState<Set<number>>(new Set());
+  const { now } = useClock();
 
-  const toggleEvent = (idx: number) => {
-    setExpandedEvents((prev) => {
-      const next = new Set(prev);
-      next.has(idx) ? next.delete(idx) : next.add(idx);
-      return next;
-    });
-  };
-
-  const expandAll = () => setExpandedEvents(new Set(TIMELINE.map((_, i) => i)));
-  const collapseAll = () => setExpandedEvents(new Set());
-
-  const tabs = [
-    { id: 'timeline', label: 'Timeline', icon: Clock },
-    { id: 'charges', label: 'Charges & Legal History', icon: Scale },
-    { id: 'narratives', label: 'CCP Narratives', icon: AlertTriangle },
-    { id: 'response', label: 'International Response', icon: Globe },
-    { id: 'sources', label: 'Sources', icon: BookOpen },
-  ];
-
-  const daysMissing = Math.floor((new Date().getTime() - new Date('2017-08-13').getTime()) / (1000 * 60 * 60 * 24));
+  const daysMissing = Math.floor((now.getTime() - new Date('2017-08-13').getTime()) / (1000 * 60 * 60 * 24));
 
   return (
     <div className="max-w-5xl mx-auto space-y-8">
@@ -313,7 +279,7 @@ export default function GaoZhishengProfile() {
 
             {/* Status badges */}
             <div className="flex flex-wrap gap-2 mb-4">
-              <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#22d3ee] text-[#0a0e14] animate-pulse">DISAPPEARED</span>
+              <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#22d3ee] text-[#0a0e14] animate-pulse">{PROFILE.status}</span>
               <span className="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-900/60 text-emerald-300 border border-emerald-700">
                 MINISTRY OF JUSTICE TOP 10 LAWYER (2001)
               </span>
@@ -321,9 +287,15 @@ export default function GaoZhishengProfile() {
                 ENFORCED DISAPPEARANCE
               </span>
               <span className="px-3 py-1 rounded-full text-xs bg-[#111820] text-slate-300">
-                Age {calculateAge(PROFILE.birthDate)}
+                Age {calculateAge(PROFILE.birthDate, undefined, now)}
               </span>
             </div>
+
+            <ProfileFacts
+              location={PROFILE.currentLocation}
+              sentence={PROFILE.sentence}
+              nationality={PROFILE.nationality}
+            />
 
             {/* Key stats */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
@@ -346,7 +318,7 @@ export default function GaoZhishengProfile() {
             </div>
 
             <p className="text-xs text-slate-400 mt-3 italic">
-              Last seen August 13, 2017. Chinese authorities refuse to disclose his whereabouts or confirm he is alive.
+              Seized by police on August 13, 2017. Chinese authorities have never confirmed holding him, and refuse to disclose his whereabouts or confirm he is alive.
             </p>
           </div>
         </div>
@@ -374,36 +346,14 @@ export default function GaoZhishengProfile() {
         </div>
       </div>
 
-      {/* ─── TABS ───────────────────────────────────────────── */}
-      <div className="flex overflow-x-auto gap-1 bg-[#111820]/50 p-1 border border-[#1c2a35]" role="tablist" aria-label="Profile sections">
-        {tabs.map(({ id, label, icon: Icon }) => (
-          <button
-            key={id}
-            role="tab"
-            aria-selected={activeTab === id}
-            aria-controls={`panel-${id}`}
-            onClick={() => setActiveTab(id)}
-            className={`flex items-center gap-2 px-4 py-2 rounded-md text-sm font-medium whitespace-nowrap transition-colors ${
-              activeTab === id ? 'bg-[#22d3ee] text-[#0a0e14]' : 'text-slate-400 hover:text-white hover:bg-[#111820]'
-            }`}
-          >
-            <Icon className="w-4 h-4" /> {label}
-          </button>
-        ))}
-      </div>
 
       {/* ─── TAB PANELS ─────────────────────────────────────── */}
-      <div id={`panel-${activeTab}`} role="tabpanel" aria-labelledby={activeTab}>
+      <div className="space-y-3">
         {/* TIMELINE */}
-        {activeTab === 'timeline' && (
+        <DisclosureSection title="Timeline" defaultOpen>
           <div className="space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-bold text-white flex items-center gap-2"><Clock className="w-5 h-5 text-[#22d3ee]" /> Timeline — {TIMELINE.length} Events</h2>
-              <div className="flex gap-2">
-                <button onClick={expandAll} className="text-xs text-[#22d3ee] hover:text-white">Expand all</button>
-                <span className="text-slate-600">|</span>
-                <button onClick={collapseAll} className="text-xs text-slate-400 hover:text-white">Collapse all</button>
-              </div>
             </div>
             {/* Category legend */}
             <div className="flex flex-wrap gap-2">
@@ -412,15 +362,16 @@ export default function GaoZhishengProfile() {
               ))}
             </div>
             <div className="space-y-2">
-              {TIMELINE.map((event, idx) => (
-                <TimelineEvent key={idx} event={event} isExpanded={expandedEvents.has(idx)} onToggle={() => toggleEvent(idx)} />
-              ))}
+              <ProfileTimeline events={TIMELINE.map(event => {
+                const cat = CATEGORY_COLORS[event.category] || CATEGORY_COLORS.life;
+                return { year: event.year, title: event.title, detail: event.detail, sourceUrl: event.sourceUrl, label: cat.label, tone: `border-[#1c2a35] ${cat.bg}`, labelTone: cat.text };
+              })} />
             </div>
           </div>
-        )}
+        </DisclosureSection>
 
         {/* CHARGES & LEGAL HISTORY */}
-        {activeTab === 'charges' && (
+        <DisclosureSection title="Charges & Legal History">
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><Scale className="w-5 h-5 text-[#22d3ee]" /> Charges & Legal History</h2>
 
@@ -460,10 +411,10 @@ export default function GaoZhishengProfile() {
               </p>
             </div>
           </div>
-        )}
+        </DisclosureSection>
 
         {/* CCP NARRATIVE ANALYSIS */}
-        {activeTab === 'narratives' && (
+        <DisclosureSection title="CCP Narratives">
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><AlertTriangle className="w-5 h-5 text-[#22d3ee]" /> CCP Narrative Analysis</h2>
             <p className="text-sm text-slate-400">
@@ -492,10 +443,10 @@ export default function GaoZhishengProfile() {
               </div>
             ))}
           </div>
-        )}
+        </DisclosureSection>
 
         {/* INTERNATIONAL RESPONSE */}
-        {activeTab === 'response' && (
+        <DisclosureSection title="International Response">
           <div className="space-y-6">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><Globe className="w-5 h-5 text-[#22d3ee]" /> International Response</h2>
 
@@ -515,10 +466,10 @@ export default function GaoZhishengProfile() {
               </div>
             ))}
           </div>
-        )}
+        </DisclosureSection>
 
         {/* SOURCES */}
-        {activeTab === 'sources' && (
+        <DisclosureSection title="Sources">
           <div className="space-y-4">
             <h2 className="text-lg font-bold text-white flex items-center gap-2"><BookOpen className="w-5 h-5 text-[#22d3ee]" /> Sources</h2>
             <p className="text-sm text-slate-400 mb-2">
@@ -548,7 +499,7 @@ export default function GaoZhishengProfile() {
               </p>
             </div>
           </div>
-        )}
+        </DisclosureSection>
       </div>
     </div>
   );

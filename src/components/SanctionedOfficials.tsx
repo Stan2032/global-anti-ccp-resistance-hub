@@ -8,6 +8,7 @@
 import { useState, useMemo } from 'react';
 import { ExternalLink, Target, Megaphone } from 'lucide-react';
 import { SourcesList } from './ui/SourceAttribution';
+import { labelOfficialSource } from '../utils/officialSource';
 import researchData from '../data/sanctioned_officials_research.json';
 
 interface SanctionDates {
@@ -21,6 +22,8 @@ interface Official {
   category: string;
   sanctionedBy: string[];
   sanctionDates: SanctionDates;
+  /** Set when every sanction has been removed, e.g. "sanctioned March 2025, delisted July 2026". */
+  lifted?: string | null;
   reason: string;
   currentStatus: string;
   details: string | null;
@@ -37,6 +40,7 @@ interface ResearchOutput {
   canada_sanctions: string;
   australia_sanctions: string;
   key_abuses: string;
+  chinese_name?: string;
   current_status: string;
   source_url: string;
   [key: string]: unknown;
@@ -95,7 +99,7 @@ const CHINESE_NAMES: Record<string, string> = {
 
 const HARDCODED_ENTITIES: Official[] = [
   {
-    name: 'Hikvision Executives',
+    name: 'Hikvision',
     chinese: '海康威视',
     position: 'Surveillance Technology Company',
     category: 'tech',
@@ -104,46 +108,31 @@ const HARDCODED_ENTITIES: Official[] = [
     reason: 'Providing surveillance technology used in Xinjiang detention camps.',
     currentStatus: 'ENTITY LIST',
     details: 'World\'s largest surveillance camera manufacturer. Equipment used in camps.',
-    sourceUrl: 'https://www.federalregister.gov/documents/2019/10/09/2019-22210/addition-of-certain-entities-to-the-entity-list',
+    sourceUrl: 'https://www.govinfo.gov/content/pkg/FR-2019-10-09/html/2019-22210.htm',
   },
   {
-    name: 'SenseTime Executives',
+    name: 'SenseTime',
     chinese: '商汤科技',
     position: 'AI/Facial Recognition Company',
     category: 'tech',
     sanctionedBy: ['US'],
-    sanctionDates: { US: 'December 2021' },
+    sanctionDates: { US: 'October 2019' },
     reason: 'Developing facial recognition technology used to surveil Uyghurs.',
     currentStatus: 'ENTITY LIST',
-    details: 'AI company whose technology enables ethnic profiling in Xinjiang.',
-    sourceUrl: 'https://home.treasury.gov/news/press-releases/jy0538',
+    details: 'The US Treasury also put it on an investment blacklist in December 2021, saying it had developed facial recognition that can pick out ethnic Uyghurs.',
+    sourceUrl: 'https://home.treasury.gov/news/press-releases/jy0526',
   },
 ];
 
+/** The congressional letter that names all nine people removed from the US list in July 2026. */
+const DELISTING_SOURCE = 'https://mcgovern.house.gov/uploadedfiles/20260814_hong_kong_executive_order_lapse_congressional_letter.pdf';
+
 function parseSanctionValue(value: unknown): string | null {
-  if (!value || value === 'No') return null;
+  // "No - sanctioned March 2025, delisted July 2026" is a No with a note.
+  if (!value || /^No\b/i.test(String(value))) return null;
   const str = String(value);
   const match = str.match(/^Yes\s*-\s*(.+)$/i);
   return match ? match[1].trim() : 'Yes';
-}
-
-function inferSourceType(url: string | null): string {
-  if (!url) return 'Government';
-  try {
-    const hostname = new URL(url).hostname;
-    if (hostname.endsWith('.treasury.gov') || hostname === 'home.treasury.gov'
-      || hostname.endsWith('.gov.uk') || hostname.endsWith('.europa.eu')
-      || hostname.endsWith('.federalregister.gov'))
-      return 'Government';
-    if (hostname === 'www.opensanctions.org' || hostname === 'opensanctions.org'
-      || hostname === 'safeguarddefenders.com' || hostname === 'www.safeguarddefenders.com')
-      return 'NGO Report';
-    if (hostname === 'bitterwinter.org' || hostname === 'www.bitterwinter.org')
-      return 'News Report';
-  } catch {
-    // Invalid URL — fall through to default
-  }
-  return 'Government';
 }
 
 function transformResearchEntry(entry: ResearchEntry): Official {
@@ -159,13 +148,16 @@ function transformResearchEntry(entry: ResearchEntry): Official {
     }
   }
 
+  const note = String(output.us_sanctions ?? '').match(/^No\s*-\s*(.+)$/i);
+
   return {
     name: output.name,
-    chinese: CHINESE_NAMES[output.name] || '',
+    chinese: CHINESE_NAMES[output.name] || output.chinese_name || '',
     position: output.position,
     category: AREA_TO_CATEGORY[output.responsibility_area] || 'central',
     sanctionedBy,
     sanctionDates,
+    lifted: sanctionedBy.length === 0 && note ? note[1].trim() : null,
     reason: output.key_abuses,
     currentStatus: output.current_status,
     details: null,
@@ -210,12 +202,13 @@ const SanctionedOfficials = () => {
       .reduce<SourceEntry[]>((acc, o) => {
         if (!seen.has(o.sourceUrl)) {
           seen.add(o.sourceUrl);
+          const label = o.sourceUrl ? labelOfficialSource(o.sourceUrl) : null;
           acc.push({
-            name: `${o.name} — Sanctions Record`,
+            name: `${o.name} — ${label?.name ?? 'Source'}`,
             url: o.sourceUrl,
-            type: inferSourceType(o.sourceUrl),
+            type: label?.type ?? 'Source',
             verified: true,
-            description: `Source documentation for sanctions and human rights record of ${o.name}.`,
+            description: `Source for the record on ${o.name}.`,
           });
         }
         return acc;
@@ -230,6 +223,9 @@ const SanctionedOfficials = () => {
   const getStatusBadge = (official: Official) => {
     if (official.currentStatus === 'ENTITY LIST') {
       return { label: 'ENTITY LIST', className: 'bg-orange-600 text-white' };
+    }
+    if (official.lifted) {
+      return { label: 'SANCTIONS LIFTED', className: 'bg-yellow-700 text-white' };
     }
     if (official.sanctionedBy.length === 0) {
       return { label: 'NOT SANCTIONED', className: 'bg-[#1c2a35] text-slate-200' };
@@ -272,9 +268,9 @@ const SanctionedOfficials = () => {
       {/* Search */}
       <div className="relative">
         <input
-          aria-label="Search"
+          aria-label="Search sanctioned officials by name, position, or Chinese characters"
           type="text"
-          placeholder="Search by name, position, or Chinese characters..."
+          placeholder="Search sanctioned officials by name, position, or Chinese characters..."
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           className="w-full bg-[#111820] border border-[#1c2a35] px-4 py-3 text-white placeholder:text-slate-400 focus:outline-none focus:border-red-500"
@@ -330,6 +326,11 @@ const SanctionedOfficials = () => {
                     ))}
                   </div>
                 </div>
+              ) : official.lifted ? (
+                <p className="text-xs text-yellow-500 mb-3">
+                  US: {official.lifted}.{' '}
+                  <a href={DELISTING_SOURCE} target="_blank" rel="noopener noreferrer" className="underline hover:text-white">Letter from members of Congress</a>
+                </p>
               ) : (
                 <div className="flex items-center gap-2 mb-3">
                   <span className="text-xs text-yellow-500">No international sanctions yet — advocacy needed</span>
@@ -386,12 +387,12 @@ const SanctionedOfficials = () => {
         </p>
         <div className="flex flex-wrap gap-2">
           <a
-            href="https://www.cecc.gov/resources/executive-branch-tools-to-address-human-rights-abuses-in-china"
+            href="https://www.cecc.gov/resources"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded text-sm transition-colors"
           >
-            CECC Sanctions Resources →
+            CECC Resources →
           </a>
           <a
             href="https://home.treasury.gov/policy-issues/financial-sanctions/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"

@@ -1,9 +1,6 @@
 import { describe, it, expect, beforeAll } from 'vitest';
-import { readFileSync } from 'fs';
-import { resolve } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 import { isCCPDomain } from '../utils/sourceLinks';
-
-const DATA_PATH = resolve(__dirname, '../data/political_prisoners_research.json');
 
 /** Prisoner output fields from political_prisoners_research.json */
 interface PrisonerOutput {
@@ -17,7 +14,6 @@ interface PrisonerOutput {
   source_url: string;
   confidence: string;
   last_verified?: string;
-  verification_note?: string;
 }
 
 /** A single entry in the results array. */
@@ -72,7 +68,7 @@ describe('Political Prisoners Research Data Integrity', () => {
   let results: PrisonerEntry[];
 
   beforeAll(() => {
-    data = JSON.parse(readFileSync(DATA_PATH, 'utf-8'));
+    data = allPrisoners;
     results = data.results;
   });
 

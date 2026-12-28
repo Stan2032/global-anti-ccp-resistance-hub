@@ -5,13 +5,28 @@
  *
  * @module PanchenLamaProfile
  */
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
+import { calculateAge } from '../../utils/dateUtils';
+import { useClock } from '../../utils/ssr';
 import GlobalDisclaimer from '../../components/ui/GlobalDisclaimer';
+import { DisclosureSection } from '../../components/DisclosureSection';
+import { ProfileTimeline } from '../../components/ProfileTimeline';
 import {
-  User, Calendar, MapPin, Scale, AlertTriangle, ExternalLink,
-  ChevronDown, ChevronUp, Globe, FileText, BookOpen, Clock,
-  ArrowLeft, Shield, Newspaper, Flag, Heart, Eye
+  User,
+  MapPin,
+  AlertTriangle,
+  ExternalLink,
+  Globe,
+  FileText,
+  BookOpen,
+  Clock,
+  ArrowLeft,
+  Shield,
+  Newspaper,
+  Flag,
+  Heart,
+  Eye,
 } from 'lucide-react';
 
 // ─── DATA ──────────────────────────────────────────────────────────
@@ -26,14 +41,8 @@ const PROFILE = {
   title: '11th Panchen Lama',
   birthDate: 'April 25, 1989',
   birthPlace: 'Lhari County, Nagqu Prefecture, Tibet',
-  nationality: 'Tibetan',
-  status: 'DISAPPEARED',
   currentLocation: 'Unknown — not seen since May 17, 1995',
-  sentence: 'None — extrajudicial enforced disappearance',
-  ageAtAbduction: 6,
-  currentAge: 36,
-  yearsMissing: 30,
-  occupation: '11th Panchen Lama (recognized by the 14th Dalai Lama)',
+  disappearedOn: 'May 17, 1995',
   parents: 'Konchok Phuntsok (father) and Dechen Chodon (mother)',
   significance: 'Second-highest spiritual leader in Tibetan Buddhism. The Panchen Lama and Dalai Lama historically recognize each other\'s reincarnations — control of the Panchen Lama gives the CCP leverage over the Dalai Lama\'s succession.',
 };
@@ -80,7 +89,7 @@ const TIMELINE = [
     date: '1995-05-17',
     year: '1995',
     title: 'Abducted by Chinese authorities with his family',
-    detail: 'Just THREE DAYS after the Dalai Lama\'s announcement, Chinese security forces took 6-year-old Gedhun Choekyi Nyima and his entire family into custody. They have not been seen by any independent observer since this date. This makes him the world\'s youngest political prisoner and the subject of one of the longest-running enforced disappearances in history.',
+    detail: 'Just THREE DAYS after the Dalai Lama\'s announcement, Chinese security forces took 6-year-old Gedhun Choekyi Nyima and his entire family into custody. They have not been seen by any independent observer since this date. Rights groups called him the world\'s youngest political prisoner.',
     category: 'persecution',
     source: 'https://tchrd.org/2025/05/17/30th-anniversary-of-the-enforced-disappearance-of-gedhun-choekyi-nyima/',
   },
@@ -104,46 +113,47 @@ const TIMELINE = [
     date: '1997-04',
     year: '1997',
     title: 'Chadrel Rinpoche sentenced to 6 years',
-    detail: 'In a closed trial, Chadrel Rinpoche was sentenced to 6 years for "splitting the country" and "leaking state secrets." After release around 2002, he remained under house arrest. His fate remains uncertain.',
+    detail: 'In a closed trial, Chadrel Rinpoche was sentenced to 6 years for "splitting the country" and "leaking state secrets." In 2025 Human Rights Watch said that his whereabouts and well-being were unknown.',
     category: 'persecution',
-    source: 'https://savetibet.org/chadrel-rinpoche-under-house-arrest/',
+    source: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years',
   },
   {
     date: '2007',
     year: '2007',
-    title: 'CCP claims Gedhun is "living a normal life"',
-    detail: 'Chinese officials claimed that Gedhun Choekyi Nyima was "living a normal life" as a regular citizen and "does not wish to be disturbed." This claim has been repeated periodically since, but no independent verification has EVER been permitted. No photographs, video, or proof of life of any kind has been produced.',
+    title: 'China tells the UN he is an "ordinary Tibetan boy"',
+    detail: 'Answering a UN expert, Chinese authorities said he was a "perfectly ordinary Tibetan boy" who was attending school, leading a normal life and "does not wish to be disturbed." They gave no evidence, and no independent observer has been allowed to see him.',
     category: 'political',
+    source: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima',
   },
   {
     date: '2020-05-17',
     year: '2020',
-    title: '25th anniversary of disappearance',
-    detail: '25 years since Gedhun was last seen. International calls for proof of life intensified. Human Rights Watch, ICT, and USCIRF issued statements demanding access. Chinese government continued to block all independent verification.',
+    title: '25th anniversary: China says he has a job',
+    detail: 'Five UN human rights mandates condemned his "continued enforced disappearance." Days later, China said he had passed the college entrance examination "and now has a job," but gave no evidence.',
     category: 'international',
-    source: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years',
+    source: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima',
   },
   {
     date: '2022',
     year: '2022',
     title: 'USCIRF calls for his release',
-    detail: 'The U.S. Commission on International Religious Freedom issued a formal statement calling for the release of Gedhun Choekyi Nyima and highlighting his case as emblematic of enforced disappearance and religious repression in Tibet.',
+    detail: 'The U.S. Commission on International Religious Freedom called for his release, asked China for proof that he is well, and said that independent experts should be allowed to visit him.',
     category: 'international',
     source: 'https://www.uscirf.gov/news-room/releases-statements/uscirf-calls-panchen-lamas-release',
   },
   {
     date: '2025-04-25',
     year: '2025',
-    title: '36th birthday — European Parliament demands release',
-    detail: 'On his 36th birthday, the European Parliament reiterated its unwavering support for his release and demanded the Chinese government immediately disclose his whereabouts. Multiple parliamentary resolutions and statements were issued.',
+    title: '36th birthday: members of the European Parliament call for his release',
+    detail: 'On his 36th birthday, members of the European Parliament called for his release and demanded that the Chinese government disclose his whereabouts. The Parliament\'s Tibet group also put a written question to the EU\'s foreign policy chief.',
     category: 'international',
     source: 'https://tibetoffice.eu/european-parliament-calls-for-the-release-of-the-11th-panchen-lama/',
   },
   {
     date: '2025-05-17',
     year: '2025',
-    title: '30th anniversary of disappearance — world\'s longest child enforced disappearance',
-    detail: '30 years since 6-year-old Gedhun Choekyi Nyima was taken. HRW, ICT, TCHRD, and governments worldwide issued statements. The US State Department called for his release. Now 36 years old, he has spent 83% of his life in enforced disappearance — the entirety of his childhood, adolescence, and young adulthood stolen.',
+    title: '30th anniversary of his disappearance',
+    detail: '30 years since 6-year-old Gedhun Choekyi Nyima was taken. Human Rights Watch called for him and his parents to be freed. The Tibetan Centre for Human Rights and Democracy asked China to disclose where the family is.',
     category: 'international',
     source: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years',
   },
@@ -156,20 +166,29 @@ const TIMELINE = [
     source: 'https://www.ned.org/the-11th-panchen-lama-gedhun-choekyi-nyima-2025-democracy-service-medal-honoree/',
   },
   {
-    date: '2026-02',
+    date: '2026-05-18',
     year: '2026',
-    title: 'Still disappeared — no change in status',
-    detail: 'As of February 2026, there has been no independent verification of Gedhun Choekyi Nyima\'s well-being, location, or condition. China continues to refuse all requests for access. 30+ years of enforced disappearance with zero evidence of well-being provided.',
-    category: 'persecution',
+    title: 'US calls for the release of him and his family',
+    detail: 'A day after the 31st anniversary, the US State Department said that China should immediately release Gedhun Choekyi Nyima and his family.',
+    category: 'international',
+    source: 'https://www.thehansindia.com/news/international/us-calls-on-china-to-release-panchen-lama-1077163',
+  },
+  {
+    date: '2026-09',
+    year: '2026',
+    title: 'Case raised before the Trump–Xi summit',
+    detail: 'The US Commission on International Religious Freedom urged President Trump to press Xi Jinping for the freedom of Gedhun Choekyi Nyima and his family. His whereabouts remain unknown.',
+    category: 'international',
+    source: 'https://www.rfa.org/english/china/2026/09/23/xi-trump-summit-washington-2026/',
   },
 ];
 
 const CCP_NARRATIVES = [
   {
     claim: '"He is living a normal life as an ordinary citizen and does not wish to be disturbed"',
-    reality: 'This claim has been made repeatedly since ~2007, but not once has China permitted ANY independent observer — diplomat, journalist, UN official, or human rights monitor — to verify it. No photograph, video, letter, or audio recording of any kind has ever been produced. An "ordinary citizen" who cannot be seen by anyone for 30 years is not living a normal life — they are disappeared.',
-    source: 'HRW, USCIRF, ICT, TCHRD — all confirm no independent verification has ever occurred',
-    sourceUrl: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years',
+    reality: 'China has said this in different forms since the 1990s, but has never let an independent observer verify it. The only known photo of him was taken when he was six. An "ordinary citizen" whom nobody outside can see for three decades is not living a normal life.',
+    source: 'USCIRF, which quotes China\'s 2007 and 2020 statements',
+    sourceUrl: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima',
   },
   {
     claim: '"The Golden Urn selection of Gyaltsen Norbu follows historical Tibetan tradition"',
@@ -180,14 +199,14 @@ const CCP_NARRATIVES = [
   {
     claim: '"The Dalai Lama violated religious procedures and the selection was invalid"',
     reality: 'The Dalai Lama followed centuries of Tibetan Buddhist tradition by recognizing the Panchen Lama\'s reincarnation — exactly as Panchen and Dalai Lamas have done for each other across multiple reincarnation cycles. The search committee, led by Chadrel Rinpoche (whom the CCP itself appointed), identified the boy through traditional methods. The CCP criminalized a religious process it had no spiritual authority to judge.',
-    source: 'ICT, TCHRD',
-    sourceUrl: 'https://savetibet.org/panchen-lama',
+    source: 'TCHRD',
+    sourceUrl: 'https://tchrd.org/2024/05/17/29-years-since-the-enforced-disappearance-of-tibets-panchen-lama-by-the-chinese-government/',
   },
   {
     claim: '"This is an internal religious matter and not a human rights issue"',
-    reality: 'A 6-year-old child was taken from his parents and held incommunicado for 30+ years without charges, trial, or contact with the outside world. This is an enforced disappearance of a CHILD — a violation of the UN Convention on the Rights of the Child (which China ratified in 1992), the International Convention for the Protection of All Persons from Enforced Disappearance, and multiple other international human rights instruments. The UN, EU, US, and virtually every major human rights organization has classified this as a human rights violation.',
-    source: 'UN Committee on the Rights of the Child, HRW, Amnesty International',
-    sourceUrl: 'https://www.ohchr.org/en/treaty-bodies/crc',
+    reality: 'A 6-year-old child was taken from his parents and held incommunicado for 30+ years without charges, trial, or contact with the outside world. This is an enforced disappearance of a CHILD — a serious violation of the UN Convention on the Rights of the Child, which binds China. UN human rights experts, the US government and human rights organizations have all condemned it.',
+    source: 'TCHRD',
+    sourceUrl: 'https://tchrd.org/2025/05/17/30th-anniversary-of-the-enforced-disappearance-of-gedhun-choekyi-nyima/',
   },
 ];
 
@@ -195,32 +214,32 @@ const INTERNATIONAL_RESPONSES = [
   {
     entity: 'Human Rights Watch',
     type: 'NGO',
-    response: 'Called for his immediate release and independent verification. Published major report on 30th anniversary (May 2025). Described case as "emblematic of China\'s broader assault on Tibetan religious freedom."',
+    response: 'Called on the 30th anniversary (May 2025) for China to free him and his parents. Its researcher Yalkun Uluyol said that China "kidnapped a 6-year-old and his family and have disappeared them for 30 years to control the selection of the next Dalai Lama."',
     source: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years',
   },
   {
     entity: 'United States (State Department & USCIRF)',
     type: 'Government',
-    response: 'US State Department repeatedly called for his release. USCIRF designated China a "Country of Particular Concern" for religious freedom violations, citing the Panchen Lama case specifically.',
+    response: 'The State Department called again in May 2026 for his release. USCIRF, a government advisory commission, calls him one of the world\'s longest-held prisoners of conscience.',
     source: 'https://www.uscirf.gov/news-room/releases-statements/uscirf-calls-panchen-lamas-release',
   },
   {
-    entity: 'European Parliament',
+    entity: 'Members of the European Parliament',
     type: 'Government',
-    response: 'Adopted multiple resolutions demanding his release and proof of life. In April 2025, demanded China immediately disclose his whereabouts at the 42nd EU-China Inter-Parliamentary Meeting.',
+    response: 'Called in April 2025, on his 36th birthday, for his release and for China to disclose his whereabouts.',
     source: 'https://tibetoffice.eu/european-parliament-calls-for-the-release-of-the-11th-panchen-lama/',
   },
   {
     entity: 'United Nations',
     type: 'International',
-    response: 'UN Committee on the Rights of the Child and UN Special Rapporteurs have repeatedly raised his case. Multiple UN human rights mechanisms have called for independent access.',
-    source: 'https://www.ohchr.org/en/treaty-bodies/crc',
+    response: 'The Committee on the Rights of the Child asked about him in 1996. In 2020 five UN human rights mandates jointly condemned his "continued enforced disappearance."',
+    source: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years',
   },
   {
     entity: 'International Campaign for Tibet (ICT)',
     type: 'NGO',
-    response: 'Leading advocacy organization for the Panchen Lama\'s case. Coordinates global campaigns, provides briefings to governments, and maintains the most comprehensive public record of his case.',
-    source: 'https://savetibet.org/panchen-lama',
+    response: 'Campaigns for Tibet and briefs governments on human rights there.',
+    source: 'https://savetibet.org/',
   },
   {
     entity: 'National Endowment for Democracy (NED)',
@@ -238,9 +257,11 @@ const INTERNATIONAL_RESPONSES = [
 
 const SOURCES = [
   { name: 'Human Rights Watch', url: 'https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years', tier: 1 },
-  { name: 'International Campaign for Tibet', url: 'https://savetibet.org/panchen-lama', tier: 1 },
+  { name: 'Radio Free Asia (September 2026)', url: 'https://www.rfa.org/english/china/2026/09/23/xi-trump-summit-washington-2026/', tier: 1 },
+  { name: 'ABC News Australia (history of the case)', url: 'https://www.abc.net.au/news/2025-07-25/panchen-lama-missing-dissappeared-chinese-authorities-dalai-lama/105501802', tier: 1 },
+  { name: 'USCIRF (case page)', url: 'https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima', tier: 1 },
   { name: 'USCIRF', url: 'https://www.uscirf.gov/news-room/releases-statements/uscirf-calls-panchen-lamas-release', tier: 1 },
-  { name: 'UN OHCHR', url: 'https://www.ohchr.org/en/treaty-bodies/crc', tier: 1 },
+  { name: 'The Hans India (State Department statement, May 2026)', url: 'https://www.thehansindia.com/news/international/us-calls-on-china-to-release-panchen-lama-1077163', tier: 2 },
   { name: 'TCHRD', url: 'https://tchrd.org/2025/05/17/30th-anniversary-of-the-enforced-disappearance-of-gedhun-choekyi-nyima/', tier: 1 },
   { name: 'National Endowment for Democracy', url: 'https://www.ned.org/the-11th-panchen-lama-gedhun-choekyi-nyima-2025-democracy-service-medal-honoree/', tier: 1 },
   { name: 'European Parliament / Tibet Office', url: 'https://tibetoffice.eu/european-parliament-calls-for-the-release-of-the-11th-panchen-lama/', tier: 1 },
@@ -268,16 +289,13 @@ const categoryLabels = {
 };
 
 export default function PanchenLamaProfile() {
-  const [activeSection, setActiveSection] = useState('timeline');
-  const [expandedEvent, setExpandedEvent] = useState<number | null>(null);
-
-  const sections = [
-    { id: 'timeline', label: 'Timeline', icon: Clock },
-    { id: 'significance', label: 'Why It Matters', icon: Eye },
-    { id: 'narratives', label: 'CCP Narratives', icon: Shield },
-    { id: 'response', label: 'International', icon: Globe },
-    { id: 'sources', label: 'Sources', icon: FileText },
-  ];
+  const { now } = useClock();
+  // These were typed in as 36 and 30, and went stale on his birthday and on
+  // the anniversary of his disappearance.
+  const ageAtAbduction = calculateAge(PROFILE.birthDate, PROFILE.disappearedOn);
+  const currentAge = calculateAge(PROFILE.birthDate, undefined, now);
+  const dalaiLamaAge = calculateAge('July 6, 1935', undefined, now);
+  const yearsMissing = calculateAge(PROFILE.disappearedOn, undefined, now);
 
   return (
     <div className="min-h-screen bg-[#0a0e14] text-white">
@@ -309,12 +327,12 @@ export default function PanchenLamaProfile() {
               <div className="bg-[#111820]/40 border border-[#1c2a35] p-3 mb-3">
                 <div className="flex items-center gap-2 mb-1">
                   <AlertTriangle className="w-5 h-5 text-[#22d3ee] animate-pulse" />
-                  <span className="font-bold text-[#22d3ee]">ENFORCED DISAPPEARANCE — {PROFILE.yearsMissing} YEARS</span>
+                  <span className="font-bold text-[#22d3ee]">ENFORCED DISAPPEARANCE — {yearsMissing} YEARS</span>
                 </div>
                 <p className="text-sm text-slate-300">
-                  Abducted at age {PROFILE.ageAtAbduction} on May 17, 1995. Now {PROFILE.currentAge} years old.
-                  Not seen by any independent observer for <strong>{PROFILE.yearsMissing} years</strong>.
-                  The world&apos;s longest-running enforced disappearance of a child.
+                  Abducted at age {ageAtAbduction} on {PROFILE.disappearedOn}. Now {currentAge} years old.
+                  Not seen by any independent observer for <strong>{yearsMissing} years</strong>.
+                  He is one of the world&apos;s longest-held prisoners of conscience.
                 </p>
               </div>
 
@@ -334,35 +352,12 @@ export default function PanchenLamaProfile() {
         </div>
       </div>
 
-      {/* Section Navigation */}
-      <div className="sticky top-14 z-40 bg-[#111820]/95 backdrop-blur border-b border-[#1c2a35]">
-        <div className="max-w-5xl mx-auto px-4">
-          <nav className="flex overflow-x-auto gap-1 py-1" role="tablist" aria-label="Profile sections">
-            {sections.map(({ id, label, icon: Icon }) => (
-              <button
-                key={id}
-                onClick={() => setActiveSection(id)}
-                role="tab"
-                aria-selected={activeSection === id}
-                className={`flex items-center gap-1.5 px-3 py-2 rounded text-sm whitespace-nowrap transition-colors ${
-                  activeSection === id
-                    ? 'bg-[#22d3ee] text-[#0a0e14]'
-                    : 'text-slate-400 hover:text-white hover:bg-[#111820]'
-                }`}
-              >
-                <Icon className="w-4 h-4" />
-                {label}
-              </button>
-            ))}
-          </nav>
-        </div>
-      </div>
 
       {/* Content */}
       <div className="max-w-5xl mx-auto px-4 py-6">
 
         {/* Timeline Section */}
-        {activeSection === 'timeline' && (
+        <DisclosureSection title="Timeline" defaultOpen>
           <section aria-label="Timeline">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Clock className="w-5 h-5 text-[#22d3ee]" />
@@ -379,53 +374,17 @@ export default function PanchenLamaProfile() {
             </div>
 
             <div className="space-y-3">
-              {TIMELINE.map((event, i) => (
-                <button
-                  type="button"
-                  key={i}
-                  className={`border-l-2 pl-4 py-2 cursor-pointer transition-colors rounded-r text-left w-full ${categoryColors[event.category]} hover:bg-[#111820]/50`}
-                  onClick={() => setExpandedEvent(expandedEvent === i ? null : i)}
-                  aria-expanded={expandedEvent === i}
-                  aria-label={`${event.year}: ${event.title}`}
-                >
-                  <div className="flex items-start justify-between">
-                    <div className="flex-1">
-                      <div className="flex items-center gap-2">
-                        <span className="text-xs text-slate-400 font-mono min-w-[60px]">{event.year}</span>
-                        <h3 className="font-medium text-sm">{event.title}</h3>
-                      </div>
-                      {expandedEvent === i && (
-                        <div className="mt-2 text-sm text-slate-300 leading-relaxed">
-                          <p>{event.detail}</p>
-                          {event.source && (
-                            <a
-                              href={event.source}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 mt-1 text-[#22d3ee] hover:text-white text-xs"
-                              onClick={(e) => e.stopPropagation()}
-                            >
-                              <ExternalLink className="w-3 h-3" />
-                              Source
-                            </a>
-                          )}
-                        </div>
-                      )}
-                    </div>
-                    {expandedEvent === i ? (
-                      <ChevronUp className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                    ) : (
-                      <ChevronDown className="w-4 h-4 text-slate-400 flex-shrink-0" />
-                    )}
-                  </div>
-                </button>
-              ))}
+              <ProfileTimeline events={TIMELINE.map(event => ({
+                year: event.year, title: event.title, detail: event.detail, sourceUrl: event.source,
+                label: categoryLabels[event.category as keyof typeof categoryLabels],
+                tone: categoryColors[event.category],
+              }))} />
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* Why It Matters Section (replaces Charges — no formal charges exist) */}
-        {activeSection === 'significance' && (
+        <DisclosureSection title="Why It Matters">
           <section aria-label="Why this case matters">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Eye className="w-5 h-5 text-[#22d3ee]" />
@@ -440,7 +399,7 @@ export default function PanchenLamaProfile() {
               </div>
               <p className="text-sm text-slate-300">
                 Unlike Jimmy Lai or Ilham Tohti, Gedhun Choekyi Nyima was never charged, tried, or convicted of anything.
-                He was a <strong>6-year-old child</strong> when taken. He simply... vanished. For 30 years.
+                He was a <strong>6-year-old child</strong> when taken. He has been missing for {yearsMissing} years.
                 No legal process. No court. No sentence. Just enforced disappearance of a child.
               </p>
             </div>
@@ -456,7 +415,7 @@ export default function PanchenLamaProfile() {
                   The Panchen Lama is the second-highest authority in Tibetan Buddhism. Historically, the Panchen Lama
                   and Dalai Lama recognize each other&apos;s reincarnations — creating an unbroken spiritual lineage spanning centuries.
                   By disappearing the Dalai Lama&apos;s chosen Panchen Lama and installing their own puppet, the CCP broke this lineage.
-                  When the current Dalai Lama (now 90) dies, the CCP plans to use their installed Panchen Lama to &quot;recognize&quot; a
+                  When the current Dalai Lama (now {dalaiLamaAge}) dies, the CCP plans to use their installed Panchen Lama to &quot;recognize&quot; a
                   politically compliant 15th Dalai Lama — effectively hijacking the entire Tibetan Buddhist religious hierarchy.
                 </p>
               </div>
@@ -482,8 +441,7 @@ export default function PanchenLamaProfile() {
                   Human Significance
                 </h3>
                 <p className="text-sm text-slate-300 leading-relaxed">
-                  A boy who was 6 years old is now 36. He has never attended school freely, never had a friend outside
-                  state custody, never chosen his own path. His parents, Konchok Phuntsok and Dechen Chodon, were taken
+                  A boy who was 6 years old is now {currentAge}. No one outside China&apos;s control has been able to see him or speak to him since. His parents, Konchok Phuntsok and Dechen Chodon, were taken
                   with him — their fate is equally unknown. Multiple monks connected to his recognition were arrested and
                   imprisoned. This is not abstract politics — this is a stolen childhood, a stolen life, and a family
                   erased from the world.
@@ -495,7 +453,7 @@ export default function PanchenLamaProfile() {
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
               {[
                 { label: 'Age at Abduction', value: '6' },
-                { label: 'Years Disappeared', value: '30+' },
+                { label: 'Years Disappeared', value: String(yearsMissing) },
                 { label: 'Formal Charges', value: '0' },
                 { label: 'Independent Verifications', value: '0' },
               ].map((stat, i) => (
@@ -510,17 +468,17 @@ export default function PanchenLamaProfile() {
             <div className="mt-6 bg-amber-900/20 border border-amber-500/30 p-4">
               <h3 className="font-bold text-amber-300 mb-2">Others Persecuted in Connection</h3>
               <ul className="text-sm text-slate-300 space-y-1 list-disc pl-5">
-                <li><strong>Chadrel Rinpoche</strong> — Abbot of Tashilhunpo, led search committee. Sentenced 6 years. Under house arrest post-release.</li>
+                <li><strong>Chadrel Rinpoche</strong> — Abbot of Tashilhunpo, led search committee. Sentenced to 6 years. His whereabouts are unknown.</li>
                 <li><strong>Multiple monks</strong> at Tashilhunpo Monastery arrested for supporting the Dalai Lama&apos;s recognition</li>
                 <li><strong>Gedhun&apos;s parents</strong> (Konchok Phuntsok and Dechen Chodon) — disappeared along with him</li>
                 <li><strong>Tibetans possessing photos</strong> of Gedhun Choekyi Nyima have been detained and imprisoned</li>
               </ul>
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* CCP Narrative Analysis */}
-        {activeSection === 'narratives' && (
+        <DisclosureSection title="CCP Narratives">
           <section aria-label="CCP narrative analysis">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Shield className="w-5 h-5 text-amber-400" />
@@ -572,10 +530,10 @@ export default function PanchenLamaProfile() {
               ))}
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* International Response */}
-        {activeSection === 'response' && (
+        <DisclosureSection title="International">
           <section aria-label="International response">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <Globe className="w-5 h-5 text-[#22d3ee]" />
@@ -627,10 +585,10 @@ export default function PanchenLamaProfile() {
               </div>
             </div>
           </section>
-        )}
+        </DisclosureSection>
 
         {/* Sources */}
-        {activeSection === 'sources' && (
+        <DisclosureSection title="Sources">
           <section aria-label="Sources">
             <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
               <FileText className="w-5 h-5 text-slate-400" />
@@ -662,7 +620,7 @@ export default function PanchenLamaProfile() {
               ))}
             </div>
           </section>
-        )}
+        </DisclosureSection>
       </div>
     </div>
   );

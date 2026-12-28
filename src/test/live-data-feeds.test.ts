@@ -1,11 +1,12 @@
 import { describe, it, expect, beforeAll } from 'vitest';
 import { readFileSync, existsSync } from 'fs';
 import { resolve } from 'path';
+import { matchesLinkPattern } from '../data/liveDataSources';
 
 const DATA_PATH = resolve(__dirname, '../data/live_data_feeds.json');
 
 describe('Live Data Feeds JSON integrity', () => {
-  let data: Record<string, Array<{ id: string; name: string; url: string; credibility?: string; sources?: string[]; description?: string; category?: string; region?: string; updateFrequency?: string; biasRisk?: string; methodology?: string; note?: string }>>;
+  let data: Record<string, Array<{ id: string; name: string; url: string; credibility?: string; sources?: string[]; description?: string; category?: string; region?: string; updateFrequency?: string; biasRisk?: string; methodology?: string; note?: string; linkPattern?: string }>>;
 
   beforeAll(() => {
     expect(existsSync(DATA_PATH)).toBe(true);
@@ -100,6 +101,25 @@ describe('Live Data Feeds JSON integrity', () => {
       expect(Array.isArray(feed.sources)).toBe(true);
       expect(feed.sources!.length).toBeGreaterThanOrEqual(1);
     }
+  });
+
+  it('lists the same feed addresses the Worker fetches', () => {
+    const worker = readFileSync(resolve(__dirname, '../../api/worker.js'), 'utf-8');
+    for (const feed of [...data.newsFeeds, ...data.humanRightsFeeds]) {
+      const key = feed.id === 'hkfp' ? '(?:hkfp|hongkongfp)' : feed.id;
+      expect(worker.match(new RegExp(`^  ${key}: '([^']+)'`, 'm'))?.[1], feed.id).toBe(feed.url);
+    }
+  });
+
+  it('sorts one shared outlet feed into topics by link', () => {
+    const pick = (link: string) => data.newsFeeds
+      .filter(f => f.linkPattern && matchesLinkPattern(link, f.linkPattern))
+      .map(f => f.id);
+    expect(pick('https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/')).toEqual(['rfa_china']);
+    expect(pick('https://rfa.org/english/china/2026/12/22/china-xinjiang-uyghur-education-regulation/')).toEqual(['rfa_uyghur']);
+    expect(pick('https://rfa.org/english/tibet/2026/12/15/tibet-monk-dies-police-custody/')).toEqual(['rfa_tibet']);
+    expect(pick('https://rfa.org/english/laos/2026/12/22/sombath-somphone-laos-abduction-14-years/')).toEqual([]);
+    expect(matchesLinkPattern('https://example.org/anything')).toBe(true);
   });
 
   it('does not contain CPC terminology', () => {

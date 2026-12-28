@@ -7,7 +7,7 @@
  * @module researchData
  */
 
-import politicalPrisonersData from './political_prisoners_research.json';
+import politicalPrisonersData from './politicalPrisonersResearch';
 import recentNewsData from './recent_news_research.json';
 import policeStationsData from './police_stations_research.json';
 
@@ -73,7 +73,6 @@ export interface ResearchStats {
     operating: number;
     unknown: number;
   };
-  lastUpdated: string;
 }
 
 /** Processed political prisoner records (mapped from JSON output fields). */
@@ -89,7 +88,7 @@ export const politicalPrisoners: PoliticalPrisoner[] = politicalPrisonersData.re
   confidence: item.output.confidence
 }));
 
-/** Processed recent news items (mapped from JSON output fields). */
+/** Processed recent news items (mapped from JSON output fields), newest first. */
 export const recentNews: NewsItem[] = recentNewsData.results.map(item => ({
   topic: item.output.topic,
   headline: item.output.headline,
@@ -101,7 +100,7 @@ export const recentNews: NewsItem[] = recentNewsData.results.map(item => ({
   relatedPrisoners: item.output.related_prisoners,
   internationalResponse: item.output.international_response,
   actionNeeded: item.output.action_needed
-}));
+})).sort((a, b) => b.date.localeCompare(a.date));
 
 /** Processed overseas police station records (mapped from JSON output fields). */
 export const policeStations: PoliceStation[] = policeStationsData.results.map(item => ({
@@ -130,7 +129,7 @@ export const researchStats: ResearchStats = {
     atRisk: politicalPrisoners.filter(p => p.status === 'AT RISK').length
   },
   totalNewsTopics: recentNews.length,
-  highSignificanceNews: recentNews.filter(n => n.significance === 'HIGH').length,
+  highSignificanceNews: recentNews.filter(n => ['CRITICAL', 'HIGH'].includes(n.significance)).length,
   totalPoliceStations: policeStations.length,
   stationsByStatus: {
     closed: policeStations.filter(s => s.status === 'CLOSED').length,
@@ -138,7 +137,6 @@ export const researchStats: ResearchStats = {
     operating: policeStations.filter(s => s.status === 'OPERATING').length,
     unknown: policeStations.filter(s => s.status === 'UNKNOWN').length
   },
-  lastUpdated: new Date().toISOString()
 };
 
 export default {

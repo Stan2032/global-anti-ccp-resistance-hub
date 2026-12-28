@@ -66,7 +66,7 @@ explains the chosen security model, and provides setup instructions.
 
 | Feature | Details |
 |---------|---------|
-| **Cost** | Free if you have a server; Docker Compose already exists in `backend/` |
+| **Cost** | Free if you have a server |
 | **Cons** | Requires server maintenance, security patching, backups |
 | **Why not** | Operational burden too high for a volunteer-maintained project |
 
@@ -309,24 +309,6 @@ Configured via `public/_headers`:
 
 **How it works:** Vite generates content-hashed filenames (e.g., `index-CvqHDFfR.js`). Since the hash changes on every build, it's safe to cache these files forever (`immutable`). The `index.html` entry point is never cached, so users always get the latest bundle references.
 
-### Layer 2: Backend API Caching (In-Memory)
-
-When the Express backend is deployed, feed API responses are cached using the built-in `cacheService`:
-
-| Endpoint | TTL | Cache-Control | Tags |
-|----------|-----|---------------|------|
-| `GET /api/v1/feeds` | 10 min | `max-age=600` | `feeds` |
-| `GET /api/v1/feeds/sources` | 30 min | `max-age=1800` | `feeds`, `sources` |
-| `GET /api/v1/feeds/stats` | 5 min | `max-age=300` | `feeds`, `stats` |
-
-**Features:**
-- **TTL-based expiration** — cache entries automatically expire
-- **Tag-based invalidation** — `POST /api/v1/feeds/poll` clears all `feeds` cache entries
-- **LRU eviction** — oldest entries removed when cache reaches 1000 entries
-- **X-Cache header** — responses include `X-Cache: HIT` or `X-Cache: MISS` for debugging
-
-**Cache service location:** `backend/src/services/cacheService.js`
-
 ### Future: Cloudflare Workers KV (Optional)
 
 For distributed caching across Cloudflare's global edge network, Cloudflare KV can be added:
@@ -340,4 +322,4 @@ For distributed caching across Cloudflare's global edge network, Cloudflare KV c
 }
 ```
 
-This would replace the in-memory cache with edge-distributed storage, beneficial when the backend scales beyond a single Worker instance. For the current deployment, the in-memory cache is sufficient.
+The site does not need this today: static files are cached as above.

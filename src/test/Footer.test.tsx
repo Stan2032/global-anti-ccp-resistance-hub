@@ -110,7 +110,7 @@ describe('Footer', () => {
     it('links to VPN resources', () => {
       renderFooter();
       const vpnLink = screen.getByRole('link', { name: 'VPN' });
-      expect(vpnLink.getAttribute('href')).toMatch(/privacytools\.io/);
+      expect(vpnLink.getAttribute('href')).toMatch(/privacyguides\.org/);
     });
   });
 

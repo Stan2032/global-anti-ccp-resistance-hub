@@ -77,7 +77,7 @@ const GlossaryTerms = () => {
       chinese: '社会信用体系',
       pinyin: 'Shèhuì Xìnyòng Tǐxì',
       category: 'surveillance',
-      definition: 'Government initiative to assess the "trustworthiness" of citizens and businesses, with rewards and punishments affecting travel, loans, and opportunities.',
+      definition: 'A set of government records and blacklists covering businesses and individuals, such as people who ignore court orders, who can be barred from flights or high-speed trains. There is no single national score for every citizen, although some cities have run scoring trials.',
       related: ['Surveillance', 'Big Data', 'Control']
     },
     // Xinjiang/Uyghur
@@ -86,7 +86,7 @@ const GlossaryTerms = () => {
       chinese: '职业技能教育培训中心',
       pinyin: 'Zhíyè Jìnéng Jiàoyù Péixùn Zhōngxīn',
       category: 'xinjiang',
-      definition: `CCP euphemism for concentration camps in Xinjiang where an estimated ${STATISTICS.uyghurDetention.value} Uyghurs and other minorities are detained for "re-education."`,
+      definition: `CCP euphemism for concentration camps in Xinjiang where ${STATISTICS.uyghurDetention.value} Uyghurs and other minorities have been detained for "re-education" since 2017.`,
       related: ['Uyghurs', 'Xinjiang', 'Genocide', 'Detention']
     },
     {
@@ -275,7 +275,7 @@ const GlossaryTerms = () => {
       {/* Search */}
       <div className="relative">
         <input
-          aria-label="Search"
+          aria-label="Search terms in English or Chinese"
           type="text"
           placeholder="Search terms in English or Chinese..."
           value={searchQuery}

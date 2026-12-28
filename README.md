@@ -29,7 +29,7 @@ This platform serves as a centralized resource for:
 ### Intelligence Dashboard
 - 9 RSS feed sources from trusted outlets (HKFP, RFA, Taiwan News, SCMP, BBC, HRW, Amnesty, CPJ, Guardian)
 - Regional status panels for Hong Kong, Xinjiang, Tibet, and Taiwan
-- CCP Operations tab with detention facility mapping and overseas police stations
+- CCP Operations tab with detention facilities and overseas police stations
 
 ### Sanctions Tracker
 - 47 sanctioned individuals/entities across US, EU, UK, Canada, and Australia
@@ -37,7 +37,7 @@ This platform serves as a centralized resource for:
 - Structured JSON data in `src/data/sanctions_tracker.json`
 
 ### Political Prisoners Database
-- 64 documented political prisoners with source URLs in `src/data/political_prisoners_research.json`
+- 77 documented political prisoners with source URLs in `src/data/political_prisoners_research.json` and `political_prisoners_2_research.json`
 - Status tracking (imprisoned, disappeared, deceased)
 - Action items for advocacy
 
@@ -49,7 +49,7 @@ This platform serves as a centralized resource for:
 
 ### CCP Tactics Documentation
 - Mass surveillance technologies
-- Detention and "re-education" camps — 11 documented facilities with coordinates
+- Detention and "re-education" camps — 11 documented facilities with linked sources
 - Forced labor programs and supply chain tracking
 - Cultural genocide methods
 - Transnational repression operations (102+ overseas police stations)
@@ -101,7 +101,7 @@ src/
 ├── contexts/           # ThemeContext, LanguageContext, SocketContext (stub)
 ├── locales/            # 8 locale JSON files (en, zh-CN, zh-TW, vi, ko, ja, ug, bo)
 ├── utils/              # dateUtils, sourceLinks, logger, encryption
-└── test/               # 192 Vitest test files, 3,602 tests
+└── test/               # 205 Vitest test files, 3,954 tests (+ 2 content-freshness files)
 ```
 
 ### Data Flow
@@ -110,9 +110,9 @@ All structured content lives in `src/data/` as JSON files:
 
 | File | Content | Used by |
 |------|---------|---------|
-| `political_prisoners_research.json` | 64 prisoners with sources | PoliticalPrisoners page |
+| `political_prisoners_research.json`, `political_prisoners_2_research.json` | 77 prisoners with sources, joined by `politicalPrisonersResearch.ts` | PoliticalPrisoners page |
 | `sanctions_tracker.json` | 47 sanctions entries | SanctionsTracker component |
-| `detention_facilities_research.json` | 11 facilities with coordinates | DetentionFacilities component |
+| `detention_facilities_research.json` | 11 facilities with linked sources | DetentionFacilities component |
 | `sanctioned_officials_research.json` | 34 CCP officials tracked | CCPOfficials component |
 | `forced_labor_companies_research.json` | 30 companies linked to forced labor | ForcedLaborTracker component |
 | `timeline_events.json` | 40 events (1989–2026) | InteractiveTimeline component |
@@ -148,14 +148,22 @@ Components import JSON directly — Vite bundles it at build time. No API calls 
 ### Optional Integrations
 - **Supabase** — PostgreSQL database for form submissions (incident reports, volunteer sign-ups, newsletter, contact). See [SUPABASE_SETUP.md](SUPABASE_SETUP.md). Without Supabase, forms display "Coming Soon" notices with links to real organizations.
 
-### Backend (Not Deployed)
-A Node.js/Express backend exists in `backend/` but is **not required** — the static SPA works independently. The backend is intended for future server-side features (API, RSS feed polling, admin dashboard). See [API Endpoints](#api-endpoints-backend--not-deployed) below.
-
 ### Deployment
 - **Live site**: [https://global-anti-ccp-resistance-hub.stane203.workers.dev/](https://global-anti-ccp-resistance-hub.stane203.workers.dev/)
-- **Recommended**: Cloudflare Workers — see [CLOUDFLARE_DEPLOY.md](CLOUDFLARE_DEPLOY.md) for step-by-step guide
-- **Also supported**: GitHub Pages (via `.github/workflows/deploy.yml`), Vercel, Netlify
-- Base path configurable via `VITE_BASE_PATH` environment variable
+- **Deploys itself.** Cloudflare **Workers Builds** is connected over its Git
+  integration: pushes to `master` go to production, other branches get a
+  preview URL. There is no deploy command and no deploy workflow. See
+  [CLOUDFLARE_DEPLOY.md](CLOUDFLARE_DEPLOY.md).
+- **Not Cloudflare Pages.** Cloudflare recommends Workers Static Assets for
+  new projects and only publishes a Pages → Workers migration path. Moving
+  this to Pages would break the REST API, the RSS feed proxy and
+  `html_handling`.
+- **A GitHub Pages mirror still exists** at `stan2032.github.io` and serves
+  1 of 6 security headers, including no `Referrer-Policy`. GitHub Pages
+  cannot serve custom headers, so it can only be switched off — steps in
+  CLOUDFLARE_DEPLOY.md.
+- Base path configurable via `VITE_BASE_PATH` for self-hosting under a
+  subdirectory; unset (`/`) for the Cloudflare deployment.
 
 ## Quick Start
 
@@ -174,62 +182,34 @@ npm run dev             # Start dev server at http://localhost:5173
 
 ### Build
 ```bash
-npm run build           # Produces dist/ (~310KB main bundle, 99KB gzipped)
+npm run build           # Produces dist/ and pre-renders every route (main chunk ~149KB, 44KB gzipped; React and the router in their own chunks)
 npm run preview         # Preview production build locally
 ```
 
 ### Testing
 ```bash
-npm test                # Run all 3,602 tests across 192 files
+npm test                # Code correctness — 3,954 tests across 205 files. Must be green.
 npm run test:watch      # Watch mode for development
+npm run typecheck       # tsc --noEmit
+npm run verify          # lint + typecheck + test + build (what CI runs)
+
+npm run test:content    # Content freshness — is the data still verified?
+npm run check:links     # Cited links that return 404 (needs the network; NODE_USE_ENV_PROXY=1 behind a proxy)
 ```
+
+`npm test` and `npm run test:content` answer different questions. The first asks
+whether the code is correct; it gates every PR. The second asks whether the
+human-rights data has been re-checked against its sources recently enough to
+trust, and runs weekly in CI.
+
+A `test:content` failure is **never** fixed by editing a `last_verified` date —
+that fabricates provenance. It is fixed by re-verifying the entry against a
+Tier 1-2 source. See `docs/MODERNIZATION.md`.
 
 ### Deploy
 ```bash
 npm run deploy          # Build + deploy to Cloudflare Workers (requires wrangler auth)
 ```
-
-### Backend (Optional — Not Required for Static Site)
-```bash
-cd backend
-npm install
-cp .env.example .env
-# Configure PostgreSQL connection and other environment variables
-npm start
-```
-
-## API Endpoints (Backend — Not Deployed)
-
-> **Note:** These endpoints are part of the Express backend in `backend/` and are **not deployed** as part of the static site. They are documented here for future development.
-
-### Intelligence API (`/api/v1/intelligence`)
-
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/sources` | GET | List verified intelligence sources |
-| `/databases` | GET | Research databases and resources |
-| `/tactics` | GET | CCP tactics documentation |
-| `/prisoners` | GET | Political prisoners list |
-| `/prisoners/:name` | GET | Specific prisoner details |
-| `/officials` | GET | Sanctioned CCP officials |
-| `/analyze` | POST | Analyze text for CCP relevance |
-| `/threats/overview` | GET | Regional threats summary |
-| `/threats/taiwan` | GET | Taiwan threat assessment |
-| `/threats/south-china-sea` | GET | SCS assessment |
-| `/belt-and-road` | GET | BRI debt trap data |
-| `/united-front` | GET | UFWD operations |
-| `/cyber` | GET | Cyber warfare data |
-
-### Feed API (`/api/v1/feeds`)
-
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/` | GET | List feed items with filters |
-| `/sources` | GET | List feed sources |
-| `/stats` | GET | Feed statistics |
-| `/:id` | GET | Single feed item |
-| `/:id/share` | POST | Track shares |
-| `/poll` | POST | Trigger immediate poll (admin) |
 
 ## Data Sources
 
@@ -265,7 +245,7 @@ This platform is designed with security and honesty in mind for users who may be
 - Compatible with Tor browser
 - **Honest security approach**: The platform does not claim to detect VPNs, Tor, or connection status. Instead, it provides links to reputable third-party self-test tools.
 - Client-side WebRTC leak detection (no data sent to servers)
-- Content Security Policy headers configured for Cloudflare Pages
+- Content Security Policy and five other security headers served from `public/_headers` (6 of 6 verified live on the Cloudflare Worker)
 - Does not store user data
 
 **Warning**: If you are in China or communicating with people in China, please use secure communication tools. Visit the **Security Center** on the site for verified tools and guides. The CCP monitors internet traffic and may target activists.

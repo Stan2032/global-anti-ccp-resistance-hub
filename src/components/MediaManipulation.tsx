@@ -202,13 +202,13 @@ const MediaManipulation = () => {
       </div>
 
       {/* Category Filter */}
-      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Media manipulation categories">
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter outlets by type">
         {categories.map((cat) => (
           <button
             key={cat.id}
+            type="button"
             onClick={() => setSelectedCategory(cat.id)}
-            role="tab"
-            aria-selected={selectedCategory === cat.id}
+            aria-pressed={selectedCategory === cat.id}
             className={`px-4 py-2 rounded-full text-sm font-medium transition-colors flex items-center gap-2 ${
               selectedCategory === cat.id
                 ? 'bg-red-600 text-white'
@@ -274,18 +274,13 @@ const MediaManipulation = () => {
             <h4 className="font-semibold text-white mb-2">Verification Tools:</h4>
             <ul className="text-slate-300 text-sm space-y-2">
               <li>
-                <a href="https://www.propornot.com" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
-                  PropOrNot →
-                </a>
-              </li>
-              <li>
-                <a href="https://www.hamiltonindex.net" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
-                  Hamilton 2.0 Dashboard →
-                </a>
-              </li>
-              <li>
                 <a href="https://euvsdisinfo.eu" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
                   EUvsDisinfo →
+                </a>
+              </li>
+              <li>
+                <a href="https://www.disinfo.eu/" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
+                  EU DisinfoLab →
                 </a>
               </li>
             </ul>

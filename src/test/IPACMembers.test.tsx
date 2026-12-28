@@ -17,9 +17,9 @@ describe('IPACMembers', () => {
 
   it('renders overview statistics', () => {
     render(<IPACMembers />);
-    expect(screen.getByText('250+')).toBeTruthy();
+    expect(screen.getByText('253')).toBeTruthy();
     expect(screen.getByText('Legislators')).toBeTruthy();
-    expect(screen.getByText('30+')).toBeTruthy();
+    expect(screen.getByText('43')).toBeTruthy();
     expect(screen.getByText('Countries')).toBeTruthy();
     expect(screen.getByText('2020')).toBeTruthy();
     expect(screen.getByText('Founded')).toBeTruthy();
@@ -36,48 +36,48 @@ describe('IPACMembers', () => {
 
   it('renders all countries by default', () => {
     render(<IPACMembers />);
-    expect(screen.getByText('Marco Rubio')).toBeTruthy();
-    expect(screen.getByText('Iain Duncan Smith')).toBeTruthy();
-    expect(screen.getByText('Reinhard Bütikofer')).toBeTruthy();
-    expect(screen.getByText('Gen Nakatani')).toBeTruthy();
+    expect(screen.getByText('Sen. Jeff Merkley')).toBeTruthy();
+    expect(screen.getByText('Sir Iain Duncan Smith MP')).toBeTruthy();
+    expect(screen.getByText('Miriam Lexmann MEP')).toBeTruthy();
+    expect(screen.getByText('Rep. Gen Nakatani')).toBeTruthy();
   });
 
-  it('filters by US members', () => {
+  it('filters by US co-chairs', () => {
     render(<IPACMembers />);
     // Click the US filter button
     const usButtons = screen.getAllByText(/United States/);
     fireEvent.click(usButtons[0]);
-    expect(screen.getByText('Marco Rubio')).toBeTruthy();
-    expect(screen.getByText('Jim McGovern')).toBeTruthy();
-    expect(screen.queryByText('Iain Duncan Smith')).toBeFalsy();
-    expect(screen.queryByText('Reinhard Bütikofer')).toBeFalsy();
+    expect(screen.getByText('Sen. Jeff Merkley')).toBeTruthy();
+    expect(screen.getByText('Rep. John Moolenaar')).toBeTruthy();
+    expect(screen.queryByText('Sir Iain Duncan Smith MP')).toBeFalsy();
+    expect(screen.queryByText('Miriam Lexmann MEP')).toBeFalsy();
   });
 
   it('filters by UK members', () => {
     render(<IPACMembers />);
     const ukButtons = screen.getAllByText(/United Kingdom/);
     fireEvent.click(ukButtons[0]);
-    expect(screen.getByText('Iain Duncan Smith')).toBeTruthy();
-    expect(screen.getByText('Tim Loughton')).toBeTruthy();
-    expect(screen.queryByText('Marco Rubio')).toBeFalsy();
+    expect(screen.getByText('Sir Iain Duncan Smith MP')).toBeTruthy();
+    expect(screen.getByText('Baroness Kennedy of the Shaws')).toBeTruthy();
+    expect(screen.queryByText('Sen. Jeff Merkley')).toBeFalsy();
   });
 
   it('returns to all countries when All Countries is clicked', () => {
     render(<IPACMembers />);
     const ukButtons = screen.getAllByText(/United Kingdom/);
     fireEvent.click(ukButtons[0]);
-    expect(screen.queryByText('Marco Rubio')).toBeFalsy();
+    expect(screen.queryByText('Sen. Jeff Merkley')).toBeFalsy();
     fireEvent.click(screen.getByText('All Countries'));
-    expect(screen.getByText('Marco Rubio')).toBeTruthy();
+    expect(screen.getByText('Sen. Jeff Merkley')).toBeTruthy();
   });
 
   it('shows party affiliations', () => {
     render(<IPACMembers />);
     // Party labels in parentheses
-    expect(screen.getAllByText('(R)').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('(D)').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('(Con)').length).toBeGreaterThan(0);
-    expect(screen.getAllByText('(Greens)').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('(Republican Party)').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('(Democratic Party)').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('(Conservative Party)').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('(Alliance 90/The Greens)').length).toBeGreaterThan(0);
   });
 
   it('highlights chair roles', () => {
@@ -86,12 +86,12 @@ describe('IPACMembers', () => {
     expect(coChairs.length).toBeGreaterThan(0);
   });
 
-  it('renders key achievements', () => {
+  it('renders what IPAC works on', () => {
     render(<IPACMembers />);
-    expect(screen.getByText('Key Achievements')).toBeTruthy();
-    expect(screen.getByText('Coordinated Magnitsky sanctions on CCP officials')).toBeTruthy();
-    expect(screen.getByText('Supported Hong Kong democracy activists')).toBeTruthy();
-    expect(screen.getByText('Advocated for Uyghur genocide recognition')).toBeTruthy();
+    expect(screen.getByText('What IPAC works on')).toBeTruthy();
+    expect(screen.getByText('The rights of Uyghurs and Tibetans')).toBeTruthy();
+    expect(screen.getByText('Forced labour and economic dependence on China')).toBeTruthy();
+    expect(screen.getByText('Taiwan')).toBeTruthy();
   });
 
   it('renders resources section', () => {

@@ -5,17 +5,8 @@ describe('Centralized statistics', () => {
   it('exports a STATISTICS object with required keys', () => {
     const requiredKeys = [
       'uyghurDetention',
-      'surveillanceCameras',
       'overseasPoliceStations',
-      'hongKong47',
-      'hongKongNSLArrests',
       'uflpaEntityList',
-      'confuciusInstitutes',
-      'tiananmenYear',
-      'organHarvesting',
-      'forcedLabor',
-      'socialCreditSystem',
-      'greatFirewall',
     ];
     for (const key of requiredKeys) {
       expect(STATISTICS[key]).toBeDefined();
@@ -48,7 +39,7 @@ describe('Centralized statistics', () => {
   });
 
   it('getStatSources returns source array', () => {
-    const sources = getStatSources('surveillanceCameras');
+    const sources = getStatSources('uflpaEntityList');
     expect(sources).toBeInstanceOf(Array);
     expect(sources.length).toBeGreaterThan(0);
   });

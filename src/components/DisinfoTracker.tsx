@@ -28,7 +28,7 @@ const DisinfoTracker = () => {
     {
       id: 1,
       claim: '"Vocational training centers" in Xinjiang are voluntary education programs',
-      reality: `These are forced detention camps holding ${STATISTICS.uyghurDetention.value} Uyghurs. Leaked documents (China Cables, Xinjiang Police Files) prove forced detention, torture, and political indoctrination.`,
+      reality: `These are forced detention camps, which have held ${STATISTICS.uyghurDetention.value} Uyghurs since 2017; more than half a million are estimated to be held in prisons and internment today (US Holocaust Memorial Museum, 2025). Leaked documents (China Cables, Xinjiang Police Files) prove forced detention, torture, and political indoctrination.`,
       category: 'uyghur',
       source: 'CCP State Media',
       debunkedBy: ['Xinjiang Police Files', 'China Cables', 'Uyghur Tribunal'],
@@ -105,7 +105,7 @@ const DisinfoTracker = () => {
     {
       id: 8,
       claim: 'Uyghur birth rate decline is due to voluntary family planning',
-      reality: 'Leaked documents prove forced sterilizations and IUD insertions. Birth rates dropped 84% in Uyghur regions while rising in Han areas. This meets the UN definition of genocide.',
+      reality: 'Government statistics, official documents and interviews gathered by AP show forced IUDs, sterilizations and abortions. Birth rates in Hotan and Kashgar fell by more than 60% from 2015 to 2018. The Uyghur Tribunal ruled in 2021 that these measures amounted to genocide.',
       category: 'uyghur',
       source: 'CCP White Papers',
       debunkedBy: ['AP Investigation', 'Newlines Institute', 'Uyghur Tribunal'],
@@ -191,13 +191,13 @@ const DisinfoTracker = () => {
       </div>
 
       {/* Category Filters */}
-      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Disinformation categories">
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter disinformation by topic">
         {categories.map(cat => (
           <button
             key={cat.id}
+            type="button"
             onClick={() => setActiveCategory(cat.id)}
-            role="tab"
-            aria-selected={activeCategory === cat.id}
+            aria-pressed={activeCategory === cat.id}
             className={`flex items-center space-x-2 px-4 py-2 text-sm font-medium transition-colors ${
               activeCategory === cat.id
                 ? 'bg-red-600 text-white'
@@ -283,14 +283,14 @@ const DisinfoTracker = () => {
       <div className="bg-[#111820]/50 border border-[#1c2a35] p-4">
         <h3 className="font-medium text-white mb-2 flex items-center gap-2"><BookOpen className="w-5 h-5" /> Fact-Checking Resources</h3>
         <div className="grid md:grid-cols-2 gap-2 text-sm">
-          <a href="https://www.aspi.org.au/program/international-cyber-policy-centre" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
-            ASPI - CCP Influence Tracking
+          <a href="https://www.aspi.org.au/programs/cyber-technology-and-security/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+            ASPI - Cyber, Technology and Security Program
           </a>
           <a href="https://chinadigitaltimes.net/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             China Digital Times
           </a>
-          <a href="https://www.propublica.org/series/china-propaganda" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
-            ProPublica - China Propaganda
+          <a href="https://www.propublica.org/article/how-china-built-a-twitter-propaganda-machine-then-let-it-loose-on-coronavirus" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+            ProPublica - China's Twitter Propaganda (2020)
           </a>
           <a href="https://www.disinfo.eu/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             EU DisinfoLab

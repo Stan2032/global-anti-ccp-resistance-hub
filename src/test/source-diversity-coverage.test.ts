@@ -6,7 +6,7 @@
  * on any single outlet or perspective.
  */
 import { describe, it, expect } from 'vitest';
-import prisonersData from '../data/political_prisoners_research.json';
+import prisonersData from '../data/politicalPrisonersResearch';
 import sanctionsData from '../data/sanctions_tracker.json';
 import timelineData from '../data/timeline_events.json';
 import casesData from '../data/legal_cases_research.json';
@@ -104,7 +104,7 @@ describe('Source Diversity', () => {
   });
 
   describe('Timeline Events', () => {
-    const events = timelineData as TimelineEvent[];
+    const events = timelineData as unknown as TimelineEvent[];
 
     it('covers multiple event categories', () => {
       const categories = new Set(events.map(e => e.category));

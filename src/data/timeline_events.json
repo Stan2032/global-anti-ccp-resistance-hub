@@ -7,17 +7,17 @@
     "significance": "critical",
     "description": "Chinese military violently suppresses pro-democracy protests in Beijing, killing hundreds to thousands of civilians.",
     "details": "Student-led protests calling for democratic reform, freedom of speech, and an end to corruption were met with martial law and military force. The iconic \"Tank Man\" image became a global symbol of resistance.",
-    "casualties": "300-3,000+ (estimates vary)",
+    "casualties": "Hundreds, possibly thousands, killed; the true number is unknown",
     "impact": "Began era of political repression, censorship of June 4th anniversary",
     "sources": [
-      "Tiananmen Papers",
       "Amnesty International",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/03/tiananmen-anniversary-chinas-crackdown-on-human-rights-30-years-on/",
-      "Human Rights Watch": "https://www.hrw.org/news/2019/06/04/china-one-million-detained-ask-why"
-    }
+      "Amnesty International": "https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/",
+      "Human Rights Watch": "https://www.hrw.org/news/2026/06/01/china-no-justice-for-tiananmen-massacre-37-years-on"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 2,
@@ -26,15 +26,17 @@
     "category": "tibet",
     "significance": "critical",
     "description": "Six-year-old Gedhun Choekyi Nyima, recognized as the 11th Panchen Lama by the Dalai Lama, is abducted by Chinese authorities.",
-    "details": "Three days after being recognized, the child and his family were taken into custody. China installed their own Panchen Lama. Gedhun has not been seen publicly since, making him the world's youngest political prisoner.",
-    "impact": "Ongoing disappearance for 30 years, symbol of Tibet's religious persecution",
+    "details": "Three days after the Dalai Lama recognized him, the child and his family were taken into custody. The authorities later installed Gyaltsen Norbu as their own Panchen Lama. In 2020 they said Gedhun Choekyi Nyima had finished school and had a job. Human Rights Watch says neither he nor his parents have been seen since 1995.",
+    "impact": "Still missing more than 30 years later; a symbol of religious persecution in Tibet",
     "sources": [
-      "International Campaign for Tibet",
-      "UN Committee on the Rights of the Child"
+      "Human Rights Watch",
+      "USCIRF"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2020/05/17/china-panchen-lama-detained-25-years"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2025/05/15/china/tibet-panchen-lama-forcibly-disappeared-30-years",
+      "USCIRF": "https://www.uscirf.gov/religious-prisoners-conscience/forb-victims-database/gedhun-choekyi-nyima"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 3,
@@ -43,16 +45,17 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Sovereignty over Hong Kong is transferred from the United Kingdom to the People's Republic of China, beginning the \"One Country, Two Systems\" arrangement.",
-    "details": "Under the Sino-British Joint Declaration (1984), China promised Hong Kong would retain its capitalist system, independent judiciary, and civil liberties for 50 years until 2047. The Basic Law served as Hong Kong's mini-constitution, guaranteeing freedoms of speech, press, and assembly. This framework became the legal basis for all subsequent protests and the benchmark against which the CCP's erosion of Hong Kong's autonomy is measured.",
-    "impact": "Established the legal framework that the CCP systematically dismantled, culminating in the 2020 National Security Law",
+    "details": "In the Sino-British Joint Declaration (1984), China promised that Hong Kong's social and economic systems and way of life would stay unchanged for 50 years, until 2047. It also promised independent courts and freedoms including speech, the press and assembly. Later protests, and criticism of Beijing's control, have rested on these promises.",
+    "impact": "Set the promises that critics say Beijing has broken, above all with the 2020 National Security Law",
     "sources": [
-      "BBC News",
-      "UK Government Archives",
-      "Reuters"
+      "History.com",
+      "Sino-British Joint Declaration (Hong Kong government copy)"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-40425929"
-    }
+      "History.com": "https://www.history.com/articles/hong-kong-china-great-britain",
+      "Sino-British Joint Declaration (Hong Kong government copy)": "https://www.cmab.gov.hk/en/issues/jd2.htm"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 4,
@@ -60,17 +63,23 @@
     "title": "Falun Gong Persecution Begins",
     "category": "falungong",
     "significance": "critical",
-    "description": "CCP launches nationwide campaign to \"eradicate\" Falun Gong spiritual practice.",
-    "details": "Following the peaceful April 25, 1999 gathering of over 10,000 Falun Gong practitioners near Zhongnanhai (the CCP leadership compound) in Beijing, the CCP declared Falun Gong an \"evil cult\" on July 20, 1999 and began systematic persecution including imprisonment, torture, and forced organ harvesting.",
-    "casualties": "4,000+ confirmed deaths in custody (documented by Falun Dafa Information Center with individual named cases; independently corroborated pattern by China Tribunal 2019)",
-    "impact": "Ongoing persecution, forced organ harvesting allegations",
+    "description": "Police across China detain Falun Gong leaders overnight, opening a nationwide campaign to eliminate the spiritual practice.",
+    "details": "On April 25, 1999, more than 10,000 practitioners gathered peacefully outside Zhongnanhai, the CCP leadership compound in Beijing. Arrests of leaders began just after midnight on July 20, and the government banned the group on July 22. The \"evil cult\" label came in October. Practitioners have since been jailed and tortured. In 2019 the China Tribunal, an independent panel in London, found beyond reasonable doubt that prisoners of conscience had been killed for their organs, and that Falun Gong practitioners were probably the main source.",
+    "casualties": "5,069 documented deaths by May 2024, according to the Falun Dafa Information Center",
+    "impact": "The campaign continues, with practitioners still detained and jailed",
     "sources": [
-      "Falun Dafa Information Center",
-      "China Tribunal"
+      "Human Rights Watch",
+      "Freedom House",
+      "China Tribunal",
+      "Falun Dafa Information Center"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/documents/asa17/011/2000/en/"
-    }
+      "Human Rights Watch": "https://www.hrw.org/reports/2002/china/China0102-02.htm",
+      "Freedom House": "https://freedomhouse.org/report/china-religious-freedom/falun-gong",
+      "China Tribunal": "https://chinatribunal.com/final-judgment/",
+      "Falun Dafa Information Center": "https://faluninfo.net/falun-gong-25-years-of-persecution-25-years-too-long/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 5,
@@ -78,17 +87,21 @@
     "title": "Tiananmen Self-Immolation Incident",
     "category": "falungong",
     "significance": "high",
-    "description": "Five people set themselves on fire in Tiananmen Square in an incident the CCP used to intensify persecution of Falun Gong, though independent investigations raised serious doubts about the official narrative.",
-    "details": "On Chinese New Year's Eve, five individuals allegedly self-immolated in Tiananmen Square. Chinese state media immediately broadcast footage and attributed the act to Falun Gong practitioners. However, independent investigations by the Washington Post found that neighbors of the alleged practitioners had never seen them practice Falun Gong. The International Education Development stated at the United Nations that there was evidence the event was staged. Falun Gong's teachings explicitly prohibit killing and suicide. Forensic analysis of the state-broadcast footage revealed anomalies including rapid police intervention with fire extinguishers already on hand. Regardless of whether staged or genuine, the CCP used the incident to dramatically shift public opinion against Falun Gong and escalate persecution.",
-    "impact": "Turned Chinese public opinion against Falun Gong, escalated persecution to include systematic torture and organ harvesting",
+    "description": "Five people set themselves on fire in Tiananmen Square. The CCP blamed Falun Gong and used the incident to step up its campaign, but who was involved has never been independently established.",
+    "details": "On Chinese New Year's Eve, a woman named Liu Chunling died in the square and four others were badly burned, including Liu's 12-year-old daughter, who died weeks later. State media said all were Falun Gong followers. Falun Gong denied it, saying its teachings forbid killing, and argued that the authorities had staged the event. Police detained CNN reporters at the scene and seized their video. Human Rights Watch said in 2002 that questions about whether practitioners were involved, and about the role of security officers, remained unresolved.",
+    "impact": "The authorities used it to turn public opinion against Falun Gong and tighten the crackdown",
     "sources": [
-      "Washington Post (Philip Pan investigation)",
-      "International Education Development (UN statement)",
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "Immigration and Refugee Board of Canada",
+      "Salon"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/documents/asa17/011/2000/en/"
-    }
+      "Human Rights Watch": "https://www.hrw.org/reports/2002/china/China0102-02.htm",
+      "Immigration and Refugee Board of Canada": "https://www.irb-cisr.gc.ca/en/country-information/rir/Pages/index.aspx?doc=416268",
+      "Salon": "https://www.salon.com/2001/02/02/falun_gong_2"
+    },
+    "casualties": "2 killed, 3 hospitalized",
+    "last_verified": "2026-12-27"
   },
   {
     "id": 6,
@@ -101,13 +114,14 @@
     "participants": "~500,000",
     "impact": "Article 23 shelved for 21 years until it was finally passed in March 2024 under very different political conditions",
     "sources": [
-      "BBC",
-      "Reuters",
-      "Hong Kong Free Press"
+      "Human Rights Watch",
+      "Dawn"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-23452906"
-    }
+      "Human Rights Watch": "https://www.hrw.org/legacy/backgrounder/asia/china/hk0904/2.htm",
+      "Dawn": "https://www.dawn.com/news/amp/113963"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 7,
@@ -116,16 +130,18 @@
     "category": "tibet",
     "significance": "high",
     "description": "Major protests erupt across Tibet on the anniversary of the 1959 uprising, met with violent crackdown.",
-    "details": "Protests spread to Tibetan areas in Sichuan, Gansu, and Qinghai. Chinese security forces responded with mass arrests, shootings, and communications blackout.",
-    "casualties": "200+ killed (Tibetan government-in-exile estimate)",
-    "impact": "Increased militarization of Tibet, wave of self-immolations began",
+    "details": "Protests by monks in and around Lhasa from March 10 were suppressed, and order in the city broke down on March 14. Human Rights Watch found that security forces fired on demonstrators in at least four incidents and detained thousands of people without due process. Troops were sent across all Tibetan areas, and journalists were expelled.",
+    "casualties": "Disputed: the Chinese government counted 19 to 21 deaths in the Lhasa riot; the Tibetan government-in-exile counted at least 218 Tibetans killed across Tibetan areas by June 2008",
+    "impact": "Tibetan areas locked down and closed to outside observers",
     "sources": [
-      "International Campaign for Tibet",
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "Congressional-Executive Commission on China"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2008/03/15/china-events-tibet-march-10-14-2008"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2010/07/21/china-witnesses-lift-veil-abuses-security-forces-tibet",
+      "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/annual-reports/2008-annual-report"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 8,
@@ -134,17 +150,19 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Liu Xiaobo and over 300 Chinese intellectuals publish Charter 08, a manifesto calling for political reform, human rights, and an end to one-party rule.",
-    "details": "Modeled on Czechoslovakia's Charter 77, the document called for an independent judiciary, legislative democracy, and protection of human rights. Liu Xiaobo was arrested the day before publication on December 8, 2008, and was later sentenced to 11 years for 'inciting subversion of state power.' Over 10,000 Chinese citizens eventually signed the charter.",
+    "details": "Modeled on Czechoslovakia's Charter 77, the document called for an independent judiciary, legislative democracy, and protection of human rights. Liu Xiaobo was detained on December 8, 2008, two days before publication, and was later sentenced to 11 years for 'inciting subversion of state power.' Police questioned each of the 303 original signatories, and many more people signed in the weeks that followed.",
     "impact": "Liu Xiaobo awarded Nobel Peace Prize in 2010; died in custody July 2017",
     "sources": [
-      "PEN International",
       "Human Rights Watch",
-      "Nobel Prize Committee"
+      "Committee to Protect Journalists",
+      "Congressional-Executive Commission on China"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2017/07/liu-xiaobo-obituary/",
-      "Human Rights Watch": "https://www.hrw.org/news/2008/12/10/china-release-charter-08-signatories"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
+      "Committee to Protect Journalists": "https://cpj.org/data/people/liu-xiaobo/",
+      "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/commission-analysis/charter-08-and-the-detention-of-liu-xiaobo"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 9,
@@ -153,16 +171,18 @@
     "category": "uyghur",
     "significance": "critical",
     "description": "Ethnic violence erupts in Xinjiang's capital after Uyghur protests over factory killings.",
-    "details": "Protests over the killing of Uyghur workers in Guangdong turned violent. Chinese authorities responded with mass arrests and communications blackout. This event is often cited as justification for later mass internment.",
-    "casualties": "197 dead (official), 1,000+ (unofficial estimates)",
+    "details": "A peaceful demonstration over the killing of Uyghur factory workers in Guangdong turned violent after police moved in. Most of the dead counted by the authorities were Han Chinese. Over a thousand people were detained afterwards, and Human Rights Watch documented 43 Uyghur men and boys who disappeared in custody. At least nine people were executed after trials that Amnesty International called unfair.",
+    "casualties": "197 dead (official figure; Amnesty International has asked how many people really died)",
     "impact": "Preceded mass surveillance and internment campaign",
     "sources": [
-      "Radio Free Asia",
+      "Amnesty International",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2009/07/10/china-xinjiang-unrest-investigate-use-deadly-force"
-    }
+      "Amnesty International": "https://www.amnesty.org.uk/knowledge-hub/all-resources/china-new-testimonies-reinforce-call-xinjiang-riot-investigation/",
+      "Human Rights Watch": "https://www.hrw.org/news/2009/10/20/china-detainees-disappeared-after-xinjiang-protests"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 10,
@@ -171,17 +191,21 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Imprisoned dissident Liu Xiaobo is awarded the Nobel Peace Prize for his 'long and non-violent struggle for fundamental human rights in China.'",
-    "details": "The Norwegian Nobel Committee awarded the prize while Liu was serving an 11-year sentence for co-authoring Charter 08. China condemned the award, placed Liu's wife Liu Xia under illegal house arrest, and pressured countries to boycott the ceremony. The empty chair at the December 10 ceremony became an iconic image. Liu remains the only Nobel Peace laureate to die in state custody since Carl von Ossietzky in 1938.",
-    "impact": "Global spotlight on China's political repression; Liu Xia held under house arrest until 2018",
+    "details": "The Norwegian Nobel Committee awarded the prize while Liu was serving an 11-year sentence for subversion, partly for writing Charter 08. China said the award \"profanes the Nobel Peace Prize\", and Liu's wife, Liu Xia, was put under house arrest within days. Liu died in 2017, the first Nobel Peace laureate to die in custody since the German pacifist Carl von Ossietzky.",
+    "impact": "Global spotlight on China's political repression; Liu Xia was held under house arrest until allowed to leave for Berlin in July 2018",
     "sources": [
       "Nobel Prize Committee",
-      "Amnesty International",
-      "BBC"
+      "Human Rights Watch",
+      "Al Jazeera",
+      "China Digital Times"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2017/07/liu-xiaobo-obituary/",
-      "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-nobel-peace-prize-sends-powerful-message"
-    }
+      "Nobel Prize Committee": "https://www.nobelprize.org/prizes/peace/2010/press-release/",
+      "Human Rights Watch": "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
+      "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo",
+      "China Digital Times": "https://chinadigitaltimes.net/2018/07/liu-xia-leaves-china-after-years-of-house-arrest-reactions/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 11,
@@ -190,16 +214,23 @@
     "category": "mainland",
     "significance": "high",
     "description": "Villagers in Wukan, Guangdong province, revolt against illegal land seizures by local officials in one of the most significant grassroots protests in modern China.",
-    "details": "Protests erupted on September 21 when villagers discovered that local officials had illegally sold collectively owned farmland to developers without compensation. The protests escalated in December 2011 when detained village representative Xue Jinbo died in police custody. Villagers expelled local party officials and police, effectively governing themselves. After a police siege blocking food supplies, provincial authorities intervened and negotiated a settlement. Free elections were held in February 2012 — an extraordinarily rare concession. However, the elected village chief Lin Zuluan was later arrested in 2016, and the promised land reforms were never fully implemented.",
-    "impact": "Rare example of successful grassroots resistance; later reversed when elected leaders were arrested",
+    "details": "Protests began on September 21 over farmland that villagers said officials had sold without proper compensation. They escalated in December after Xue Jinbo, a village representative, died in police custody; Xue's family said the body showed signs of torture. Village officials and police left, and police blockaded the village until provincial leaders agreed to talks. Villagers elected their own committee in early 2012. In September 2016 the elected chief, Lin Zuluan, was jailed for 37 months for bribery, charges villagers called trumped up. That December nine more villagers were jailed for two to ten years over protests for Lin's release.",
+    "impact": "Won a rare free village election, but the land dispute was never settled and the elected chief was jailed",
     "sources": [
-      "BBC",
-      "The Guardian",
-      "Reuters"
+      "Global Nonviolent Action Database",
+      "Al Jazeera",
+      "Radio Free Asia",
+      "Congressional-Executive Commission on China",
+      "China Digital Times"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-16258905"
-    }
+      "Global Nonviolent Action Database": "https://nvdatabase.swarthmore.edu/index.php/content/wukan-villagers-protest-corrupt-land-sale-2011",
+      "Al Jazeera": "https://www.aljazeera.com/news/2012/3/4/chinas-rebel-village-elects-new-leader",
+      "Radio Free Asia": "https://www.rfa.org/english/news/china/jailing-09082016115940.html",
+      "Congressional-Executive Commission on China": "https://www.cecc.gov/publications/commission-analysis/corruption-and-weak-property-protections-fuel-protests-in-rural-0",
+      "China Digital Times": "https://chinadigitaltimes.net/2016/12/nine-imprisoned-ten-years-2016-wukan-protests/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 12,
@@ -207,19 +238,19 @@
     "title": "Tibetan Self-Immolation Wave Peaks",
     "category": "tibet",
     "significance": "critical",
-    "description": "The wave of Tibetan self-immolation protests reaches its peak with five people setting themselves on fire in a single day, part of 85+ self-immolations in 2012 alone.",
-    "details": "On November 7, 2012 — just before the CCP's 18th Party Congress — five Tibetans self-immolated in separate incidents: three teenage monks from Ngoshul Monastery (aged 15-16) immolated together near a police station in Ngaba, a 23-year-old mother named Tamding Tso called for the Dalai Lama's return while burning in Rebkong, and another man self-immolated in Driru. November 2012 saw 27 self-immolations, the deadliest single month. Since the first protest self-immolation in February 2009, over 150 Tibetans have set themselves on fire protesting Chinese rule, religious repression, and cultural destruction.",
-    "casualties": "85+ self-immolations in 2012 (most fatal); 150+ total since 2009",
-    "impact": "Drew global attention to Tibet's desperation; CCP responded with intensified surveillance and collective punishment of communities",
+    "description": "The wave of Tibetan self-immolation protests reaches its peak with five people setting themselves on fire in a single day, among at least 76 in 2012.",
+    "details": "On November 7, 2012 — just before the CCP's 18th Party Congress — five Tibetans self-immolated in separate incidents: three teenage monks from Ngoshul Monastery (aged 15-16) immolated together near a police station in Ngaba, a 23-year-old mother named Tamding Tso called for the Dalai Lama's return while burning in Rebkong, and another man self-immolated in Driru. By November 29, 27 Tibetans had self-immolated that month and 89 since February 2009. Almost all had called for the return of the Dalai Lama, freedom for Tibet, or an easing of religious and cultural policy.",
+    "casualties": "76 self-immolations in 2012 by November 29; 74 of the 89 people since 2009 had died",
+    "impact": "Drew global attention to Tibet; officials responded by punishing the families and communities of those who protested",
     "sources": [
-      "Free Tibet",
-      "International Campaign for Tibet",
+      "China Digital Times",
       "Human Rights Watch"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2012/11/09/china-tibetan-self-immolations-rise",
-      "International Campaign for Tibet": "https://savetibet.org/tibetan-self-immolations/"
-    }
+      "China Digital Times": "https://chinadigitaltimes.net/2012/11/five-tibetans-self-immolate-on-one-day/",
+      "Human Rights Watch": "https://www.hrw.org/news/2012/11/29/china-tibetan-immolations-security-measures-escalate"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 13,
@@ -227,17 +258,21 @@
     "title": "Ilham Tohti Arrested",
     "category": "uyghur",
     "significance": "critical",
-    "description": "Uyghur economist and professor Ilham Tohti arrested on separatism charges.",
+    "description": "Uyghur economist and professor Ilham Tohti is arrested at home in Beijing and later charged with separatism.",
     "details": "Tohti, who advocated for dialogue between Uyghurs and Han Chinese and criticized government policies, was sentenced to life imprisonment on September 23, 2014 by the Urumqi Intermediate People's Court. He received the Sakharov Prize in 2019.",
     "sentence": "Life imprisonment (September 23, 2014)",
     "impact": "Symbol of persecution of moderate Uyghur voices",
     "sources": [
-      "PEN International",
-      "European Parliament"
+      "Scholars at Risk",
+      "Human Rights Watch",
+      "Front Line Defenders"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2014/01/16/china-free-scholar-charged-separatism"
-    }
+      "Scholars at Risk": "https://www.scholarsatrisk.org/2026/01/twelve-years-since-arrest-sar-calls-for-release-of-professor-ilham-tohti/",
+      "Human Rights Watch": "https://www.hrw.org/news/2024/09/23/china-free-uyghur-economist-ilham-tohti-life-sentence",
+      "Front Line Defenders": "https://www.frontlinedefenders.org/en/case/ilham-tohti-sentenced-life-imprisonment"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 14,
@@ -245,18 +280,21 @@
     "title": "Umbrella Movement Begins",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Pro-democracy protests erupt in Hong Kong after Beijing announces restrictive election framework.",
-    "details": "Protesters occupied major streets for 79 days demanding genuine universal suffrage. Police use of tear gas on September 28 sparked mass participation. The yellow umbrella became a symbol of resistance.",
-    "participants": "1.2 million+ at peak",
-    "impact": "Sparked generation of activists, led to 2019 protests",
+    "description": "Pro-democracy protesters occupy central Hong Kong after Beijing sets limits on how the city's leader would be elected.",
+    "details": "On September 28 police fired tear gas to clear the streets, and protesters used umbrellas to protect themselves from pepper spray, which gave the movement its name. Sit-ins blocked major roads for 79 days, calling for genuine universal suffrage. Beijing made no concessions, but in June 2015 Hong Kong's legislature voted down its election plan. About a thousand people were arrested.",
+    "participants": "Tens of thousands",
+    "impact": "Hong Kong's longest-running demonstration at the time; the 2019 protesters took up the same call for full democracy",
     "sources": [
-      "Hong Kong Free Press",
-      "BBC"
+      "Al Jazeera",
+      "Amnesty International",
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-umbrella-movement-five-years-on/",
-      "BBC": "https://www.bbc.com/news/world-asia-china-29407067"
-    }
+      "Al Jazeera": "https://www.aljazeera.com/news/2019/09/28/hong-kong-protesters-mark-5th-anniversary-of-umbrella-movement/",
+      "Amnesty International": "https://amnesty.org/en/latest/news/2015/09/remembering-occupy-hong-kong",
+      "Human Rights Watch": "https://www.hrw.org/news/2015/09/24/hong-kong-investigate-handling-umbrella-movement"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 15,
@@ -265,9 +303,9 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Nationwide crackdown on human rights lawyers begins with mass arrests.",
-    "details": "Over 300 lawyers, legal assistants, and activists were detained, interrogated, or disappeared. Many were tortured and forced to make televised confessions. The crackdown effectively dismantled China's human rights legal community.",
-    "detained": "300+ lawyers and activists",
-    "impact": "Destroyed independent legal advocacy in China",
+    "details": "In July 2015 police rounded up about 300 lawyers, legal assistants and activists across the country. Some were held in secret for months and tortured, and ten were sentenced to prison, the longest for eight years. In the years since, many have lost their licenses to practice and have lived under surveillance and harassment.",
+    "detained": "About 300 lawyers, legal assistants and activists",
+    "impact": "Broke up China's rights defense movement; those still practicing face disbarment, surveillance and arrest",
     "sources": [
       "Chinese Human Rights Defenders",
       "Amnesty International"
@@ -275,7 +313,8 @@
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2025/07/06/china-10-years-since-709-crackdown-lawyers-still-under-fire",
       "Amnesty International": "https://www.amnesty.org/en/latest/news/2025/07/chinese-government-impunity-for-crackdown-on-lawyers-fuels-decade-of-repression/"
-    }
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 16,
@@ -284,15 +323,19 @@
     "category": "hongkong",
     "significance": "high",
     "description": "Five Hong Kong booksellers who published books critical of CCP leaders are abducted.",
-    "details": "Lui Bo disappeared October 14 in Shenzhen; Gui Minhai, a Swedish citizen, was abducted from Thailand on October 17; Lee Bo disappeared from Hong Kong on December 30 without travel documents. The case demonstrated CCP's willingness to conduct extraterritorial abductions and sparked fears about Hong Kong's autonomy.",
-    "impact": "First major cross-border abduction case, Gui Minhai sentenced to 10 years in Feb 2020 — still imprisoned",
+    "details": "Lui Por, Cheung Chi Ping and Lam Wing Kee went missing in October 2015, when they were believed to be in Shenzhen and Dongguan. Gui Minhai, a Swedish citizen, disappeared from Pattaya, Thailand, on October 17. Lee Bo, a British citizen, disappeared from Hong Kong on December 30, leaving travel documents at home. Lam returned to Hong Kong in June 2016 and described being detained and forced to confess.",
+    "impact": "Showed Hong Kong people that they could be seized beyond the mainland's borders. Gui Minhai was sentenced to 10 years in February 2020 and was still in prison in October 2025",
     "sources": [
-      "Hong Kong Free Press",
-      "PEN International"
+      "Human Rights Watch",
+      "Amnesty International",
+      "Amnesty International: Hong Kong protests explained"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2016/06/16/china-account-hong-kong-bookseller-detention"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2016/02/11/china/hong-kong-free-disappeared-booksellers",
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2025/10/china-hong-kong-bookseller-gui-minhai-must-be-released-after-decade-of-cruel-secrecy/",
+      "Amnesty International: Hong Kong protests explained": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-protests-explained/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 17,
@@ -301,18 +344,20 @@
     "category": "uyghur",
     "significance": "critical",
     "description": "Mass internment of Uyghurs and other Turkic Muslims begins in Xinjiang.",
-    "details": "Under the guise of \"vocational training centers,\" the CCP began detaining an estimated 1-3 million Uyghurs. Leaked documents revealed forced political indoctrination, torture, and cultural destruction.",
-    "detained": "1-3 million estimated",
-    "impact": "Largest mass internment since WWII, declared genocide by multiple governments",
+    "details": "Under the guise of \"vocational training centers,\" the CCP began detaining what grew to more than a million Uyghurs and other Turkic Muslims (estimates run up to 1.8 million). Former detainees have described torture and forced political indoctrination. Hundreds of thousands more were sent to prison.",
+    "detained": "More than 1 million estimated (up to 1.8 million)",
+    "impact": "Human Rights Watch and Amnesty International have found crimes against humanity; the US government and several parliaments have called it genocide",
     "sources": [
-      "Xinjiang Police Files",
-      "ASPI",
-      "Uyghur Tribunal"
+      "Human Rights Watch",
+      "Amnesty International",
+      "Journal of Political Risk (Adrian Zenz)"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/report/2021/04/19/break-their-lineage-break-their-roots/chinas-crimes-against-humanity-targeting",
-      "Amnesty International": "https://www.amnesty.org/en/latest/research/2021/06/china-draconian-repression-of-muslims-in-xinjiang-amounts-to-crimes-against-humanity/"
-    }
+      "Amnesty International": "https://www.amnesty.org/en/latest/research/2021/06/china-draconian-repression-of-muslims-in-xinjiang-amounts-to-crimes-against-humanity/",
+      "Journal of Political Risk (Adrian Zenz)": "https://www.jpolrisk.com/wash-brains-cleanse-hearts/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 18,
@@ -321,16 +366,17 @@
     "category": "mainland",
     "significance": "critical",
     "description": "Nobel Peace Prize laureate Liu Xiaobo dies of liver cancer while in custody.",
-    "details": "Liu was denied medical parole until his final days. He was serving an 11-year sentence for \"inciting subversion\" for co-authoring Charter 08, calling for political reform. His wife Liu Xia was held under house arrest for years.",
+    "details": "Liu was moved to a hospital on medical parole less than three weeks before his death, still under guard, and was not allowed to go abroad for treatment. He was serving an 11-year sentence for \"inciting subversion\" for co-authoring Charter 08, calling for political reform. His wife Liu Xia was held under house arrest for years.",
     "impact": "International outrage, symbol of CCP's treatment of dissidents",
     "sources": [
-      "Nobel Committee",
-      "PEN International"
+      "Human Rights Watch",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2017/07/liu-xiaobo-obituary/",
-      "Human Rights Watch": "https://www.hrw.org/news/2017/07/13/china-nobel-laureate-liu-xiaobo-dies-custody"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2017/07/13/china-democratic-voice-liu-xiaobo-dies-custody",
+      "Al Jazeera": "https://www.aljazeera.com/news/2017/7/13/obituary-liu-xiaobo"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 19,
@@ -339,16 +385,19 @@
     "category": "mainland",
     "significance": "critical",
     "description": "China's National People's Congress amends the constitution to remove presidential term limits, enabling Xi Jinping to rule indefinitely.",
-    "details": "The amendment, passed with 2,958 votes in favor, 2 against, and 3 abstentions, removed the two-term limit for the president and vice president that had been in place since 1982. Critics called it a return to one-man rule reminiscent of the Mao era. The amendment also enshrined 'Xi Jinping Thought' in the constitution. Online censorship surged as references to the change, including the letter 'N' and Winnie the Pooh comparisons, were scrubbed from Chinese internet.",
-    "impact": "Consolidated Xi's power, ended post-Mao collective leadership norms",
+    "details": "The amendment passed with 2,958 votes in favor, 2 against and 3 abstentions. It removed the two-term limit for the president and vice president, part of a system Deng Xiaoping set up in 1982 to prevent another lifelong dictatorship like Mao's. The same vote wrote \"Xi Jinping Thought\" into the constitution. Censors blocked online discussion, including images of Winnie the Pooh, which people use to stand for Xi.",
+    "impact": "Ended the limits on one-man rule set up after Mao",
     "sources": [
       "BBC",
-      "Reuters",
-      "The Guardian"
+      "PBS NewsHour",
+      "Irish Times"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-43361276"
-    }
+      "BBC": "https://www.bbc.com/news/world-asia-china-43361276",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/china-makes-historic-move-to-allow-xi-to-rule-indefinitely",
+      "Irish Times": "https://www.irishtimes.com/news/world/asia-pacific/chinese-parliament-clears-way-for-xi-jinping-to-rule-indefinitely-1.3422771"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 20,
@@ -357,19 +406,20 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Massive protests erupt against proposed extradition bill, evolving into pro-democracy movement.",
-    "details": "What began as opposition to an extradition bill grew into the largest protests in Hong Kong history, with demands for democratic reform and police accountability. The \"Five Demands, Not One Less\" became the movement's rallying cry.",
-    "participants": "2 million+ at peak (June 16)",
-    "impact": "Led to National Security Law, mass emigration",
+    "details": "On June 9 a march against a bill allowing extradition to mainland China drew more than a million people, according to its organizers; police said 240,000. The government later dropped the bill, but by then the movement had grown to five demands, including an independent investigation of the police.",
+    "participants": "Up to 2 million on June 16, the largest march",
+    "impact": "Beijing imposed the National Security Law on Hong Kong a year later, and police arrested more than 10,000 people over the protests",
     "sources": [
-      "Hong Kong Free Press",
-      "Reuters",
-      "BBC"
+      "Amnesty International",
+      "PBS NewsHour",
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/06/hong-kong-brutal-policing-of-peaceful-protesters/",
-      "Human Rights Watch": "https://www.hrw.org/news/2019/06/12/hong-kong-police-utilise-excessive-force-against-protesters",
-      "BBC": "https://www.bbc.com/news/world-asia-china-48607723"
-    }
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2019/09/hong-kong-protests-explained/",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/massive-extradition-law-protest-fills-hong-kong-streets",
+      "Human Rights Watch": "https://www.hrw.org/feature/2021/06/25/dismantling-free-society/hong-kong-one-year-after-national-security-law"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 21,
@@ -378,16 +428,19 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Beijing imposes sweeping National Security Law on Hong Kong, bypassing local legislature.",
-    "details": "The law criminalizes secession, subversion, terrorism, and collusion with foreign forces with penalties up to life imprisonment. It effectively ended Hong Kong's autonomy and triggered mass arrests of pro-democracy figures.",
-    "impact": "End of \"One Country, Two Systems,\" 260+ arrested under NSL",
+    "details": "The law punishes secession, subversion, terrorism and collusion with foreign forces with up to life in prison. Its text was kept secret until it took effect. It claims to apply to anyone, anywhere in the world. Arrests of pro-democracy figures followed, including 53 politicians in January 2021.",
+    "impact": "Dismantled Hong Kong's political freedoms. By June 2026 the government counted 401 arrests for national security offenses, including under later laws, and 182 convictions",
     "sources": [
-      "Hong Kong Watch",
-      "Amnesty International"
+      "Human Rights Watch",
+      "Amnesty International",
+      "Human Rights Watch, June 2026"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/feature/2021/06/25/dismantling-free-society/hong-kong-one-year-after-national-security-law",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2020/07/hong-kong-national-security-law-10-things-you-need-to-know/"
-    }
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2020/07/hong-kong-national-security-law-10-things-you-need-to-know/",
+      "Human Rights Watch, June 2026": "https://www.hrw.org/news/2026/06/28/hong-kong-beijing-tightens-social-control"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 22,
@@ -395,18 +448,21 @@
     "title": "Jimmy Lai Arrested",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Media tycoon Jimmy Lai arrested under National Security Law, Apple Daily raided.",
-    "details": "Lai, founder of Apple Daily and outspoken pro-democracy advocate, was arrested on collusion charges. His newspaper was forced to close in 2021. He was found guilty on all charges in December 2025.",
+    "description": "Media tycoon Jimmy Lai is arrested under the National Security Law, and police raid the newsroom of Lai's newspaper, Apple Daily.",
+    "details": "Police arrested Lai, the paper's founder, along with Lai's two sons and four executives, on suspicion of colluding with foreign powers. Lai was freed on bail two days later, charged that December, and returned to jail on December 31, 2020. In December 2025 the court convicted Lai of two counts of conspiring to collude with foreign forces and one of conspiring to publish seditious material.",
     "sentence": "Guilty on all charges (Dec 15, 2025); sentenced to 20 years (Feb 9, 2026)",
-    "impact": "End of press freedom in Hong Kong",
+    "impact": "Lai's 20-year sentence is the longest yet under the National Security Law",
     "sources": [
+      "Fortune",
       "Committee to Protect Journalists",
-      "Hong Kong Free Press"
+      "Human Rights Watch"
     ],
     "source_urls": {
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2020/08/hong-kong-arrest-of-jimmy-lai-under-national-security-law/",
-      "BBC": "https://www.bbc.com/news/world-asia-china-53712217"
-    }
+      "Fortune": "https://fortune.com/2020/08/10/jimmy-lai-arrest-apple-daily-office-raid/",
+      "Committee to Protect Journalists": "https://cpj.org/data/people/jimmy-lai/",
+      "Human Rights Watch": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 23,
@@ -414,18 +470,23 @@
     "title": "Hong Kong 47 Mass Arrests",
     "category": "hongkong",
     "significance": "critical",
-    "description": "47 pro-democracy figures arrested for organizing unofficial primary elections.",
-    "details": "The largest mass arrest under the NSL targeted participants in the 2020 democratic primaries. Charges of \"conspiracy to commit subversion\" carry up to life imprisonment. Most have been denied bail.",
-    "detained": "47 activists, politicians, lawyers",
-    "impact": "Largest NSL prosecution, effectively ended opposition politics",
+    "description": "53 pro-democracy figures are arrested over unofficial primary elections; 47 people are later charged.",
+    "details": "It was the largest operation under the National Security Law up to then. Those arrested had organized or run in an informal primary in July 2020, meant to help pro-democracy candidates win a majority in the legislature. On February 28, 47 of them were charged with conspiracy to commit subversion. Many were refused bail and spent years in custody before being sentenced.",
+    "detained": "53 arrested; 47 charged",
+    "impact": "Removed most of Hong Kong's opposition from politics; 45 of the 47 were later sentenced to prison and two were acquitted",
     "sources": [
-      "Hong Kong Free Press",
-      "Amnesty International"
+      "Al Jazeera",
+      "Human Rights Watch",
+      "PBS NewsHour",
+      "Global Voices"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2021/01/06/hong-kong-mass-arrests-under-security-law",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2021/01/hong-kong-mass-arrests-of-opposition-figures-a-devastating-blow-to-the-city/"
-    }
+      "Al Jazeera": "https://www.aljazeera.com/news/2021/1/6/dozens-arrested-in-hong-kong-crackdown-on-democracy-politicians",
+      "Human Rights Watch": "https://www.hrw.org/news/2021/03/02/hong-kong-47-charged-under-abusive-security-law",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/45-hong-kong-democracy-activists-get-4-to-10-years-in-prison-under-beijing-imposed-law",
+      "Global Voices": "https://globalvoices.org/2024/11/21/45-hong-kong-pro-democracy-activists-jailed-up-to-10-years-in-landmark-national-security-case/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 24,
@@ -433,17 +494,18 @@
     "title": "Apple Daily Forced to Close",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Hong Kong's largest pro-democracy newspaper publishes final edition after assets frozen.",
-    "details": "After police raids, arrests of executives, and asset freezes under NSL, Apple Daily was forced to close after 26 years. The final print run of 1 million copies sold out within hours.",
-    "impact": "End of independent media in Hong Kong",
+    "description": "Hong Kong's last pro-democracy newspaper publishes its final edition after the government freezes its accounts.",
+    "details": "Police arrested five Apple Daily executives in mid-June 2021 under the National Security Law, then one of its editorial writers. With its accounts frozen, the paper could not pay staff or suppliers. It closed after 26 years with a final print run of about a million copies.",
+    "impact": "Left Hong Kong without a pro-democracy daily newspaper",
     "sources": [
-      "Committee to Protect Journalists",
-      "Reporters Without Borders"
+      "Voice of America",
+      "Global Voices"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2021/06/24/hong-kong-apple-daily-closure-major-blow-press-freedom",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2021/06/hong-kong-apple-daily-editors-charged-with-collusion/"
-    }
+      "Voice of America": "https://www.voanews.com/press-freedom/last-edition-hong-kongs-apple-daily-signs-million-copy-run",
+      "Global Voices": "https://globalvoices.org/2021/06/23/security-police-interventions-force-closure-of-apple-daily-hong-kongs-26-year-old-pro-democracy-news-outlet/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 25,
@@ -451,18 +513,18 @@
     "title": "Xinjiang Police Files Leaked",
     "category": "uyghur",
     "significance": "critical",
-    "description": "Massive leak of internal Xinjiang police files provides unprecedented evidence of detention system.",
-    "details": "The leak included thousands of photos of detainees, internal speeches by officials, and security protocols. It provided irrefutable evidence of the mass detention system and contradicted CCP claims of \"voluntary\" vocational training.",
-    "impact": "Most significant evidence leak, strengthened genocide findings",
+    "description": "A huge leak of internal police files shows the inside of Xinjiang's detention system.",
+    "details": "The files came from the police in two Xinjiang counties, Konasheher and Tekes, and were hacked by an anonymous source. They include mug shots of more than 2,800 detainees, police training material and speeches by officials. In one, then Party secretary Chen Quanguo allegedly ordered guards to shoot to kill anyone trying to escape. They undercut the CCP's claim that the camps were voluntary training centers. China called the reports lies.",
+    "impact": "First photos from inside the camps obtained by news organizations without official permission",
     "sources": [
-      "Xinjiang Police Files",
-      "BBC",
-      "Dr. Adrian Zenz"
+      "International Consortium of Investigative Journalists",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/extra/85qihtvw6e/the-faces-from-chinas-uyghur-detention-camps",
-      "Human Rights Watch": "https://www.hrw.org/news/2022/05/24/china-leaked-data-show-scale-uyghur-detention"
-    }
+      "International Consortium of Investigative Journalists": "https://www.icij.org/investigations/china-cables/xinjiang-police-files-uyghur-mugshots-detention/",
+      "Al Jazeera": "https://www.aljazeera.com/news/2022/5/24/xinjiang-leak-sheds-new-light-on-chinas-uighur-camps"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 26,
@@ -470,20 +532,19 @@
     "title": "White Paper Protests",
     "category": "mainland",
     "significance": "high",
-    "description": "Nationwide protests erupt against Zero-COVID policy, with protesters holding blank white papers.",
-    "details": "Following a deadly fire in Ürümqi where COVID lockdowns allegedly hindered rescue efforts, protests spread to major cities. Protesters held blank papers to symbolize censorship and some called for Xi Jinping's resignation.",
+    "description": "Protests against the zero-COVID policy break out across China, with people holding up blank sheets of paper.",
+    "details": "On November 24 a fire in an apartment building in Ürümqi killed at least 10 people, who were reportedly kept from escaping by COVID barriers. Protests spread to cities including Shanghai, Beijing, Chengdu and Wuhan. The blank paper stood for censorship, and some people chanted \"Down with the Communist Party\".",
     "participants": "Thousands across multiple cities",
-    "impact": "Largest protests since 1989, led to end of Zero-COVID",
+    "impact": "The government dropped most COVID restrictions within days; dozens of protesters were harassed or detained",
     "sources": [
-      "BBC",
-      "New York Times",
-      "Reuters"
+      "Human Rights Watch",
+      "Amnesty International"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/world-asia-china-63780411",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2022/11/china-authorities-must-respect-right-to-protest/",
-      "Human Rights Watch": "https://www.hrw.org/news/2022/12/01/china-protests-spread-against-zero-covid"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2023/01/26/china-free-white-paper-protesters",
+      "Amnesty International": "https://www.amnesty.org/en/latest/campaigns/2023/11/chinas-white-paper-movement-one-year-on-six-protesters-share-their-stories/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 27,
@@ -491,18 +552,19 @@
     "title": "Safeguard Defenders Report on Overseas Police Stations",
     "category": "global",
     "significance": "high",
-    "description": "Follow-up report reveals 102+ CCP overseas police stations operating in 53 countries.",
-    "details": "The 'Patrol and Persuade' investigation, following the initial '110 Overseas' report (September 2022), documented a network of overseas police service stations used for transnational repression, including harassment, intimidation, and coerced returns of Chinese nationals abroad.",
-    "stations": "102+ in 53 countries",
-    "impact": "Multiple countries launched investigations, some stations closed",
+    "description": "A follow-up report brings the number of known Chinese overseas police stations to at least 102, in 53 countries.",
+    "details": "\"Patrol and Persuade\" followed the group's first report, \"110 Overseas\", from September 2022. It was based on statements by Chinese police and official media. It found that some stations had helped press people to return to China, and that some host countries had stayed silent about it.",
+    "stations": "At least 102 in 53 countries",
+    "impact": "More than a dozen countries opened investigations",
     "sources": [
       "Safeguard Defenders",
-      "FBI",
-      "European Parliament"
+      "Organized Crime and Corruption Reporting Project"
     ],
     "source_urls": {
-      "Safeguard Defenders": "https://safeguarddefenders.com/en/publications/patrol-and-persuade"
-    }
+      "Safeguard Defenders": "https://safeguarddefenders.com/en/blog/patrol-and-persuade-follow-110-overseas-investigation",
+      "Organized Crime and Corruption Reporting Project": "https://www.occrp.org/en/daily/17123-report-chinese-service-centers-chase-dissidents-criminals-abroad"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 28,
@@ -511,18 +573,19 @@
     "category": "hongkong",
     "significance": "critical",
     "description": "Hong Kong's Legislative Council unanimously passes the Safeguarding National Security Ordinance (Article 23), 21 years after mass protests shelved the original attempt.",
-    "details": "The bill was fast-tracked through the now-opposition-free legislature in just 11 days, passing unanimously on March 19, 2024 and taking effect March 23. It created new offenses including treason, insurrection, sabotage, sedition, theft of state secrets, espionage, and external interference — many carrying sentences of 10 years to life imprisonment. Unlike the 2003 attempt, there was no meaningful public consultation and no legislative opposition. The law supplements the Beijing-imposed 2020 National Security Law, creating what critics call a comprehensive legal architecture for authoritarian control. The UN, EU, US, UK, and press freedom organizations condemned the legislation.",
-    "impact": "Completed the legal framework for authoritarian control of Hong Kong; fulfilled what 500,000 protesters blocked in 2003",
+    "details": "A legislature with no opposition members passed the bill in 11 days, and it took effect on March 23. It covers treason, insurrection, sabotage, external interference, espionage and theft of state secrets, with life in prison for the most serious. The maximum sentence for sedition rose from two years to seven. Police can hold people for up to 16 days without charge, with a court's approval, and limit their access to lawyers. It adds to the National Security Law Beijing imposed in 2020.",
+    "impact": "Put into law what a march of half a million people had stopped in 2003",
     "sources": [
-      "Hong Kong Free Press",
-      "Amnesty International",
       "Human Rights Watch",
-      "Reuters"
+      "Amnesty International",
+      "Al Jazeera"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-passes-draconian-new-security-law",
-      "Amnesty International": "https://www.amnesty.org/en/latest/news/2024/03/hong-kong-authorities-must-repeal-new-draconian-national-security-law/"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-new-security-law-full-scale-assault-rights",
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2024/03/hong-kong-passing-of-article-23-law-a-devastating-moment-for-human-rights/",
+      "Al Jazeera": "https://www.aljazeera.com/news/2024/3/19/hong-kong-legislature-passes-tough-new-national-security-law"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 29,
@@ -530,18 +593,40 @@
     "title": "Hong Kong 47 Sentenced",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Sentences handed down in largest National Security Law case.",
-    "details": "After the longest NSL trial, sentences ranged from 4 to 10 years. Benny Tai received 10 years, Joshua Wong 4 years 8 months. The case effectively criminalized political participation.",
-    "sentences": "4-10 years for 45 defendants",
-    "impact": "Completed destruction of Hong Kong's opposition",
+    "description": "Forty-five pro-democracy figures are sentenced in the largest National Security Law case so far.",
+    "details": "Sentences ranged from 4 years 2 months to 10 years, and two defendants were acquitted. Legal scholar Benny Tai received 10 years, the longest term, and Joshua Wong 4 years 8 months. They were convicted of conspiracy to commit subversion for organizing or running in an unofficial primary election in 2020. Many had already been in custody for more than three and a half years.",
+    "sentences": "4 years 2 months to 10 years for 45 defendants",
+    "impact": "Imprisoned many of Hong Kong's best-known opposition politicians and activists",
     "sources": [
-      "Hong Kong Free Press",
-      "Amnesty International"
+      "Hong Kong Watch",
+      "PBS NewsHour",
+      "Global Voices"
     ],
     "source_urls": {
-      "BBC": "https://www.bbc.com/news/articles/c5ydw9xk51go",
-      "Human Rights Watch": "https://www.hrw.org/news/2024/11/19/hong-kong-47-sentenced-crushing-blow-human-rights"
-    }
+      "Hong Kong Watch": "https://www.hongkongwatch.org/all-posts/2024/11/19/hong-kong-watch-strongly-condemns-sentencing-of-45-of-the-hong-kong-47-democrats",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/45-hong-kong-democracy-activists-get-4-to-10-years-in-prison-under-beijing-imposed-law",
+      "Global Voices": "https://globalvoices.org/2024/11/21/45-hong-kong-pro-democracy-activists-jailed-up-to-10-years-in-landmark-national-security-case/"
+    },
+    "last_verified": "2026-12-27"
+  },
+  {
+    "id": 39,
+    "date": "2024-12-22",
+    "title": "China Retaliates Against Canadian Human Rights Organizations",
+    "category": "global",
+    "significance": "high",
+    "description": "China sanctions two Canadian groups that campaign for Uyghur and Tibetan rights, and 20 people linked to them.",
+    "details": "The foreign ministry named the Uyghur Rights Advocacy Project and the Canada Tibet Committee. It froze any assets they hold in China, banned dealings with them, and barred the 20 people from China, Hong Kong and Macau. It came less than two weeks after Canada sanctioned eight current and former Chinese officials over abuses in Xinjiang and Tibet and against Falun Gong. Mehmet Tohti, who leads the Uyghur group, called the sanctions \"a badge of honor\".",
+    "impact": "Extended Beijing's sanctions to small human rights groups in Canada and their staff",
+    "sources": [
+      "Radio Free Asia",
+      "South China Morning Post"
+    ],
+    "source_urls": {
+      "Radio Free Asia": "https://www.rfa.org/english/china/2024/12/23/canada-sanction-tibet-uyghur",
+      "South China Morning Post": "https://www.scmp.com/news/china/diplomacy/article/3291896/china-sanctions-canadian-institutes-individuals-over-tibet-xinjiang-rights-row"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 30,
@@ -549,21 +634,21 @@
     "title": "Jimmy Lai Found Guilty",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Jimmy Lai convicted on all charges after landmark 2-year trial.",
-    "details": "The 78-year-old British citizen was found guilty of conspiracy to collude with foreign forces and sedition. The verdict was condemned by the UK, US, EU, G7, and Australia.",
+    "description": "Jimmy Lai is convicted on all three charges after a two-year national security trial.",
+    "details": "Three government-vetted judges, sitting without a jury, found the 78-year-old British citizen guilty of two counts of conspiracy to collude with foreign forces and one of conspiracy to publish seditious material. Lai had pleaded not guilty. The G7 foreign ministers and the EU condemned the prosecution and called for Lai's immediate release.",
     "sentence": "Convicted Dec 15, 2025; sentenced to 20 years on Feb 9, 2026",
-    "impact": "International condemnation, calls for sanctions",
+    "impact": "Condemned by the G7 and the EU",
     "sources": [
+      "Human Rights Watch",
       "CBC News",
-      "CNN",
-      "Reuters",
-      "UK Foreign Office"
+      "G7 foreign ministers (GOV.UK)"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2025/12/15/hong-kong-jimmy-lai-convicted-on-bogus-national-security-charges",
-      "Reuters": "https://www.reuters.com/graphics/HONGKONG-SECURITY/JIMMYLAI/zjpqdaeoxvx/",
-      "CBC News": "https://www.cbc.ca/news/world/jimmy-lai-hong-kong-china-verdict-9.7015714"
-    }
+      "CBC News": "https://www.cbc.ca/news/world/jimmy-lai-hong-kong-china-verdict-9.7015714",
+      "G7 foreign ministers (GOV.UK)": "https://www.gov.uk/government/news/g7-foreign-ministers-statement-on-the-jimmy-lai-verdict-in-hong-kong"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 31,
@@ -571,18 +656,22 @@
     "title": "Hong Kong Alliance Trial Begins — Tiananmen Vigil Leaders Face Subversion Charges",
     "category": "hongkong",
     "significance": "high",
-    "description": "Trial begins for Chow Hang-Tung, Lee Cheuk-yan, and Albert Ho — leaders of the disbanded Hong Kong Alliance — charged with inciting subversion for organizing annual Tiananmen vigils.",
-    "details": "The trial of three leaders of the Hong Kong Alliance in Support of Patriotic Democratic Movements of China began on January 22, 2026, after over four years of pre-trial detention. Chow Hang-Tung and Lee Cheuk-yan pleaded not guilty; Albert Ho pleaded guilty. They face up to 10 years for organizing Hong Kong's annual June 4th candlelight vigil commemorating the 1989 Tiananmen Square massacre. Amnesty International called the trial 'a cynical attempt to erase historical memory.' The prosecution argues that calling for 'ending one-party rule' constitutes subversion under the NSL. Chow was denied the ability to call overseas witnesses, and the UN has deemed her pre-trial detention 'arbitrary.'",
-    "impact": "Criminalizes peaceful commemoration of Tiananmen; threatens historical memory",
+    "description": "Trial begins for Chow Hang-tung, Lee Cheuk-yan and Albert Ho, leaders of the disbanded Hong Kong Alliance, which organized the city's annual Tiananmen vigils.",
+    "details": "They were charged with inciting subversion, which carries up to 10 years in prison. Chow and Lee, who had been detained for more than four years, pleaded not guilty; Ho pleaded guilty. The case centered on the group's call for an end to one-party rule in China. Amnesty International called the trial \"a cynical attempt to erase historical memory\". UN experts had found Chow's detention arbitrary in 2023. All three were convicted and were jailed in September 2026.",
+    "impact": "Treated a call to end one-party rule as a national security crime",
     "sources": [
       "Amnesty International",
       "NCHRD",
-      "Hong Kong Labour Rights Monitor"
+      "Associated Press (Yahoo News)",
+      "RTHK"
     ],
     "source_urls": {
       "Amnesty International": "https://www.amnesty.org/en/latest/news/2026/01/hong-kong-trial-of-tiananmen-activists-a-cynical-attempt-to-erase-historical-memory/",
-      "NCHRD": "https://www.nchrd.org/2026/01/hong-kong-drop-charges-against-tiananmen-vigil-organizers-end-sham-trial/"
-    }
+      "NCHRD": "https://www.nchrd.org/2026/01/hong-kong-drop-charges-against-tiananmen-vigil-organizers-end-sham-trial/",
+      "Associated Press (Yahoo News)": "https://www.yahoo.com/news/articles/national-security-trial-hong-kongs-232129719.html",
+      "RTHK": "https://news.rthk.hk/rthk/en/component/k2/1867970-20260828.htm"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 32,
@@ -590,44 +679,42 @@
     "title": "Jimmy Lai Sentenced to 20 Years",
     "category": "hongkong",
     "significance": "critical",
-    "description": "Jimmy Lai sentenced to 20 years in prison — the harshest sentence yet under Hong Kong's National Security Law.",
-    "details": "The 78-year-old British citizen was sentenced to 20 years for conspiracy to collude with foreign forces and sedition. Not eligible for parole until his late 90s, making it effectively a life sentence. The sentencing drew condemnation from the G7, UK, US, EU, Australia, and press freedom organizations worldwide.",
+    "description": "Jimmy Lai is sentenced to 20 years in prison, the longest sentence yet under Hong Kong's National Security Law.",
+    "details": "Lai, a 78-year-old British citizen, had already been in custody for more than five years. Six former Apple Daily staff and two activists received between 6 years 3 months and 10 years in the same case. The UK foreign secretary said the term was tantamount to a life sentence. The EU called for Lai's immediate release, and the US for humanitarian parole.",
     "sentence": "20 years imprisonment",
-    "impact": "Harshest NSL sentence to date, global calls for release",
+    "impact": "Longest National Security Law sentence to date",
     "sources": [
       "Human Rights Watch",
-      "US State Department",
-      "Committee to Protect Journalists",
-      "Hong Kong Free Press",
-      "CNBC"
+      "EU EEAS",
+      "CBS News"
     ],
     "source_urls": {
       "Human Rights Watch": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years",
       "EU EEAS": "https://www.eeas.europa.eu/eeas/hong-kong-spokesperson-statement-sentencing-jimmy-lai_en",
-      "US State Department": "https://www.state.gov/releases/office-of-the-spokesperson/2026/02/sentencing-in-jimmy-lai-case/",
-      "CBS News": "https://www.cbsnews.com/news/hong-kong-jimmy-lai-sentenced-20-years-prison-family-says-will-die-a-martyr/",
-      "Hong Kong Free Press": "https://hongkongfp.com/2026/01/12/media-tycoon-jimmy-lai-in-advanced-years-with-multiple-health-problems-lawyer-says-in-mitigation/"
-    }
+      "CBS News": "https://www.cbsnews.com/news/hong-kong-jimmy-lai-sentenced-20-years-prison-family-says-will-die-a-martyr/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 33,
-    "date": "2026-02-14",
-    "title": "Joshua Wong HK47 Appeal Dismissed",
+    "date": "2026-02-23",
+    "title": "Hong Kong 47: Court of Appeal Dismisses All 12 Appeals",
     "category": "hongkong",
     "significance": "high",
-    "description": "Hong Kong Court of Appeal upholds Joshua Wong's 4-year 8-month sentence in the HK47 mass subversion case.",
-    "details": "Wong's appeal against his conviction and sentence was dismissed alongside several co-defendants. The court ruled the original sentences were appropriate. Wong still faces a separate foreign collusion charge filed in June 2025 carrying a maximum penalty of life imprisonment, with the next hearing scheduled for March 6, 2026.",
-    "sentence": "4 years 8 months (upheld)",
-    "impact": "Appeals process exhausted for several HK47 defendants",
+    "description": "Hong Kong's Court of Appeal rejects the appeals of all 12 defendants who challenged their convictions or sentences in the Hong Kong 47 case.",
+    "details": "Eleven had challenged their convictions, among them former lawmakers Leung Kwok-hung, Lam Cheuk-ting, Raymond Chan and Helena Wong. The court also dismissed every appeal against sentence, and ruled that the seven-year starting point for prison terms was not \"manifestly excessive\". The judges upheld the acquittal of Lawrence Lau, which the government had challenged.",
+    "impact": "In December 2026 the top court agreed to hear final appeals from 11 defendants",
     "sources": [
-      "Hong Kong Free Press",
-      "Reuters",
-      "Amnesty International",
-      "BBC"
+      "The Independent",
+      "South China Morning Post",
+      "Amnesty International"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2024/11/19/hong-kong-47-sentenced-crushing-blow-human-rights"
-    }
+      "The Independent": "https://www.independent.co.uk/news/hong-kong-beijing-joshua-wong-court-of-appeal-b2925457.html",
+      "South China Morning Post": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3344367/hong-kong-court-dismisses-appeal-12-activists-over-landmark-subversion-case",
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2026/02/hong-kong-rejected-appeals-in-hk-47-case-a-missed-opportunity-to-start-restoring-justice/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 34,
@@ -635,20 +722,19 @@
     "title": "Jimmy Lai Fraud Conviction Overturned",
     "category": "hongkong",
     "significance": "high",
-    "description": "Hong Kong Court of Appeal overturns Jimmy Lai's 2022 fraud conviction — a rare legal victory.",
-    "details": "The appellate court found that prosecutors failed to prove Lai's guilt in the fraud case related to use of office space by a consultancy firm within Apple Daily premises. Judges ruled the trial court's rationale was 'unsupportable.' While this reduces his total prison time slightly, Lai remains imprisoned serving a 20-year NSL sentence. The Hong Kong Department of Justice is reviewing whether to seek a further appeal.",
+    "description": "Hong Kong's Court of Appeal overturns Jimmy Lai's 2022 fraud conviction, a rare legal victory.",
+    "details": "Prosecutors had said that a consultancy firm controlled by Lai used office space Apple Daily rented for publishing and printing. The judges found that Apple Daily's printing company had broken its lease but had no duty to disclose it, and that Lai could not be held criminally liable. Lai stayed in prison: 18 of the 20 years for the national security case were to follow the fraud sentence, so the ruling shortens Lai's total time. The government said it would consider an appeal.",
     "sentence": "Fraud conviction overturned (5yr 9mo vacated)",
-    "impact": "Rare legal win, but 20-year NSL sentence remains",
+    "impact": "Rare legal win, but the 20-year national security sentence remains",
     "sources": [
-      "Al Jazeera",
-      "BBC",
-      "DW News",
       "CBS News",
-      "Reuters"
+      "Al Jazeera"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2026/02/09/hong-kong-publisher-jimmy-lai-sentenced-to-20-years"
-    }
+      "CBS News": "https://www.cbsnews.com/news/jimmy-lai-fraud-conviction-overturned-hong-kong",
+      "Al Jazeera": "https://www.aljazeera.com/news/2026/2/26/hong-kong-appeals-court-overturns-jimmy-lais-fraud-conviction"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 35,
@@ -656,96 +742,60 @@
     "title": "First Family Member Sentenced Under Article 23",
     "category": "hongkong",
     "significance": "high",
-    "description": "Kwok Yin-sang, 69, sentenced to 8 months — the first family member prosecuted for a relative's overseas activism.",
-    "details": "Kwok Yin-sang, father of Washington-based activist Anna Kwok, was convicted of attempting to deal with financial assets (an education insurance policy) deemed as 'supporting an absconder' under Article 23. Anna Kwok is wanted under the NSL for her advocacy abroad. This case sets a dangerous precedent for targeting family members of overseas activists, a tactic previously more common in mainland China's repression of Uyghur and Tibetan dissidents.",
+    "description": "Kwok Yin-sang, 69, is sentenced to 8 months, the first person jailed in Hong Kong over a relative's activism abroad.",
+    "details": "Kwok, the father of US-based activist Anna Kwok, had tried to cash out an insurance policy worth about HK$88,000 (US$11,000) that he bought for his daughter when she was a small child. The court treated this as dealing with the assets of an \"absconder\", a crime under Article 23. Kwok pleaded not guilty. Anna Kwok, who has a HK$1 million bounty on her head, said she never controlled the policy. Rights groups called the case collective punishment.",
     "sentence": "8 months imprisonment",
-    "impact": "Precedent for targeting family members of overseas activists",
+    "impact": "Extends to Hong Kong a tactic Beijing has long used against the families of Uyghur, Tibetan and Chinese activists abroad",
     "sources": [
       "NPR",
-      "US News & World Report",
-      "CIVICUS Monitor",
-      "Hong Kong Free Press"
+      "South China Morning Post",
+      "UCA News"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2024/03/19/hong-kong-passes-draconian-new-security-law"
-    }
+      "NPR": "https://www.npr.org/2026/02/26/nx-s1-5727437/father-activist-sentenced-hong-kong",
+      "South China Morning Post": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3344706/hong-kong-fugitives-father-jailed-trying-cash-out-her-insurance-policy",
+      "UCA News": "https://www.ucanews.com/news/hk-sentences-father-of-wanted-activist-to-8-months-in-jail/112037"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 36,
     "date": "2026-03-02",
-    "title": "UN Joint Statement Condemns Hong Kong Human Rights Crisis",
+    "title": "NGOs at UN Condemn Hong Kong Human Rights Crisis",
     "category": "hongkong",
     "significance": "high",
     "description": "Eight UN-accredited NGOs issue joint statement at UN Human Rights Council demanding international action on Hong Kong.",
-    "details": "At the 55th session of the UN Human Rights Council, eight international human rights organizations issued a joint statement condemning the ongoing human rights crisis in Hong Kong. The statement highlighted the 20-year sentence of Jimmy Lai, the prosecution of activist family members under Article 23, and the prolonged detention of Chow Hang-Tung and Lee Cheuk-Yan for over 50 months without trial. The organizations called on member states to publicly raise Hong Kong at the Council and demand the release of political prisoners.",
+    "details": "At the 61st session of the UN Human Rights Council, eight international human rights organizations, backed by six others, issued a joint statement condemning the ongoing human rights crisis in Hong Kong. The statement highlighted the 20-year sentence of Jimmy Lai and the jailing of Kwok Yin-sang, father of the exiled activist Anna Kwok, under Article 23. The organizations urged states to speak out, work for the release of all human rights defenders in Hong Kong, and act against transnational repression.",
     "impact": "Coordinated international NGO pressure on UN member states to address Hong Kong repression",
     "sources": [
       "Fortify Rights",
-      "International Service for Human Rights",
-      "Hong Kong Centre for Human Rights"
+      "International Service for Human Rights"
     ],
     "source_urls": {
-      "UN News": "https://news.un.org/en/story/2026/03/1160162"
-    }
-  },
-  {
-    "id": 37,
-    "date": "2026-03-06",
-    "title": "Joshua Wong Foreign Collusion Case Transferred to High Court",
-    "category": "hongkong",
-    "significance": "high",
-    "description": "Joshua Wong's foreign collusion hearing held at High Court. Case formally transferred; next hearing September 5, 2026. Wong faces life imprisonment.",
-    "details": "Joshua Wong appeared in Hong Kong's High Court on March 6, 2026 for his foreign collusion charge under the National Security Law. The hearing was procedural — no verdict or plea was entered. The case was formally transferred from West Kowloon Magistrates' Courts to the High Court, indicating the prosecution is seeking a severe sentence. Wong remains in custody and did not apply for bail. The next hearing is scheduled for September 5, 2026. This case is separate from Wong's HK47 subversion conviction (4yr 8mo, appeal dismissed Feb 2026). If convicted, he faces a maximum sentence of life imprisonment.",
-    "impact": "High Court transfer signals severe prosecution; next hearing Sept 5, 2026",
-    "sources": [
-      "VOA Chinese",
-      "Amnesty International",
-      "Hong Kong Free Press"
-    ],
-    "source_urls": [
-      "https://www.voachinese.com/a/hong-kong-pro-democracy-activist-joshua-wong-accused-of-collusion-with-foreign-forces-appeared-in-court-again-20250808/8054907.html",
-      "https://www.amnesty.org/en/latest/news/2025/06/hong-kong-new-charges-against-joshua-wong-designed-to-prolong-his-stay-behind-bars/"
-    ]
+      "Fortify Rights": "https://www.fortifyrights.org/eas-inv-stm-2026-03-02/",
+      "International Service for Human Rights": "https://ishr.ch/latest-updates/hrc61-ngos-denounce-escalating-repression-in-hong-kong/"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 38,
-    "date": "2026-03-07",
+    "date": "2026-03-06",
     "title": "Jimmy Lai Confirms He Will Not Appeal NSL Sentence",
     "category": "hongkong",
     "significance": "high",
-    "description": "Jimmy Lai, 78, has confirmed he will not appeal his 20-year National Security Law sentence, ending his legal options.",
-    "details": "Hong Kong media mogul Jimmy Lai has confirmed through his legal team that he will not appeal his conviction and 20-year sentence for conspiracy to collude with foreign forces under the National Security Law. The decision means Lai, age 78, effectively faces spending the rest of his life in prison. The United Nations has called for his immediate release, with the UN Human Rights Office condemning the sentence as a violation of international legal standards and press freedom protections. Amnesty International called the sentence 'a devastating blow to press freedom in Hong Kong.'",
+    "description": "Jimmy Lai, 78, will not appeal the 20-year National Security Law sentence, Lai's legal team confirms.",
+    "details": "The lawyers told reporters they had \"clear and definitive instructions not to lodge an appeal against conviction or sentence\", and would not say why. The decision ended a legal battle that had lasted years. Rights groups have called the sentence effectively a death sentence.",
     "sentence": "20 years (no appeal)",
-    "impact": "Lai effectively faces life imprisonment; UN intensifies calls for release",
+    "impact": "Leaves the 20-year sentence in place",
     "sources": [
-      "NBC News",
-      "UN News",
-      "Amnesty International",
-      "BBC"
+      "KSAT (Associated Press)",
+      "The Korea Times (AFP)"
     ],
     "source_urls": {
-      "NBC News": "https://www.nbcnews.com/world/asia/hong-kong-jimmy-lai-will-not-appeal-national-security-conviction-rcna262058",
-      "UN News": "https://news.un.org/en/story/2026/02/1159387"
-    }
-  },
-  {
-    "id": 39,
-    "date": "2026-03-08",
-    "title": "China Retaliates Against Canadian Human Rights Organizations",
-    "category": "international",
-    "significance": "high",
-    "description": "China sanctions Canadian organizations and individuals working on Uyghur and Tibet issues, marking escalation of transnational repression.",
-    "details": "The Chinese government announced punitive measures against Canadian organizations and individuals for their work documenting human rights abuses against Uyghurs and Tibetans. This includes asset freezes, entry bans, and restrictions on business activities. The move represents a significant escalation of China's efforts to silence international critics and is widely seen as retaliation for Canadian advocacy on Uyghur forced labor and Tibetan cultural rights.",
-    "impact": "Escalation of CCP transnational repression targeting human rights defenders",
-    "sources": [
-      "ICIJ",
-      "Human Rights Watch",
-      "Amnesty International"
-    ],
-    "source_urls": {
-      "ICIJ": "https://www.icij.org/investigations/china-targets/",
-      "Human Rights Watch": "https://www.hrw.org/news/2026/01/09/canada-confront-chinas-heightened-repression"
-    }
+      "KSAT (Associated Press)": "https://www.ksat.com/news/world/2026/03/06/hong-kong-ex-media-mogul-jimmy-lai-will-not-appeal-national-security-conviction-legal-team-says/",
+      "The Korea Times (AFP)": "https://www.koreatimes.co.kr/world/20260306/hong-kong-mogul-jimmy-lai-will-not-appeal-national-security"
+    },
+    "last_verified": "2026-12-27"
   },
   {
     "id": 40,
@@ -753,16 +803,100 @@
     "title": "67th Anniversary of Tibetan National Uprising Day",
     "category": "tibet",
     "significance": "high",
-    "description": "Worldwide protests mark 67 years since the 1959 Tibetan National Uprising against Chinese occupation. Over 400 German municipalities raise the Tibetan flag.",
-    "details": "March 10 marks the anniversary of the 1959 Tibetan uprising against Chinese rule in Lhasa, which led to the Dalai Lama's exile. In 2026, the day saw global solidarity protests, with Tibetans and supporters in dozens of countries demanding an end to China's occupation of Tibet. In Germany alone, over 400 municipalities raised the Tibetan Snow Lion flag in solidarity. Meanwhile, China has intensified 'sinicization' campaigns targeting Tibetan language, culture, schools, and religion, with over a million Tibetan children reportedly separated from parents in colonial-style boarding schools.",
-    "impact": "Global solidarity demonstrations; renewed international focus on Tibet's cultural erasure",
+    "description": "Tibetans and supporters around the world mark 67 years since the 1959 uprising in Lhasa against Chinese rule.",
+    "details": "The uprising was crushed and the Dalai Lama fled into exile. In 2026 thousands joined rallies in cities including Washington, Brussels, Amsterdam, New Delhi and Taipei, and in Dharamsala, seat of the Tibetan government-in-exile. Inside Tibet, Human Rights Watch says, few now dare to mark the day in public. It counted 45 politically motivated detentions reported in 2024-25, mostly over what people did on their phones.",
+    "impact": "Kept attention on Tibet, where almost no independent news gets out",
     "sources": [
-      "Tibet Post International",
-      "Committee for a Free Hong Kong Foundation",
-      "Human Rights Watch"
+      "Human Rights Watch",
+      "International Campaign for Tibet"
     ],
     "source_urls": {
-      "Human Rights Watch": "https://www.hrw.org/news/2026/03/09/dont-forget-tibet-on-anniversary-of-1959-lhasa-uprising"
-    }
+      "Human Rights Watch": "https://www.hrw.org/news/2026/03/09/dont-forget-tibet-on-anniversary-of-1959-lhasa-uprising",
+      "International Campaign for Tibet": "https://savetibet.org/thousands-rally-around-the-globe-to-commemorate-tibets-march-10-uprising-day/"
+    },
+    "last_verified": "2026-12-27"
+  },
+  {
+    "id": 42,
+    "date": "2026-09-02",
+    "title": "Joshua Wong Pleads Guilty to Foreign Collusion",
+    "category": "hongkong",
+    "significance": "high",
+    "description": "Joshua Wong pleads guilty at Hong Kong's High Court to conspiracy to collude with foreign forces, his second National Security Law conviction.",
+    "details": "Wong was charged in June 2025, while serving 4 years and 8 months in the Hong Kong 47 case, with conspiring with exiled activist Nathan Law and others to ask foreign countries to impose sanctions. The case moved from the magistrates' court to the High Court in May 2026, under reporting restrictions. Wong had been due for release in January 2027.",
+    "impact": "Exposed Wong to a sentence of up to life imprisonment, months before the expected release date",
+    "sources": [
+      "Hong Kong Watch",
+      "Euronews"
+    ],
+    "source_urls": {
+      "Hong Kong Watch": "https://www.hongkongwatch.org/all-posts/2026/9/2/joshua-wong-joshua-wong-pleads-guilty-in-second-hong-kong-national-security-law-trial",
+      "Euronews": "https://euronews.com/2026/09/02/prominent-pro-democracy-hong-kong-activist-joshua-wong-pleads-guilty-in-second-national-se"
+    },
+    "last_verified": "2026-12-27"
+  },
+  {
+    "id": 41,
+    "date": "2026-09-11",
+    "title": "Tiananmen Vigil Organisers Jailed for Subversion",
+    "category": "hongkong",
+    "significance": "critical",
+    "description": "Hong Kong's High Court jails three former Hong Kong Alliance leaders for inciting subversion. Chow Hang-tung receives 7 years 3 months, Lee Cheuk-yan 7 years, Albert Ho 5 years 2 months.",
+    "details": "The Hong Kong Alliance organized the city's annual candlelight vigil for the victims of the 1989 Tiananmen crackdown for 30 years, until it was banned in 2020. The court found that the group and its leaders broke the National Security Law by repeatedly calling for an end to \"one-party dictatorship\" between July 2020 and September 2021. Judges accepted that the case involved no violence. Chow, a lawyer who represented herself, and Lee, a veteran trade unionist, pleaded not guilty and had been in custody since September 2021. Ho pleaded guilty. The Alliance itself was fined HK$1.5 million.\n\nAmnesty International, which considers Chow and Lee prisoners of conscience, called the sentencing \"a triple tragedy: for the activists being unjustly punished; the survivors and victims of the Tiananmen crackdown itself; and the generations of Hongkongers denied the space to discuss one of the most consequential events in modern Chinese history.\"",
+    "impact": "Made a peaceful call to end one-party rule punishable by years in prison, and jailed the organizers of what was the only large public commemoration of the crackdown in China",
+    "sources": [
+      "Amnesty International",
+      "PBS NewsHour",
+      "Al Jazeera",
+      "RTHK"
+    ],
+    "source_urls": {
+      "Amnesty International": "https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/",
+      "PBS NewsHour": "https://www.pbs.org/newshour/world/hong-kong-court-sentences-3-tiananmen-vigil-organizers-to-prison-in-national-security-case",
+      "Al Jazeera": "https://www.aljazeera.com/news/2026/9/11/hong-kong-court-hands-stiff-jail-sentences-to-tiananmen-vigil-activists",
+      "RTHK": "https://news.rthk.hk/rthk/en/component/k2/1867970-20260828.htm"
+    },
+    "last_verified": "2026-12-27"
+  },
+  {
+    "id": 43,
+    "date": "2026-11-05",
+    "title": "Joshua Wong Sentenced to 10 More Years",
+    "category": "hongkong",
+    "significance": "critical",
+    "description": "Hong Kong's High Court sentences Joshua Wong to 10 years for conspiracy to collude with foreign forces, two months before Wong was due for release.",
+    "details": "Judge William Tam found the offence to be of a \"grave nature\", which carries a minimum of 10 years under the National Security Law. The judge started from 13 years and reduced it for the guilty plea and mitigation. About two months run concurrently with Wong's Hong Kong 47 sentence. Human Rights Watch says Wong, in custody since the age of 24, faces imprisonment until late 2036, at 40. Wong filed an appeal on December 3, 2026.",
+    "sentence": "10 years",
+    "impact": "Human Rights Watch describes a tactic of stacking charges against influential pro-democracy leaders to prolong their detention",
+    "sources": [
+      "Human Rights Watch",
+      "Al Jazeera",
+      "South China Morning Post"
+    ],
+    "source_urls": {
+      "Human Rights Watch": "https://www.hrw.org/news/2026/11/05/hong-kong-joshua-wong-gets-nearly-10-more-years-in-prison",
+      "Al Jazeera": "https://www.aljazeera.com/news/2026/11/5/hong-kong-democracy-activist-joshua-wong-sentenced-to-10-years-in-jail",
+      "South China Morning Post": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence"
+    },
+    "last_verified": "2026-12-27"
+  },
+  {
+    "id": 44,
+    "date": "2026-12-24",
+    "title": "Hong Kong 47: Top Court Agrees to Hear Final Appeal",
+    "category": "hongkong",
+    "significance": "high",
+    "description": "The Court of Final Appeal gives 11 jailed democrats permission to appeal against their subversion convictions. The hearing is set for April 7, 2027.",
+    "details": "The court's Appeal Committee allowed four of the five legal questions raised, including what \"unlawful means\" covers under the National Security Law. It refused the question on non-intervention in the legislature, rejected claims of \"substantial and grave injustice\", and refused Owen Chow and Raymond Chan permission to appeal against their sentences. The 11 are Clarisse Yeung, Helena Wong, Owen Chow, Winnie Yu, Gwyneth Ho, Lam Cheuk-ting, Gordon Ng, Cheng Tat-hung, Kalvin Ho, Raymond Chan and Leung Kwok-hung. They remain in prison.",
+    "impact": "Hong Kong's top court will rule on what counts as subversion in the case that jailed much of the city's democratic opposition",
+    "sources": [
+      "AFP",
+      "The Standard"
+    ],
+    "source_urls": {
+      "AFP": "https://www.yahoo.com/news/world/articles/11-hong-kong-democracy-activists-025424982.html",
+      "The Standard": "https://www.thestandard.com.hk/news/article/352240/Hong-Kong-top-court-grants-11-jailed-activists-leave-to-appeal-on-four-points-of-law"
+    },
+    "last_verified": "2026-12-27"
   }
 ]

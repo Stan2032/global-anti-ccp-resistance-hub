@@ -46,6 +46,8 @@ describe('Human rights organizations data integrity', () => {
     for (const result of data.results) {
       expect(typeof result.output.website).toBe('string');
       expect(typeof result.output.donation_url).toBe('string');
+      // One address, or N/A: two in one field make a dead link
+      expect(result.output.donation_url).toMatch(/^(https:\/\/[^\s,]+|N\/A|)$/);
     }
   });
 

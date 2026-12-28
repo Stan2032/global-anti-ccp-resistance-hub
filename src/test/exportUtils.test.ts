@@ -160,7 +160,7 @@ describe('exportUtils', () => {
 
   describe('real data extraction', () => {
     it('extracts prisoners from political_prisoners_research.json', async () => {
-      const data = await import('../data/political_prisoners_research.json');
+      const data = await import('../data/politicalPrisonersResearch');
       const records = extractRecords(data.default || data);
       expect(records.length).toBeGreaterThanOrEqual(60);
       expect(records[0]).toHaveProperty('prisoner_name');
@@ -181,7 +181,7 @@ describe('exportUtils', () => {
     });
 
     it('can convert prisoners to CSV', async () => {
-      const data = await import('../data/political_prisoners_research.json');
+      const data = await import('../data/politicalPrisonersResearch');
       const records = extractRecords(data.default || data);
       const csv = recordsToCsv(records, ['prisoner_name', 'status', 'location']);
       const lines = csv.split('\n');
@@ -197,5 +197,11 @@ describe('exportUtils', () => {
       expect(md).toContain('| --- | --- | --- |');
       expect(md.split('\n').length).toBeGreaterThan(30);
     });
+  });
+
+  it('writes a list of links as its URLs', () => {
+    const records = [{ name: 'A', source_links: [{ name: 'X', url: 'https://x.test/' }, { name: 'Y', url: 'https://y.test/' }] }];
+    expect(recordsToCsv(records, ['name', 'source_links'])).toContain('A,https://x.test/; https://y.test/');
+    expect(recordsToMarkdown(records, ['name', 'source_links'])).toContain('| A | https://x.test/; https://y.test/ |');
   });
 });

@@ -124,6 +124,8 @@ export interface InternationalResponse {
   pending_proposals?: string;
   overall_stance?: string;
   source_url: string;
+  /** Pages that support the entries on laws and proposed laws */
+  law_sources?: string[];
   [key: string]: unknown;
 }
 
@@ -142,6 +144,19 @@ export interface HumanRightsOrg {
   source_url: string;
   [key: string]: unknown;
 }
+
+/**
+ * The statuses police_stations_research.json uses, and the only ones:
+ * police-stations-data.test.ts fails on any other. Compare against these,
+ * not a string typed from memory. Two components once checked for
+ * 'ACTIVE', which the data never uses, so no operating station counted.
+ */
+export const STATION_STATUS = {
+  OPERATING: 'OPERATING',
+  UNDER_INVESTIGATION: 'UNDER INVESTIGATION',
+  CLOSED: 'CLOSED',
+  UNKNOWN: 'UNKNOWN',
+} as const;
 
 export interface PoliceStation {
   id: string;
@@ -252,7 +267,7 @@ interface DetentionJsonWrapper {
 }
 
 // ── Data imports ────────────────────────────────────────
-import politicalPrisonersData from '../data/political_prisoners_research.json';
+import politicalPrisonersData from '../data/politicalPrisonersResearch';
 import sanctionsData from '../data/sanctions_tracker.json';
 import officialsData from '../data/sanctioned_officials_research.json';
 import timelineData from '../data/timeline_events.json';
@@ -303,7 +318,8 @@ function matchesSearch(obj: Record<string, unknown>, query: string): boolean {
  */
 export const dataApi = {
   // ── Metadata ────────────────────────────────────────
-  getDatasetSummary(): DatasetSummary {
+  /** Counts as of `now`: alerts that have expired are not counted. */
+  getDatasetSummary(now: Date = new Date()): DatasetSummary {
     return {
       datasets: {
         political_prisoners: {
@@ -334,10 +350,10 @@ export const dataApi = {
         detention_facilities: {
           count: this.getDetentionFacilities().length,
           description: 'Documented detention and re-education facilities',
-          fields: ['name', 'type', 'region', 'city', 'coordinates', 'estimated_capacity', 'status', 'sources'],
+          fields: ['name', 'type', 'region', 'city', 'estimated_capacity', 'status', 'source_links', 'last_verified'],
         },
         emergency_alerts: {
-          count: this.getActiveAlerts().length,
+          count: this.getActiveAlerts(now).length,
           description: 'Active emergency alerts and urgent cases',
           fields: ['type', 'title', 'summary', 'date', 'eventDate', 'expires', 'active'],
         },
@@ -349,7 +365,7 @@ export const dataApi = {
         international_responses: {
           count: this.getInternationalResponses().length,
           description: 'Country-level responses to CCP human rights violations',
-          fields: ['country', 'genocide_recognition', 'sanctions_imposed', 'legislative_actions', 'diplomatic_actions', 'pending_proposals', 'overall_stance', 'source_url'],
+          fields: ['country', 'genocide_recognition', 'sanctions_imposed', 'legislative_actions', 'diplomatic_actions', 'pending_proposals', 'overall_stance', 'source_url', 'law_sources'],
         },
         human_rights_orgs: {
           count: this.getHumanRightsOrgs().length,
@@ -498,9 +514,9 @@ export const dataApi = {
     return (emergencyAlertsData || []) as unknown as EmergencyAlert[];
   },
 
-  /** Currently active, non-expired alerts. */
-  getActiveAlerts(): EmergencyAlert[] {
-    const today = new Date().toISOString().split('T')[0];
+  /** Alerts active and not expired as of `now` (by default, this moment). */
+  getActiveAlerts(now: Date = new Date()): EmergencyAlert[] {
+    const today = now.toISOString().slice(0, 10);
     return this.getAlerts().filter(
       (a) => a.active && (!a.expires || a.expires >= today)
     );

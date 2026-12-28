@@ -77,6 +77,7 @@ describe('URL health across all data files', () => {
     const keyFiles = [
       'sanctions_tracker.json',
       'political_prisoners_research.json',
+      'political_prisoners_2_research.json',
       'timeline_events.json',
     ];
 

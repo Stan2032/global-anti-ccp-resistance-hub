@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync } from 'fs';
 import { resolve } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 const DATA_DIR = resolve(__dirname, '../data');
 
@@ -77,11 +78,21 @@ describe('Research data integrity', () => {
 });
 
 describe('political_prisoners_research.json specifics', () => {
-  const filePath = resolve(DATA_DIR, 'political_prisoners_research.json');
-  const data = JSON.parse(readFileSync(filePath, 'utf-8'));
+  const data = allPrisoners;
 
   it('contains at least 50 prisoner records', () => {
     expect(data.results.length).toBeGreaterThanOrEqual(50);
+  });
+
+  it('is read through politicalPrisonersResearch, never one half on its own', () => {
+    const src = resolve(__dirname, '..');
+    const files = (readdirSync(src, { recursive: true }) as string[])
+      .filter(f => /\.tsx?$/.test(f) && !f.endsWith('politicalPrisonersResearch.ts'))
+      .map(f => resolve(src, f));
+    files.push(resolve(src, '../api/worker.js'));
+    expect(files.length).toBeGreaterThan(200);
+    const half = /(?:from |import\()['"][^'"]*political_prisoners_(?:2_)?research\.json/;
+    expect(files.filter(f => half.test(readFileSync(f, 'utf-8')))).toEqual([]);
   });
 
   it('each prisoner has a name and status', () => {

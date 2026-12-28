@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
+import allPrisoners from '../data/politicalPrisonersResearch';
 
 /**
  * Source URL Quality & Specificity Tests
@@ -50,7 +51,7 @@ const TRUSTED_HR_DOMAINS = [
   'ohchr.org', 'house.gov', 'duihua.org', 'pillarcatholic.com',
   'savetibet.org', 'thestandard.com.hk', 'chinaaid.org',
   'article19.org', 'hongkongwatch.org', 'southmongolia.org',
-  'rsf.org', 'nchrd.org', 'cecc.gov',
+  'rsf.org', 'nchrd.org', 'cecc.gov', 'cpj.org',
   // Legal and professional organizations
   'ibanet.org',
   // Regional news and research
@@ -75,7 +76,7 @@ describe('Political Prisoners source URL quality', () => {
   let data: PrisonersData;
 
   it('loads political prisoners data', () => {
-    data = JSON.parse(readFileSync(resolve(DATA_DIR, 'political_prisoners_research.json'), 'utf-8'));
+    data = allPrisoners;
     expect(data.results.length).toBeGreaterThanOrEqual(50);
   });
 
@@ -115,8 +116,23 @@ describe('Political Prisoners source URL quality', () => {
   it('no two prisoners share the exact same source URL (unless co-defendants)', () => {
     // Co-defendants in the same trial may legitimately share a source URL
     const KNOWN_CO_DEFENDANT_URLS = new Set([
-      // HK Alliance subversion trial: Chow Hang-tung, Albert Ho
+      // Dui Hua's update #9 reports Chen Yunfei and Wu Huaiyun in separate
+      // sections. It is the one trusted source for both 2026 cases.
+      'https://duihua.org/prisoner-updates-9/',
+      // HK Alliance subversion trial: Chow Hang-tung, Lee Cheuk-yan, Albert Ho.
+      // All three were convicted 2026-08-21 and sentenced 2026-09-11 in the
+      // same case, so they legitimately cite the same Amnesty report.
+      'https://www.amnesty.org/en/latest/news/2026/09/hong-kong-sentencing-of-tiananmen-activists-a-triple-tragedy-and-affront-to-history/',
+      // Superseded, kept in case an entry still references the trial-opening report.
       'https://www.amnesty.org/en/latest/news/2026/01/hong-kong-trial-of-tiananmen-activists-a-cynical-attempt-to-erase-historical-memory/',
+      // Hong Kong 47 appeal: Gwyneth Ho and Leung Kwok-hung were among the 12
+      // whose appeals the Court of Appeal dismissed in one judgment on
+      // 2026-02-23, and this report gives each one's appeal (conviction only,
+      // or conviction and sentence).
+      'https://hongkongfp.com/2026/02/23/breaking-court-rejects-appeals-of-all-12-activists-in-landmark-hong-kong-47-national-security-case/',
+      // Those two and Owen Chow are among the 11 given leave on 2026-12-24 to
+      // take their convictions to the Court of Final Appeal.
+      'https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/',
     ]);
     const urlMap = new Map<string, string[]>();
     for (const entry of data.results) {

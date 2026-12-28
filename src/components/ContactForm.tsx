@@ -69,9 +69,8 @@ const ContactForm = () => {
             <h3 className="font-medium text-white mb-2">Reach Out Directly:</h3>
             <ul className="text-sm text-slate-400 space-y-1">
               <li>→ <a href="https://www.hrw.org/contact-us" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Human Rights Watch</a></li>
-              <li>→ <a href="https://www.amnesty.org/en/contact-us/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Amnesty International</a></li>
+              <li>→ <a href="https://www.amnesty.org/en/about-us/contact/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Amnesty International</a></li>
               <li>→ <a href="https://safeguarddefenders.com/en/contact" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Safeguard Defenders</a></li>
-              <li>→ <a href="https://freedomhouse.org/contact-us" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Freedom House</a></li>
             </ul>
           </div>
           <button
