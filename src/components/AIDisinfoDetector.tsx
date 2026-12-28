@@ -398,13 +398,13 @@ const AIDisinfoDetector = () => {
             Freedom House - Beijing's Global Megaphone
           </a>
           <a
-            href="https://www.aspi.org.au/report/party-speak"
+            href="https://www.aspi.org.au/report/party-speaks-you/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 p-3 bg-[#111820]/50 hover:bg-[#111820] transition-colors text-sm text-slate-300"
           >
             <ExternalLink className="w-4 h-4" />
-            ASPI - Party Speak: CCP Propaganda Language
+            ASPI - The Party Speaks for You: Foreign Interference and the United Front
           </a>
           <a
             href="https://www.ned.org/sharp-power-rising-authoritarian-influence-forum/"

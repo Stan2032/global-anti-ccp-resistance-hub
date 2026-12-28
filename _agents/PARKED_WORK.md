@@ -406,7 +406,11 @@ All replaced or removed. The checker now reports parked domains as broken and li
 **Legal help contacts (2026-12-28):** the legal resources list named several office lines as emergency or legal hotlines, had wrong
 numbers for Hong Kong Watch and Human Rights First, and offered a commercial firm as free UK advice. All checked against official pages
 except `help.unhcr.org` and INTERPOL's request page, which refuse bots and were confirmed by search. ASIO links now go to the National
-Security Hotline page. **Next:** the other 403 links on sites that refuse bots, by searching for each page's title.
+Security Hotline page.
+
+**Donation links and documents page (2026-12-28):** wrong or closed donation pages replaced, and "N/A" no longer shows as a Donate link.
+On the documents page the Karakax List pointed to a China Cables file, the China Cables carried the Xinjiang Papers' page count, and
+page counts that could not be confirmed are gone. **Next:** the other 403 links (OHCHR, FBI testimony, CSIS, parliament and news pages).
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.

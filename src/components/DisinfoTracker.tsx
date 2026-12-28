@@ -283,8 +283,8 @@ const DisinfoTracker = () => {
       <div className="bg-[#111820]/50 border border-[#1c2a35] p-4">
         <h3 className="font-medium text-white mb-2 flex items-center gap-2"><BookOpen className="w-5 h-5" /> Fact-Checking Resources</h3>
         <div className="grid md:grid-cols-2 gap-2 text-sm">
-          <a href="https://www.aspi.org.au/program/international-cyber-policy-centre" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
-            ASPI - CCP Influence Tracking
+          <a href="https://www.aspi.org.au/programs/cyber-technology-and-security/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+            ASPI - Cyber, Technology and Security Program
           </a>
           <a href="https://chinadigitaltimes.net/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             China Digital Times

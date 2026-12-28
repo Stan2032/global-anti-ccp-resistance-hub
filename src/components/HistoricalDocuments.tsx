@@ -18,10 +18,9 @@ const HistoricalDocuments = () => {
       title: 'Xinjiang Police Files',
       category: 'Leaked Documents',
       date: 'May 2022',
-      source: 'Dr. Adrian Zenz',
-      description: 'Massive leak of internal Chinese police files showing detention camp operations, including photos of detainees and shoot-to-kill orders.',
+      source: 'Obtained by Adrian Zenz, shared with 14 news organizations',
+      description: 'Leaked files from two county police bureaus in Xinjiang. They include more than 2,800 photos of detainees, internal speeches, and orders to shoot people who try to escape.',
       significance: 'Critical',
-      pages: '5,000+',
       language: 'Chinese (with English translations)',
       url: 'https://www.xinjiangpolicefiles.org',
       downloadable: true,
@@ -33,9 +32,8 @@ const HistoricalDocuments = () => {
       category: 'Leaked Documents',
       date: 'November 2019',
       source: 'ICIJ',
-      description: 'Leaked Chinese government documents detailing the operation of detention camps in Xinjiang, including classification systems and control mechanisms.',
+      description: 'Leaked Chinese government documents: a 9-page manual for running the camps, four intelligence bulletins (11 pages) on the police data system used to pick people for detention, and one court document.',
       significance: 'Critical',
-      pages: '403',
       language: 'Chinese (with English translations)',
       url: 'https://www.icij.org/investigations/china-cables/',
       downloadable: true,
@@ -46,12 +44,12 @@ const HistoricalDocuments = () => {
       title: 'Karakax List',
       category: 'Leaked Documents',
       date: 'February 2020',
-      source: 'Intercepted',
-      description: 'Leaked list of 311 detainees from Karakax County showing arbitrary reasons for detention (e.g., "wore a veil", "too many children").',
+      source: 'Leaked to Uyghurs abroad; analyzed by Adrian Zenz',
+      description: 'Leaked list giving the reasons 311 people from Karakax County were interned, such as religious practice, having too many children, or applying for a passport. The link goes to a detailed analysis of the list.',
       significance: 'High',
       pages: '137',
-      language: 'Chinese (with English translations)',
-      url: 'https://www.documentcloud.org/documents/6558510-China-Cables-Telegram-English.html',
+      language: 'Chinese (analysis in English)',
+      url: 'https://www.jpolrisk.com/karakax/',
       downloadable: true,
       verified: true,
       tags: ['Xinjiang', 'Detention List', 'Leaked']
@@ -63,9 +61,8 @@ const HistoricalDocuments = () => {
       category: 'Official Documents',
       date: 'June 30, 2020',
       source: 'Hong Kong Government',
-      description: 'Complete text of the NSL that criminalized dissent in Hong Kong. Used to prosecute thousands of activists.',
+      description: 'The law Beijing imposed on Hong Kong in 2020. It has been used to jail opposition politicians, activists and journalists.',
       significance: 'Critical',
-      pages: '66',
       language: 'Chinese and English',
       url: 'https://www.elegislation.gov.hk/hk/A406',
       downloadable: true,
@@ -79,7 +76,6 @@ const HistoricalDocuments = () => {
       source: 'CCP Central Committee',
       description: 'Internal CCP document warning against "Western values" like democracy, human rights, and press freedom.',
       significance: 'High',
-      pages: '12',
       language: 'Chinese (with English translations)',
       url: 'https://www.chinafile.com/document-9-chinafile-translation',
       downloadable: true,
@@ -89,13 +85,13 @@ const HistoricalDocuments = () => {
 
     // Speeches & Statements
     {
-      title: 'Xi Jinping\'s 2014 Xinjiang Speech',
+      title: 'Xinjiang Papers, Including Xi Jinping\'s 2014 Speeches',
       category: 'Speeches',
-      date: 'April-May 2014',
-      source: 'Xi Jinping (leaked)',
-      description: 'Leaked speeches where Xi called for "absolutely no mercy" in Xinjiang and ordered the crackdown that led to mass detention.',
+      date: 'November 2019 (speeches from April-May 2014)',
+      source: 'The New York Times',
+      description: 'Leaked files, including internal speeches where Xi called for "absolutely no mercy" in the crackdown that led to mass detention.',
       significance: 'Critical',
-      pages: '32',
+      pages: '403',
       language: 'Chinese (with English translations)',
       url: 'https://www.nytimes.com/interactive/2019/11/16/world/asia/china-xinjiang-documents.html',
       downloadable: false,
@@ -109,7 +105,6 @@ const HistoricalDocuments = () => {
       source: 'Liu Xiaobo',
       description: 'Nobel Peace Prize winner Liu Xiaobo\'s final statement before his 11-year prison sentence. He died in custody in 2017.',
       significance: 'High',
-      pages: '5',
       language: 'Chinese and English',
       url: 'https://www.nobelprize.org/prizes/peace/2010/xiaobo/lecture/',
       downloadable: true,
@@ -139,7 +134,6 @@ const HistoricalDocuments = () => {
       source: 'Uyghur Tribunal',
       description: 'Independent tribunal\'s judgment that China committed genocide and crimes against humanity in Xinjiang.',
       significance: 'Critical',
-      pages: '250',
       language: 'English',
       url: 'https://uyghurtribunal.com/wp-content/uploads/2022/01/Uyghur-Tribunal-Summary-Judgment-9th-Dec-21.pdf',
       downloadable: true,
@@ -153,7 +147,6 @@ const HistoricalDocuments = () => {
       source: 'UN High Commissioner for Human Rights',
       description: 'UN report concluding China may have committed crimes against humanity in Xinjiang. Released on Michelle Bachelet\'s last day.',
       significance: 'Critical',
-      pages: '48',
       language: 'English',
       url: 'https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region',
       downloadable: true,
@@ -169,7 +162,6 @@ const HistoricalDocuments = () => {
       source: 'Compiled by Zhang Liang (pseudonym)',
       description: 'Leaked internal CCP documents about the decision-making process leading to the Tiananmen Square massacre.',
       significance: 'Critical',
-      pages: '500+',
       language: 'Chinese and English',
       url: 'https://www.foreignaffairs.com/articles/asia/2001-01-01/tiananmen-papers',
       downloadable: true,
@@ -183,9 +175,8 @@ const HistoricalDocuments = () => {
       source: 'Liu Xiaobo and 303 signatories',
       description: 'Manifesto calling for political reform, human rights, and democracy in China. Liu Xiaobo was imprisoned for this.',
       significance: 'High',
-      pages: '8',
       language: 'Chinese and English',
-      url: 'https://www.hrichina.org/en/content/3848',
+      url: 'https://www.cecc.gov/resources/legal-provisions/charter-08-chinese-and-english-text',
       downloadable: true,
       verified: true,
       tags: ['Charter 08', 'Democracy', 'Liu Xiaobo']
@@ -199,7 +190,6 @@ const HistoricalDocuments = () => {
       source: 'Australian Strategic Policy Institute',
       description: 'Groundbreaking report exposing forced labor transfer of Uyghurs to factories across China, implicating 83 global brands.',
       significance: 'Critical',
-      pages: '96',
       language: 'English',
       url: 'https://www.aspi.org.au/report/uyghurs-sale',
       downloadable: true,
@@ -353,10 +343,12 @@ const HistoricalDocuments = () => {
                 <div className="text-slate-400 mb-1">Source</div>
                 <div className="text-slate-300">{doc.source}</div>
               </div>
-              <div>
-                <div className="text-slate-400 mb-1">Pages</div>
-                <div className="text-slate-300">{doc.pages}</div>
-              </div>
+              {doc.pages && (
+                <div>
+                  <div className="text-slate-400 mb-1">Pages</div>
+                  <div className="text-slate-300">{doc.pages}</div>
+                </div>
+              )}
               <div>
                 <div className="text-slate-400 mb-1">Language</div>
                 <div className="text-slate-300">{doc.language}</div>

@@ -95,7 +95,7 @@ function buildClipboardText(orgs: HumanRightsOrg[], focusFilter: string, typeFil
     lines.push(`  Focus: ${o.focus_area || 'General'} | Type: ${o.org_type || 'N/A'}`);
     if (o.headquarters) lines.push(`  HQ: ${o.headquarters}`);
     if (o.website) lines.push(`  Web: ${o.website}`);
-    if (o.donation_url) lines.push(`  Donate: ${o.donation_url}`);
+    if (o.donation_url?.startsWith('https://')) lines.push(`  Donate: ${o.donation_url}`);
     lines.push('');
   });
   lines.push('Source: Global Anti-CCP Resistance Hub — verified Tier 1-2 sources');
@@ -395,7 +395,7 @@ export default function HumanRightsOrgDirectory() {
                           Website
                         </a>
                       )}
-                      {org.donation_url && (
+                      {org.donation_url?.startsWith('https://') && (
                         <a
                           href={org.donation_url}
                           target="_blank"
