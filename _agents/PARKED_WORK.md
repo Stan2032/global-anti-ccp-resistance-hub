@@ -436,8 +436,8 @@ Not confirmed: ASPI `mapping-more-chinas-tech-giants` and `party-speaks-you`, `h
 (neither is in the NAS closure list), Stanford (open in March 2022, nothing newer), Manitoba (never opened), University of Toronto (it was the
 school board), Brock, Edinburgh, Düsseldorf, FU Berlin, Lund, Groningen, Waseda, Paris, Copenhagen Business School.
 
-**Success stories (2026-12-28):** ten entries corrected; nine have source links. The other entries were read but have no source
-links yet. The `uyghur-forced-labor` alert was re-checked and rewritten on 2026-12-28; it now expires on 2027-04-29. **Watch:** the EU directive (2023/0463), the name of Taiwan's
+**Success stories (2026-12-28):** all 25 entries are checked and link to sources. The Lai, Zhang Zhan and Kwok
+alerts were searched again at 12:10 UTC with nothing newer to add. The `uyghur-forced-labor` alert was re-checked and rewritten on 2026-12-28; it now expires on 2027-04-29. **Watch:** the EU directive (2023/0463), the name of Taiwan's
 Vilnius office, and the US chip export bill S.6088. **Next:** P7.
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
