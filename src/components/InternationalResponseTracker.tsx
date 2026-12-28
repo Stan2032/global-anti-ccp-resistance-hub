@@ -362,7 +362,7 @@ export default function InternationalResponseTracker() {
                             className="ml-3 inline-flex items-center gap-1 text-xs text-[#4afa82] hover:underline"
                           >
                             <ExternalLink className="w-3 h-3" aria-hidden="true" />
-                            {`Laws: source ${i + 1}`}
+                            {`Source ${i + 2}`}
                           </a>
                         ))}
                       </div>

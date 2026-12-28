@@ -420,6 +420,8 @@ torture committee quote and the FBI link.
 `law_sources` field. Watch: the UK bill, whether New Zealand's new Parliament brings its bill back, and Japan's Xinjiang import bill
 (no report that it was submitted; the record still says February 2026). Australia: no source newer than March 2025 confirms it has
 sanctioned no Chinese officials.
+Second pass, same day: the December 2026 UN statement (13 signatories), the Dutch motion on EU sanctions (the 106 to 44 count rests on
+Bitter Winter alone), the EU renewal to December 8, 2027 and Poland's supplier law. Watch: Poland's Constitutional Tribunal (case K 19/26).
 
 **Overseas police stations (2026-12-28):** ten records corrected; France is closed, and nine places wrongly shown as "under
 investigation" are now "unknown". Safeguard Defenders' full 2026 report has per-country tables
