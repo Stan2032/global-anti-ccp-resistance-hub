@@ -90,7 +90,7 @@ const WorldThreatMap = () => {
       countries: [
         { name: 'Japan', policeStations: 2, cities: ['Tokyo', 'Osaka'], threats: ['Police stations', 'Tech espionage', 'Military intelligence'] },
         { name: 'South Korea', policeStations: 2, cities: ['Seoul', 'Busan'], threats: ['Police stations', 'Tech theft'] },
-        { name: 'Australia', policeStations: 2, cities: ['Sydney', 'Melbourne'], threats: ['Police stations', 'Political interference', 'University infiltration'] },
+        { name: 'Australia', policeStations: 2, cities: ['Sydney', 'Online'], threats: ['Police stations', 'Political interference', 'University infiltration'] },
         { name: 'Thailand', policeStations: 2, cities: ['Bangkok (2)'], threats: ['Police stations', 'Refugee targeting'] },
         { name: 'Malaysia', policeStations: 2, cities: ['Kuala Lumpur (2)'], threats: ['Police stations'] },
         { name: 'Indonesia', policeStations: 2, cities: ['Jakarta', 'Surabaya'], threats: ['Police stations', 'BRI influence'] },
