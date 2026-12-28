@@ -515,7 +515,7 @@ const WitnessProtection = () => {
                 <a href="https://www.unhcr.org" target="_blank" rel="noopener noreferrer" className="block text-[#22d3ee] hover:underline">
                   UNHCR - UN Refugee Agency
                 </a>
-                <a href="https://www.interpol.int/How-we-work/Notices/View-Red-Notices" target="_blank" rel="noopener noreferrer" className="block text-[#22d3ee] hover:underline">
+                <a href="https://www.interpol.int/Who-we-are/Commission-for-the-Control-of-INTERPOL-s-Files-CCF/How-to-submit-a-request" target="_blank" rel="noopener noreferrer" className="block text-[#22d3ee] hover:underline">
                   Interpol - Challenge Red Notices
                 </a>
                 <a href="https://www.amnesty.org/en/what-we-do/refugees-asylum-seekers-and-migrants/" target="_blank" rel="noopener noreferrer" className="block text-[#22d3ee] hover:underline">

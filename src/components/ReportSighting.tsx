@@ -155,7 +155,7 @@ const ReportSighting = () => {
             <li>→ <a href="https://safeguarddefenders.com/en/contact" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Safeguard Defenders</a> — CCP transnational repression</li>
             <li>→ <a href="https://www.fbi.gov/tips" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">FBI Tips</a> — United States</li>
             <li>→ <a href="https://www.mi5.gov.uk/contact-us" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">MI5</a> — United Kingdom</li>
-            <li>→ <a href="https://www.asio.gov.au/contact-us" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">ASIO</a> — Australia</li>
+            <li>→ <a href="https://www.nationalsecurity.gov.au/what-can-i-do/report-suspicious-behaviour" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">National Security Hotline</a> — Australia</li>
           </ul>
         </div>
         <div className="bg-[#111820] p-4 mb-6 text-left">
@@ -484,8 +484,8 @@ const ReportSighting = () => {
           <a href="https://www.rcmp-grc.gc.ca/en/report-information" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             🇨🇦 RCMP
           </a>
-          <a href="https://www.asio.gov.au/report-suspicious-activity" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
-            🇦🇺 ASIO
+          <a href="https://www.nationalsecurity.gov.au/what-can-i-do/report-suspicious-behaviour" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+            🇦🇺 National Security Hotline
           </a>
           <a href="https://safeguarddefenders.com/en/contact" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline inline-flex items-center gap-1">
             <Globe className="w-4 h-4" /> Safeguard Defenders

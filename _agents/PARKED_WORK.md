@@ -401,8 +401,12 @@ really Target Australia and is renamed.
 **Wrong domains (2026-12-28):** the donation guide linked `uyghuramerican.org` and `cfhk.org`, which are not the sites of the groups
 it named; the real ones are `uyghuraa.org` and `thecfhk.org`. Four other linked domains were not registered at all
 (`dui-hua.org`, `hongkongdc.org`, `hamiltonindex.net`, `xinjiangvictimsdb.org`), and `propornot.com` and `taiwandefense.com` were parked.
-All replaced or removed. The checker now reports parked domains as broken and lists links that give no answer. **Next:** the 403
-links on sites that refuse bots, by searching for each page's title.
+All replaced or removed. The checker now reports parked domains as broken and lists links that give no answer.
+
+**Legal help contacts (2026-12-28):** the legal resources list named several office lines as emergency or legal hotlines, had wrong
+numbers for Hong Kong Watch and Human Rights First, and offered a commercial firm as free UK advice. All checked against official pages
+except `help.unhcr.org` and INTERPOL's request page, which refuse bots and were confirmed by search. ASIO links now go to the National
+Security Hotline page. **Next:** the other 403 links on sites that refuse bots, by searching for each page's title.
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.
