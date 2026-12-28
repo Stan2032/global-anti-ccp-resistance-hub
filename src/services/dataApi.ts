@@ -124,6 +124,8 @@ export interface InternationalResponse {
   pending_proposals?: string;
   overall_stance?: string;
   source_url: string;
+  /** Pages that support the entries on laws and proposed laws */
+  law_sources?: string[];
   [key: string]: unknown;
 }
 
@@ -363,7 +365,7 @@ export const dataApi = {
         international_responses: {
           count: this.getInternationalResponses().length,
           description: 'Country-level responses to CCP human rights violations',
-          fields: ['country', 'genocide_recognition', 'sanctions_imposed', 'legislative_actions', 'diplomatic_actions', 'pending_proposals', 'overall_stance', 'source_url'],
+          fields: ['country', 'genocide_recognition', 'sanctions_imposed', 'legislative_actions', 'diplomatic_actions', 'pending_proposals', 'overall_stance', 'source_url', 'law_sources'],
         },
         human_rights_orgs: {
           count: this.getHumanRightsOrgs().length,

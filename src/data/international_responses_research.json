@@ -20,10 +20,16 @@
         "country": "United Kingdom",
         "genocide_recognition": "Debated - Parliament voted in favor of recognition (April 2021), but the Government maintains that only a competent international court can make a formal determination",
         "sanctions_imposed": "Magnitsky-style sanctions (asset freezes and travel bans) imposed on 4 officials and 1 entity (Xinjiang Production and Construction Corps Public Security Bureau) on March 22, 2021",
-        "legislative_actions": "New guidance and fines for non-compliance with the Modern Slavery Act 2015 for businesses operating in Xinjiang (January 2021). The \"Genocide Amendment\" to the Customs Bill was debated but defeated.",
+        "legislative_actions": "New guidance and fines for non-compliance with the Modern Slavery Act 2015 for businesses operating in Xinjiang (January 2021). MPs defeated the \"genocide amendment\" to the Trade Bill (January and March 2021).",
+        "pending_proposals": "On November 4, 2026, the government said it will introduce a law requiring companies to check their supply chains for human rights abuses, and powers to remove goods made with forced labour from the market in Great Britain. No bill has been published yet.",
         "diplomatic_actions": "Diplomatic boycott of the Beijing 2022 Winter Olympics (December 8, 2021)",
-        "overall_stance": "Moderate - Imposed sanctions and led a diplomatic boycott, but the Government has refused to formally recognize the Uyghur genocide despite a parliamentary vote.",
-        "source_url": "https://www.gov.uk/government/news/uk-sanctions-perpetrators-of-gross-human-rights-violations-in-xinjiang-alongside-eu-canada-and-us"
+        "overall_stance": "Moderate - Imposed sanctions and joined the diplomatic boycott, but the Government has refused to formally recognize the Uyghur genocide despite a parliamentary vote.",
+        "source_url": "https://www.gov.uk/government/news/uk-sanctions-perpetrators-of-gross-human-rights-violations-in-xinjiang-alongside-eu-canada-and-us",
+        "law_sources": [
+          "https://www.nortonrosefulbright.com/en/knowledge/publications/36eb9b46/uk-government-commits-to-adopting-mandatory-human-rights-due-diligence-law",
+          "https://www.antislavery.org/latest/anti-slavery-international-statement-on-the-uk-governments-commitment-to-introduce-mandatory-human-rights-due-diligence-and-forced-labour-import-bans/",
+          "https://www.csw.org.uk/2021/03/23/press/5206/article.htm"
+        ]
       },
       "error": ""
     },
@@ -242,10 +248,14 @@
         "country": "South Korea",
         "genocide_recognition": "No - Has consistently avoided official recognition or strong condemnation to maintain economic and diplomatic ties with China.",
         "sanctions_imposed": "None - Sanctions imposed on Chinese nationals and Hong Kong entities in April 2025 were explicitly for involvement in North Korea's illicit activities, not CCP human rights abuses.",
-        "legislative_actions": "None - The mandatory Human Rights and Environmental Due Diligence Bill (HREDD) was reintroduced in 2025 but has not been enacted into law.",
+        "legislative_actions": "None - Several bills that would make companies check their supply chains for human rights abuses are still in committee. The latest was introduced in August 2026.",
         "diplomatic_actions": "None - Did not participate in the diplomatic boycott of the 2022 Beijing Winter Olympics (Jan 2022) and generally avoids co-signing joint statements at the UN condemning China's human rights record.",
         "overall_stance": "Weak - The government prioritizes economic and security ties with China, resulting in a cautious and largely silent approach to CCP human rights abuses.",
-        "source_url": "https://www.csis.org/blogs/new-perspectives-asia/why-south-korea-hesitant-boycott-2022-beijing-winter-olympics"
+        "source_url": "https://www.csis.org/blogs/new-perspectives-asia/why-south-korea-hesitant-boycott-2022-beijing-winter-olympics",
+        "law_sources": [
+          "https://hredd.org/laws/south-korea-hredd-bill/",
+          "https://en.sedaily.com/society/2026/08/20/korea-rights-body-urges-fast-track-law-on-corporate-human"
+        ]
       },
       "error": ""
     },
@@ -255,10 +265,14 @@
         "country": "Taiwan",
         "genocide_recognition": "Yes - Legislative Yuan resolution passed on December 27, 2022, recognizing crimes against humanity and genocide against the Uyghur people.",
         "sanctions_imposed": "None",
-        "legislative_actions": "None. A Magnitsky-style sanctions regime bill and a bill prohibiting the importation of goods made with forced labor were introduced in the Legislative Yuan, but their final passage is unconfirmed as of late 2025.",
+        "legislative_actions": "On July 30, 2026, the government issued rules that let it restrict imports of goods made with forced labor, based on information from partner countries. They are ministry rules, not a new law. A Magnitsky-style sanctions bill was introduced earlier; we found no report that it passed.",
         "diplomatic_actions": "Diplomatic boycott of the 2022 Beijing Winter Olympics (Jan 2022), with Taiwan ruling out sending officials to the games.",
-        "overall_stance": "Moderate - Taiwan's Legislative Yuan was the first in Asia to pass a resolution recognizing the Uyghur situation as genocide (Dec 2022), and it enacted a diplomatic boycott of the 2022 Beijing Olympics. However, formal sanctions on CCP officials and a forced labor import ban bill remain unpassed as of late 2025.",
-        "source_url": "https://uhrp.org/statement/uhrp-welcomes-taiwans-resolution-on-atrocities-against-uyghurs/"
+        "overall_stance": "Moderate - Taiwan's Legislative Yuan was the first in Asia to pass a resolution recognizing the Uyghur situation as genocide (Dec 2022), and it enacted a diplomatic boycott of the 2022 Beijing Olympics. In July 2026 it issued rules to restrict imports made with forced labor. It has no formal sanctions on CCP officials.",
+        "source_url": "https://uhrp.org/statement/uhrp-welcomes-taiwans-resolution-on-atrocities-against-uyghurs/",
+        "law_sources": [
+          "https://english.mol.gov.tw/21139/40790/99790/",
+          "https://focustaiwan.tw/politics/202606040015"
+        ]
       },
       "error": ""
     },
@@ -268,10 +282,14 @@
         "country": "New Zealand",
         "genocide_recognition": "Debated - Parliament passed a motion on May 5, 2021, unanimously declaring that \"severe human rights abuses\" were occurring against the Uyghur people in Xinjiang, but explicitly removed the word \"genocide\" from the motion.",
         "sanctions_imposed": "None - New Zealand has not imposed any autonomous sanctions on CCP officials or entities related to human rights abuses, despite welcoming sanctions imposed by allies (March 2021).",
-        "legislative_actions": "None - The Autonomous Sanctions Bill and the Modern Slavery Bill, which could provide a framework for such actions, are still pending/under debate as of late 2025.",
+        "legislative_actions": "None - The Modern Slavery Bill passed its first reading in April 2026 and a committee backed it in August, but it lapsed when Parliament dissolved on October 1, 2026. The new Parliament can bring it back.",
         "diplomatic_actions": "Ministerial-level officials did not attend the Beijing Winter Olympics 2022, citing COVID-19 and logistics, but avoiding the term 'diplomatic boycott' (Dec 2021).",
         "overall_stance": "Weak - New Zealand has consistently condemned human rights abuses in joint statements and at the UN but has refrained from taking any independent, punitive actions (sanctions, genocide recognition, diplomatic boycott) to avoid jeopardizing its trade relationship with China.",
-        "source_url": "https://www.rnz.co.nz/news/political/441906/uyghur-muslims-parliament-unanimously-urges-action-stops-short-of-genocide-declaration"
+        "source_url": "https://www.rnz.co.nz/news/political/441906/uyghur-muslims-parliament-unanimously-urges-action-stops-short-of-genocide-declaration",
+        "law_sources": [
+          "https://jacksonrussell.co.nz/insights/modern-slavery-bill-faces-an-uncertain-future/",
+          "https://www.rnz.co.nz/news/politics/1202660/select-committee-recommends-modern-slavery-bill-be-passed-into-law"
+        ]
       },
       "error": ""
     },

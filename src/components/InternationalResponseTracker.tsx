@@ -353,6 +353,18 @@ export default function InternationalResponseTracker() {
                           <ExternalLink className="w-3 h-3" aria-hidden="true" />
                           Source
                         </a>
+                        {response.law_sources?.map((url, i) => (
+                          <a
+                            key={url}
+                            href={url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="ml-3 inline-flex items-center gap-1 text-xs text-[#4afa82] hover:underline"
+                          >
+                            <ExternalLink className="w-3 h-3" aria-hidden="true" />
+                            {`Laws: source ${i + 1}`}
+                          </a>
+                        ))}
                       </div>
                     )}
                   </div>

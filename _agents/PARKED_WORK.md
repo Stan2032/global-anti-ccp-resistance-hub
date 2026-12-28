@@ -414,7 +414,12 @@ page counts that could not be confirmed are gone.
 
 **Legal framework figures (2026-12-28):** "birth rates fell 84%" was credited to AP, which reported more than 60%; 84% is Zenz's figure
 for population growth. "880,000 separated children" was the total of all boarding pupils in Xinjiang. Both corrected, with the UN
-torture committee quote and the FBI link. **Next:** the other 403 links (OHCHR, parliament and news pages).
+torture committee quote and the FBI link.
+
+**Government responses (2026-12-28):** law entries updated for the UK, Taiwan, New Zealand and South Korea, with their pages in the new
+`law_sources` field. Watch: the UK bill, whether New Zealand's new Parliament brings its bill back, and Japan's Xinjiang import bill
+(no report that it was submitted; the record still says February 2026). Australia: no source newer than March 2025 confirms it has
+sanctioned no Chinese officials. **Next:** the other 403 links (OHCHR, parliament and news pages).
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.
