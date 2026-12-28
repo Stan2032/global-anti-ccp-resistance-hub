@@ -426,7 +426,10 @@ investigation" are now "unknown". Safeguard Defenders' full 2026 report has per-
 (safeguarddefenders.com/sites/default/files/2026-11/). The other
 eight countries were re-checked the same day: Argentina, Serbia and Tanzania are now "unknown"; Spain, Italy, Portugal and Greece
 opened inquiries with no reported outcome; "Melbourne" was wrong (one Sydney office, one online contact point).
-**Next:** the other 403 links (OHCHR, parliament and news pages).
+
+**Blocked links and experts (2026-12-28):** the doubtful OHCHR, OMCT, ASPI "cultural erasure" and CSIS links all turned up in search.
+Not confirmed: ASPI `mapping-more-chinas-tech-giants` and `party-speaks-you`, `hongkongwatch.org/sanctions`. Expert records checked for posts and
+"targeting"; pages for Millward, Thum and Tuttle could not be read. **Next:** those three links, then P7.
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.
