@@ -79,9 +79,13 @@ const SuccessStories = () => {
       date: '2021-2022',
       category: 'legislation',
       impact: 'CRITICAL',
-      description: 'US, UK, Canada, Netherlands, Belgium, Lithuania, and Czech Republic declared Uyghur treatment a genocide.',
-      outcome: 'Official recognition of genocide',
-      lessons: 'Parliamentary motions can establish historical record'
+      description: 'The US government and the parliaments of Canada, the Netherlands, the UK, Lithuania and France, plus the Czech Senate, called the treatment of Uyghurs genocide. Belgium’s parliament warned of a “serious risk of genocide”.',
+      outcome: 'Official recognition, though most of these votes do not bind governments',
+      lessons: 'Parliamentary motions can establish historical record',
+      sources: [
+        'https://www.rfa.org/english/news/uyghur/genocide-declarations-06152021171101.html',
+        'https://www.rfa.org/english/news/uyghur/french-parliament-01202022172111.html',
+      ]
     },
     {
       title: 'Police Station Closures',
@@ -89,17 +93,24 @@ const SuccessStories = () => {
       category: 'closures',
       impact: 'HIGH',
       description: 'Following Safeguard Defenders report, multiple countries closed CCP overseas police stations.',
-      outcome: 'Netherlands, Ireland, Canada closed stations; FBI arrests',
-      lessons: 'Investigative journalism drives government action'
+      outcome: 'The Netherlands and Ireland ordered stations shut, and the FBI made arrests in New York',
+      lessons: 'Investigative journalism drives government action',
+      sources: [
+        'https://www.rfa.org/english/news/china/police-service-station-concern-11072022041158.html',
+        'https://www.brookings.edu/articles/chinas-overseas-police-stations-an-imminent-security-threat',
+      ]
     },
     {
       title: 'Hong Kong BN(O) Visa',
       date: 'January 2021',
       category: 'legislation',
       impact: 'HIGH',
-      description: 'UK opened pathway to citizenship for 5.4 million Hong Kong BN(O) passport holders.',
-      outcome: '150,000+ Hong Kongers moved to UK',
-      lessons: 'Immigration policy can provide refuge for persecuted'
+      description: 'UK opened a route to settlement and citizenship for Hong Kong BN(O) status holders and their families.',
+      outcome: '187,552 visas granted by June 2026, and 39,629 people granted settlement',
+      lessons: 'Immigration policy can provide refuge for persecuted',
+      sources: [
+        'https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-come-to-the-uk-via-safe-and-legal-humanitarian-routes',
+      ]
     },
     {
       title: 'TikTok Government Bans',
@@ -124,9 +135,13 @@ const SuccessStories = () => {
       date: 'November 2021',
       category: 'awareness',
       impact: 'HIGH',
-      description: 'Lithuania allowed Taiwan to open representative office using "Taiwan" name, defying China.',
-      outcome: 'Diplomatic breakthrough for Taiwan',
-      lessons: 'Small countries can lead on principled positions'
+      description: 'Lithuania allowed Taiwan to open a representative office using the “Taiwanese” name, defying China. In September 2026 Lithuania reportedly asked for the name to be changed; Taiwan says it has no plans to do so.',
+      outcome: 'Diplomatic breakthrough for Taiwan, now under pressure',
+      lessons: 'Small countries can lead on principled positions',
+      sources: [
+        'https://focustaiwan.tw/politics/202611100009',
+        'https://www.lrt.lt/en/news-in-english/19/3109087/lithuania-asked-taiwan-s-vilnius-office-to-change-its-name-report-says',
+      ]
     },
     {
       title: 'Ilham Tohti Sakharov Prize',
@@ -151,13 +166,17 @@ const SuccessStories = () => {
       date: 'October 2022',
       category: 'sanctions',
       impact: 'CRITICAL',
-      description: 'US imposed sweeping export controls on advanced semiconductors and AI chips to China.',
-      outcome: 'Significant slowdown of China AI development',
-      lessons: 'Technology controls can be effective leverage'
+      description: 'US imposed sweeping export controls on advanced semiconductors and AI chips to China. In January 2026 it loosened them, allowing licensed sales of Nvidia’s H200 chip.',
+      outcome: 'China’s access to the most advanced chips restricted, then partly reopened',
+      lessons: 'Technology controls can be effective leverage',
+      sources: [
+        'https://securityandtechnology.org/virtual-library/primer/a-changing-export-control-landscape/',
+        'https://qz.com/how-nvidias-ai-chips-reached-china-despite-us-export-controls',
+      ]
     },
     {
       title: 'Jimmy Lai Case Global Attention',
-      date: 'December 2025',
+      date: 'December 2025 – February 2026',
       category: 'awareness',
       impact: 'CRITICAL',
       description: "Jimmy Lai's trial, conviction, and 20-year sentence drew unprecedented global condemnation from world leaders, UN experts, and press freedom organizations.",
@@ -165,22 +184,29 @@ const SuccessStories = () => {
       lessons: 'High-profile cases can galvanize global attention'
     },
     {
-      title: 'EU Foreign Agents Transparency',
-      date: '2024',
+      title: 'EU Foreign Lobbying Rules Move Forward',
+      date: 'December 2026',
       category: 'legislation',
-      impact: 'HIGH',
-      description: 'EU introduced foreign interference transparency measures targeting CCP influence operations.',
-      outcome: 'Increased scrutiny of CCP-linked entities',
-      lessons: 'Transparency requirements expose hidden influence'
+      impact: 'MEDIUM',
+      description: 'EU governments agreed a negotiating position on a law that would make lobbyists for non-EU governments register. It covers every non-EU country, not only China.',
+      outcome: 'Not law yet: talks with the European Parliament come next',
+      lessons: 'Transparency rules can take years to agree',
+      sources: [
+        'https://data.consilium.europa.eu/doc/document/ST-16794-2026-INIT/en/pdf',
+        'https://agenceurope.eu/en/bulletin/article/13995/22/eu-council-adopts-position-on-transparency-of-interest-representation-activities-carried-out-on-behalf-of-third-countries',
+      ]
     },
     {
       title: 'Australia FITS Act',
-      date: 'December 2018',
+      date: 'June 2018',
       category: 'legislation',
       impact: 'HIGH',
-      description: 'Australia passed Foreign Influence Transparency Scheme Act, first Western country to do so.',
-      outcome: 'Model legislation for other democracies',
-      lessons: 'Early action can set precedent for allies'
+      description: 'Australia passed the Foreign Influence Transparency Scheme Act, modelled on the US Foreign Agents Registration Act.',
+      outcome: 'Lobbyists for foreign governments must register',
+      lessons: 'Early action can set precedent for allies',
+      sources: [
+        'https://en.wikipedia.org/wiki/Foreign_Influence_Transparency_Scheme_Act_2018',
+      ]
     },
     {
       title: 'Chen Guangcheng Escape',
@@ -205,9 +231,13 @@ const SuccessStories = () => {
       date: 'June 2020',
       category: 'awareness',
       impact: 'HIGH',
-      description: 'Inter-Parliamentary Alliance on China formed with 250+ legislators from 30+ countries.',
+      description: 'Inter-Parliamentary Alliance on China formed by lawmakers from several democracies. Its November 2026 summit brought together 52 lawmakers from 30 countries.',
       outcome: 'Coordinated cross-border legislative action',
-      lessons: 'Parliamentary networks amplify individual efforts'
+      lessons: 'Parliamentary networks amplify individual efforts',
+      sources: [
+        'https://www.rfa.org/english/news/china/parliamentary-alliance-06082020100310.html',
+        'https://www.ipac.global/',
+      ]
     },
     {
       title: 'Apple Daily Archives Preserved',
@@ -238,12 +268,16 @@ const SuccessStories = () => {
     },
     {
       title: 'Safeguard Defenders 110 Report',
-      date: 'September 2022',
+      date: 'September–December 2022',
       category: 'awareness',
       impact: 'CRITICAL',
-      description: 'NGO report exposed 102+ CCP overseas police stations, triggering global investigations.',
-      outcome: '14+ countries launched investigations, multiple closures',
-      lessons: 'Investigative NGO work can drive government action'
+      description: 'Two NGO reports exposed at least 102 CCP overseas police stations in 53 countries, triggering investigations.',
+      outcome: '14 countries launched investigations, and some ordered stations shut',
+      lessons: 'Investigative NGO work can drive government action',
+      sources: [
+        'https://www.brookings.edu/articles/chinas-overseas-police-stations-an-imminent-security-threat',
+        'https://safeguarddefenders.com/en/blog/patrol-and-persuade-follow-110-overseas-investigation',
+      ]
     }
   ];
 
@@ -346,6 +380,16 @@ const SuccessStories = () => {
                 <p className="text-slate-300 text-sm mt-1">{victory.lessons}</p>
               </div>
             </div>
+            {victory.sources && (
+              <p className="mt-3 text-sm text-slate-400">
+                Sources:{' '}
+                {victory.sources.map((url, n) => (
+                  <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`${victory.title}, source ${n + 1}`} className="mr-3 text-[#22d3ee] hover:underline">
+                    source {n + 1}
+                  </a>
+                ))}
+              </p>
+            )}
           </div>
         ))}
       </div>

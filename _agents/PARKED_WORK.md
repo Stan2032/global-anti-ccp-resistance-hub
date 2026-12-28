@@ -429,10 +429,14 @@ opened inquiries with no reported outcome; "Melbourne" was wrong (one Sydney off
 
 **Blocked links and experts (2026-12-28):** the doubtful OHCHR, OMCT, ASPI "cultural erasure" and CSIS links all turned up in search.
 Not confirmed: ASPI `mapping-more-chinas-tech-giants` and `party-speaks-you`, `hongkongwatch.org/sanctions`. Expert records checked for posts and
-"targeting"; pages for Millward, Thum and Tuttle could not be read. 
+"targeting"; pages for Millward, Thum and Tuttle could not be read.
 **Confucius Institutes (2026-12-28):** the table was rebuilt with a source per row. Removed for lack of a source: MIT and University of Florida
 (neither is in the NAS closure list), Stanford (open in March 2022, nothing newer), Manitoba (never opened), University of Toronto (it was the
-school board), Brock, Edinburgh, Düsseldorf, FU Berlin, Lund, Groningen, Waseda, Paris, Copenhagen Business School. **Next:** P7.
+school board), Brock, Edinburgh, Düsseldorf, FU Berlin, Lund, Groningen, Waseda, Paris, Copenhagen Business School.
+
+**Success stories (2026-12-28):** ten entries corrected; nine have source links. The other entries were read but have no source
+links yet. The `uyghur-forced-labor` alert expired on 2026-11-15, so the site no longer shows it. **Watch:** the EU directive (2023/0463), the name of Taiwan's
+Vilnius office, and the US chip export bill S.6088. **Next:** P7.
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.
