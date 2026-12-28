@@ -351,7 +351,7 @@ const LanguageGuide = () => {
           <a href="https://cantonese.org/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             Cantonese.org - Learn Cantonese
           </a>
-          <a href="https://www.uyghuramerican.org/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
+          <a href="https://www.uyghuraa.org/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">
             Uyghur American Association
           </a>
           <a href="https://www.tibetanculture.org/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">

@@ -273,7 +273,7 @@ She campaigns for his release. She told Amnesty International that Chinese autho
       <div className="bg-[#111820] border border-[#1c2a35] p-4">
         <h3 className="font-medium text-white mb-2 flex items-center gap-2"><BookOpen className="w-5 h-5" /> More Testimonies</h3>
         <ul className="text-sm text-slate-300 space-y-1">
-          <li>• <a href="https://xinjiangvictimsdb.org" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Xinjiang Victims Database</a> - 35,000+ documented cases</li>
+          <li>• <a href="https://shahit.biz/eng/" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Xinjiang Victims Database</a> - Records of people detained in Xinjiang</li>
           <li>• <a href="https://www.uyghurtribunal.com" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Uyghur Tribunal</a> - Legal testimonies and judgment</li>
           <li>• <a href="https://hongkongwatch.org" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">Hong Kong Watch</a> - Political prisoner profiles</li>
           <li>• <a href="https://savetibet.org" target="_blank" rel="noopener noreferrer" className="text-[#22d3ee] hover:underline">International Campaign for Tibet</a> - Tibetan stories</li>

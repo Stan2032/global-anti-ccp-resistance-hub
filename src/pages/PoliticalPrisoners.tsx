@@ -486,7 +486,7 @@ const PoliticalPrisoners = () => {
               className="bg-[#1c2a35] hover:bg-[#0a0e14] p-4 transition-colors border border-[#1c2a35] hover:border-[#2a9a52]"
             >
               <h3 className="text-white font-semibold">Xinjiang Victims Database</h3>
-              <p className="text-slate-400 text-sm">35,000+ documented Uyghur detainees</p>
+              <p className="text-slate-400 text-sm">Records of people detained in Xinjiang</p>
             </a>
           </div>
         </div>

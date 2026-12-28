@@ -119,7 +119,8 @@ describe('TaiwanDefenseStatus', () => {
     render(<TaiwanDefenseStatus />);
     expect(screen.getByText('CSIS China Power')).toBeTruthy();
     expect(screen.getByText('ISW China-Taiwan')).toBeTruthy();
-    expect(screen.getByText('Taiwan Defense')).toBeTruthy();
+    // taiwandefense.com is a parked domain
+    expect(screen.queryByText('Taiwan Defense')).toBeNull();
   });
 
   it('resource links open in new tab', () => {

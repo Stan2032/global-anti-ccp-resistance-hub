@@ -323,7 +323,7 @@ export default function DetentionFacilities() {
             <ExternalLink className="w-4 h-4 text-[#22d3ee]" />
             <div>
               <p className="text-sm text-white">Xinjiang Victims Database</p>
-              <p className="text-xs text-slate-400">35,000+ documented victims</p>
+              <p className="text-xs text-slate-400">Records of people detained in Xinjiang</p>
             </div>
           </a>
         </div>

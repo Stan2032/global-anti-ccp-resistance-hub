@@ -480,7 +480,7 @@ export default function MemorialWall() {
               type: 'NGO Report',
               organization: 'Shahit.biz',
               verified: true,
-              description: '35,000+ documented cases of Uyghur victims of persecution.',
+              description: 'Records of Uyghurs and others detained or killed in Xinjiang.',
             },
             {
               name: 'ICT Self-Immolation List',

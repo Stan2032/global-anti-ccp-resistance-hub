@@ -223,7 +223,7 @@ const XinjiangStatus = () => {
           </a>
           <a href="https://shahit.biz/" target="_blank" rel="noopener noreferrer" className="bg-[#111820] hover:bg-[#1c2a35] p-4">
             <h4 className="text-white font-semibold">Xinjiang Victims Database</h4>
-            <p className="text-slate-400 text-sm">35,000+ documented cases</p>
+            <p className="text-slate-400 text-sm">Records of people detained in Xinjiang</p>
           </a>
           <a href="https://uhrp.org/" target="_blank" rel="noopener noreferrer" className="bg-[#111820] hover:bg-[#1c2a35] p-4">
             <h4 className="text-white font-semibold">UHRP</h4>

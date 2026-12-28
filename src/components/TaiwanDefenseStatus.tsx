@@ -369,7 +369,7 @@ const TaiwanDefenseStatus = () => {
       {/* Resources */}
       <div className="bg-[#111820] border border-[#1c2a35] p-6">
         <h3 className="text-lg font-bold text-white mb-4 flex items-center gap-2"><BookOpen className="w-5 h-5" /> Taiwan Defense Resources</h3>
-        <div className="grid md:grid-cols-3 gap-4">
+        <div className="grid md:grid-cols-2 gap-4">
           <a
             href="https://www.csis.org/programs/china-power-project"
             target="_blank"
@@ -387,15 +387,6 @@ const TaiwanDefenseStatus = () => {
           >
             <h4 className="text-white font-semibold">ISW China-Taiwan</h4>
             <p className="text-slate-400 text-sm">Daily situation updates</p>
-          </a>
-          <a
-            href="https://www.taiwandefense.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="bg-[#111820] hover:bg-[#1c2a35] p-4 transition-colors"
-          >
-            <h4 className="text-white font-semibold">Taiwan Defense</h4>
-            <p className="text-slate-400 text-sm">Military news and analysis</p>
           </a>
         </div>
       </div>

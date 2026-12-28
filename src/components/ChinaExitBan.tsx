@@ -319,7 +319,7 @@ const ChinaExitBan = () => {
             <h4 className="font-semibold text-white mb-2">Resources:</h4>
             <ul className="text-slate-300 text-sm space-y-1">
               <li>• <a href="https://safeguarddefenders.com" className="text-[#22d3ee] hover:underline">Safeguard Defenders</a></li>
-              <li>• <a href="https://www.dui-hua.org" className="text-[#22d3ee] hover:underline">Dui Hua Foundation</a></li>
+              <li>• <a href="https://duihua.org/" className="text-[#22d3ee] hover:underline">Dui Hua Foundation</a></li>
               <li>• <a href="https://www.cecc.gov" className="text-[#22d3ee] hover:underline">CECC Database</a></li>
             </ul>
           </div>

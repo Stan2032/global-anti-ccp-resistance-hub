@@ -358,7 +358,7 @@ const SOURCE_REGISTRY: Record<string, SourceRegistryEntry> = {
     biasRisk: 'none'
   },
   'Tiananmen Mothers': {
-    url: 'https://www.tiananmenmother.org/',
+    url: 'http://www.tiananmenmother.org/',
     type: 'NGO Report',
     verified: true,
     biasRisk: 'none'

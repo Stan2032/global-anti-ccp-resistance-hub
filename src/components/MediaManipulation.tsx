@@ -274,18 +274,13 @@ const MediaManipulation = () => {
             <h4 className="font-semibold text-white mb-2">Verification Tools:</h4>
             <ul className="text-slate-300 text-sm space-y-2">
               <li>
-                <a href="https://www.propornot.com" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
-                  PropOrNot →
-                </a>
-              </li>
-              <li>
-                <a href="https://www.hamiltonindex.net" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
-                  Hamilton 2.0 Dashboard →
-                </a>
-              </li>
-              <li>
                 <a href="https://euvsdisinfo.eu" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
                   EUvsDisinfo →
+                </a>
+              </li>
+              <li>
+                <a href="https://www.disinfo.eu/" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:underline">
+                  EU DisinfoLab →
                 </a>
               </li>
             </ul>

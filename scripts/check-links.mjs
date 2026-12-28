@@ -13,7 +13,9 @@
  *
  * Only 404 and 410 count as broken. Sites that refuse bots (401, 403, 429,
  * Cloudflare challenges) are reported as unknown, not broken: check those by
- * hand. Needs the network, so it is not part of `npm test` or CI.
+ * hand. Links that gave no answer at all are listed too: some were domains
+ * nobody owns, which anyone could buy. Parked domains count as broken.
+ * Needs the network, so it is not part of `npm test` or CI.
  * Behind a proxy, run it with NODE_USE_ENV_PROXY=1.
  */
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -21,10 +23,12 @@ import { join, relative } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const SCAN = ['src/data', 'src/pages', 'src/components', 'src/utils', 'src/services'];
-const URL_RE = /https?:\/\/[^\s"'`<>)\\]+/g;
+// A bracket belongs to the link only when its pair does: .../Robert_Barnett_(scholar)
+const URL_RE = /https?:\/\/(?:[^\s"'`<>()\\]|\([^\s"'`<>()\\]*\))+/g;
 const CONCURRENCY = 8;
 const PER_HOST = 2;
 const TIMEOUT_MS = 30_000;
+const PARKED = 'parked';
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36';
 
 function* files(dir) {
@@ -63,7 +67,9 @@ async function status(url) {
       signal: controller.signal,
       headers: { 'User-Agent': UA, Accept: 'text/html,application/pdf;q=0.9,*/*;q=0.8' },
     });
-    res.body?.cancel();
+    // Parked domains answer 200 with a tiny page that sends you to /lander.
+    if (res.ok && new URL(url).pathname === '/' && (await res.text()).slice(0, 500).includes('"/lander"')) return PARKED;
+    if (!res.bodyUsed) res.body?.cancel();
     return res.status;
   } catch {
     return 0;
@@ -97,7 +103,7 @@ async function checkAll(urls) {
 
 const where = collect();
 const results = await checkAll([...where.keys()]);
-const broken = [...results].filter(([, code]) => code === 404 || code === 410);
+const broken = [...results].filter(([, code]) => code === 404 || code === 410 || code === PARKED);
 const unknown = [...results].filter(([, code]) => code === 0 || code >= 400 && code !== 404 && code !== 410);
 
 if (process.argv.includes('--json')) {
@@ -112,5 +118,8 @@ if (process.argv.includes('--json')) {
     console.log(`${code} ${url}`);
     for (const at of where.get(url)) console.log(`      ${at}`);
   }
+  const silent = unknown.filter(([, code]) => code === 0 || code >= 520);
+  if (silent.length) console.log('\nNo answer. Check that each domain exists and is the right one:');
+  for (const [url] of silent.sort(([a], [b]) => a.localeCompare(b))) console.log(`      ${url}  ${where.get(url)[0]}`);
 }
 process.exitCode = broken.length ? 1 : 0;

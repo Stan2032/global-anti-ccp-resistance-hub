@@ -44,24 +44,25 @@ const DiasporaSupport = () => {
       languages: ['English', 'Chinese', 'Arabic', 'French', 'Spanish', 'Russian'],
       emergency: '+353 1 210 0489'
     },
+    {
+      category: 'legal',
+      name: 'Uyghur Transitional Justice Database',
+      type: 'Documentation',
+      description: 'Norway-based nonprofit that records missing and detained Uyghurs, using testimony from families and former detainees.',
+      services: ['Registering missing relatives', 'Testimony collection', 'Research'],
+      website: 'https://utjd.org',
+      languages: ['English', 'Uyghur', 'Chinese']
+    },
     
     // Mental Health
     {
       category: 'mental_health',
-      name: 'Uyghur Transitional Justice Database',
-      type: 'Trauma Support',
-      description: 'Provides support services for Uyghur survivors of detention and their families.',
-      services: ['Trauma counseling', 'Family support', 'Community connection', 'Documentation'],
-      website: 'https://utjd.org',
-      languages: ['English', 'Uyghur', 'Chinese']
-    },
-    {
-      category: 'mental_health',
       name: 'Hong Kong Assistance and Resettlement Community',
-      type: 'Community Support',
-      description: 'Supports Hong Kongers in exile with mental health resources and community building.',
-      services: ['Peer support', 'Mental health referrals', 'Community events', 'Settlement assistance'],
-      website: 'https://www.hongkongers.net',
+      type: 'Settlement and Mental Health Support',
+      description: 'UK charity (no. 1195930) that helps Hong Kongers seeking asylum or settling in the UK.',
+      services: ['Mental health support', 'Asylum legal help', 'Low-cost housing', 'Education and job support'],
+      contact: 'contact@hongkong-arc.org',
+      website: 'https://www.hongkong-arc.org/',
       languages: ['English', 'Cantonese']
     },
     

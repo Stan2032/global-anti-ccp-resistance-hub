@@ -66,7 +66,7 @@ const caseStudies = [
       { action: 'Join the campaign', link: 'https://supportjimmylai.com/', description: 'Support Jimmy Lai campaign, with case updates and messages to share' },
       { action: 'Contact representatives', description: 'Urge your government to raise his case' },
       { action: 'Share on social media', description: 'Raise awareness of his case with your network' },
-      { action: 'Support HKDC', link: 'https://hongkongdc.org', description: 'Hong Kong Democracy Council advocacy' },
+      { action: 'Support HKDC', link: 'https://www.hkdc.us/', description: 'Hong Kong Democracy Council advocacy' },
     ],
     sources: [
       { name: 'CBC / AP', url: 'https://www.cbc.ca/lite/story/1.5680301' },

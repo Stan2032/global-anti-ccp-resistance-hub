@@ -360,7 +360,7 @@ Ids 15-21 (2015-2020) too; the
 Uyghur detention statistic now links to Zenz's paper instead of ASPI's homepage. Ids 22-35 (August 2020 to February 2026) as well.
 Ids 36-44 (March to December 2026) finish the set: all 43 events are checked and dated. China's sanctions on two Canadian groups
 were dated March 2026; they were announced on December 22, 2024, so the event moved.
-**Next:** re-run the link checker over the new citations, then go through the links it reports as unknown (P11).
+**Next:** the links the checker reports as unknown (P11).
 
 ## P11 — Citations that lead nowhere
 
@@ -397,6 +397,12 @@ was checked against ASPI's full PDF and the UFLPA Entity List page. Records
 re-checked in full carry `last_verified`. Still without a readable source for
 the company's response: Samsung, Dell, HP, Huawei and Xiaomi. "Target Corporation" was
 really Target Australia and is renamed.
+
+**Wrong domains (2026-12-28):** the donation guide linked `uyghuramerican.org` and `cfhk.org`, which are not the sites of the groups
+it named; the real ones are `uyghuraa.org` and `thecfhk.org`. Four other linked domains were not registered at all
+(`dui-hua.org`, `hongkongdc.org`, `hamiltonindex.net`, `xinjiangvictimsdb.org`), and `propornot.com` and `taiwandefense.com` were parked.
+All replaced or removed. The checker now reports parked domains as broken and lists links that give no answer. **Next:** the 403
+links on sites that refuse bots, by searching for each page's title.
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.

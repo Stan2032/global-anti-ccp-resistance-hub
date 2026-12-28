@@ -532,7 +532,7 @@ export default function JimmyLaiProfile() {
               <div className="grid gap-2 sm:grid-cols-2">
                 {[
                   { action: 'Contact your representative', desc: 'Ask them to raise Lai\'s case with the Chinese government' },
-                  { action: 'Support HKDC', link: 'https://hongkongdc.org', desc: 'Hong Kong Democracy Council' },
+                  { action: 'Support HKDC', link: 'https://www.hkdc.us/', desc: 'Hong Kong Democracy Council' },
                   { action: 'Share on social media', desc: 'Raise awareness of Lai\'s case with your network' },
                   { action: 'Support CPJ', link: 'https://cpj.org', desc: 'Committee to Protect Journalists' },
                 ].map((item, i) => (
