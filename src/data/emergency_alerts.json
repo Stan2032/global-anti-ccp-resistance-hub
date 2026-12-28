@@ -79,20 +79,28 @@
   {
     "id": "uyghur-forced-labor",
     "type": "warning",
-    "title": "100+ Global Brands Linked to Uyghur Forced Labor",
-    "summary": "Major investigation identifies over 100 brands in forced labor supply chains; UFLPA entity list at 190 companies since October 2026",
-    "details": "A joint investigation by The New York Times, The Bureau of Investigative Journalism, and Der Spiegel (May 2025) found over 100 global brands tied to Uyghur forced labor via a Chinese state-imposed labor transfer system. Separately, the US UFLPA Entity List has grown to 190 banned companies (46 added between August and October 2026).\n\nKEY FINDINGS:\n\u2022 Fashion, technology, automotive, food sectors \u2014 Apple, Volkswagen, BMW, Tesla, KFC\n\u2022 Critical minerals (titanium, lithium, beryllium) supply chains deeply linked\n\u2022 Estimated 13.75 million labor transfers planned in Xinjiang's current five-year plan\n\u2022 EU forced labor regulation coming into effect 2027\n\nWHAT YOU CAN DO:\n\u2022 Check the UFLPA Entity List before making purchases\n\u2022 Contact companies to demand supply chain transparency\n\u2022 Support the Coalition to End Forced Labour in the Uyghur Region",
-    "date": "2025-05-15",
-    "expires": "2026-11-15",
-    "lastVerified": "2026-03-04",
+    "title": "US Bans Goods From 46 More Companies Over Uyghur Forced Labor",
+    "summary": "190 companies are now on the US ban list. A 2025 investigation tied more than 100 global brands to factories using transferred Uyghur workers.",
+    "details": "The US has added 46 companies to its Uyghur Forced Labor Prevention Act (UFLPA) Entity List since August 2026, which now names 190. Goods from listed companies are presumed to be made with forced labor and are barred from the US.\n\nWHAT CHANGED IN 2026:\n\u2022 August 3: 43 companies added, taking the list to 187\n\u2022 October 29: three BGI genetics companies added (BGI Genomics, MGI Tech and Shenzhen BGI Technology)\n\nTHE BRANDS INVESTIGATION (May 2025):\n\u2022 The Bureau of Investigative Journalism, The New York Times and Der Spiegel found minority workers from Xinjiang in 75 factories across 11 regions of China\n\u2022 More than 100 brands can be tied to those factories, from Apple and Volkswagen to Skechers and KFC\n\u2022 Apple and Samsung said recent audits of their suppliers found no forced labor. Apple and Volkswagen said they were investigating\n\nTHE WIDER SCHEME:\n\u2022 Xinjiang's plan for 2021\u20132025 projected 13.75 million labor transfers. A person can be counted more than once\n\u2022 An EU ban on products made with forced labor applies from December 14, 2027\n\nWHAT YOU CAN DO:\n\u2022 Check the UFLPA Entity List before making purchases\n\u2022 Contact companies to demand supply chain transparency\n\u2022 Support the Coalition to End Forced Labour in the Uyghur Region",
+    "date": "2026-10-29",
+    "expires": "2027-04-29",
+    "lastVerified": "2026-12-28",
     "links": [
+      {
+        "name": "US Department of Homeland Security \u2014 UFLPA Entity List",
+        "url": "https://www.dhs.gov/uflpa-entity-list"
+      },
+      {
+        "name": "Bureau of Investigative Journalism \u2014 brands investigation",
+        "url": "https://www.thebureauinvestigates.com/stories/2025-05-29/chinas-economy-runs-on-uyghur-forced-labour"
+      },
+      {
+        "name": "European Commission \u2014 Forced Labour Regulation",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/goods/forced-labour-regulation_en"
+      },
       {
         "name": "Coalition to End Forced Labour",
         "url": "https://enduyghurforcedlabour.org"
-      },
-      {
-        "name": "UHRP Sanctions Tracker",
-        "url": "https://uhrp.org/sanctions-tracker/"
       }
     ],
     "active": true
