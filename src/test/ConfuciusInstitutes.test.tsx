@@ -15,8 +15,8 @@ describe('ConfuciusInstitutes', () => {
     expect(screen.getByText('Closed')).toBeTruthy();
     expect(screen.getByText('Still Active')).toBeTruthy();
     expect(screen.getByText('Countries')).toBeTruthy();
-    expect(screen.getByText('500+')).toBeTruthy();
-    expect(screen.getByText('Worldwide (est.)')).toBeTruthy();
+    expect(screen.getByText('548')).toBeTruthy();
+    expect(screen.getByText('Worldwide, end of 2018')).toBeTruthy();
   });
 
   it('renders region filter buttons', () => {
@@ -37,27 +37,27 @@ describe('ConfuciusInstitutes', () => {
 
   it('renders university names in the table', () => {
     render(<ConfuciusInstitutes />);
-    expect(screen.getByText('Stanford University')).toBeTruthy();
+    expect(screen.getByText('University of Michigan')).toBeTruthy();
     expect(screen.getByText('University of Chicago')).toBeTruthy();
-    expect(screen.getByText('MIT')).toBeTruthy();
+    expect(screen.getByText('Tufts University')).toBeTruthy();
     expect(screen.getByText('McMaster University')).toBeTruthy();
   });
 
   it('filters institutes by North America region', () => {
     render(<ConfuciusInstitutes />);
     fireEvent.click(screen.getByText('North America'));
-    expect(screen.getByText('Stanford University')).toBeTruthy();
+    expect(screen.getByText('University of Michigan')).toBeTruthy();
     expect(screen.getByText('McMaster University')).toBeTruthy();
-    expect(screen.queryByText('University of Edinburgh')).toBeFalsy();
+    expect(screen.queryByText('University of Hamburg')).toBeFalsy();
     expect(screen.queryByText('University of Sydney')).toBeFalsy();
   });
 
   it('filters institutes by Europe region', () => {
     render(<ConfuciusInstitutes />);
     fireEvent.click(screen.getByText('Europe'));
-    expect(screen.getByText('University of Edinburgh')).toBeTruthy();
+    expect(screen.getByText('University of Hamburg')).toBeTruthy();
     expect(screen.getByText('LSE')).toBeTruthy();
-    expect(screen.queryByText('Stanford University')).toBeFalsy();
+    expect(screen.queryByText('University of Michigan')).toBeFalsy();
   });
 
   it('renders the Show closed institutes checkbox checked by default', () => {
@@ -70,17 +70,17 @@ describe('ConfuciusInstitutes', () => {
     render(<ConfuciusInstitutes />);
     const checkbox = screen.getByRole('checkbox');
     fireEvent.click(checkbox);
-    expect(screen.queryByText('Stanford University')).toBeFalsy();
-    expect(screen.getByText('Brock University')).toBeTruthy();
+    expect(screen.queryByText('University of Michigan')).toBeFalsy();
+    expect(screen.getByText('University of Sheffield')).toBeTruthy();
   });
 
   it('shows closed institutes again when checkbox is re-checked', () => {
     render(<ConfuciusInstitutes />);
     const checkbox = screen.getByRole('checkbox');
     fireEvent.click(checkbox);
-    expect(screen.queryByText('Stanford University')).toBeFalsy();
+    expect(screen.queryByText('University of Michigan')).toBeFalsy();
     fireEvent.click(checkbox);
-    expect(screen.getByText('Stanford University')).toBeTruthy();
+    expect(screen.getByText('University of Michigan')).toBeTruthy();
   });
 
   it('renders Take Action section', () => {

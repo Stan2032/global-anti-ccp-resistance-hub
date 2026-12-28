@@ -398,7 +398,7 @@ const AIDisinfoDetector = () => {
             Freedom House - Beijing's Global Megaphone
           </a>
           <a
-            href="https://www.aspi.org.au/report/party-speaks-you/"
+            href="https://www.aspistrategist.org.au/the-party-speaks-for-you/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 p-3 bg-[#111820]/50 hover:bg-[#111820] transition-colors text-sm text-slate-300"
