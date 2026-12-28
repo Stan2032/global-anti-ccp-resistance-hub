@@ -105,7 +105,7 @@ const DisinfoTracker = () => {
     {
       id: 8,
       claim: 'Uyghur birth rate decline is due to voluntary family planning',
-      reality: 'Leaked documents prove forced sterilizations and IUD insertions. Birth rates dropped 84% in Uyghur regions while rising in Han areas. This meets the UN definition of genocide.',
+      reality: 'Government statistics, official documents and interviews gathered by AP show forced IUDs, sterilizations and abortions. Birth rates in Hotan and Kashgar fell by more than 60% from 2015 to 2018. The Uyghur Tribunal ruled in 2021 that these measures amounted to genocide.',
       category: 'uyghur',
       source: 'CCP White Papers',
       debunkedBy: ['AP Investigation', 'Newlines Institute', 'Uyghur Tribunal'],

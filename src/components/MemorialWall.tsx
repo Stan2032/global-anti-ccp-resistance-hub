@@ -484,7 +484,7 @@ export default function MemorialWall() {
             },
             {
               name: 'ICT Self-Immolation List',
-              url: 'https://savetibet.org/resources/self-immolations-by-tibetans/',
+              url: 'https://savetibet.org/tibetan-self-immolations/',
               type: 'NGO Report',
               organization: 'International Campaign for Tibet',
               verified: true,

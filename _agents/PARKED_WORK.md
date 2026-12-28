@@ -319,34 +319,34 @@ sanctioned officials had no check date and 12 more were last checked in February
 EU Council's text of 24 November 2026 renewing the listings (ST 14187/26, on data.consilium.europa.eu; eur-lex does not
 open here), which is behind on Wang Junzheng: savetibet.org has the September replacement and on.cc the November post.
 Zhu's 2021 exit rests on Wikipedia alone. Removed as unsourced: "thousands" of detention orders, "Named in Xinjiang Police
-Files", "Expanded camp system", Tibet training camps. 
+Files", "Expanded camp system", Tibet training camps.
 **Hong Kong officials (2026-12-27):** Carrie Lam, John Lee, Teresa Cheng, Chris Tang and Xia Baolong checked. Tang's post is
 in the government directory (tel.directory.gov.hk, updated daily). Xia's latest readable report in office is RTHK, June
-2026. John Lee has not said whether a second term is wanted; the vote is due in spring 2027. 
+2026. John Lee has not said whether a second term is wanted; the vote is due in spring 2027.
 **Last four undated officials (2026-12-27):** Wang Yi, Zhao Kezhi, Guo Shengkun and Pema Thinley checked, so every
 official now has a check date. Zhao's and Guo's retirement and Pema Thinley's 2023 exit still rest on Wikipedia. China
 Daily named Pema Thinley as president of the China Society for Human Rights Studies in late 2025; not used. Removed from
 Zhao as unsourced: DNA database, Fox Hunt, secret detention; from Wang Yi: "threatened" the UK and Philippines. Source
-labels on both officials pages now come from `src/utils/officialSource.ts`: add a new publisher there. 
+labels on both officials pages now come from `src/utils/officialSource.ts`: add a new publisher there.
 **Xinjiang, Tibet and United Front officials (2026-12-27):** Chen Quanguo, Zhang Qingli, Erkin Tuniyaz, Shohrat Zakir,
 Peng Jiarui, Huo Liujun, Zhang Hongbo and You Quan checked against the US Treasury texts; Radio Free Asia names Canada's
 eight, because canada.ca does not open for us. Zakir's defense of the camps: Al Jazeera, 16 October 2018. Zhang Hongbo's
 2025 move rests on Chinese state-linked reports (The Paper), not cited. Retirement and post dates for Chen, Zhang Qingli,
 Zakir and You rest on Wikipedia. Peng's and Huo's current positions are not confirmed. December 2026 rumors that Chen is
-under investigation are social media only: not used, watch for an official notice. 
+under investigation are social media only: not used, watch for an official notice.
 **Last four February officials (2026-12-27):** Xi Jinping, Dong Jingwei, Paul Lam and Sonny Au checked; no official
 record is now older than March. The six officials from the March 2025 US list link to Al Jazeera, because state.gov does not
 open for us. Lam's no-jury order: Voice of America, August 2022. In office: Lam 23 December and Dong 25 December 2026;
-Au's latest dated report is RTHK, April 2026. 
+Au's latest dated report is RTHK, April 2026.
 **Xinjiang detention facilities (2026-12-27):** Dabancheng, Artux, Konasheher (was "Kashgar Detention Center"), Hotan and
 Turpan checked. Removed as unsourced: capacities of 8,000+, 5,000+, 7,000+ and 3,000+, coordinates, drone footage, and
 "torture and deaths" at Turpan. Statuses give the year of the latest report instead of "Active". Turpan rests on one RFA report. An AP report of
 11 December 2026 counts 294 deaths in the leaked police files; not used yet. The regional table above the facilities in
-the same file (`results`) is unchecked and has counts with no clear source and several Wikipedia links. 
+the same file (`results`) is unchecked and has counts with no clear source and several Wikipedia links.
 **Other six facilities (2026-12-27):** Drapchi, Chushur, Lai Chi Kok, Stanley, Qincheng and RSDL checked; all 11 now have
 check dates and links. Hong Kong capacities are the Correctional Services Department's (1,084 and 1,511). Drapchi's current
 use rests on the International Campaign for Tibet's undated list. Safeguard Defenders' 60,000 RSDL estimate was seen only in
-search results: not used. 
+search results: not used.
 **Regional table (2026-12-27):** the 20 `results` rows in `detention_facilities_research.json` are no longer published. The
 page's source list, the data export and `/api/v1/facilities` used them; the page and the other two now use the 11 checked records.
 Known errors in the table: 79 facilities put down to Lhasa alone, a Turpan capacity of "100,000+", list pages on Wikipedia as sources.
@@ -410,7 +410,11 @@ Security Hotline page.
 
 **Donation links and documents page (2026-12-28):** wrong or closed donation pages replaced, and "N/A" no longer shows as a Donate link.
 On the documents page the Karakax List pointed to a China Cables file, the China Cables carried the Xinjiang Papers' page count, and
-page counts that could not be confirmed are gone. **Next:** the other 403 links (OHCHR, FBI testimony, CSIS, parliament and news pages).
+page counts that could not be confirmed are gone.
+
+**Legal framework figures (2026-12-28):** "birth rates fell 84%" was credited to AP, which reported more than 60%; 84% is Zenz's figure
+for population growth. "880,000 separated children" was the total of all boarding pupils in Xinjiang. Both corrected, with the UN
+torture committee quote and the FBI link. **Next:** the other 403 links (OHCHR, parliament and news pages).
 
 **Prisoner file split (2026-12-26):** the records are in two files of about
 50 KB, joined by `src/data/politicalPrisonersResearch.ts`. Import that module.
